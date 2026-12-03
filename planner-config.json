@@ -98,7 +98,8 @@
       "utm": "?utm_source=ai-planner&utm_medium=chat&utm_campaign=primary"
     },
     "secondary": [
-      { "label": "Rent a car at Casablanca Airport", "href": "/rent-a-car/casablanca-airport/" },
+      { "label": "Rent a car at Rabat-Salé Airport (RBA)", "href": "/rent-a-car/rabat-airport/" },
+      { "label": "Rent a car at Casablanca Airport (CMN)", "href": "/rent-a-car/casablanca-airport/" },
       { "label": "Browse destinations", "href": "/destinations/" },
       { "label": "Read the blog", "href": "/blog/" }
     ],

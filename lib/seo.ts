@@ -20,6 +20,11 @@ type BuildMetadataArgs = {
   /** Override the hreflang map. Keys are hreflang codes; `x-default` is filled
    * in from the EN entry when absent. */
   languages?: Record<string, string>;
+  /** Optional coordinates for the legacy geo.position / ICBM tags. Only pass
+   * this on pages that are really about one place (e.g. the Rabat airport
+   * page). Without it, no position tag is emitted, so the whole site no longer
+   * claims to be located at one Casablanca point. */
+  geo?: { lat: number; lng: number; placename?: string };
 };
 
 export function buildMetadata({
@@ -30,6 +35,7 @@ export function buildMetadata({
   image,
   canonicalUrl,
   languages: languagesOverride,
+  geo,
 }: BuildMetadataArgs): Metadata {
   const canonical = canonicalUrl ?? localizedUrl(locale, path);
   const languages =
@@ -39,8 +45,12 @@ export function buildMetadata({
     ) as Record<string, string>);
   const ogImage = image ?? `${SITE_URL}/og-default.jpg`;
 
+  // Titles that already carry the brand would otherwise get the layout's
+  // "%s · MoroccoForYou" template appended a second time.
+  const pageTitle: Metadata['title'] = title.includes(SITE_NAME) ? { absolute: title } : title;
+
   return {
-    title,
+    title: pageTitle,
     description,
     metadataBase: new URL(SITE_URL),
     alternates: {
@@ -65,9 +75,13 @@ export function buildMetadata({
     // the content is *about*, hence MA.
     other: {
       'geo.region': 'MA',
-      'geo.placename': 'Morocco',
-      'geo.position': '33.5731;-7.5898',
-      ICBM: '33.5731, -7.5898',
+      'geo.placename': geo?.placename ?? 'Morocco',
+      ...(geo
+        ? {
+            'geo.position': `${geo.lat};${geo.lng}`,
+            ICBM: `${geo.lat}, ${geo.lng}`,
+          }
+        : {}),
       'content-language': locale,
     },
     openGraph: {
@@ -212,10 +226,13 @@ export function localBusinessJsonLd() {
     openingHours: 'Mo-Su 00:00-23:59',
     priceRange: 'MAD 250 - MAD 1100',
     areaServed: [
+      { '@type': 'Airport', name: 'Rabat-Salé Airport', iataCode: 'RBA' },
+      { '@type': 'City', name: 'Rabat' },
+      { '@type': 'City', name: 'Salé' },
+      { '@type': 'Airport', name: 'Casablanca Mohammed V Airport', iataCode: 'CMN' },
       { '@type': 'City', name: 'Casablanca' },
       { '@type': 'City', name: 'Marrakech' },
       { '@type': 'City', name: 'Fes' },
-      { '@type': 'City', name: 'Rabat' },
       { '@type': 'City', name: 'Tangier' },
       { '@type': 'City', name: 'Agadir' },
     ],
@@ -231,7 +248,7 @@ export function organizationJsonLd() {
     url: SITE_URL,
     logo: `${SITE_URL}/logo.svg`,
     description:
-      'MoroccoForYou is a Morocco-based travel agency offering AI-planned itineraries, private drivers, riad bookings, and car rental at Casablanca and Marrakech airports.',
+      'MoroccoForYou is a Morocco-based travel agency offering AI-planned itineraries, private drivers, riad bookings, and car rental at Rabat-Salé (RBA) and Casablanca (CMN) airports.',
     areaServed: { '@type': 'Country', name: 'Morocco' },
     address: {
       '@type': 'PostalAddress',
@@ -244,6 +261,7 @@ export function organizationJsonLd() {
       'Marrakech itineraries',
       'Sahara desert tours',
       'Morocco car rental',
+      'Car rental at Rabat-Salé Airport (RBA)',
       'Fes guided tours',
       'Chefchaouen travel guide',
       'Atlas Mountains trekking',

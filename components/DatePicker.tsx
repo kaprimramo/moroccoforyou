@@ -13,11 +13,14 @@ function todayISO(offsetDays = 0) {
 
 type Props = {
   locale: Locale;
+  /** Pickup location shown in the form and sent in the WhatsApp message.
+   * Defaults to the dictionary's location (Casablanca Airport). */
+  location?: string;
 };
 
-export function DatePicker({ locale }: Props) {
+export function DatePicker({ locale, location: locationOverride }: Props) {
   const t = dict(locale).rentACar;
-  const location = t.locationName;
+  const location = locationOverride ?? t.locationName;
 
   const [pickupDate, setPickupDate] = useState(todayISO(1));
   const [pickupTime, setPickupTime] = useState('10:00');

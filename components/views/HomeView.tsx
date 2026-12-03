@@ -3,6 +3,7 @@ import { DESTINATIONS } from '@/lib/destinations';
 import { dict } from '@/lib/dictionaries';
 import type { Locale } from '@/lib/i18n';
 import { destinationPath, homePath, rentACarPath } from '@/lib/paths';
+import { blogPath } from '@/lib/blog';
 import { DestinationCard } from '@/components/DestinationCard';
 import { TrustSignals } from '@/components/TrustSignals';
 import { FAQ } from '@/components/FAQ';
@@ -20,9 +21,14 @@ const HOME_FAQS: Record<Locale, { question: string; answer: string }[]> = {
         'Tell us your travel dates, interests, and pace via our AI planner or WhatsApp. We design a custom itinerary, book your hotels and private driver, and stay reachable in real time during your trip.',
     },
     {
+      question: 'Can I rent a car at Rabat-Salé Airport (RBA)?',
+      answer:
+        'Yes. MoroccoForYou Cars hands over your car at the arrivals exit of Rabat-Salé Airport (RBA), from MAD 250 per day with unlimited mileage and free cancellation up to 48h before pickup. We also rent at Casablanca Airport (CMN).',
+    },
+    {
       question: 'Can I just rent a car without a full itinerary?',
       answer:
-        'Yes. Our MoroccoForYou Cars service offers car rental from Casablanca Airport (CMN) with free cancellation up to 48h before pickup.',
+        'Yes. You can book only the car, at Rabat-Salé Airport or Casablanca Airport, directly on WhatsApp.',
     },
     {
       question: 'What languages do you speak?',
@@ -41,9 +47,14 @@ const HOME_FAQS: Record<Locale, { question: string; answer: string }[]> = {
         'Dites-nous vos dates, vos envies et votre rythme via notre planificateur IA ou WhatsApp. Nous concevons un itinéraire sur mesure, réservons hôtels et chauffeur, et restons joignables pendant tout le voyage.',
     },
     {
+      question: 'Puis-je louer une voiture à l’aéroport Rabat-Salé (RBA) ?',
+      answer:
+        'Oui. MoroccoForYou Cars vous remet la voiture à la sortie des arrivées de l’aéroport Rabat-Salé (RBA), dès 250 MAD par jour, kilométrage illimité et annulation gratuite jusqu’à 48 h avant. Nous louons aussi à l’aéroport de Casablanca (CMN).',
+    },
+    {
       question: 'Puis-je louer une voiture sans itinéraire complet ?',
       answer:
-        'Oui. MoroccoForYou Cars propose la location à l’aéroport de Casablanca (CMN) avec annulation gratuite jusqu’à 48h avant.',
+        'Oui. Vous pouvez réserver uniquement la voiture, à l’aéroport Rabat-Salé ou à Casablanca, directement sur WhatsApp.',
     },
     {
       question: 'Quelles langues parlez-vous ?',
@@ -62,9 +73,14 @@ const HOME_FAQS: Record<Locale, { question: string; answer: string }[]> = {
         'أخبرنا بتواريخ سفرك واهتماماتك وإيقاع رحلتك عبر مخططنا الذكي أو واتساب. نصمم لك برنامجًا مخصصًا، ونحجز الفنادق والسائق الخاص، ونبقى متاحين طوال الرحلة.',
     },
     {
+      question: 'هل يمكنني استئجار سيارة في مطار الرباط-سلا (RBA)؟',
+      answer:
+        'نعم. تسلّمك MoroccoForYou Cars السيارة عند مخرج الوصول في مطار الرباط-سلا (RBA)، ابتداءً من 250 درهم في اليوم مع كيلومترات غير محدودة وإلغاء مجاني حتى 48 ساعة قبل الاستلام. نؤجر أيضًا في مطار الدار البيضاء (CMN).',
+    },
+    {
       question: 'هل يمكنني فقط استئجار سيارة بدون برنامج كامل؟',
       answer:
-        'نعم. تقدم MoroccoForYou Cars تأجير السيارات من مطار الدار البيضاء (CMN) مع إلغاء مجاني حتى 48 ساعة قبل الاستلام.',
+        'نعم. يمكنك حجز السيارة فقط، في مطار الرباط-سلا أو الدار البيضاء، مباشرة عبر واتساب.',
     },
     {
       question: 'ما اللغات التي تتحدثونها؟',
@@ -78,9 +94,60 @@ const HOME_FAQS: Record<Locale, { question: string; answer: string }[]> = {
   ],
 };
 
+type RabatBlock = {
+  eyebrow: string;
+  title: string;
+  body: string;
+  cta: string;
+  guides: { slug: string; title: string }[];
+};
+
+const RABAT_BLOCK: Record<Locale, RabatBlock> = {
+  en: {
+    eyebrow: 'Rabat-Salé Airport (RBA)',
+    title: 'Landing at Rabat-Salé?',
+    body: 'Your car can wait for you at the arrivals exit. From RBA you reach central Rabat in about 20-25 minutes, and the A1 and A2 motorways to Tangier, Fes and Casablanca start right next to the airport.',
+    cta: 'Car rental at Rabat airport',
+    guides: [
+      { slug: 'how-to-get-from-rabat-airport-to-city-centre', title: 'Rabat airport to the city centre' },
+      { slug: 'rabat-airport-car-rental-hidden-fees-avoid', title: 'Rabat airport car rental: hidden fees' },
+      { slug: 'rabat-to-fes-by-car', title: 'Rabat to Fes by car' },
+      { slug: 'rabat-to-tangier-by-car', title: 'Rabat to Tangier by car' },
+      { slug: 'rabat-to-chefchaouen-by-car', title: 'Rabat to Chefchaouen by car' },
+    ],
+  },
+  fr: {
+    eyebrow: 'Aéroport Rabat-Salé (RBA)',
+    title: 'Vous atterrissez à Rabat-Salé ?',
+    body: 'Votre voiture peut vous attendre à la sortie des arrivées. Depuis RBA, le centre de Rabat est à environ 20-25 minutes, et les autoroutes A1 et A2 vers Tanger, Fès et Casablanca commencent juste à côté de l’aéroport.',
+    cta: 'Location voiture aéroport Rabat',
+    guides: [
+      { slug: 'aeroport-rabat-sale-centre-ville-taxi-bus-tram', title: 'Aéroport de Rabat – centre-ville' },
+      { slug: 'location-voiture-aeroport-rabat-sale-frais-caches', title: 'Location à l’aéroport de Rabat : frais cachés' },
+      { slug: 'rabat-fes-en-voiture', title: 'Rabat Fès en voiture' },
+      { slug: 'rabat-tanger-en-voiture', title: 'Rabat Tanger en voiture' },
+      { slug: 'rabat-chefchaouen-en-voiture', title: 'Rabat Chefchaouen en voiture' },
+    ],
+  },
+  ar: {
+    eyebrow: 'مطار الرباط-سلا (RBA)',
+    title: 'ستصل إلى مطار الرباط-سلا؟',
+    body: 'يمكن أن تنتظرك سيارتك عند مخرج الوصول. من مطار RBA تصل إلى وسط الرباط في حوالي 20-25 دقيقة، والطريقان السياران A1 وA2 نحو طنجة وفاس والدار البيضاء يبدآن قرب المطار.',
+    cta: 'تأجير السيارات في مطار الرباط',
+    guides: [
+      { slug: 'min-matar-al-ribat-sala-ila-wasat-al-madina', title: 'من مطار الرباط إلى وسط المدينة' },
+      { slug: 'istijar-sayyara-matar-ribat-sala-rusum-khafiya', title: 'تأجير السيارات في مطار الرباط: الرسوم المخفية' },
+      { slug: 'min-al-ribat-ila-fas-bis-sayyara', title: 'من الرباط إلى فاس بالسيارة' },
+      { slug: 'min-al-ribat-ila-tanja-bis-sayyara', title: 'من الرباط إلى طنجة بالسيارة' },
+      { slug: 'min-al-ribat-ila-shafshawan-bis-sayyara', title: 'من الرباط إلى شفشاون بالسيارة' },
+    ],
+  },
+};
+
 export function HomeView({ locale }: { locale: Locale }) {
   const t = dict(locale);
   const faqs = HOME_FAQS[locale];
+  const rabat = RABAT_BLOCK[locale];
 
   return (
     <LocaleShell locale={locale}>
@@ -137,6 +204,42 @@ export function HomeView({ locale }: { locale: Locale }) {
               <p className="text-sm text-brand-terracotta">{t.hero.featuredPrice}</p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 pt-16" aria-labelledby="rabat-airport-heading">
+        <div className="grid gap-8 rounded-3xl border border-brand-terracotta/20 bg-white p-6 shadow-sm md:grid-cols-[1.1fr_1fr] md:p-10">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-widest text-brand-terracotta">
+              {rabat.eyebrow}
+            </p>
+            <h2
+              id="rabat-airport-heading"
+              className="mt-2 font-display text-3xl font-bold text-brand-night md:text-4xl"
+            >
+              {rabat.title}
+            </h2>
+            <p className="mt-3 text-brand-night/80">{rabat.body}</p>
+            <Link
+              href={rentACarPath(locale)}
+              className="mt-5 inline-flex items-center justify-center rounded-full bg-brand-terracotta px-6 py-3 text-sm font-semibold text-white hover:bg-brand-night"
+            >
+              {rabat.cta}
+            </Link>
+          </div>
+          <ul className="grid content-center gap-2">
+            {rabat.guides.map((g) => (
+              <li key={g.slug}>
+                <Link
+                  href={blogPath(locale, g.slug)}
+                  className="flex items-center justify-between gap-3 rounded-xl border border-brand-night/10 px-4 py-3 text-sm font-medium text-brand-night hover:border-brand-terracotta"
+                >
+                  <span>{g.title}</span>
+                  <span aria-hidden className="text-brand-terracotta">→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

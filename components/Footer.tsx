@@ -1,7 +1,14 @@
 import Link from 'next/link';
 import { DESTINATIONS } from '@/lib/destinations';
 import { dict } from '@/lib/dictionaries';
-import { destinationPath, rentACarPath } from '@/lib/paths';
+import {
+  blogIndexPath,
+  casablancaRentACarPath,
+  destinationPath,
+  plannerPath,
+  rentACarPath,
+} from '@/lib/paths';
+import { whatsappLink } from '@/lib/whatsapp';
 import type { Locale } from '@/lib/i18n';
 
 export function Footer({ locale }: { locale: Locale }) {
@@ -44,17 +51,30 @@ export function Footer({ locale }: { locale: Locale }) {
               </Link>
             </li>
             <li>
-              <a href="#contact" className="text-brand-cream/80 hover:text-white">
+              <Link
+                href={casablancaRentACarPath(locale)}
+                className="text-brand-cream/80 hover:text-white"
+              >
+                {t.footer.carRentalCasablanca}
+              </Link>
+            </li>
+            <li>
+              <a
+                href={whatsappLink('Hi MoroccoForYou! I would like a private driver in Morocco.')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-brand-cream/80 hover:text-white"
+              >
                 {t.footer.privateDrivers}
               </a>
             </li>
             <li>
-              <a href="#contact" className="text-brand-cream/80 hover:text-white">
+              <Link href={plannerPath(locale)} className="text-brand-cream/80 hover:text-white">
                 {t.footer.aiPlanner}
-              </a>
+              </Link>
             </li>
             <li>
-              <Link href="/blog/" className="text-brand-cream/80 hover:text-white">
+              <Link href={blogIndexPath(locale)} className="text-brand-cream/80 hover:text-white">
                 {t.nav.blog}
               </Link>
             </li>

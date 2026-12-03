@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: '%s · MoroccoForYou',
   },
   description:
-    'Plan your perfect Morocco trip with MoroccoForYou: AI itinerary planner, private drivers, and car rental at Casablanca Airport. WhatsApp booking, EN / FR / AR support.',
+    'Car rental at Rabat-Salé Airport (RBA) and Casablanca Airport (CMN), plus Morocco trips planned with AI and private drivers. WhatsApp booking, EN / FR / AR support.',
   applicationName: 'MoroccoForYou',
   authors: [{ name: 'MoroccoForYou' }],
   formatDetection: { email: false, telephone: false },

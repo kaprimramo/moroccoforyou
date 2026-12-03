@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: '%s · MoroccoForYou',
   },
   description:
-    'خطط لرحلتك المثالية في المغرب مع MoroccoForYou: مخطط ذكاء اصطناعي، سائقون خاصون، وتأجير سيارات بمطار الدار البيضاء. الحجز عبر واتساب.',
+    'تأجير السيارات في مطار الرباط-سلا (RBA) ومطار الدار البيضاء (CMN)، ورحلات في المغرب مخططة بالذكاء الاصطناعي مع سائقين خاصين. الحجز عبر واتساب.',
   applicationName: 'MoroccoForYou',
   icons: { icon: '/favicon.ico' },
   verification: {

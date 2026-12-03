@@ -16,9 +16,10 @@ import { LOCALES, localizedUrl, type Locale } from '@/lib/i18n';
  * entries, where it is accurate and worth trusting. Seed values are the last
  * commit date that touched each page's sources. */
 const PAGE_UPDATED = {
-  home: '2026-06-29',
+  home: '2026-12-03',
   planner: '2026-07-03',
-  rentACar: '2026-06-29',
+  rentACarRabat: '2026-12-03',
+  rentACar: '2026-12-03',
   destinations: '2026-06-29',
 } as const;
 
@@ -48,8 +49,14 @@ const LOCALIZED_PATHS: {
     lastModified: fixed(PAGE_UPDATED.planner),
   },
   {
+    path: '/rent-a-car/rabat-airport/',
+    priority: 0.95,
+    changeFrequency: 'weekly',
+    lastModified: fixed(PAGE_UPDATED.rentACarRabat),
+  },
+  {
     path: '/rent-a-car/casablanca-airport/',
-    priority: 0.9,
+    priority: 0.85,
     changeFrequency: 'weekly',
     lastModified: fixed(PAGE_UPDATED.rentACar),
   },

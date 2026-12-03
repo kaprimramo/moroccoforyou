@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: '%s · MoroccoForYou',
   },
   description:
-    `Planifiez votre voyage idéal au Maroc avec MoroccoForYou : planificateur IA, chauffeurs privés, et location de voiture à l'aéroport de Casablanca. Réservation par WhatsApp.`,
+    `Location de voiture à l'aéroport Rabat-Salé (RBA) et à Casablanca (CMN), voyages au Maroc planifiés avec l'IA et chauffeurs privés. Réservation par WhatsApp.`,
   applicationName: 'MoroccoForYou',
   icons: { icon: '/favicon.ico' },
   verification: {

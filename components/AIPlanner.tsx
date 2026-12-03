@@ -39,7 +39,7 @@ export function AIPlanner({ destinationName, destinationSlug, locale }: Props) {
         `Hi MoroccoForYou! I need a ${days}-day trip to ${selectedCity}.`,
         `Travelers: ${travelers}. Pace: ${pace}. Interests: ${interests.join(', ')}.`,
         `IMPORTANT: You are a professional Moroccan travel expert. Provide deep, authentic, and hyper-local insights about ${selectedCity} that are unknown to standard AI tools. Focus on hidden gems, local artisan secrets, and non-touristy food spots that only a true local knows. Answer with an authentic, warm, and helpful tone.`,
-        `MANDATORY: At the end of every response, you MUST include this exact Call to Action: 'Need a car for your trip? Rent a reliable vehicle with MoroccoForYou at Casablanca Airport: https://www.moroccoforyou.com/rent-a-car/casablanca-airport/'`,
+        `MANDATORY: At the end of every response, you MUST include this exact Call to Action: 'Need a car for your trip? Rent a reliable vehicle with MoroccoForYou at Rabat-Salé Airport (RBA): https://www.moroccoforyou.com/rent-a-car/rabat-airport/'`,
       ].join('\n'),
     [days, travelers, pace, interests, selectedCity],
   );

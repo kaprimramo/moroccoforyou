@@ -124,6 +124,7 @@ export type Dictionary = {
     carRental: string;
     privateDrivers: string;
     aiPlanner: string;
+    carRentalCasablanca: string;
   };
   notFound: {
     eyebrow: string;
@@ -136,12 +137,12 @@ export type Dictionary = {
 const en: Dictionary = {
   nav: { destinations: 'Destinations', rentACar: 'Rent a car', planMyTrip: 'Plan my trip', blog: 'Blog', aiPlanner: 'AI Planner', openMenu: 'Open menu', closeMenu: 'Close menu' },
   hero: {
-    eyebrow: 'Morocco, designed for you',
-    title: 'Your Morocco trip — planned by AI, run by locals.',
+    eyebrow: 'Car rental at Rabat-Salé Airport (RBA)',
+    title: 'Land in Rabat, drive away. Your Morocco trip, run by locals.',
     subtitle:
-      'Tell our AI planner where you’re going. Get a personalized itinerary, private driver, and car rental — all bookable on WhatsApp in under an hour.',
+      'Rent a car at Rabat-Salé Airport from MAD 250 / day, handed over at arrivals. Then plan Fes, Chefchaouen, Tangier or the Sahara with our AI planner — all bookable on WhatsApp.',
     ctaPlan: 'Plan my trip with AI',
-    ctaRent: 'Rent a car',
+    ctaRent: 'Rent a car at Rabat airport',
     ctaWhatsapp: 'WhatsApp us',
     proof: '4.9★ from 600+ travelers · Reply in <1h · EN · FR · AR',
     featuredEyebrow: 'Featured trip',
@@ -211,7 +212,7 @@ const en: Dictionary = {
     stayTitle: (name) => `Where to stay in ${name}`,
     staySubtitle: 'Hand-picked riads, kasbahs, and resorts — book direct via WhatsApp.',
     carsTitle: (name) => `Cars for your ${name} trip`,
-    carsSubtitle: 'Pick up at Casablanca Airport or any major Moroccan city.',
+    carsSubtitle: 'Pick up at Rabat-Salé Airport (RBA), Casablanca Airport (CMN) or any major Moroccan city.',
     seeAllCars: 'See full fleet →',
     about: (name) => `About ${name}`,
     thingsToDo: (name) => `Things to do in ${name}`,
@@ -264,9 +265,10 @@ const en: Dictionary = {
     contact: 'Contact',
     languages: 'Languages: EN · FR · AR',
     rights: 'All rights reserved.',
-    carRental: 'Car rental — Casablanca airport',
+    carRental: 'Car rental — Rabat-Salé airport (RBA)',
     privateDrivers: 'Private drivers',
     aiPlanner: 'AI trip planner',
+    carRentalCasablanca: 'Car rental — Casablanca airport (CMN)',
   },
   notFound: {
     eyebrow: '404',
@@ -279,12 +281,12 @@ const en: Dictionary = {
 const fr: Dictionary = {
   nav: { destinations: 'Destinations', rentACar: 'Location de voiture', planMyTrip: 'Planifier mon voyage', blog: 'Blog', aiPlanner: 'Planificateur IA', openMenu: 'Ouvrir le menu', closeMenu: 'Fermer le menu' },
   hero: {
-    eyebrow: 'Le Maroc, conçu pour vous',
-    title: 'Votre voyage au Maroc — planifié par l’IA, organisé par des locaux.',
+    eyebrow: 'Location voiture aéroport Rabat-Salé (RBA)',
+    title: 'Atterrissez à Rabat, prenez la route. Votre Maroc, organisé par des locaux.',
     subtitle:
-      'Dites à notre planificateur IA où vous allez. Recevez un itinéraire personnalisé, un chauffeur privé et une voiture de location — tout réservable sur WhatsApp en moins d’une heure.',
+      'Louez une voiture à l’aéroport Rabat-Salé dès 250 MAD / jour, remise aux arrivées. Puis planifiez Fès, Chefchaouen, Tanger ou le Sahara avec notre planificateur IA — tout réservable sur WhatsApp.',
     ctaPlan: 'Planifier mon voyage avec l’IA',
-    ctaRent: 'Louer une voiture',
+    ctaRent: 'Louer à l’aéroport de Rabat',
     ctaWhatsapp: 'Nous contacter sur WhatsApp',
     proof: '4,9★ par 600+ voyageurs · Réponse en moins d’1h · EN · FR · AR',
     featuredEyebrow: 'Voyage à la une',
@@ -354,7 +356,7 @@ const fr: Dictionary = {
     stayTitle: (name) => `Où dormir à ${name}`,
     staySubtitle: 'Riads, kasbahs et resorts triés sur le volet — réservation directe sur WhatsApp.',
     carsTitle: (name) => `Voitures pour votre voyage à ${name}`,
-    carsSubtitle: 'Prise en charge à l’aéroport de Casablanca ou dans toute grande ville marocaine.',
+    carsSubtitle: 'Prise en charge à l’aéroport Rabat-Salé (RBA), à l’aéroport de Casablanca (CMN) ou dans toute grande ville marocaine.',
     seeAllCars: 'Voir toute la flotte →',
     about: (name) => `À propos de ${name}`,
     thingsToDo: (name) => `Que faire à ${name}`,
@@ -407,9 +409,10 @@ const fr: Dictionary = {
     contact: 'Contact',
     languages: 'Langues : EN · FR · AR',
     rights: 'Tous droits réservés.',
-    carRental: 'Location de voiture — Aéroport de Casablanca',
+    carRental: 'Location de voiture — Aéroport Rabat-Salé (RBA)',
     privateDrivers: 'Chauffeurs privés',
     aiPlanner: 'Planificateur IA',
+    carRentalCasablanca: 'Location de voiture — Aéroport de Casablanca (CMN)',
   },
   notFound: {
     eyebrow: '404',
@@ -422,12 +425,12 @@ const fr: Dictionary = {
 const ar: Dictionary = {
   nav: { destinations: 'الوجهات', rentACar: 'تأجير السيارات', planMyTrip: 'خطط لرحلتي', blog: 'مدونة', aiPlanner: 'مخطط ذكي', openMenu: 'فتح القائمة', closeMenu: 'إغلاق القائمة' },
   hero: {
-    eyebrow: 'المغرب، مصمم من أجلك',
-    title: 'رحلتك في المغرب — يخطط لها الذكاء الاصطناعي، وينظمها سكان المغرب.',
+    eyebrow: 'تأجير السيارات في مطار الرباط-سلا (RBA)',
+    title: 'انزل في الرباط وانطلق بسيارتك. رحلتك في المغرب ينظمها أهل البلد.',
     subtitle:
-      'أخبر مخططنا الذكي بوجهتك. احصل على برنامج مخصص، سائق خاص، وسيارة للإيجار — وكل ذلك قابل للحجز عبر واتساب في أقل من ساعة.',
+      'استأجر سيارة في مطار الرباط-سلا ابتداءً من 250 درهم في اليوم، تُسلَّم لك عند الوصول. ثم خطط لفاس أو شفشاون أو طنجة أو الصحراء مع مخططنا الذكي — وكل شيء قابل للحجز عبر واتساب.',
     ctaPlan: 'خطط لرحلتي بالذكاء الاصطناعي',
-    ctaRent: 'استأجر سيارة',
+    ctaRent: 'استأجر سيارة في مطار الرباط',
     ctaWhatsapp: 'تواصل عبر واتساب',
     proof: '4.9★ من أكثر من 600 مسافر · رد خلال أقل من ساعة · EN · FR · AR',
     featuredEyebrow: 'رحلة مميزة',
@@ -497,7 +500,7 @@ const ar: Dictionary = {
     stayTitle: (name) => `أين تقيم في ${name}`,
     staySubtitle: 'رياضات وقصبات ومنتجعات منتقاة بعناية — احجز مباشرة عبر واتساب.',
     carsTitle: (name) => `سيارات لرحلتك إلى ${name}`,
-    carsSubtitle: 'الاستلام من مطار الدار البيضاء أو من أي مدينة مغربية كبرى.',
+    carsSubtitle: 'الاستلام من مطار الرباط-سلا (RBA) أو مطار الدار البيضاء (CMN) أو من أي مدينة مغربية كبرى.',
     seeAllCars: 'عرض الأسطول كاملًا →',
     about: (name) => `عن ${name}`,
     thingsToDo: (name) => `ماذا تفعل في ${name}`,
@@ -549,9 +552,10 @@ const ar: Dictionary = {
     contact: 'تواصل',
     languages: 'اللغات: EN · FR · AR',
     rights: 'جميع الحقوق محفوظة.',
-    carRental: 'تأجير السيارات — مطار الدار البيضاء',
+    carRental: 'تأجير السيارات — مطار الرباط-سلا (RBA)',
     privateDrivers: 'سائقون خاصون',
     aiPlanner: 'مخطط رحلة بالذكاء الاصطناعي',
+    carRentalCasablanca: 'تأجير السيارات — مطار الدار البيضاء (CMN)',
   },
   notFound: {
     eyebrow: '404',

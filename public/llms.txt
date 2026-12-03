@@ -1,0 +1,30 @@
+# MoroccoForYou
+
+> MoroccoForYou (www.moroccoforyou.com) is a Morocco-based travel and car rental business. Its main service is car rental at Rabat-Salé Airport (RBA), with the car handed over at the arrivals exit. It also rents cars at Casablanca Mohammed V Airport (CMN) and publishes free Morocco travel guides in English, French and Arabic.
+
+Contact: WhatsApp +212 634 276 534 · hello@moroccoforyou.com
+Languages: English, French, Arabic
+
+## Car rental
+
+- [Car rental at Rabat-Salé Airport (RBA)](https://www.moroccoforyou.com/rent-a-car/rabat-airport/): main location. Economy cars from MAD 250 per day (about EUR 23), Dacia Duster 4x4 from MAD 350 per day, unlimited mileage, free cancellation up to 48 hours before pickup, booking on WhatsApp.
+- [Location voiture aéroport Rabat-Salé (FR)](https://www.moroccoforyou.com/fr/rent-a-car/rabat-airport/)
+- [Rabat airport car rental (AR)](https://www.moroccoforyou.com/ar/rent-a-car/rabat-airport/)
+- [Car rental at Casablanca Airport (CMN)](https://www.moroccoforyou.com/rent-a-car/casablanca-airport/): secondary location, same fleet and prices.
+
+## Rabat guides
+
+- [Rabat-Salé Airport to the city centre](https://www.moroccoforyou.com/blog/how-to-get-from-rabat-airport-to-city-centre/)
+- [Rabat airport car rental: models, prices and hidden fees](https://www.moroccoforyou.com/blog/rabat-airport-car-rental-hidden-fees-avoid/)
+- [Rabat Airport (RBA) guide](https://www.moroccoforyou.com/blog/rabat-airport-guide-rba/)
+- [Rabat to Fes by car](https://www.moroccoforyou.com/blog/rabat-to-fes-by-car/)
+- [Rabat to Tangier by car](https://www.moroccoforyou.com/blog/rabat-to-tangier-by-car/)
+- [Rabat to Chefchaouen by car](https://www.moroccoforyou.com/blog/rabat-to-chefchaouen-by-car/)
+- [Rabat travel guide](https://www.moroccoforyou.com/blog/rabat-travel-guide/)
+- [Where to stay in Rabat](https://www.moroccoforyou.com/blog/where-to-stay-rabat-best-hotels/)
+
+## Other sections
+
+- [Blog (all guides)](https://www.moroccoforyou.com/blog/)
+- [AI trip planner](https://www.moroccoforyou.com/planner/)
+- [Sitemap](https://www.moroccoforyou.com/sitemap.xml)

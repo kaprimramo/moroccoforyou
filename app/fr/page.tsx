@@ -3,9 +3,9 @@ import { HomeView } from '@/components/views/HomeView';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Voyages au Maroc, chauffeurs privés & location de voiture — MoroccoForYou',
+  title: 'Location Voiture Aéroport Rabat-Salé (RBA) & Voyages au Maroc — MoroccoForYou',
   description:
-    'Planifiez un voyage sur mesure au Maroc avec l’IA : itinéraires pour Marrakech, Fès, Chefchaouen, le Sahara et plus. Chauffeurs privés et location à Casablanca. Réservation WhatsApp.',
+    'Location voiture aéroport Rabat-Salé (RBA) dès 250 MAD/jour, remise aux arrivées. Et des voyages au Maroc planifiés avec l’IA : Fès, Chefchaouen, Tanger, le Sahara. Réservation WhatsApp.',
   path: '/',
   locale: 'fr',
 });

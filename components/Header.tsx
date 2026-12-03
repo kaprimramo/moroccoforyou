@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { DESTINATIONS } from '@/lib/destinations';
 import { dict } from '@/lib/dictionaries';
-import { homePath, destinationPath, rentACarPath, plannerPath } from '@/lib/paths';
+import { homePath, destinationPath, rentACarPath, plannerPath, blogIndexPath } from '@/lib/paths';
 import { LocaleSwitcher } from './LocaleSwitcher';
 import type { Locale } from '@/lib/i18n';
 
@@ -52,7 +52,7 @@ export function Header({
           <Link href={rentACarPath(locale)} className="hover:text-brand-terracotta">
             {t.nav.rentACar}
           </Link>
-          <Link href="/blog/" className="hover:text-brand-terracotta">
+          <Link href={blogIndexPath(locale)} className="hover:text-brand-terracotta">
             {t.nav.blog}
           </Link>
           <Link
@@ -125,7 +125,7 @@ export function Header({
               </li>
               <li>
                 <Link
-                  href="/blog/"
+                  href={blogIndexPath(locale)}
                   className="block rounded-lg px-3 py-2.5 font-medium text-brand-night hover:bg-brand-cream"
                 >
                   {t.nav.blog}

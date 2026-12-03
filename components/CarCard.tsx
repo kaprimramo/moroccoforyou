@@ -3,9 +3,18 @@ import { dict } from '@/lib/dictionaries';
 import type { Locale } from '@/lib/i18n';
 import { WhatsAppCTA } from './WhatsAppCTA';
 
-export function CarCard({ car, locale }: { car: Car; locale: Locale }) {
+export function CarCard({
+  car,
+  locale,
+  location = 'Rabat-Salé Airport (RBA)',
+}: {
+  car: Car;
+  locale: Locale;
+  /** Pickup location used in the WhatsApp booking message. */
+  location?: string;
+}) {
   const t = dict(locale).rentACar;
-  const message = `Hi! I’d like to book the ${car.name} at Casablanca Airport. Please send availability.`;
+  const message = `Hi! I’d like to book the ${car.name} at ${location}. Please send availability.`;
   return (
     <article className="flex flex-col overflow-hidden rounded-2xl border border-brand-night/10 bg-white shadow-sm">
       <div className="aspect-[16/10] w-full bg-brand-cream">

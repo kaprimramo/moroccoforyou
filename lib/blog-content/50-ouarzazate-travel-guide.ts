@@ -288,7 +288,7 @@ const FR: BlogPost = {
       },
       callout: {
         label: '🎬 Réservez un Circuit Studios Atlas & Ait Benhaddou',
-        body: 'La plupart des voyageurs combinent Studios Atlas et Ait Benhaddou en une seule sortie guidée. Consultez notre <a href="/blog/best-private-morocco-tours">guide des Meilleurs Circuits Privés au Maroc</a>, dont plusieurs passent directement par Ouarzazate et Ait Benhaddou en route vers le désert.',
+        body: 'La plupart des voyageurs combinent Studios Atlas et Ait Benhaddou en une seule sortie guidée. Consultez notre <a href="/blog/meilleurs-circuits-prives-maroc">guide des Meilleurs Circuits Privés au Maroc</a>, dont plusieurs passent directement par Ouarzazate et Ait Benhaddou en route vers le désert.',
       },
     },
     {
@@ -308,7 +308,7 @@ const FR: BlogPost = {
       },
       callout: {
         label: '🎥 La Connexion L\'Odyssée (2026)',
-        body: 'Ait Benhaddou a joué la cité en flammes de Troie dans L\'Odyssée de Christopher Nolan. Pour l\'histoire complète, voir notre <a href="/blog/the-odyssey-morocco-filming-locations">guide des Lieux de Tournage de L\'Odyssée au Maroc</a>.',
+        body: 'Ait Benhaddou a joué la cité en flammes de Troie dans L\'Odyssée de Christopher Nolan. Pour l\'histoire complète, voir notre <a href="/blog/lieux-tournage-lodyssee-maroc">guide des Lieux de Tournage de L\'Odyssée au Maroc</a>.',
       },
     },
     {
@@ -470,7 +470,7 @@ const AR: BlogPost = {
       },
       callout: {
         label: '🎬 احجز جولة أستوديوهات أطلس وآيت بن حدو',
-        body: 'راجع دليلنا <a href="/blog/best-private-morocco-tours">أفضل الجولات الخاصة في المغرب</a>، والعديد منها يمر مباشرة عبر ورززات وآيت بن حدو في الطريق للصحراء.',
+        body: 'راجع دليلنا <a href="/blog/afdal-jawlat-khasa-maghrib">أفضل الجولات الخاصة في المغرب</a>، والعديد منها يمر مباشرة عبر ورززات وآيت بن حدو في الطريق للصحراء.',
       },
     },
     {
@@ -489,7 +489,7 @@ const AR: BlogPost = {
       },
       callout: {
         label: '🎥 ارتباط الأوديسة (2026)',
-        body: 'لعبت آيت بن حدو دور مدينة طروادة المشتعلة في الأوديسة. راجع <a href="/blog/the-odyssey-morocco-filming-locations">دليل مواقع تصوير الأوديسة في المغرب</a>.',
+        body: 'لعبت آيت بن حدو دور مدينة طروادة المشتعلة في الأوديسة. راجع <a href="/blog/amakin-taswir-al-udisa-maghrib">دليل مواقع تصوير الأوديسة في المغرب</a>.',
       },
     },
     {

@@ -12,6 +12,7 @@ import { WhatsAppCTA } from '@/components/WhatsAppCTA';
 import { faqJsonLd, websiteJsonLd } from '@/lib/seo';
 import { HERO_HOMEPAGE } from '@/lib/destination-media';
 import { LocaleShell } from '@/components/LocaleShell';
+import { pexelsSrcSet } from '@/lib/img';
 
 const HOME_FAQS: Record<Locale, { question: string; answer: string }[]> = {
   en: [
@@ -190,7 +191,12 @@ export function HomeView({ locale }: { locale: Locale }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={HERO_HOMEPAGE}
+                srcSet={pexelsSrcSet(HERO_HOMEPAGE, [600, 900, 1200])}
+                sizes="(min-width: 768px) 50vw, 100vw"
                 alt="Atlas mountains and a kasbah at sunset — Morocco"
+                width={1200}
+                height={1500}
+                fetchPriority="high"
                 className="h-full w-full object-cover"
               />
             </div>

@@ -35,11 +35,16 @@ export function LocaleSwitcher({
       return `/${l}/blog/${val}/`;
     }
 
-    // 2. Dynamic Fallback safe: Ila mal9ach alternates m9adda f dynamic slug
+    // 2. Article without a translation in this language: send the reader to
+    // that language's blog index instead of a URL that does not exist (a 404
+    // link on every untranslated post).
     if (naked.startsWith('/blog/') && naked !== '/blog/') {
-      if (l === 'en') return naked;
-      return `/${l}${naked}`;
+      if (l === currentLocale) return pathname;
+      return pathForLocale(l, '/blog/');
     }
+
+    // Error pages have no translated twin: go to the locale's home page.
+    if (naked.includes('_not-found')) return pathForLocale(l, '/');
 
     // 3. Pour les pages l-3adin (Home, Cars...)
     return pathForLocale(l, naked);

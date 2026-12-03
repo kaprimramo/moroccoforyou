@@ -119,6 +119,12 @@ const EN: BlogPost = {
         body: 'For everything to see and do once you land — the beach, the souk, day trips to Taghazout and Paradise Valley — see our complete <a href="/blog/agadir-travel-guide">Agadir Travel Guide</a>.',
       },
     },
+    {
+      heading: 'Plan the Rest of Your Trip',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/agadir-travel-guide/">Agadir travel guide</a>, <a href="/blog/casablanca-to-agadir-by-car/">Casablanca to Agadir by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -253,6 +259,12 @@ const FR: BlogPost = {
         body: 'Pour tout voir et faire une fois arrivé — la plage, le souk, excursions à Taghazout et Paradise Valley — voir notre <a href="/blog/guide-voyage-agadir">Guide Voyage Agadir</a> complet.',
       },
     },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/guide-voyage-agadir/">guide d\'Agadir</a>, <a href="/blog/casablanca-agadir-en-voiture/">Casablanca Agadir en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coûte la location d\'une voiture à l\'aéroport d\'Agadir ?', answer: 'Petites voitures 17-29$/jour, moyennes 23-31$/jour, premium dès 48$/jour. Les prix varient significativement selon saison.' },
@@ -371,6 +383,12 @@ const AR: BlogPost = {
         label: '🗺️ دليل أكادير الكامل',
         body: 'راجع <a href="/blog/dalil-safar-agadir">دليل السفر لأكادير</a> الشامل.',
       },
+    },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/dalil-safar-agadir/">دليل أكادير</a>، <a href="/blog/min-dar-al-bayda-ila-agadir-bis-sayyara/">من الدار البيضاء إلى أكادير بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
     },
   ],
   faqs: [

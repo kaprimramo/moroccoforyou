@@ -58,7 +58,7 @@ const EN: BlogPost = {
         caption: 'Casablanca to Rabat — transport options compared 2026',
         headers: ['Method', 'Time', 'Price', 'Best for'],
         rows: [
-          ['Rental car (A1 motorway)', '1h00–1h20', 'From 250 MAD/day (€23) + ~MAD 33 toll', 'Flexibility, stops along the way, onward travel'],
+          ['Rental car (A1 motorway)', '1h00–1h20', 'From 250 MAD/day (€23) + 25 MAD toll', 'Flexibility, stops along the way, onward travel'],
           ['ONCF train', '0h50–1h00', 'MAD 35–90 (€3.20–8.30)', 'Fastest, no traffic risk, city-centre to city-centre'],
           ['CTM bus', '1h15', 'MAD 50–75 (€4.60–7)', 'Budget travelers, no driving needed'],
           ['Grand taxi (shared)', '1h00–1h15', 'MAD 60–80 (€5.50–7.40)', 'Quick, flexible departure times'],
@@ -77,7 +77,7 @@ const EN: BlogPost = {
       heading: 'The Best Route: Driving the A1 Motorway',
       paragraphs: [
         'The standard route is entirely on the A1 toll motorway (Autoroute du Maroc), connecting Casablanca directly to Rabat with no significant turns or navigation challenges. From central Casablanca, follow signs for "Rabat / A1" to join the motorway, then it is a straight run north along the Atlantic coast.',
-        'The toll for this stretch is approximately MAD 33 (€3) for a standard car. Payment is cash or via the Jawaz electronic toll tag at dedicated lanes. Keep small bills handy if paying cash.',
+        'The toll for this stretch is 25 MAD for a standard car on ADM’s grid. Payment is cash or via the Jawaz electronic toll tag at dedicated lanes. Keep small bills handy if paying cash.',
       ],
     },
     {
@@ -126,6 +126,12 @@ const EN: BlogPost = {
         body: 'Reserve your rental car on WhatsApp before landing at CMN — economy cars from €23/day, perfect for Casablanca to Rabat and onward north. Free airport pickup, confirmation within 1 hour. +212 634 276 534',
       },
     },
+    {
+      heading: 'Plan the Rest of Your Drive',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -151,7 +157,7 @@ const EN: BlogPost = {
   ],
   peopleAlsoAsk: [
     { question: 'What towns are between Casablanca and Rabat?', answer: 'The main towns along the A1 route between Casablanca and Rabat are Mohammedia (25 km, coastal town with beaches), Skhirat (50 km, quiet beach town), Témara (70 km, Rabat\'s coastal suburb), and Salé (85 km, Rabat\'s historic twin city across the river).' },
-    { question: 'How much is the toll from Casablanca to Rabat?', answer: 'The A1 motorway toll from Casablanca to Rabat is approximately MAD 33 (€3) for a standard car, payable in cash or via electronic toll tag at the toll plaza.' },
+    { question: 'How much is the toll from Casablanca to Rabat?', answer: 'The A1 motorway toll from Casablanca to Rabat is 25 MAD for a standard car on ADM’s grid, payable in cash or via electronic toll tag at the toll plaza.' },
     { question: 'Can I rent a car in Casablanca and drop it off in Rabat?', answer: 'Yes — one-way rentals from Casablanca to Rabat are available with most agencies, though given the short 1-hour distance, most travelers simply keep the car for their full Morocco itinerary rather than doing a one-way drop-off this close.' },
   ],
   relatedDestinations: ['casablanca', 'rabat'],
@@ -164,7 +170,7 @@ const FR: BlogPost = {
   lang: 'fr',
   metaTitle: 'Casablanca à Rabat en Voiture 2026 : Distance, Péage & Temps Réel',
   title: 'Casablanca à Rabat en Voiture 2026 : Distance, Péage & Temps Réel',
-  metaDescription: 'Casablanca à Rabat : 95-120 km, 1h-1h20 via autoroute A1. Péage ~30-33 MAD. Guide complet de l\'itinéraire et location de voiture depuis Casablanca.',
+  metaDescription: 'Casablanca à Rabat : 95-120 km, 1h-1h20 via autoroute A1. Péage 25 MAD. Guide complet de l\'itinéraire et location de voiture depuis Casablanca.',
   description: 'Tout ce qu\'il faut savoir pour le trajet Casablanca-Rabat : distance et temps réels, meilleure route via l\'autoroute A1, arrêts intéressants en chemin, comparaison avec le train, et où louer une voiture.',
   keyword: 'casablanca rabat en voiture',
   coverImage: COVER,
@@ -211,7 +217,7 @@ const FR: BlogPost = {
         caption: 'Casablanca à Rabat — options de transport comparées 2026',
         headers: ['Méthode', 'Temps', 'Prix', 'Idéal pour'],
         rows: [
-          ['Voiture de location (autoroute A1)', '1h00–1h20', 'Dès 250 MAD/jour (23€) + ~MAD 33 péage', 'Flexibilité, arrêts en chemin, suite du voyage'],
+          ['Voiture de location (autoroute A1)', '1h00–1h20', 'Dès 250 MAD/jour (23€) + 25 MAD de péage', 'Flexibilité, arrêts en chemin, suite du voyage'],
           ['Train ONCF', '0h50–1h00', 'MAD 35–90 (3,20–8,30€)', 'Le plus rapide, sans risque de trafic, centre-ville à centre-ville'],
           ['Bus CTM', '1h15', 'MAD 50–75 (4,60–7€)', 'Voyageurs au budget serré, sans conduite'],
           ['Grand taxi (partagé)', '1h00–1h15', 'MAD 60–80 (5,50–7,40€)', 'Rapide, horaires de départ flexibles'],
@@ -230,7 +236,7 @@ const FR: BlogPost = {
       heading: 'La meilleure route : conduire sur l\'autoroute A1',
       paragraphs: [
         'L\'itinéraire standard est entièrement sur l\'autoroute à péage A1, reliant directement Casablanca à Rabat sans virages significatifs ni défis de navigation. Depuis le centre de Casablanca, suivez les panneaux "Rabat / A1" pour rejoindre l\'autoroute, puis c\'est une ligne droite vers le nord le long de la côte atlantique.',
-        'Le péage pour ce tronçon est d\'environ MAD 33 (3€) pour une voiture standard. Paiement en espèces ou via le badge télépéage Jawaz aux voies dédiées.',
+        'Le péage pour ce tronçon est d\'environ MAD 25 pour une voiture standard. Paiement en espèces ou via le badge télépéage Jawaz aux voies dédiées.',
       ],
     },
     {
@@ -279,6 +285,12 @@ const FR: BlogPost = {
         body: 'Réservez votre voiture de location sur WhatsApp avant d\'atterrir à CMN — économique dès 23€/jour, parfait pour Casablanca à Rabat et au-delà vers le nord. Prise en charge gratuite à l\'aéroport, confirmation sous 1 heure. +212 634 276 534',
       },
     },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -304,7 +316,7 @@ const FR: BlogPost = {
   ],
   peopleAlsoAsk: [
     { question: 'Quelles villes se trouvent entre Casablanca et Rabat ?', answer: 'Les principales villes le long de la route A1 entre Casablanca et Rabat sont Mohammedia (25 km, ville côtière avec plages), Skhirat (50 km, ville balnéaire calme), Témara (70 km, banlieue côtière de Rabat), et Salé (85 km, ville jumelle historique de Rabat de l\'autre côté du fleuve).' },
-    { question: 'Combien coûte le péage de Casablanca à Rabat ?', answer: 'Le péage de l\'autoroute A1 de Casablanca à Rabat est d\'environ MAD 33 (3€) pour une voiture standard, payable en espèces ou via badge télépéage électronique au péage.' },
+    { question: 'Combien coûte le péage de Casablanca à Rabat ?', answer: 'Le péage de l\'autoroute A1 de Casablanca à Rabat est d\'environ MAD 25 pour une voiture standard, payable en espèces ou via badge télépéage électronique au péage.' },
     { question: 'Puis-je louer une voiture à Casablanca et la rendre à Rabat ?', answer: 'Oui — les locations aller simple de Casablanca à Rabat sont disponibles avec la plupart des agences, bien que vu la courte distance d\'1 heure, la plupart des voyageurs gardent simplement la voiture pour tout leur itinéraire marocain plutôt que de faire une restitution aller simple si proche.' },
   ],
   relatedDestinations: ['casablanca', 'rabat'],
@@ -317,7 +329,7 @@ const AR: BlogPost = {
   lang: 'ar',
   metaTitle: 'من الدار البيضاء إلى الرباط بالسيارة 2026 — المسافة والسعر والوقت الحقيقي',
   title: 'من الدار البيضاء إلى الرباط بالسيارة 2026 — المسافة والسعر والوقت الحقيقي',
-  metaDescription: 'الدار البيضاء للرباط بالسيارة: 95-120 كم، ساعة إلى 1:20، رسوم MAD 30-33. دليل كامل للطريق السريع A1 وتأجير السيارات من الدار البيضاء.',
+  metaDescription: 'الدار البيضاء للرباط بالسيارة: 95-120 كم، ساعة إلى 1:20، رسوم 25 درهماً. دليل كامل للطريق السريع A1 وتأجير السيارات من الدار البيضاء.',
   description: 'كل ما تحتاجه لرحلة الدار البيضاء-الرباط: المسافة والوقت الحقيقيان، أفضل طريق عبر الطريق السريع A1، محطات تستحق التوقف، مقارنة مع القطار، وأين تستأجر سيارة.',
   keyword: 'من الدار البيضاء إلى الرباط بالسيارة',
   coverImage: COVER,
@@ -364,7 +376,7 @@ const AR: BlogPost = {
         caption: 'الدار البيضاء إلى الرباط — خيارات النقل مقارنة 2026',
         headers: ['الطريقة', 'الوقت', 'السعر', 'الأنسب لـ'],
         rows: [
-          ['سيارة إيجار (طريق A1)', '1:00–1:20 ساعة', 'من MAD 250/يوم (23€) + ~MAD 33 رسوم', 'المرونة، التوقف في الطريق، متابعة السفر'],
+          ['سيارة إيجار (طريق A1)', '1:00–1:20 ساعة', 'من MAD 250/يوم (23€) + 25 درهماً رسوم', 'المرونة، التوقف في الطريق، متابعة السفر'],
           ['قطار ONCF', '0:50–1:00 ساعة', 'MAD 35–90 (3.20–8.30€)', 'الأسرع، بلا خطر ازدحام، من وسط لوسط المدينة'],
           ['حافلة CTM', '1:15 ساعة', 'MAD 50–75 (4.60–7€)', 'المسافرون بميزانية، بلا قيادة'],
           ['تاكسي كبير (مشترك)', '1:00–1:15 ساعة', 'MAD 60–80 (5.50–7.40€)', 'سريع، أوقات مغادرة مرنة'],
@@ -383,7 +395,7 @@ const AR: BlogPost = {
       heading: 'أفضل طريق: القيادة على الطريق السريع A1',
       paragraphs: [
         'المسار القياسي بالكامل على الطريق السريع برسوم A1، يربط الدار البيضاء مباشرة بالرباط دون منعطفات كبيرة أو تحديات ملاحية. من وسط الدار البيضاء، اتبع لافتات "الرباط / A1" للانضمام للطريق السريع، ثم خط مستقيم شمالاً على طول الساحل الأطلسي.',
-        'رسوم هذا القسم حوالي MAD 33 (3 يورو) لسيارة قياسية. الدفع نقداً أو عبر بطاقة الرسوم الإلكترونية Jawaz في الممرات المخصصة.',
+        'رسوم هذا القسم حوالي MAD 25 لسيارة قياسية. الدفع نقداً أو عبر بطاقة الرسوم الإلكترونية Jawaz في الممرات المخصصة.',
       ],
     },
     {
@@ -432,6 +444,12 @@ const AR: BlogPost = {
         body: 'احجز سيارة الإيجار على واتساب قبل الهبوط في CMN — اقتصادية من 23€/يوم، مثالية للدار البيضاء إلى الرباط وما بعدها شمالاً. استلام مجاني في المطار، تأكيد خلال ساعة. +212 634 276 534',
       },
     },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-ribat/">دليل الرباط</a>، <a href="/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -457,7 +475,7 @@ const AR: BlogPost = {
   ],
   peopleAlsoAsk: [
     { question: 'ما البلدات بين الدار البيضاء والرباط؟', answer: 'البلدات الرئيسية على طول طريق A1 بين الدار البيضاء والرباط هي المحمدية (25 كم، مدينة ساحلية بشواطئ)، الصخيرات (50 كم، بلدة شاطئية هادئة)، تمارة (70 كم، ضاحية ساحلية للرباط)، وسلا (85 كم، المدينة التوأم التاريخية للرباط عبر النهر).' },
-    { question: 'كم رسوم الطريق من الدار البيضاء إلى الرباط؟', answer: 'رسوم الطريق السريع A1 من الدار البيضاء إلى الرباط حوالي MAD 33 (3 يورو) لسيارة قياسية، تُدفع نقداً أو عبر بطاقة رسوم إلكترونية عند محطة الرسوم.' },
+    { question: 'كم رسوم الطريق من الدار البيضاء إلى الرباط؟', answer: 'رسوم الطريق السريع A1 من الدار البيضاء إلى الرباط حوالي MAD 25 لسيارة قياسية، تُدفع نقداً أو عبر بطاقة رسوم إلكترونية عند محطة الرسوم.' },
     { question: 'هل يمكنني استئجار سيارة من الدار البيضاء وإعادتها في الرباط؟', answer: 'نعم — الإيجارات أحادية الاتجاه من الدار البيضاء إلى الرباط متاحة مع معظم الوكالات، رغم أنه نظراً للمسافة القصيرة ساعة واحدة، معظم المسافرين يحتفظون بالسيارة لكامل برنامجهم المغربي بدلاً من إعادة أحادية الاتجاه قريبة هكذا.' },
   ],
   relatedDestinations: ['casablanca', 'rabat'],

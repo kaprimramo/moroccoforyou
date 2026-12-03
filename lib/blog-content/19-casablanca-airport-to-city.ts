@@ -45,7 +45,7 @@ const EN: BlogPost = {
     {
       heading: 'Option 1: ONCF Train — The Best Way',
       paragraphs: [
-        'The ONCF airport train (Al Bidaoui) is Morocco\'s best-kept transport secret. A dedicated rail link connects CMN arrivals directly to Casa-Voyageurs station in the city centre, running every 30 minutes throughout the day. The journey takes exactly 35 minutes and costs 43 MAD (€4) in second class or 70 MAD (€6.50) in first class.',
+        'The ONCF airport train (Al Bidaoui) is Morocco\'s best-kept transport secret. A dedicated rail link connects CMN arrivals directly to Casa-Voyageurs station in the city centre, running every 30 minutes throughout the day. The journey takes exactly 35 minutes and costs 43 MAD (€4) in second class or ~84 MAD (7 + 25 + 52) in first class.',
         'The station entrance is a 3-minute walk from the arrivals hall — follow the "Train / Gare" signs. Trains run from approximately 6:00am to 11:00pm. Buy your ticket at the station booth or from the vending machine (accepts cards). No reservation needed — just turn up and board.',
       ],
       table: {
@@ -57,7 +57,7 @@ const EN: BlogPost = {
           ['Journey time', '35 minutes'],
           ['Frequency', 'Every 30 minutes, 6am–11pm'],
           ['2nd class price', '43 MAD (€4)'],
-          ['1st class price', '70 MAD (€6.50)'],
+          ['1st class price', '~84 MAD (7 + 25 + 52)'],
           ['Onward connections', 'Rabat (1h20), Fes (3h30), Marrakech (2h30)'],
           ['Luggage policy', 'Free — large racks available'],
           ['Air conditioning', 'Yes'],
@@ -104,9 +104,9 @@ const EN: BlogPost = {
         headers: ['Destination', 'Distance', 'Drive time', 'Motorway toll (MAD)'],
         rows: [
           ['Casablanca city centre', '35 km', '35–45 min', 'No toll'],
-          ['Rabat', '120 km', '1h20', '33 MAD (€3)'],
-          ['Marrakech', '240 km', '2h30', '78 MAD (€7)'],
-          ['Fes', '280 km', '3h30', '70 MAD (€6.50)'],
+          ['Rabat', '120 km', '1h20', '~32 MAD (7 + 25)'],
+          ['Marrakech', '240 km', '2h30', '83-89 MAD'],
+          ['Fes', '280 km', '3h30', '~84 MAD (7 + 25 + 52)'],
           ['Tangier', '360 km', '3h45', '153 MAD (€14)'],
           ['Agadir', '460 km', '4h30', '110 MAD (€10)'],
         ],
@@ -230,7 +230,7 @@ const FR: BlogPost = {
     {
       heading: 'Option 1 : Train ONCF — Le meilleur choix',
       paragraphs: [
-        'Le train aéroport ONCF (Al Bidaoui) est le meilleur secret transport du Maroc. Une liaison ferroviaire dédiée relie directement les arrivées de CMN à la gare Casa-Voyageurs en centre-ville, toutes les 30 minutes. Le trajet dure exactement 35 minutes et coûte 43 MAD (4€) en 2e classe ou 70 MAD (6,50€) en 1re classe.',
+        'Le train aéroport ONCF (Al Bidaoui) est le meilleur secret transport du Maroc. Une liaison ferroviaire dédiée relie directement les arrivées de CMN à la gare Casa-Voyageurs en centre-ville, toutes les 30 minutes. Le trajet dure exactement 35 minutes et coûte 43 MAD (4€) en 2e classe ou ~84 MAD (7 + 25 + 52) en 1re classe.',
         'L\'entrée de la gare est à 3 minutes à pied du hall des arrivées — suivez les panneaux "Train / Gare". Les trains circulent d\'environ 6h à 23h. Achetez votre billet au guichet ou au distributeur automatique (accepte les cartes). Pas de réservation nécessaire — présentez-vous et montez.',
       ],
       table: {
@@ -242,7 +242,7 @@ const FR: BlogPost = {
           ['Durée du trajet', '35 minutes'],
           ['Fréquence', 'Toutes les 30 min, 6h–23h'],
           ['Tarif 2e classe', '43 MAD (4€)'],
-          ['Tarif 1re classe', '70 MAD (6,50€)'],
+          ['Tarif 1re classe', '~84 MAD (7 + 25 + 52)'],
           ['Correspondances', 'Rabat (1h20), Fès (3h30), Marrakech (2h30)'],
           ['Politique bagages', 'Gratuit — grands porte-bagages'],
           ['Climatisation', 'Oui'],
@@ -289,9 +289,9 @@ const FR: BlogPost = {
         headers: ['Destination', 'Distance', 'Durée', 'Péage autoroute (MAD)'],
         rows: [
           ['Centre de Casablanca', '35 km', '35–45 min', 'Pas de péage'],
-          ['Rabat', '120 km', '1h20', '33 MAD (3€)'],
-          ['Marrakech', '240 km', '2h30', '78 MAD (7€)'],
-          ['Fès', '280 km', '3h30', '70 MAD (6,50€)'],
+          ['Rabat', '120 km', '1h20', '~32 MAD (7 + 25)'],
+          ['Marrakech', '240 km', '2h30', '83-89 MAD'],
+          ['Fès', '280 km', '3h30', '~84 MAD (7 + 25 + 52)'],
           ['Tanger', '360 km', '3h45', '153 MAD (14€)'],
           ['Agadir', '460 km', '4h30', '110 MAD (10€)'],
         ],
@@ -415,7 +415,7 @@ const AR: BlogPost = {
     {
       heading: 'الخيار 1: قطار ONCF — الأفضل على الإطلاق',
       paragraphs: [
-        'قطار مطار ONCF (البيضاوي) أفضل سر نقل في المغرب. خط سكة حديد مخصص يربط مباشرةً بين صالة وصول CMN ومحطة كازا-فواياجور في وسط المدينة، كل 30 دقيقة. مدة الرحلة 35 دقيقة بالضبط، السعر 43 درهم (4€) في الدرجة الثانية أو 70 درهم (6.50€) في الأولى.',
+        'قطار مطار ONCF (البيضاوي) أفضل سر نقل في المغرب. خط سكة حديد مخصص يربط مباشرةً بين صالة وصول CMN ومحطة كازا-فواياجور في وسط المدينة، كل 30 دقيقة. مدة الرحلة 35 دقيقة بالضبط، السعر 43 درهم (4€) في الدرجة الثانية أو ~84 درهماً (7 + 25 + 52) في الأولى.',
         'مدخل المحطة على بُعد 3 دقائق سيراً من صالة الوصول — اتبع لافتات "Train / Gare". القطارات تعمل من حوالي 6 صباحاً إلى 11 مساءً. اشترِ تذكرتك من الشباك أو من آلة التذاكر (تقبل البطاقات). لا حجز مسبق — اظهر فحسب وركب.',
       ],
       table: {
@@ -427,7 +427,7 @@ const AR: BlogPost = {
           ['مدة الرحلة', '35 دقيقة'],
           ['التكرار', 'كل 30 دقيقة، 6 صباحاً–11 مساءً'],
           ['سعر الدرجة الثانية', '43 درهم (4€)'],
-          ['سعر الدرجة الأولى', '70 درهم (6.50€)'],
+          ['سعر الدرجة الأولى', '~84 درهماً (7 + 25 + 52)'],
           ['اتصالات أخرى', 'الرباط (1س20د)، فاس (3س30د)، مراكش (2س30د)'],
           ['سياسة الأمتعة', 'مجاني — أرفف كبيرة متاحة'],
           ['تكييف الهواء', 'نعم'],
@@ -474,9 +474,9 @@ const AR: BlogPost = {
         headers: ['الوجهة', 'المسافة', 'وقت القيادة', 'رسوم الطريق السريع (درهم)'],
         rows: [
           ['وسط الدار البيضاء', '35 كم', '35–45 دقيقة', 'بدون رسوم'],
-          ['الرباط', '120 كم', '1س20د', '33 درهم (3€)'],
-          ['مراكش', '240 كم', '2س30د', '78 درهم (7€)'],
-          ['فاس', '280 كم', '3س30د', '70 درهم (6.50€)'],
+          ['الرباط', '120 كم', '1س20د', '~32 درهماً (7 + 25)'],
+          ['مراكش', '240 كم', '2س30د', '83-89 درهماً'],
+          ['فاس', '280 كم', '3س30د', '~84 درهماً (7 + 25 + 52)'],
           ['طنجة', '360 كم', '3س45د', '153 درهم (14€)'],
           ['أغادير', '460 كم', '4س30د', '110 درهم (10€)'],
         ],

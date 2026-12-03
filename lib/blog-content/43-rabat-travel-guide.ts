@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-08-11',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 17,
-  intro: 'Rabat is the city most Morocco itineraries skip — and the one nearly every traveler who visits wishes they had given more time. As Morocco\'s political capital since 1912 and a UNESCO World Heritage Site since 2012, Rabat offers imperial monuments, a fortified 12th-century kasbah, Roman ruins inhabited by storks, and an Atlantic coastline — all without the tour-bus crowds of Marrakech or Fes. Our Casablanca-based team drives through Rabat constantly, often as the first or last stop of a Morocco road trip. This is the honest, practical guide we give clients — including exact prices, distances, and why the capital deserves more than a rushed half-day stop.',
+  intro: 'Rabat is the city most Morocco itineraries skip — and the one nearly every traveler who visits wishes they had given more time. As Morocco\'s political capital since 1912 and a UNESCO World Heritage Site since 2012, Rabat offers imperial monuments, a fortified 12th-century kasbah, Roman ruins inhabited by storks, and an Atlantic coastline — all without the tour-bus crowds of Marrakech or Fes. Our Casablanca-based team drives through Rabat constantly, often as the first or last stop of a Morocco road trip. This is the honest, practical guide we give clients — including exact prices, distances, and why the capital deserves more than a rushed half-day stop. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.',
   sections: [
     {
       heading: 'Is Rabat Worth Visiting? The Honest Answer',
@@ -58,7 +58,7 @@ const EN: BlogPost = {
     {
       heading: 'What Does Rabat\'s UNESCO Status Actually Mean?',
       paragraphs: [
-        'Most guides mention Rabat is "a UNESCO World Heritage Site" without explaining why — and the reason is genuinely unusual. In 2012, UNESCO inscribed Rabat under the title "Rabat, Modern Capital and Historic City: a Shared Heritage" — recognizing not a single monument but the entire city\'s exceptional blend of 20th-century French colonial urban planning layered directly onto the historic Almohad and Merinid city.',
+        'Most guides mention Rabat is "a UNESCO World Heritage Site" without explaining why — and the reason is genuinely unusual. In 2012, UNESCO inscribed Rabat under the title "Rabat, Modern Capital and Historic City: a Shared Heritage" — recognizing not a single monument but the entire city\'s exceptional blend of 20th-century French colonial urban planning layered directly onto the historic Almohad and Merinid city. You can read the official listing on the <a href="https://whc.unesco.org/en/list/1401/">UNESCO World Heritage page for Rabat</a>.',
         'This is a rare distinction: Rabat is one of very few UNESCO sites recognized specifically for successfully merging a planned modern capital with an intact historic core, rather than for an ancient monument in isolation. The wide, tree-lined Avenue Mohammed V with its Art Deco buildings — including the Rabat Ville train station and Central Post Office — sits directly alongside the 12th-century Kasbah des Oudayas and the Hassan Tower.',
         'Practically, this means Rabat rewards travelers who appreciate architecture and urban history as much as ancient monuments — the contrast between colonial-era Art Deco and medieval Almohad fortifications, walking distance apart, is the city\'s defining character.',
       ],
@@ -138,30 +138,30 @@ const EN: BlogPost = {
     {
       heading: 'How to Get to Rabat — Distances From Every Major City',
       paragraphs: [
-        'Rabat sits on Morocco\'s main north-south motorway corridor, making it easily reachable from virtually anywhere in the country.',
+        'Rabat sits on Morocco\'s main north-south motorway corridor, making it easily reachable from virtually anywhere in the country. If you fly in, see <a href="/blog/how-to-get-from-rabat-airport-to-city-centre/">Rabat-Salé Airport to the city centre</a>; for motorway prices, see <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>.',
       ],
       table: {
         caption: 'Driving distances and times to Rabat 2026',
         headers: ['From', 'Distance', 'Driving time', 'Route', 'Toll'],
         rows: [
-          ['Casablanca (CMN Airport)', '~112–120 km', '1h05–1h20', 'A1 motorway direct', '~MAD 33 (€3)'],
-          ['Casablanca city centre', '~95 km', '1h00–1h15', 'A1 motorway', '~MAD 30 (€2.8)'],
-          ['Fes', '~200 km', '2h15–2h30', 'A2 motorway direct', '~MAD 70 (€6.5)'],
-          ['Marrakech', '~330 km', '3h30–4h00', 'A7 motorway via Casablanca', '~MAD 110 (€10)'],
-          ['Tangier', '~250 km', '2h30–3h00', 'A1 motorway direct', '~MAD 90 (€8)'],
-          ['Chefchaouen', '~280 km', '3h30–4h00', 'A1 to Tangier area then N2 south', '~MAD 100 (€9)'],
+          ['Casablanca (CMN Airport)', '~112–120 km', '1h05–1h20', 'A1 motorway direct', '~MAD 32 (airport 7 + A1 25)'],
+          ['Casablanca city centre', '~95 km', '1h00–1h15', 'A1 motorway', 'MAD 25'],
+          ['Fes', '~200 km', '2h00–2h15', 'A2 motorway direct', 'MAD 52-57'],
+          ['Marrakech', '~330 km', '3h30–4h00', 'A7 motorway via Casablanca', '~MAD 108-114 (25 + 83-89)'],
+          ['Tangier', '~250 km', '2h30–3h00', 'A1 motorway direct', '~MAD 82-92'],
+          ['Chefchaouen', '~245 km', 'About 3h45', 'A1 north, then national roads through the Rif', 'Motorway part only'],
           ['Rabat-Salé Airport (RBA) to city centre', '~10 km', '20–25 min', 'N6 direct road', 'No toll'],
         ],
       },
       callout: {
         label: '🚗 Car Rental at Rabat-Salé Airport (RBA)',
-        body: 'Rabat-Salé Airport (RBA) handles around 1 million passengers a year through a single terminal — small, fast, and far less congested than Casablanca CMN. We now work with a trusted local partner agency directly at RBA for travelers landing in the capital or continuing north toward Chefchaouen and Tangier. Economy cars from MAD 250/day, unlimited mileage, quick arrivals-hall handover. Message us on WhatsApp to confirm your Rabat-Salé pickup: +212 634 276 534',
+        body: 'Rabat-Salé Airport (RBA) handled over 2 million passengers in 2025 through a single terminal — small, fast, and far less congested than Casablanca CMN. We now work with a trusted local partner agency directly at RBA for travelers landing in the capital or continuing north toward Chefchaouen and Tangier. Economy cars from MAD 250/day, unlimited mileage, quick arrivals-hall handover. Message us on WhatsApp to confirm your Rabat-Salé pickup: +212 634 276 534',
       },
     },
     {
       heading: 'Getting Around Rabat and Day Trips',
       paragraphs: [
-        'Rabat is Morocco\'s easiest major city to navigate — a genuine two-line modern tramway, wide well-signposted streets, and noticeably calmer traffic than Casablanca or Marrakech.',
+        'Rabat is Morocco\'s easiest major city to navigate — a genuine two-line modern tramway, wide well-signposted streets, and noticeably calmer traffic than Casablanca or Marrakech. For longer day trips by car, see <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes</a>, <a href="/blog/rabat-to-tangier-by-car/">Rabat to Tangier</a> and <a href="/blog/rabat-to-chefchaouen-by-car/">Rabat to Chefchaouen</a>.',
       ],
       table: {
         caption: 'Getting around Rabat and best day trips 2026',
@@ -180,7 +180,7 @@ const EN: BlogPost = {
     {
       heading: 'Where to Stay in Rabat',
       paragraphs: [
-        'Rabat offers a genuine mix of riads within the compact medina, mid-range business hotels in Ville Nouvelle, and a smaller but growing boutique scene near the Kasbah.',
+        'Rabat offers a genuine mix of riads within the compact medina, mid-range business hotels in Ville Nouvelle, and a smaller but growing boutique scene near the Kasbah. Our <a href="/blog/where-to-stay-rabat-best-hotels/">where to stay in Rabat guide</a> compares the best hotels by area.',
       ],
       table: {
         caption: 'Where to stay in Rabat 2026',
@@ -228,7 +228,7 @@ const EN: BlogPost = {
     },
     {
       question: 'Can I rent a car at Rabat-Salé Airport?',
-      answer: 'Yes — Rabat-Salé Airport (RBA) has a single terminal with rental desks and handles around 1 million passengers annually, far less congested than Casablanca. We work with a trusted local partner agency directly at RBA — economy cars from MAD 250/day. Message us on WhatsApp to arrange pickup: +212 634 276 534.',
+      answer: 'Yes — Rabat-Salé Airport (RBA) has a single terminal with rental desks and handled over 2 million passengers in 2025, far less congested than Casablanca. We work with a trusted local partner agency directly at RBA — economy cars from MAD 250/day. Message us on WhatsApp to arrange pickup: +212 634 276 534.',
     },
   ],
   peopleAlsoAsk: [
@@ -255,7 +255,7 @@ const FR: BlogPost = {
   updatedISO: '2026-08-11',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 17,
-  intro: 'Rabat est la ville que la plupart des itinéraires marocains ignorent — et celle que presque tous les voyageurs qui la visitent regrettent de ne pas avoir mieux explorée. Capitale politique du Maroc depuis 1912 et site du patrimoine mondial UNESCO depuis 2012, Rabat offre des monuments impériaux, une kasbah fortifiée du 12e siècle, des ruines romaines habitées par des cigognes, et un littoral atlantique — le tout sans les foules de cars touristiques de Marrakech ou Fès. Notre équipe casablancaise traverse Rabat constamment, souvent comme premier ou dernier arrêt d\'un road trip marocain.',
+  intro: 'Rabat est la ville que la plupart des itinéraires marocains ignorent — et celle que presque tous les voyageurs qui la visitent regrettent de ne pas avoir mieux explorée. Capitale politique du Maroc depuis 1912 et site du patrimoine mondial UNESCO depuis 2012, Rabat offre des monuments impériaux, une kasbah fortifiée du 12e siècle, des ruines romaines habitées par des cigognes, et un littoral atlantique — le tout sans les foules de cars touristiques de Marrakech ou Fès. Notre équipe casablancaise traverse Rabat constamment, souvent comme premier ou dernier arrêt d\'un road trip marocain. Si vous atterrissez à Rabat-Salé, vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l\'aéroport Rabat-Salé (RBA)</a> avec MoroccoForYou Cars, remise aux arrivées.',
   sections: [
     {
       heading: 'Rabat Vaut-elle le Détour ? La Réponse Honnête',
@@ -292,7 +292,7 @@ const FR: BlogPost = {
     {
       heading: 'Que Signifie Réellement le Statut UNESCO de Rabat ?',
       paragraphs: [
-        'La plupart des guides mentionnent que Rabat est "un site UNESCO" sans expliquer pourquoi — et la raison est réellement inhabituelle. En 2012, l\'UNESCO a inscrit Rabat sous le titre "Rabat, capitale moderne et ville historique : un patrimoine en partage" — reconnaissant non pas un monument unique mais la fusion exceptionnelle de la ville entre l\'urbanisme colonial français du 20e siècle et le noyau historique almohade et mérinide.',
+        'La plupart des guides mentionnent que Rabat est "un site UNESCO" sans expliquer pourquoi — et la raison est réellement inhabituelle. En 2012, l\'UNESCO a inscrit Rabat sous le titre "Rabat, capitale moderne et ville historique : un patrimoine en partage" — reconnaissant non pas un monument unique mais la fusion exceptionnelle de la ville entre l\'urbanisme colonial français du 20e siècle et le noyau historique almohade et mérinide. La fiche officielle est sur la <a href="https://whc.unesco.org/en/list/1401/">page UNESCO du patrimoine mondial consacrée à Rabat</a>.',
         'C\'est une distinction rare : Rabat est l\'un des très rares sites UNESCO reconnus spécifiquement pour avoir réussi à fusionner une capitale moderne planifiée avec un cœur historique intact.',
       ],
     },
@@ -362,28 +362,28 @@ const FR: BlogPost = {
     },
     {
       heading: 'Comment Rejoindre Rabat — Distances Depuis Chaque Grande Ville',
-      paragraphs: ['Rabat se situe sur le corridor autoroutier nord-sud principal du Maroc, la rendant facilement accessible depuis presque partout dans le pays.'],
+      paragraphs: ['Rabat se situe sur le corridor autoroutier nord-sud principal du Maroc, la rendant facilement accessible depuis presque partout dans le pays. En avion, voir <a href="/blog/aeroport-rabat-sale-centre-ville-taxi-bus-tram/">aéroport Rabat-Salé - centre-ville</a> ; pour les péages, voir <a href="/blog/peage-autoroute-maroc-tarifs/">péage autoroute Maroc</a>.'],
       table: {
         caption: 'Distances et temps de trajet vers Rabat 2026',
         headers: ['Depuis', 'Distance', 'Temps de conduite', 'Itinéraire', 'Péage'],
         rows: [
-          ['Casablanca (Aéroport CMN)', '~112–120 km', '1h05–1h20', 'Autoroute A1 directe', '~MAD 33 (3€)'],
-          ['Casablanca centre-ville', '~95 km', '1h00–1h15', 'A1', '~MAD 30 (2,8€)'],
-          ['Fès', '~200 km', '2h15–2h30', 'A2 directe', '~MAD 70 (6,5€)'],
-          ['Marrakech', '~330 km', '3h30–4h00', 'A7 via Casablanca', '~MAD 110 (10€)'],
-          ['Tanger', '~250 km', '2h30–3h00', 'A1 directe', '~MAD 90 (8€)'],
-          ['Chefchaouen', '~280 km', '3h30–4h00', 'A1 vers Tanger puis N2 sud', '~MAD 100 (9€)'],
+          ['Casablanca (Aéroport CMN)', '~112–120 km', '1h05–1h20', 'Autoroute A1 directe', '~MAD 32 (aéroport 7 + A1 25)'],
+          ['Casablanca centre-ville', '~95 km', '1h00–1h15', 'A1', 'MAD 25'],
+          ['Fès', '~200 km', '2h00–2h15', 'A2 directe', 'MAD 52-57'],
+          ['Marrakech', '~330 km', '3h30–4h00', 'A7 via Casablanca', '~MAD 108-114 (25 + 83-89)'],
+          ['Tanger', '~250 km', '2h30–3h00', 'A1 directe', '~MAD 82-92'],
+          ['Chefchaouen', '~245 km', 'Environ 3h45', 'A1 vers le nord, puis routes nationales du Rif', 'Partie autoroute seulement'],
           ['Aéroport Rabat-Salé (RBA) au centre', '~10 km', '20–25 min', 'Route N6 directe', 'Pas de péage'],
         ],
       },
       callout: {
         label: '🚗 Location Voiture à l\'Aéroport Rabat-Salé (RBA)',
-        body: 'L\'aéroport Rabat-Salé (RBA) traite environ 1 million de passagers par an via un seul terminal — petit, rapide, bien moins congestionné que Casablanca CMN. Nous travaillons désormais avec une agence partenaire locale de confiance directement à RBA. Voitures économiques dès MAD 250/jour. Contactez-nous sur WhatsApp : +212 634 276 534',
+        body: 'L\'aéroport Rabat-Salé (RBA) a accueilli plus de 2 millions de passagers en 2025 via un seul terminal — petit, rapide, bien moins congestionné que Casablanca CMN. Nous travaillons désormais avec une agence partenaire locale de confiance directement à RBA. Voitures économiques dès MAD 250/jour. Contactez-nous sur WhatsApp : +212 634 276 534',
       },
     },
     {
       heading: 'Se Déplacer à Rabat et Excursions',
-      paragraphs: ['Rabat est la grande ville marocaine la plus facile à naviguer — un vrai tramway moderne à deux lignes, des rues larges bien signalées, et une circulation nettement plus calme que Casablanca ou Marrakech.'],
+      paragraphs: ['Rabat est la grande ville marocaine la plus facile à naviguer — un vrai tramway moderne à deux lignes, des rues larges bien signalées, et une circulation nettement plus calme que Casablanca ou Marrakech. Pour des excursions plus longues en voiture, voir <a href="/blog/rabat-fes-en-voiture/">Rabat Fès</a>, <a href="/blog/rabat-tanger-en-voiture/">Rabat Tanger</a> et <a href="/blog/rabat-chefchaouen-en-voiture/">Rabat Chefchaouen</a>.'],
       table: {
         caption: 'Se déplacer à Rabat et meilleures excursions 2026',
         headers: ['Option/Destination', 'Distance/Coût', 'Notes'],
@@ -400,7 +400,7 @@ const FR: BlogPost = {
     },
     {
       heading: 'Où Dormir à Rabat',
-      paragraphs: ['Rabat offre un vrai mélange de riads dans la médina compacte, hôtels d\'affaires en Ville Nouvelle, et une scène boutique croissante près de la Kasbah.'],
+      paragraphs: ['Rabat offre un vrai mélange de riads dans la médina compacte, hôtels d\'affaires en Ville Nouvelle, et une scène boutique croissante près de la Kasbah. Notre guide <a href="/blog/ou-dormir-rabat-meilleurs-hotels/">où dormir à Rabat</a> compare les meilleurs hôtels par quartier.'],
       table: {
         caption: 'Où dormir à Rabat 2026',
         headers: ['Zone', 'Ambiance', 'Idéal pour', 'Fourchette prix/nuit'],
@@ -445,7 +445,7 @@ const FR: BlogPost = {
     },
     {
       question: 'Puis-je louer une voiture à l\'aéroport de Rabat-Salé ?',
-      answer: 'Oui — l\'aéroport Rabat-Salé (RBA) a un seul terminal avec comptoirs de location et traite environ 1 million de passagers par an, bien moins congestionné que Casablanca. Nous travaillons avec une agence partenaire locale de confiance directement à RBA — voitures économiques dès MAD 250/jour. Contactez-nous sur WhatsApp : +212 634 276 534.',
+      answer: 'Oui — l\'aéroport Rabat-Salé (RBA) a un seul terminal avec comptoirs de location et a accueilli plus de 2 millions de passagers en 2025, bien moins congestionné que Casablanca. Nous travaillons avec une agence partenaire locale de confiance directement à RBA — voitures économiques dès MAD 250/jour. Contactez-nous sur WhatsApp : +212 634 276 534.',
     },
   ],
   peopleAlsoAsk: [
@@ -472,7 +472,7 @@ const AR: BlogPost = {
   updatedISO: '2026-08-11',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 17,
-  intro: 'الرباط هي المدينة التي تتجاهلها معظم برامج المغرب — والتي يتمنى تقريباً كل مسافر زارها لو أعطاها وقتاً أكثر. كعاصمة سياسية للمغرب منذ 1912 وموقع تراث عالمي يونسكو منذ 2012، تقدم الرباط معالم إمبراطورية وقصبة محصنة من القرن 12 وأطلالاً رومانية يسكنها اللقالق وساحلاً أطلسياً — كل هذا بلا حشود حافلات مراكش أو فاس. فريقنا المقيم في الدار البيضاء يعبر الرباط باستمرار، غالباً كأول أو آخر محطة في رحلة مغربية برية. هذا هو الدليل الصادق والعملي الذي نعطيه للعملاء.',
+  intro: 'الرباط هي المدينة التي تتجاهلها معظم برامج المغرب — والتي يتمنى تقريباً كل مسافر زارها لو أعطاها وقتاً أكثر. كعاصمة سياسية للمغرب منذ 1912 وموقع تراث عالمي يونسكو منذ 2012، تقدم الرباط معالم إمبراطورية وقصبة محصنة من القرن 12 وأطلالاً رومانية يسكنها اللقالق وساحلاً أطلسياً — كل هذا بلا حشود حافلات مراكش أو فاس. فريقنا المقيم في الدار البيضاء يعبر الرباط باستمرار، غالباً كأول أو آخر محطة في رحلة مغربية برية. هذا هو الدليل الصادق والعملي الذي نعطيه للعملاء. إذا كنت ستصل إلى مطار الرباط-سلا، يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا (RBA)</a> مع MoroccoForYou Cars وتسلّمها عند الوصول.',
   sections: [
     {
       heading: 'هل الرباط تستحق الزيارة؟ الإجابة الصادقة',
@@ -509,7 +509,7 @@ const AR: BlogPost = {
     {
       heading: 'ماذا يعني وضع اليونسكو للرباط فعلاً؟',
       paragraphs: [
-        'معظم الأدلة تذكر أن الرباط "موقع يونسكو" دون تفسير السبب — والسبب غير عادي فعلاً. في 2012، أدرجت اليونسكو الرباط تحت عنوان "الرباط، العاصمة الحديثة والمدينة التاريخية: تراث مشترك" — معترفةً ليس بمعلم واحد بل بمزيج المدينة الاستثنائي بين التخطيط الحضري الاستعماري الفرنسي من القرن 20 والنواة التاريخية الموحدية والمرينية.',
+        'معظم الأدلة تذكر أن الرباط "موقع يونسكو" دون تفسير السبب — والسبب غير عادي فعلاً. في 2012، أدرجت اليونسكو الرباط تحت عنوان "الرباط، العاصمة الحديثة والمدينة التاريخية: تراث مشترك" — معترفةً ليس بمعلم واحد بل بمزيج المدينة الاستثنائي بين التخطيط الحضري الاستعماري الفرنسي من القرن 20 والنواة التاريخية الموحدية والمرينية. يمكنك قراءة التصنيف الرسمي على <a href="https://whc.unesco.org/en/list/1401/">صفحة اليونسكو للتراث العالمي الخاصة بالرباط</a>.',
         'هذا تمييز نادر: الرباط من مواقع اليونسكو القليلة جداً المعترف بها تحديداً لنجاحها في دمج عاصمة حديثة مخططة مع نواة تاريخية سليمة.',
       ],
     },
@@ -579,28 +579,28 @@ const AR: BlogPost = {
     },
     {
       heading: 'كيف تصل إلى الرباط — المسافات من كل مدينة كبرى',
-      paragraphs: ['تقع الرباط على ممر الطريق السريع الرئيسي شمال-جنوب في المغرب، مما يجعلها سهلة الوصول من أي مكان تقريباً في البلاد.'],
+      paragraphs: ['تقع الرباط على ممر الطريق السريع الرئيسي شمال-جنوب في المغرب، مما يجعلها سهلة الوصول من أي مكان تقريباً في البلاد. إذا وصلت بالطائرة، اطلع على <a href="/blog/min-matar-al-ribat-sala-ila-wasat-al-madina/">من مطار الرباط-سلا إلى وسط المدينة</a>؛ ولرسوم الطريق السيار، اطلع على <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار في المغرب</a>.'],
       table: {
         caption: 'المسافات وأوقات القيادة للرباط 2026',
         headers: ['من', 'المسافة', 'وقت القيادة', 'المسار', 'الرسوم'],
         rows: [
-          ['الدار البيضاء (مطار CMN)', '~112–120 كم', '1:05–1:20 ساعة', 'طريق سريع A1 مباشر', '~MAD 33 (3€)'],
-          ['وسط الدار البيضاء', '~95 كم', '1:00–1:15 ساعة', 'A1', '~MAD 30 (2.8€)'],
-          ['فاس', '~200 كم', '2:15–2:30 ساعة', 'A2 مباشر', '~MAD 70 (6.5€)'],
-          ['مراكش', '~330 كم', '3:30–4:00 ساعة', 'A7 عبر الدار البيضاء', '~MAD 110 (10€)'],
-          ['طنجة', '~250 كم', '2:30–3:00 ساعة', 'A1 مباشر', '~MAD 90 (8€)'],
-          ['شفشاون', '~280 كم', '3:30–4:00 ساعة', 'A1 لطنجة ثم N2 جنوباً', '~MAD 100 (9€)'],
+          ['الدار البيضاء (مطار CMN)', '~112–120 كم', '1:05–1:20 ساعة', 'طريق سريع A1 مباشر', '~MAD 32 (المطار 7 + A1 25)'],
+          ['وسط الدار البيضاء', '~95 كم', '1:00–1:15 ساعة', 'A1', 'MAD 25'],
+          ['فاس', '~200 كم', '2:00–2:15 ساعة', 'A2 مباشر', 'MAD 52-57'],
+          ['مراكش', '~330 كم', '3:30–4:00 ساعة', 'A7 عبر الدار البيضاء', '~MAD 108-114 (25 + 83-89)'],
+          ['طنجة', '~250 كم', '2:30–3:00 ساعة', 'A1 مباشر', '~MAD 82-92'],
+          ['شفشاون', '~245 كم', 'نحو 3:45 ساعة', 'A1 شمالاً ثم طرق وطنية عبر الريف', 'جزء الطريق السيار فقط'],
           ['مطار الرباط-سلا (RBA) لوسط المدينة', '~10 كم', '20–25 دقيقة', 'طريق N6 مباشر', 'بلا رسوم'],
         ],
       },
       callout: {
         label: '🚗 تأجير سيارة في مطار الرباط-سلا (RBA)',
-        body: 'يتعامل مطار الرباط-سلا (RBA) مع حوالي مليون مسافر سنوياً عبر صالة واحدة — صغير وسريع وأقل ازدحاماً بكثير من الدار البيضاء CMN. نعمل الآن مع وكالة شريكة محلية موثوقة مباشرة في RBA. سيارات اقتصادية من MAD 250/يوم. راسلنا على واتساب: +212 634 276 534',
+        body: 'استقبل مطار الرباط-سلا (RBA) أكثر من مليوني مسافر في 2025 عبر صالة واحدة — صغير وسريع وأقل ازدحاماً بكثير من الدار البيضاء CMN. نعمل الآن مع وكالة شريكة محلية موثوقة مباشرة في RBA. سيارات اقتصادية من MAD 250/يوم. راسلنا على واتساب: +212 634 276 534',
       },
     },
     {
       heading: 'التنقل في الرباط والرحلات اليومية',
-      paragraphs: ['الرباط أسهل مدينة مغربية كبرى للتنقل فيها — ترامواي حديث فعلي بخطين، شوارع واسعة موضحة جيداً، وحركة مرور أهدأ ملحوظاً من الدار البيضاء أو مراكش.'],
+      paragraphs: ['الرباط أسهل مدينة مغربية كبرى للتنقل فيها — ترامواي حديث فعلي بخطين، شوارع واسعة موضحة جيداً، وحركة مرور أهدأ ملحوظاً من الدار البيضاء أو مراكش. لرحلات أطول بالسيارة، اطلع على <a href="/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس</a> و<a href="/blog/min-al-ribat-ila-tanja-bis-sayyara/">من الرباط إلى طنجة</a> و<a href="/blog/min-al-ribat-ila-shafshawan-bis-sayyara/">من الرباط إلى شفشاون</a>.'],
       table: {
         caption: 'التنقل في الرباط وأفضل الرحلات اليومية 2026',
         headers: ['الخيار/الوجهة', 'المسافة/التكلفة', 'ملاحظات'],
@@ -617,7 +617,7 @@ const AR: BlogPost = {
     },
     {
       heading: 'أين تقيم في الرباط',
-      paragraphs: ['تقدم الرباط مزيجاً حقيقياً من الرياضات في المدينة العتيقة المدمجة، وفنادق أعمال متوسطة في المدينة الجديدة، ومشهد بوتيك أصغر لكن متنامٍ قرب القصبة.'],
+      paragraphs: ['تقدم الرباط مزيجاً حقيقياً من الرياضات في المدينة العتيقة المدمجة، وفنادق أعمال متوسطة في المدينة الجديدة، ومشهد بوتيك أصغر لكن متنامٍ قرب القصبة. يقارن دليلنا <a href="/blog/ayna-tuqim-al-ribat/">أين تقيم في الرباط</a> أفضل الفنادق حسب الحي.'],
       table: {
         caption: 'أين تقيم في الرباط 2026',
         headers: ['المنطقة', 'الأجواء', 'الأنسب لـ', 'نطاق السعر/ليلة'],
@@ -662,7 +662,7 @@ const AR: BlogPost = {
     },
     {
       question: 'هل يمكنني استئجار سيارة في مطار الرباط-سلا؟',
-      answer: 'نعم — مطار الرباط-سلا (RBA) لديه صالة واحدة بمكاتب تأجير ويتعامل مع حوالي مليون مسافر سنوياً، أقل ازدحاماً بكثير من الدار البيضاء. نعمل مع وكالة شريكة محلية موثوقة مباشرة في RBA — سيارات اقتصادية من MAD 250/يوم. راسلنا على واتساب: +212 634 276 534.',
+      answer: 'نعم — مطار الرباط-سلا (RBA) لديه صالة واحدة بمكاتب تأجير واستقبل أكثر من مليوني مسافر في 2025، أقل ازدحاماً بكثير من الدار البيضاء. نعمل مع وكالة شريكة محلية موثوقة مباشرة في RBA — سيارات اقتصادية من MAD 250/يوم. راسلنا على واتساب: +212 634 276 534.',
     },
   ],
   peopleAlsoAsk: [

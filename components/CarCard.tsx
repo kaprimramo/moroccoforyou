@@ -22,7 +22,10 @@ export function CarCard({
         <img
           src={car.image}
           alt={`${car.name} — MoroccoForYou Cars`}
+          width={800}
+          height={500}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover"
         />
       </div>

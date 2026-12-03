@@ -134,6 +134,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'More Help for Your Casablanca Arrival',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca Airport (CMN) guide</a>, <a href="/blog/how-to-get-from-casablanca-airport-to-city-centre/">Casablanca Airport to the city</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -282,6 +288,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour Bien Préparer Votre Arrivée à Casablanca',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/guide-aeroport-casablanca-cmn/">guide de l\'aéroport de Casablanca</a>, <a href="/blog/comment-aller-aeroport-casablanca-centre-ville/">aéroport de Casablanca - centre-ville</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/casablanca-rabat-en-voiture/">Casablanca Rabat en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coute la location d\'une voiture de luxe a Casablanca ?', answer: 'Les berlines premium (Mercedes Classe C, Audi A4) demarrent vers 89-150€/jour. Les berlines executive (Classe E, Serie 5) coutent 148-220€/jour. Les SUV de luxe (Range Rover, GLE) coutent 196-320€/jour. Les modeles ultra-luxe (Porsche, Bentley) demarrent a 400€/jour.' },
@@ -414,6 +426,12 @@ const AR: BlogPost = {
           ['طرق جبلية/وعرة', 'دوستر 4x4 موصى بها', 'غير مصممة — طرق معبدة فقط'],
         ],
       },
+    },
+    {
+      heading: 'مساعدة إضافية لوصولك إلى الدار البيضاء',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>، <a href="/blog/kayfa-tasil-min-matar-al-dar-al-bayda-ila-al-madina/">من مطار الدار البيضاء إلى المدينة</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/qiyadat-al-sayyara-fi-al-maghrib/">القيادة في المغرب</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
     },
   ],
   faqs: [

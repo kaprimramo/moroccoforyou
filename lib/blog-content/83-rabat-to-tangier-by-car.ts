@@ -21,7 +21,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 8,
-  intro: `Quick answer: Rabat to Tangier is about 247 km by road and takes roughly 2 hours 35 minutes on the A1 motorway, with fuel plus toll typically around 340-490 MAD for the whole trip. The Al Boraq high-speed train is quicker at about 1 hour 20 minutes, so a car is worth it when you are two or more people, carry luggage, or want to stop at Larache or Asilah on the way. If you are landing at Rabat-Salé Airport (RBA), the simplest plan is to rent a car at the airport and join the A1 within minutes, with no need to go into town first. This 2027 guide covers the route, toll and costs, the car-versus-train choice, the best stops, and how car rental at Rabat airport works for this trip.`,
+  intro: `Quick answer: Rabat to Tangier is about 247 km by road and takes roughly 2 hours 35 minutes on the A1 motorway, with fuel plus toll typically around 340-490 MAD for the whole trip. The Al Boraq high-speed train is quicker at about 1 hour 20 minutes, so a car is worth it when you are two or more people, carry luggage, or want to stop at Larache or Asilah on the way. If you are landing at Rabat-Salé Airport (RBA), the simplest plan is to rent a car at the airport and join the A1 within minutes, with no need to go into town first. This 2027 guide covers the route, toll and costs, the car-versus-train choice, the best stops, and how car rental at Rabat airport works for this trip. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.`,
   sections: [
     {
       heading: 'Rabat to Tangier by Car at a Glance',
@@ -36,7 +36,7 @@ const EN: BlogPost = {
           ['Driving time', 'Roughly 2 h 35 to 2 h 40 without long stops'],
           ['Road', 'A1 motorway via Kenitra, Larache and Asilah'],
           ['Fuel plus toll', 'Roughly 340-490 MAD for the whole trip'],
-          ['Toll', 'Paid at the booths, cash or Jawaz pass; tariffs were revised in April 2026, so check the amount'],
+          ['Toll', 'About 82-92 MAD for a car on ADM\'s grid (14 MAD Rabat-Kenitra + 68-78 MAD to Tangier), cash or Jawaz pass'],
           ['From Rabat-Salé Airport (RBA)', 'Close to the A1 junction, so you can join the motorway within minutes'],
         ],
       },
@@ -59,7 +59,7 @@ const EN: BlogPost = {
     {
       heading: 'Toll and Cost on the A1',
       paragraphs: [
-        `The A1 is a toll motorway. Autoroutes du Maroc (ADM) carried out a general revision of toll tariffs on 1 April 2026, the first since 2018, with increases of roughly 19-21% on major routes such as Casablanca-Rabat (from 32 to 38 MAD) and Casablanca-Tangier (from 156 to 188 MAD). I could not find a confirmed published figure for Rabat-Tangier alone, so check the amount at the booth and keep cash or a Jawaz pass ready.`,
+        `The A1 is a toll motorway run by Autoroutes du Maroc (ADM). On <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">ADM's published toll grid</a>, a standard car (class 1) pays 14 MAD between Rabat and Kenitra, then 68 MAD from Kenitra Nord to Tanger Ouest or 78 MAD to Tanger Est, so roughly 82-92 MAD for the whole drive depending on your exit (about 103 MAD if you continue to the Tanger Med port). Keep cash in dirhams or a Jawaz pass ready. All routes are in our <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls guide</a>.`,
         `Routing estimates put fuel plus toll for a similar run at roughly 340-490 MAD. Ask your rental agency whether the car comes with a Jawaz electronic pass, which makes toll lanes faster in busy periods.`,
       ],
     },
@@ -120,7 +120,7 @@ const EN: BlogPost = {
     },
     {
       question: 'How much is the toll from Rabat to Tangier?',
-      answer: `ADM revised tariffs on 1 April 2026, so confirm the exact amount at the booth. Fuel plus toll typically comes to roughly 340-490 MAD for the whole trip. Pay in cash or with a Jawaz pass.`,
+      answer: `About 82-92 MAD for a standard car on ADM's published grid: 14 MAD Rabat-Kenitra plus 68-78 MAD from Kenitra Nord to Tangier, depending on the exit. Fuel plus toll typically comes to roughly 340-490 MAD for the whole trip. Pay in cash or with a Jawaz pass.`,
     },
     {
       question: 'Is it faster to take the train or drive from Rabat to Tangier?',
@@ -146,7 +146,7 @@ const EN: BlogPost = {
   peopleAlsoAsk: [
     { question: 'How many hours is Rabat to Tangier by car?', answer: `About 2 hours 35 to 2 hours 40 minutes on the A1 motorway.` },
     { question: 'How much does the train from Rabat to Tangier cost?', answer: `About 95-190 MAD for the Al Boraq high-speed train, which takes around 1 hour 20 minutes.` },
-    { question: 'Is there a toll on the Rabat-Tangier motorway?', answer: `Yes. The A1 is a toll motorway. Tariffs were revised in April 2026, so check the amount at the booth.` },
+    { question: 'Is there a toll on the Rabat-Tangier motorway?', answer: `Yes. The A1 is a toll motorway: about 82-92 MAD for a car from Rabat to Tangier on ADM's grid.` },
   ],
   relatedDestinations: ['rabat', 'tangier'],
   relatedPosts: ['rabat-airport-car-rental-hidden-fees-avoid', 'rabat-to-chefchaouen-by-car', 'rabat-to-fes-by-car', 'how-to-get-from-rabat-airport-to-city-centre'],
@@ -167,7 +167,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 8,
-  intro: `Réponse rapide : Rabat-Tanger fait environ 247 km par la route et prend environ 2 h 35 sur l'autoroute A1, avec carburant plus péage en général autour de 340-490 MAD pour tout le trajet. Le train à grande vitesse Al Boraq est plus rapide, environ 1 h 20 : la voiture se justifie à deux ou plus, avec des bagages, ou pour s'arrêter à Larache ou Asilah. Si vous atterrissez à l'aéroport Rabat-Salé (RBA), le plus simple est de louer une voiture à l'aéroport et de rejoindre l'A1 en quelques minutes, sans passer par la ville. Ce guide 2027 couvre la route, le péage et les coûts, le choix voiture ou train, les meilleures étapes et la location de voiture à l'aéroport de Rabat pour ce trajet.`,
+  intro: `Réponse rapide : Rabat-Tanger fait environ 247 km par la route et prend environ 2 h 35 sur l'autoroute A1, avec carburant plus péage en général autour de 340-490 MAD pour tout le trajet. Le train à grande vitesse Al Boraq est plus rapide, environ 1 h 20 : la voiture se justifie à deux ou plus, avec des bagages, ou pour s'arrêter à Larache ou Asilah. Si vous atterrissez à l'aéroport Rabat-Salé (RBA), le plus simple est de louer une voiture à l'aéroport et de rejoindre l'A1 en quelques minutes, sans passer par la ville. Ce guide 2027 couvre la route, le péage et les coûts, le choix voiture ou train, les meilleures étapes et la location de voiture à l'aéroport de Rabat pour ce trajet. Si vous atterrissez à Rabat-Salé, vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l'aéroport Rabat-Salé (RBA)</a> avec MoroccoForYou Cars, remise aux arrivées.`,
   sections: [
     {
       heading: 'Rabat Tanger en Voiture en un Coup d\'Œil',
@@ -182,7 +182,7 @@ const FR: BlogPost = {
           ['Durée', 'Environ 2 h 35 à 2 h 40 sans longues pauses'],
           ['Route', 'Autoroute A1 via Kénitra, Larache et Asilah'],
           ['Carburant plus péage', 'Environ 340-490 MAD pour tout le trajet'],
-          ['Péage', 'Payé aux gares, espèces ou Pass Jawaz ; tarifs révisés en avril 2026, vérifiez le montant'],
+          ['Péage', 'Environ 82-92 MAD en voiture selon la grille ADM (14 MAD Rabat-Kénitra + 68-78 MAD jusqu\'à Tanger), espèces ou Pass Jawaz'],
           ['Depuis l\'aéroport Rabat-Salé (RBA)', 'Proche de l\'échangeur de l\'A1 : vous rejoignez l\'autoroute en quelques minutes'],
         ],
       },
@@ -205,7 +205,7 @@ const FR: BlogPost = {
     {
       heading: 'Péage et Coût sur l\'A1',
       paragraphs: [
-        `L'A1 est une autoroute à péage. Autoroutes du Maroc (ADM) a procédé le 1er avril 2026 à une révision générale des tarifs, la première depuis 2018, avec des hausses d'environ 19-21 % sur les grands axes comme Casablanca-Rabat (de 32 à 38 MAD) et Casablanca-Tanger (de 156 à 188 MAD). Je n'ai pas trouvé de chiffre publié confirmé pour Rabat-Tanger seul : vérifiez le montant à la gare et gardez des espèces ou un Pass Jawaz.`,
+        `L'A1 est une autoroute à péage gérée par Autoroutes du Maroc (ADM). Selon <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">la grille tarifaire publiée par ADM</a>, une voiture (classe 1) paie 14 MAD entre Rabat et Kénitra, puis 68 MAD de Kénitra Nord à Tanger Ouest ou 78 MAD jusqu'à Tanger Est, soit environ 82-92 MAD pour tout le trajet selon la sortie (environ 103 MAD jusqu'au port Tanger Med). Gardez des dirhams en espèces ou un Pass Jawaz. Tous les trajets dans notre <a href="/blog/peage-autoroute-maroc-tarifs/">guide des péages au Maroc</a>.`,
         `Les estimations d'itinéraire situent carburant plus péage pour un trajet comparable autour de 340-490 MAD. Demandez à votre loueur si la voiture a un Pass Jawaz, qui accélère le passage aux périodes de pointe.`,
       ],
     },
@@ -266,7 +266,7 @@ const FR: BlogPost = {
     },
     {
       question: 'Combien coûte le péage Rabat Tanger ?',
-      answer: `ADM a révisé ses tarifs le 1er avril 2026 : confirmez le montant exact à la gare. Carburant plus péage reviennent en général à environ 340-490 MAD pour tout le trajet. Payez en espèces ou avec un Pass Jawaz.`,
+      answer: `Environ 82-92 MAD pour une voiture selon la grille publiée par ADM : 14 MAD Rabat-Kénitra puis 68-78 MAD de Kénitra Nord à Tanger, selon la sortie. Carburant plus péage reviennent en général à environ 340-490 MAD pour tout le trajet. Payez en espèces ou avec un Pass Jawaz.`,
     },
     {
       question: 'Est-il plus rapide de prendre le train ou de conduire de Rabat à Tanger ?',
@@ -292,7 +292,7 @@ const FR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'Combien d\'heures faut-il de Rabat à Tanger en voiture ?', answer: `Environ 2 h 35 à 2 h 40 sur l'autoroute A1.` },
     { question: 'Combien coûte le train Rabat Tanger ?', answer: `Environ 95-190 MAD pour le train à grande vitesse Al Boraq, qui met environ 1 h 20.` },
-    { question: 'Y a-t-il un péage sur l\'autoroute Rabat-Tanger ?', answer: `Oui. L'A1 est une autoroute à péage. Les tarifs ont été révisés en avril 2026 : vérifiez le montant à la gare.` },
+    { question: 'Y a-t-il un péage sur l\'autoroute Rabat-Tanger ?', answer: `Oui. L'A1 est une autoroute à péage : environ 82-92 MAD en voiture de Rabat à Tanger selon la grille ADM.` },
   ],
   relatedDestinations: ['rabat', 'tangier'],
   relatedPosts: ['location-voiture-aeroport-rabat-sale-frais-caches', 'rabat-chefchaouen-en-voiture', 'rabat-fes-en-voiture'],
@@ -313,7 +313,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 8,
-  intro: 'إجابة سريعة: تبعد الرباط عن طنجة نحو 247 كم بالطريق وتستغرق الرحلة حوالي ساعتين و35 دقيقة على الطريق السيار A1، والوقود مع الأداء عادة نحو 340 إلى 490 درهماً للرحلة كاملة. قطار البراق فائق السرعة أسرع بنحو ساعة و20 دقيقة، فالسيارة مفيدة إن كنتم شخصين فأكثر أو معكم حقائب أو أردتم التوقف في العرائش أو أصيلة. وإن كنت تصل إلى مطار الرباط سلا فأبسط خطة أن تستأجر سيارة في المطار وتلتحق بـ A1 في دقائق دون المرور بالمدينة. يغطي هذا الدليل لعام 2027 الطريق والأداء والتكاليف والمفاضلة بين السيارة والقطار وأفضل المحطات وكيفية كراء السيارة في مطار الرباط لهذه الرحلة.',
+  intro: 'إجابة سريعة: تبعد الرباط عن طنجة نحو 247 كم بالطريق وتستغرق الرحلة حوالي ساعتين و35 دقيقة على الطريق السيار A1، والوقود مع الأداء عادة نحو 340 إلى 490 درهماً للرحلة كاملة. قطار البراق فائق السرعة أسرع بنحو ساعة و20 دقيقة، فالسيارة مفيدة إن كنتم شخصين فأكثر أو معكم حقائب أو أردتم التوقف في العرائش أو أصيلة. وإن كنت تصل إلى مطار الرباط سلا فأبسط خطة أن تستأجر سيارة في المطار وتلتحق بـ A1 في دقائق دون المرور بالمدينة. يغطي هذا الدليل لعام 2027 الطريق والأداء والتكاليف والمفاضلة بين السيارة والقطار وأفضل المحطات وكيفية كراء السيارة في مطار الرباط لهذه الرحلة. إذا كنت ستصل إلى مطار الرباط-سلا، يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا (RBA)</a> مع MoroccoForYou Cars وتسلّمها عند الوصول.',
   sections: [
     {
       heading: 'من الرباط إلى طنجة بالسيارة في نظرة سريعة',
@@ -328,7 +328,7 @@ const AR: BlogPost = {
           ['مدة القيادة', 'حوالي ساعتين و35 إلى ساعتين و40 دقيقة دون توقفات طويلة'],
           ['الطريق', 'الطريق السيار A1 عبر القنيطرة والعرائش وأصيلة'],
           ['الوقود مع الأداء', 'نحو 340-490 درهماً للرحلة كاملة'],
-          ['الأداء', 'يدفع في المحطات نقداً أو ببطاقة جواز؛ روجعت التعرفة في أبريل 2026 فتأكد من المبلغ'],
+          ['الأداء', 'نحو 82-92 درهماً للسيارة حسب جدول ADM (14 درهماً الرباط-القنيطرة + 68-78 درهماً إلى طنجة)، نقداً أو ببطاقة جواز'],
           ['من مطار الرباط سلا (RBA)', 'قريب من مدخل A1، فتلتحق بالطريق السيار في دقائق'],
         ],
       },
@@ -351,7 +351,7 @@ const AR: BlogPost = {
     {
       heading: 'الأداء والتكلفة على الطريق السيار A1',
       paragraphs: [
-        'الطريق السيار A1 طريق بأداء. أجرت الشركة الوطنية للطرق السيار (ADM) مراجعة عامة لتعرفة الأداء في 1 أبريل 2026، وهي الأولى منذ 2018، بزيادات نحو 19-21% على المحاور الكبرى مثل الدار البيضاء الرباط (من 32 إلى 38 درهماً) والدار البيضاء طنجة (من 156 إلى 188 درهماً). لم أجد رقماً منشوراً مؤكداً للرباط طنجة وحدها، فتأكد من المبلغ عند المحطة واحتفظ بنقود أو ببطاقة جواز.',
+        'الطريق السيار A1 طريق بأداء تسيّره الشركة الوطنية للطرق السيارة (ADM). حسب <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول التعرفة المنشور من ADM</a>، تؤدي السيارة العادية (الصنف 1) 14 درهماً بين الرباط والقنيطرة، ثم 68 درهماً من القنيطرة الشمالية إلى طنجة الغربية أو 78 درهماً إلى طنجة الشرقية، أي نحو 82-92 درهماً للرحلة كاملة حسب المخرج (نحو 103 دراهم حتى ميناء طنجة المتوسط). احتفظ بدراهم نقداً أو ببطاقة جواز. كل المسارات في <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">دليل رسوم الطريق السيار في المغرب</a>.',
         'تقدر المسارات الوقود مع الأداء لرحلة مماثلة بنحو 340-490 درهماً. اسأل وكالة الإيجار هل في السيارة بطاقة جواز، فهي تسرّع المرور في أوقات الذروة.',
       ],
     },
@@ -404,7 +404,7 @@ const AR: BlogPost = {
   faqs: [
     { question: 'كم تبعد طنجة عن الرباط بالسيارة؟', answer: 'نحو 247 كم بالطريق عبر الطريق السيار A1.' },
     { question: 'كم تستغرق القيادة من الرباط إلى طنجة؟', answer: 'حوالي ساعتين و35 إلى ساعتين و40 دقيقة دون توقفات طويلة. خصص وقتاً أطول في عطل نهاية الأسبوع الصيفية والأعياد حين يزداد الازدحام على A1.' },
-    { question: 'كم أداء الطريق السيار من الرباط إلى طنجة؟', answer: 'راجعت ADM تعرفتها في 1 أبريل 2026، فتأكد من المبلغ الدقيق عند المحطة. الوقود مع الأداء يبلغان عادة نحو 340-490 درهماً للرحلة كاملة. ادفع نقداً أو ببطاقة جواز.' },
+    { question: 'كم أداء الطريق السيار من الرباط إلى طنجة؟', answer: 'نحو 82-92 درهماً للسيارة العادية حسب جدول ADM المنشور: 14 درهماً الرباط-القنيطرة ثم 68-78 درهماً من القنيطرة الشمالية إلى طنجة حسب المخرج. الوقود مع الأداء يبلغان عادة نحو 340-490 درهماً للرحلة كاملة. ادفع نقداً أو ببطاقة جواز.' },
     { question: 'هل القطار أسرع أم القيادة من الرباط إلى طنجة؟', answer: 'قطار البراق أسرع، نحو ساعة و20 دقيقة مقابل نحو ساعتين و35 دقيقة بالسيارة. السيارة أفضل للمجموعات والحقائب والتوقف.' },
     { question: 'أي محطة أستعمل للبراق في الرباط؟', answer: 'الرباط أكدال. قطارات البراق تتوقف في الرباط أكدال، بينما لا تخدم الرباط المدينة إلا القطارات العادية.' },
     { question: 'هل يمكنني استئجار سيارة في مطار الرباط والقيادة إلى طنجة؟', answer: 'نعم. يمكنك استلام سيارة إيجار في مطار الرباط سلا (RBA) والالتحاق بـ A1 في دقائق. اسأل عن إعادة السيارة في مدينة أخرى قبل الحجز.' },
@@ -414,7 +414,7 @@ const AR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'كم ساعة من الرباط إلى طنجة بالسيارة؟', answer: 'حوالي ساعتين و35 إلى ساعتين و40 دقيقة على الطريق السيار A1.' },
     { question: 'كم يكلف القطار من الرباط إلى طنجة؟', answer: 'نحو 95-190 درهماً لقطار البراق فائق السرعة الذي يستغرق نحو ساعة و20 دقيقة.' },
-    { question: 'هل يوجد أداء على الطريق السيار الرباط طنجة؟', answer: 'نعم. A1 طريق سيار بأداء. روجعت التعرفة في أبريل 2026، فتأكد من المبلغ عند المحطة.' },
+    { question: 'هل يوجد أداء على الطريق السيار الرباط طنجة؟', answer: 'نعم. A1 طريق سيار بأداء: نحو 82-92 درهماً للسيارة من الرباط إلى طنجة حسب جدول ADM.' },
   ],
   relatedDestinations: ['rabat', 'tangier'],
   relatedPosts: ['istijar-sayyara-matar-ribat-sala-rusum-khafiya', 'min-al-ribat-ila-shafshawan-bis-sayyara', 'min-al-ribat-ila-fas-bis-sayyara'],

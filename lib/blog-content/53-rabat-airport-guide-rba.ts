@@ -9,10 +9,10 @@ const COVER = pex(30220728);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rabat Airport (RBA) Car Rental 2026 — Prices, Taxi Costs & Why Fly Here',
-  metaDescription: 'Complete Rabat-Sale Airport (RBA) guide 2026: car rental from MAD 234/day, taxi prices (MAD 150-200), faster immigration than Casablanca, and why 2026 is being called "Rabat\'s moment" by National Geographic.',
-  title: 'Rabat Airport (RBA) Guide 2026: Car Rental, Taxi Prices & Why Landing Here Beats Casablanca',
-  description: 'Quick answer: Rabat-Sale Airport (RBA) handled 1.22 million passengers in the first half of 2026, up 14.8% year-on-year — a fraction of Casablanca\'s 5.76 million, which means shorter immigration queues, faster car rental pickup, and a genuinely calmer first hour in Morocco. National Geographic named 2026 "Rabat\'s moment," and with Ryanair\'s new dedicated base bringing direct routes from France, Spain, Poland and Sweden, RBA has stopped being a secondary option. This guide covers real car rental prices, every transport option, and why our team increasingly recommends this airport over Casablanca for capital and north-Morocco itineraries.',
+  metaTitle: 'Rabat Airport (RBA) Guide 2027: Car Rental, Taxi, Ryanair & Why Fly Here',
+  metaDescription: 'Rabat-Salé Airport (RBA) guide 2027: car rental from MAD 234/day, official taxi fares (MAD 150-200), the 25 MAD bus, Ryanair\'s new base and why RBA is calmer than Casablanca.',
+  title: 'Rabat Airport (RBA) Guide 2027: Car Rental, Taxi Prices, New Ryanair Routes and Why Landing Here Beats Casablanca',
+  description: 'Quick answer: Rabat-Sale Airport (RBA) handled 1.22 million passengers in the first half of 2026, up 14.8% year-on-year — a fraction of Casablanca\'s 5.76 million, which means shorter immigration queues, faster car rental pickup, and a genuinely calmer first hour in Morocco. National Geographic named 2026 "Rabat\'s moment," and with Ryanair\'s new dedicated base adding new routes such as Stockholm and Krakow for winter 2026-27, RBA has stopped being a secondary option. This guide covers real car rental prices, every transport option, and why our team increasingly recommends this airport over Casablanca for capital and north-Morocco itineraries.',
   keyword: 'rabat airport car rental',
   coverImage: COVER,
   coverAlt: 'Rabat Airport RBA guide 2026 — modern terminal building at Rabat-Sale International Airport with car rental counters',
@@ -20,23 +20,23 @@ const EN: BlogPost = {
   updatedISO: '2026-08-15',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
-  intro: 'Quick answer: Rabat-Sale Airport (RBA) is Morocco\'s fifth-busiest airport, but its smaller size is precisely its appeal — 1.22 million passengers in the first half of 2026 compared to Casablanca\'s 5.76 million means immigration typically clears faster, the single terminal is easy to navigate without signage confusion, and car rental pickup avoids the counter queues that build up at CMN during peak hours. National Geographic named 2026 "Rabat\'s moment," and the airport itself is expanding as part of Morocco\'s $4 billion airport investment program, with a new terminal targeting completion ahead of the 2030 World Cup. Here is everything practical about arriving here — real car rental prices, transport options, and the honest case for choosing RBA over Casablanca.',
+  intro: 'Quick answer: Rabat-Sale Airport (RBA) is Morocco\'s fifth-busiest airport, but its smaller size is precisely its appeal — 1.22 million passengers in the first half of 2026 compared to Casablanca\'s 5.76 million means immigration typically clears faster, the single terminal is easy to navigate without signage confusion, and car rental pickup avoids the counter queues that build up at CMN during peak hours. National Geographic named 2026 "Rabat\'s moment," and the airport itself is expanding as part of Morocco\'s $4 billion airport investment program, with a new 69,000 m² terminal whose works were finished in 2026 and which is waiting for its official opening date. Here is everything practical about arriving here — real car rental prices, transport options, and the honest case for choosing RBA over Casablanca. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.',
   sections: [
     {
-      heading: 'Rabat-Sale Airport (RBA) Quick Facts 2026',
+      heading: 'Rabat-Sale Airport (RBA) Quick Facts',
       paragraphs: ['Everything you need to know before you land.'],
       table: {
-        caption: 'Rabat-Sale Airport (RBA) essential facts 2026',
+        caption: 'Rabat-Sale Airport (RBA) essential facts 2027',
         headers: ['Fact', 'Detail'],
         rows: [
           ['IATA / ICAO code', 'RBA / GMME'],
-          ['Passengers H1 2026', '1.22 million, up 14.8% year-on-year — Morocco\'s 5th busiest airport'],
+          ['Passengers 2026', 'About 1.21-1.22 million in the first half (up 14.8%) and about 1.9 million to the end of September (up 18.6%), per ONDA data; over 2 million in 2025'],
           ['Location', '~8 km northeast of Rabat city centre, in Salé'],
           ['Terminal', 'Single modern terminal, two levels (arrivals ground floor, departures upper)'],
           ['Destinations served', '34 destinations across 11 countries'],
-          ['Main source markets', 'France, Spain, Belgium, Germany, UK — plus new 2026 routes to Poland and Sweden'],
+          ['Main source markets', 'France, Spain, Belgium, Germany, UK — plus new Ryanair routes in 2026, including Stockholm and Krakow from winter 2026-27'],
           ['Airlines', 'Ryanair (new dedicated base, April 2026), Air France, easyJet, Air Arabia, Royal Air Maroc'],
-          ['Expansion', 'New terminal under construction, targeting 4 million annual capacity ahead of the 2030 World Cup'],
+          ['Expansion', 'New 69,000 m² terminal finished in 2026 (capacity of roughly 4-5 million passengers a year); ONDA had not announced its opening date by late 2026'],
           ['Immigration speed', 'Typically faster than Casablanca or Marrakech — smaller passenger volume, fewer queues'],
           ['Car rental from RBA', 'From MAD 234/day (€22) — MoroccoForYou Cars partner agency'],
         ],
@@ -48,7 +48,7 @@ const EN: BlogPost = {
         'This is the question we increasingly hear from clients planning capital or north-Morocco itineraries, and the honest answer is: it depends on your route, but RBA has genuine, measurable advantages worth knowing.',
       ],
       table: {
-        caption: 'Rabat-Salé vs Casablanca airport — honest comparison 2026',
+        caption: 'Rabat-Salé vs Casablanca airport — honest comparison 2027',
         headers: ['Factor', 'Rabat-Salé (RBA)', 'Casablanca (CMN)'],
         rows: [
           ['H1 2026 passenger volume', '1.22 million', '5.76 million'],
@@ -70,7 +70,7 @@ const EN: BlogPost = {
         'RBA has no direct train or tram link — every ground option runs through the airport road into Salé and across to Rabat.',
       ],
       table: {
-        caption: 'RBA to Rabat city centre — transport options 2026',
+        caption: 'RBA to Rabat city centre — transport options 2027',
         headers: ['Option', 'Price', 'Time', 'Notes'],
         rows: [
           ['Taxi (day)', 'MAD 150 (€14)', '15-25 min', 'Fixed rate, agree fare before luggage goes in — no meter used'],
@@ -82,12 +82,12 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Car Rental at Rabat-Sale Airport — Real 2026 Prices',
+      heading: 'Car Rental at Rabat-Sale Airport — Prices',
       paragraphs: [
         'RBA\'s compact size means fewer competing rental counters but also shorter queues — a genuine advantage during peak arrival times when Casablanca\'s counters back up.',
       ],
       table: {
-        caption: 'Car rental prices at Rabat-Sale Airport 2026',
+        caption: 'Car rental prices at Rabat-Sale Airport 2027',
         headers: ['Category', 'Example', 'Price/day'],
         rows: [
           ['Small/economy', 'Dacia Sandero or similar', 'MAD 234-400 (€22-37)'],
@@ -106,7 +106,7 @@ const EN: BlogPost = {
         'RBA\'s central-north position makes it a genuinely efficient launch point, particularly for capital-focused or north Morocco itineraries.',
       ],
       table: {
-        caption: 'Driving from Rabat-Sale Airport — key destinations 2026',
+        caption: 'Driving from Rabat-Sale Airport — key destinations 2027',
         headers: ['Destination', 'Distance', 'Drive time'],
         rows: [
           ['Rabat city centre', '8 km', '15-25 min'],
@@ -124,7 +124,7 @@ const EN: BlogPost = {
     {
       heading: 'Which Countries Fly Direct to Rabat?',
       paragraphs: [
-        'Europe supplies the bulk of RBA\'s traffic, with France historically the dominant source market through Air France and long-standing cultural and linguistic ties, followed by Spain, Belgium, Germany, and the UK. Ryanair\'s new 2026 base has added fresh direct connections to Poland (Krakow) and Sweden (Stockholm), broadening the airport\'s reach beyond its traditional Western European base.',
+        'Europe supplies the bulk of RBA\'s traffic, with France historically the dominant source market through Air France and long-standing cultural and linguistic ties, followed by Spain, Belgium, Germany, and the UK. Ryanair\'s new base, announced in December 2025 and opened in April 2026, added <a href="https://corporate.ryanair.com/news/ryanair-opens-fifth-moroccan-base-in-rabat/">seven new routes</a> to Milan Bergamo, Baden-Baden, Frankfurt Hahn, Nuremberg, Porto, Pisa and Valencia, as part of about 20 routes from Rabat. Its <a href="https://corporate.ryanair.com/?p=31112">winter 2026-27 schedule</a> then added more new routes from Rabat, including Stockholm and Krakow.',
       ],
     },
   ],
@@ -153,7 +153,7 @@ const EN: BlogPost = {
   peopleAlsoAsk: [
     { question: 'Is immigration faster at Rabat airport?', answer: 'Generally yes — with roughly a fifth of Casablanca\'s passenger volume (1.22 million vs 5.76 million in H1 2026), Rabat-Sale typically has shorter immigration queues, particularly outside peak summer months.' },
     { question: 'How far is Rabat airport from the city?', answer: 'Approximately 8 km northeast of central Rabat, in Salé — a 15-25 minute taxi or transfer.' },
-    { question: 'Does Ryanair fly to Rabat?', answer: 'Yes — Ryanair opened a dedicated base at Rabat-Sale Airport in April 2026 with two based aircraft, adding new direct routes including Stockholm and Krakow.' },
+    { question: 'Does Ryanair fly to Rabat?', answer: 'Yes — Ryanair opened a dedicated base at Rabat-Sale Airport in April 2026 with two based aircraft, with about 20 routes, including new summer routes to Milan Bergamo, Porto, Pisa and Valencia and new winter 2026-27 routes to Stockholm and Krakow.' },
   ],
   relatedDestinations: ['casablanca', 'chefchaouen'],
   relatedPosts: ['rabat-travel-guide', 'low-cost-flights-to-morocco-2026', 'casablanca-airport-guide-cmn', 'chefchaouen-travel-guide'],
@@ -163,10 +163,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Rabat 2026 — Prix, Taxi et Pourquoi Choisir RBA',
-  metaDescription: 'Guide complet aéroport Rabat-Salé (RBA) 2026 : location voiture dès MAD 234/jour, prix taxi (MAD 150-200), immigration plus rapide qu\'à Casablanca, et pourquoi National Geographic appelle 2026 "le moment de Rabat".',
-  title: 'Aéroport de Rabat (RBA) 2026 : Location Voiture, Prix Taxi et Pourquoi Atterrir Ici Plutôt qu\'à Casablanca',
-  description: 'Réponse rapide : l\'aéroport de Rabat-Salé (RBA) a accueilli 1,22 million de passagers au premier semestre 2026, en hausse de 14,8% sur un an — une fraction des 5,76 millions de Casablanca, ce qui signifie des files d\'immigration plus courtes, une récupération de voiture de location plus rapide, et une première heure au Maroc réellement plus calme. National Geographic a désigné 2026 "le moment de Rabat", et avec la nouvelle base dédiée de Ryanair apportant des liaisons directes depuis la France, l\'Espagne, la Pologne et la Suède, RBA n\'est plus une option secondaire.',
+  metaTitle: 'Aéroport de Rabat (RBA) 2027 : Location Voiture, Taxi, Ryanair',
+  metaDescription: 'Guide aéroport Rabat-Salé (RBA) 2027 : location voiture dès 234 MAD/jour, taxi officiel 150-200 MAD, bus 25 MAD, nouvelle base Ryanair, et pourquoi RBA est plus calme que Casablanca.',
+  title: 'Aéroport de Rabat (RBA) 2027 : Location Voiture, Prix Taxi, Lignes Ryanair et Pourquoi Atterrir Ici Plutôt qu\'à Casablanca',
+  description: 'Réponse rapide : l\'aéroport de Rabat-Salé (RBA) a accueilli 1,22 million de passagers au premier semestre 2026, en hausse de 14,8% sur un an — une fraction des 5,76 millions de Casablanca, ce qui signifie des files d\'immigration plus courtes, une récupération de voiture de location plus rapide, et une première heure au Maroc réellement plus calme. National Geographic a désigné 2026 "le moment de Rabat", et avec la nouvelle base dédiée de Ryanair qui ajoute de nouvelles lignes comme Stockholm et Cracovie pour l\'hiver 2026-27, RBA n\'est plus une option secondaire.',
   keyword: 'location voiture aéroport rabat',
   coverImage: COVER,
   coverAlt: 'Guide aéroport Rabat RBA 2026 — bâtiment terminal moderne à l\'aéroport international de Rabat-Salé avec comptoirs de location de voiture',
@@ -174,23 +174,23 @@ const FR: BlogPost = {
   updatedISO: '2026-08-15',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
-  intro: 'Réponse rapide : l\'aéroport de Rabat-Salé (RBA) est le cinquième aéroport du Maroc en fréquentation, mais sa taille plus modeste est précisément son atout — 1,22 million de passagers au premier semestre 2026 contre 5,76 millions pour Casablanca signifie que l\'immigration se dégage généralement plus vite, le terminal unique se navigue sans confusion de signalétique, et la récupération de voiture de location évite les files qui s\'accumulent à CMN aux heures de pointe. National Geographic a désigné 2026 "le moment de Rabat", et l\'aéroport lui-même s\'agrandit dans le cadre du programme d\'investissement aéroportuaire de 4 milliards de dollars du Maroc, avec un nouveau terminal visant une finition avant la Coupe du Monde 2030. Voici tout ce qu\'il faut savoir pour arriver ici — vrais prix de location voiture, options de transport, et le plaidoyer honnête pour choisir RBA plutôt que Casablanca.',
+  intro: 'Réponse rapide : l\'aéroport de Rabat-Salé (RBA) est le cinquième aéroport du Maroc en fréquentation, mais sa taille plus modeste est précisément son atout — 1,22 million de passagers au premier semestre 2026 contre 5,76 millions pour Casablanca signifie que l\'immigration se dégage généralement plus vite, le terminal unique se navigue sans confusion de signalétique, et la récupération de voiture de location évite les files qui s\'accumulent à CMN aux heures de pointe. National Geographic a désigné 2026 "le moment de Rabat", et l\'aéroport lui-même s\'agrandit dans le cadre du programme d\'investissement aéroportuaire de 4 milliards de dollars du Maroc, avec un nouveau terminal de 69 000 m² dont les travaux ont été achevés en 2026 et qui attend sa date d\'ouverture officielle. Voici tout ce qu\'il faut savoir pour arriver ici — vrais prix de location voiture, options de transport, et le plaidoyer honnête pour choisir RBA plutôt que Casablanca. Si vous atterrissez à Rabat-Salé, vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l\'aéroport Rabat-Salé (RBA)</a> avec MoroccoForYou Cars, remise aux arrivées.',
   sections: [
     {
-      heading: 'Aéroport de Rabat-Salé (RBA) — Infos Essentielles 2026',
+      heading: 'Aéroport de Rabat-Salé (RBA) — Infos Essentielles',
       paragraphs: ['Tout ce qu\'il faut savoir avant d\'atterrir.'],
       table: {
-        caption: 'Infos essentielles aéroport Rabat-Salé (RBA) 2026',
+        caption: 'Infos essentielles aéroport Rabat-Salé (RBA) 2027',
         headers: ['Info', 'Détail'],
         rows: [
           ['Code IATA / OACI', 'RBA / GMME'],
-          ['Passagers S1 2026', '1,22 million, +14,8% sur un an — 5e aéroport du Maroc'],
+          ['Passagers 2026', 'Environ 1,21-1,22 million au premier semestre (+14,8 %) et environ 1,9 million à fin septembre (+18,6 %), selon l\'ONDA ; plus de 2 millions en 2025'],
           ['Localisation', '~8 km au nord-est du centre de Rabat, à Salé'],
           ['Terminal', 'Terminal unique moderne, deux niveaux'],
           ['Destinations desservies', '34 destinations dans 11 pays'],
-          ['Principaux marchés source', 'France, Espagne, Belgique, Allemagne, Royaume-Uni — plus nouvelles routes 2026 vers la Pologne et la Suède'],
+          ['Principaux marchés source', 'France, Espagne, Belgique, Allemagne, Royaume-Uni — plus de nouvelles lignes Ryanair en 2026, dont Stockholm et Cracovie à partir de l\'hiver 2026-27'],
           ['Compagnies aériennes', 'Ryanair (nouvelle base dédiée, avril 2026), Air France, easyJet, Air Arabia, Royal Air Maroc'],
-          ['Expansion', 'Nouveau terminal en construction, visant 4 millions de passagers annuels avant la Coupe du Monde 2030'],
+          ['Expansion', 'Nouveau terminal de 69 000 m² achevé en 2026 (capacité d\'environ 4 à 5 millions de passagers par an) ; date d\'ouverture non annoncée par l\'ONDA fin 2026'],
           ['Vitesse immigration', 'Généralement plus rapide qu\'à Casablanca ou Marrakech'],
           ['Location voiture depuis RBA', 'Dès MAD 234/jour (22€) — agence partenaire MoroccoForYou Cars'],
         ],
@@ -202,7 +202,7 @@ const FR: BlogPost = {
         'C\'est la question que nous entendons de plus en plus de la part de clients planifiant des itinéraires axés sur la capitale ou le nord du Maroc, et la réponse honnête est : cela dépend de votre itinéraire, mais RBA a de vrais avantages mesurables à connaître.',
       ],
       table: {
-        caption: 'Rabat-Salé vs aéroport de Casablanca — comparaison honnête 2026',
+        caption: 'Rabat-Salé vs aéroport de Casablanca — comparaison honnête 2027',
         headers: ['Facteur', 'Rabat-Salé (RBA)', 'Casablanca (CMN)'],
         rows: [
           ['Volume passagers S1 2026', '1,22 million', '5,76 millions'],
@@ -222,7 +222,7 @@ const FR: BlogPost = {
       heading: 'Rejoindre le Centre de Rabat depuis RBA — Toutes les Options',
       paragraphs: ['RBA n\'a pas de liaison train ou tram directe.'],
       table: {
-        caption: 'RBA au centre de Rabat — options de transport 2026',
+        caption: 'RBA au centre de Rabat — options de transport 2027',
         headers: ['Option', 'Prix', 'Durée', 'Notes'],
         rows: [
           ['Taxi (jour)', 'MAD 150 (14€)', '15-25 min', 'Tarif fixe, convenez du prix avant que les bagages entrent — pas de compteur'],
@@ -234,10 +234,10 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Location Voiture à l\'Aéroport de Rabat-Salé — Vrais Prix 2026',
+      heading: 'Location Voiture à l\'Aéroport de Rabat-Salé — Prix',
       paragraphs: ['La taille compacte de RBA signifie moins de comptoirs de location concurrents mais aussi des files plus courtes.'],
       table: {
-        caption: 'Prix location voiture aéroport Rabat-Salé 2026',
+        caption: 'Prix location voiture aéroport Rabat-Salé 2027',
         headers: ['Catégorie', 'Exemple', 'Prix/jour'],
         rows: [
           ['Petite/économique', 'Dacia Sandero ou similaire', 'MAD 234-400 (22-37€)'],
@@ -254,7 +254,7 @@ const FR: BlogPost = {
       heading: 'Où Aller depuis RBA',
       paragraphs: ['La position centre-nord de RBA en fait un point de départ vraiment efficace.'],
       table: {
-        caption: 'Conduire depuis l\'aéroport de Rabat-Salé — destinations clés 2026',
+        caption: 'Conduire depuis l\'aéroport de Rabat-Salé — destinations clés 2027',
         headers: ['Destination', 'Distance', 'Temps de conduite'],
         rows: [
           ['Centre de Rabat', '8 km', '15-25 min'],
@@ -272,7 +272,7 @@ const FR: BlogPost = {
     {
       heading: 'Quels Pays Volent Directement vers Rabat ?',
       paragraphs: [
-        'L\'Europe fournit l\'essentiel du trafic de RBA, la France étant historiquement le marché source dominant grâce à Air France et aux liens culturels et linguistiques anciens, suivie par l\'Espagne, la Belgique, l\'Allemagne et le Royaume-Uni. La nouvelle base 2026 de Ryanair a ajouté de nouvelles liaisons directes vers la Pologne (Cracovie) et la Suède (Stockholm).',
+        'L\'Europe fournit l\'essentiel du trafic de RBA, la France étant historiquement le marché source dominant grâce à Air France et aux liens culturels et linguistiques anciens, suivie par l\'Espagne, la Belgique, l\'Allemagne et le Royaume-Uni. La nouvelle base de Ryanair, annoncée en décembre 2025 et ouverte en avril 2026, a ajouté <a href="https://corporate.ryanair.com/news/ryanair-opens-fifth-moroccan-base-in-rabat/">sept nouvelles lignes</a> vers Milan Bergame, Baden-Baden, Francfort Hahn, Nuremberg, Porto, Pise et Valence, sur environ 20 lignes au départ de Rabat. Son <a href="https://corporate.ryanair.com/?p=31112">programme d\'hiver 2026-27</a> a ensuite ajouté d\'autres lignes depuis Rabat, dont Stockholm et Cracovie.',
       ],
     },
   ],
@@ -286,7 +286,7 @@ const FR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'L\'immigration est-elle plus rapide à l\'aéroport de Rabat ?', answer: 'Généralement oui — avec environ un cinquième du volume de passagers de Casablanca, Rabat-Salé a généralement des files d\'immigration plus courtes.' },
     { question: 'À quelle distance est l\'aéroport de Rabat de la ville ?', answer: 'Environ 8 km au nord-est du centre de Rabat, à Salé — 15-25 minutes en taxi.' },
-    { question: 'Ryanair vole-t-il vers Rabat ?', answer: 'Oui — Ryanair a ouvert une base dédiée à l\'aéroport de Rabat-Salé en avril 2026 avec deux avions basés, ajoutant de nouvelles routes directes dont Stockholm et Cracovie.' },
+    { question: 'Ryanair vole-t-il vers Rabat ?', answer: 'Oui — Ryanair a ouvert une base dédiée à l\'aéroport de Rabat-Salé en avril 2026 avec deux avions basés, avec environ 20 lignes, dont de nouvelles lignes d\'été vers Milan Bergame, Porto, Pise et Valence et de nouvelles lignes d\'hiver 2026-27 vers Stockholm et Cracovie.' },
   ],
   relatedDestinations: ['casablanca', 'chefchaouen'],
   relatedPosts: ['guide-voyage-rabat', 'vols-low-cost-maroc-2026', 'guide-aeroport-casablanca-cmn', 'guide-voyage-chefchaouen'],
@@ -296,9 +296,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'تأجير سيارات مطار الرباط سلا 2026 — الأسعار والتاكسي ولماذا تختار RBA',
-  metaDescription: 'دليل شامل لمطار الرباط-سلا (RBA) 2026: تأجير سيارات من MAD 234/يوم، أسعار التاكسي (MAD 150-200)، هجرة أسرع من الدار البيضاء، ولماذا وصفت ناشيونال جيوغرافيك 2026 بـ"لحظة الرباط".',
-  title: 'مطار الرباط (RBA) 2026: تأجير السيارات، أسعار التاكسي ولماذا الهبوط هنا أفضل من الدار البيضاء',
+  metaTitle: 'دليل مطار الرباط سلا (RBA) 2027: كراء السيارات والتاكسي ورايان إير',
+  metaDescription: 'دليل مطار الرباط-سلا (RBA) 2027: كراء السيارات من 234 درهماً/يوم، تعرفة التاكسي الرسمية 150-200 درهم، حافلة 25 درهماً، قاعدة رايان إير الجديدة، ولماذا هو أهدأ من الدار البيضاء.',
+  title: 'مطار الرباط (RBA) 2027: تأجير السيارات، أسعار التاكسي، خطوط رايان إير ولماذا الهبوط هنا أفضل من الدار البيضاء',
   description: 'إجابة سريعة: استقبل مطار الرباط-سلا (RBA) 1.22 مليون مسافر في النصف الأول من 2026، بزيادة 14.8% سنوياً — جزء بسيط من 5.76 مليون بالدار البيضاء، ما يعني طوابير هجرة أقصر واستلام سيارة إيجار أسرع وساعة أولى أهدأ فعلاً بالمغرب. وصفت ناشيونال جيوغرافيك 2026 بـ"لحظة الرباط".',
   keyword: 'تأجير سيارات مطار الرباط سلا',
   coverImage: COVER,
@@ -307,23 +307,23 @@ const AR: BlogPost = {
   updatedISO: '2026-08-15',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
-  intro: 'إجابة سريعة: مطار الرباط-سلا (RBA) خامس أكثر مطارات المغرب ازدحاماً، لكن حجمه الأصغر هو ميزته بالضبط — 1.22 مليون مسافر بالنصف الأول من 2026 مقابل 5.76 مليون بالدار البيضاء يعني أن الهجرة تتخلص عادةً أسرع، والصالة الواحدة سهلة التنقل، واستلام السيارة المؤجرة يتجنب الطوابير. وصفت ناشيونال جيوغرافيك 2026 بـ"لحظة الرباط"، ومع قاعدة رايان إير الجديدة المخصصة التي تجلب مسارات مباشرة من فرنسا وإسبانيا وبولندا والسويد، لم يعد RBA خياراً ثانوياً.',
+  intro: 'إجابة سريعة: مطار الرباط-سلا (RBA) خامس أكثر مطارات المغرب ازدحاماً، لكن حجمه الأصغر هو ميزته بالضبط — 1.22 مليون مسافر بالنصف الأول من 2026 مقابل 5.76 مليون بالدار البيضاء يعني أن الهجرة تتخلص عادةً أسرع، والصالة الواحدة سهلة التنقل، واستلام السيارة المؤجرة يتجنب الطوابير. وصفت ناشيونال جيوغرافيك 2026 بـ"لحظة الرباط"، ومع قاعدة رايان إير الجديدة المخصصة التي أضافت خطوطاً جديدة مثل ستوكهولم وكراكوف لشتاء 2026-27، لم يعد RBA خياراً ثانوياً. إذا كنت ستصل إلى مطار الرباط-سلا، يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا (RBA)</a> مع MoroccoForYou Cars وتسلّمها عند الوصول.',
   sections: [
     {
-      heading: 'مطار الرباط-سلا (RBA) — المعلومات الأساسية 2026',
+      heading: 'مطار الرباط-سلا (RBA) — المعلومات الأساسية',
       paragraphs: ['كل ما تحتاج معرفته قبل الهبوط.'],
       table: {
-        caption: 'المعلومات الأساسية لمطار الرباط-سلا (RBA) 2026',
+        caption: 'المعلومات الأساسية لمطار الرباط-سلا (RBA) 2027',
         headers: ['المعلومة', 'التفصيل'],
         rows: [
           ['رمز IATA / ICAO', 'RBA / GMME'],
-          ['المسافرون النصف الأول 2026', '1.22 مليون، +14.8% سنوياً — خامس أكثر مطارات المغرب ازدحاماً'],
+          ['المسافرون 2026', 'نحو 1.21-1.22 مليون في النصف الأول (+14.8%) ونحو 1.9 مليون حتى نهاية شتنبر (+18.6%) حسب ONDA؛ وأكثر من مليونين في 2025'],
           ['الموقع', '~8 كم شمال شرق وسط الرباط، بسلا'],
           ['الصالة', 'صالة واحدة حديثة، طابقان'],
           ['الوجهات المخدومة', '34 وجهة عبر 11 دولة'],
-          ['الأسواق المصدر الرئيسية', 'فرنسا، إسبانيا، بلجيكا، ألمانيا، بريطانيا — بالإضافة لمسارات 2026 الجديدة لبولندا والسويد'],
+          ['الأسواق المصدر الرئيسية', 'فرنسا، إسبانيا، بلجيكا، ألمانيا، بريطانيا — بالإضافة إلى خطوط جديدة لرايان إير في 2026، منها ستوكهولم وكراكوف ابتداءً من شتاء 2026-27'],
           ['شركات الطيران', 'رايان إير (قاعدة جديدة مخصصة، أبريل 2026)، إير فرانس، إيزي جيت، العربية للطيران، الخطوط الملكية المغربية'],
-          ['التوسع', 'صالة جديدة قيد الإنشاء، تستهدف 4 ملايين مسافر سنوياً قبل كأس العالم 2030'],
+          ['التوسعة', 'مبنى جديد بمساحة 69 ألف م² اكتملت أشغاله في 2026 (طاقة نحو 4 إلى 5 ملايين مسافر سنوياً)؛ لم يعلن ONDA عن تاريخ افتتاحه حتى أواخر 2026'],
           ['سرعة الهجرة', 'عادةً أسرع من الدار البيضاء أو مراكش'],
           ['تأجير سيارة من RBA', 'من MAD 234/يوم (22€) — وكالة شريكة MoroccoForYou Cars'],
         ],
@@ -333,7 +333,7 @@ const AR: BlogPost = {
       heading: 'لماذا تهبط بالرباط بدلاً من الدار البيضاء؟',
       paragraphs: ['هذا السؤال الذي نسمعه أكثر فأكثر من عملاء يخططون لبرامج تركز على العاصمة أو شمال المغرب.'],
       table: {
-        caption: 'الرباط-سلا مقابل مطار الدار البيضاء — مقارنة صادقة 2026',
+        caption: 'الرباط-سلا مقابل مطار الدار البيضاء — مقارنة صادقة 2027',
         headers: ['العامل', 'الرباط-سلا (RBA)', 'الدار البيضاء (CMN)'],
         rows: [
           ['حجم المسافرين النصف الأول 2026', '1.22 مليون', '5.76 مليون'],
@@ -353,7 +353,7 @@ const AR: BlogPost = {
       heading: 'التنقل من RBA لوسط الرباط — كل الخيارات',
       paragraphs: ['RBA بلا اتصال قطار أو ترامواي مباشر.'],
       table: {
-        caption: 'RBA لوسط الرباط — خيارات النقل 2026',
+        caption: 'RBA لوسط الرباط — خيارات النقل 2027',
         headers: ['الخيار', 'السعر', 'الوقت', 'ملاحظات'],
         rows: [
           ['تاكسي (نهار)', 'MAD 150 (14€)', '15-25 دقيقة', 'سعر ثابت، اتفق قبل وضع الأمتعة — بلا عداد'],
@@ -365,10 +365,10 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'تأجير السيارات بمطار الرباط-سلا — أسعار حقيقية 2026',
+      heading: 'تأجير السيارات بمطار الرباط-سلا — الأسعار',
       paragraphs: ['حجم RBA المدمج يعني مكاتب تأجير منافسة أقل لكن أيضاً طوابير أقصر.'],
       table: {
-        caption: 'أسعار تأجير السيارات بمطار الرباط-سلا 2026',
+        caption: 'أسعار تأجير السيارات بمطار الرباط-سلا 2027',
         headers: ['الفئة', 'مثال', 'السعر/يوم'],
         rows: [
           ['صغيرة/اقتصادية', 'داشيا ساندرو أو مشابه', 'MAD 234-400 (22-37€)'],
@@ -385,7 +385,7 @@ const AR: BlogPost = {
       heading: 'إلى أين من RBA',
       paragraphs: ['موقع RBA الأوسط الشمالي يجعله نقطة انطلاق فعالة فعلاً.'],
       table: {
-        caption: 'القيادة من مطار الرباط-سلا — الوجهات الرئيسية 2026',
+        caption: 'القيادة من مطار الرباط-سلا — الوجهات الرئيسية 2027',
         headers: ['الوجهة', 'المسافة', 'وقت القيادة'],
         rows: [
           ['وسط الرباط', '8 كم', '15-25 دقيقة'],
@@ -403,7 +403,7 @@ const AR: BlogPost = {
     {
       heading: 'أي دول تطير مباشرة للرباط؟',
       paragraphs: [
-        'أوروبا تزود معظم حركة RBA، وفرنسا تاريخياً السوق المصدر المهيمن عبر إير فرانس والروابط الثقافية واللغوية العريقة، تليها إسبانيا وبلجيكا وألمانيا وبريطانيا. قاعدة رايان إير الجديدة 2026 أضافت روابط مباشرة جديدة لبولندا (كراكوف) والسويد (ستوكهولم).',
+        'أوروبا تزود معظم حركة RBA، وفرنسا تاريخياً السوق المصدر المهيمن عبر إير فرانس والروابط الثقافية واللغوية العريقة، تليها إسبانيا وبلجيكا وألمانيا وبريطانيا. أضافت قاعدة رايان إير الجديدة، المعلنة في دجنبر 2025 والمفتتحة في أبريل 2026، <a href="https://corporate.ryanair.com/news/ryanair-opens-fifth-moroccan-base-in-rabat/">سبعة خطوط جديدة</a> نحو ميلانو برغامو وبادن بادن وفرانكفورت هان ونورنبرغ وبورتو وبيزا وفالنسيا، ضمن نحو 20 خطاً من الرباط. ثم أضاف <a href="https://corporate.ryanair.com/?p=31112">برنامج شتاء 2026-27</a> خطوطاً أخرى من الرباط، منها ستوكهولم وكراكوف.',
       ],
     },
   ],
@@ -417,7 +417,7 @@ const AR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'هل الهجرة أسرع بمطار الرباط؟', answer: 'عموماً نعم — بحوالي خُمس حجم مسافري الدار البيضاء، الرباط-سلا عادةً لديه طوابير هجرة أقصر.' },
     { question: 'كم تبعد مطار الرباط عن المدينة؟', answer: 'حوالي 8 كم شمال شرق وسط الرباط، بسلا — 15-25 دقيقة بالتاكسي.' },
-    { question: 'هل رايان إير تطير للرباط؟', answer: 'نعم — فتحت رايان إير قاعدة مخصصة بمطار الرباط-سلا في أبريل 2026 بطائرتين، مضيفة مسارات مباشرة جديدة منها ستوكهولم وكراكوف.' },
+    { question: 'هل رايان إير تطير للرباط؟', answer: 'نعم — فتحت رايان إير قاعدة مخصصة بمطار الرباط-سلا في أبريل 2026 بطائرتين، بنحو 20 خطاً، منها خطوط صيفية جديدة نحو ميلانو برغامو وبورتو وبيزا وفالنسيا وخطوط شتوية جديدة لموسم 2026-27 نحو ستوكهولم وكراكوف.' },
   ],
   relatedDestinations: ['casablanca', 'chefchaouen'],
   relatedPosts: ['dalil-safar-ribat', 'rihlat-jawiya-rakhisa-ila-maghrib-2026', 'dalil-matar-dar-al-bayda-cmn', 'dalil-safar-shafshawan'],

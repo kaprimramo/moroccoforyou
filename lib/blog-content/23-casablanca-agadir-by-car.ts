@@ -34,7 +34,7 @@ const EN: BlogPost = {
           ['Driving time (motorway, no stops)', '4h45 – 5h00'],
           ['Distance (coastal route via Essaouira)', '~500 km'],
           ['Driving time (coastal route, no stops)', '6h30 – 7h00'],
-          ['Toll cost (Class 1 car, full A7)', 'MAD 164 (€15)'],
+          ['Toll cost (Class 1 car, full A7)', 'about MAD 172'],
           ['Fuel cost (economy car, one way)', 'MAD 280–320 (€26–29)'],
           ['Road type', 'A7 motorway — paved, 2 lanes each direction'],
         ],
@@ -54,9 +54,9 @@ const EN: BlogPost = {
         caption: 'A7 motorway route — Casablanca to Agadir via Marrakech',
         headers: ['Segment', 'Distance', 'Toll (Class 1)'],
         rows: [
-          ['Casablanca → Marrakech', '~240 km', 'MAD 110 (€10)'],
-          ['Marrakech → Agadir', '~220–250 km', 'MAD 54 (€5)'],
-          ['Total Casablanca → Agadir', '~460–466 km', 'MAD 164 (€15)'],
+          ['Casablanca → Marrakech (Nouaceur exit)', '~240 km', 'MAD 83-89'],
+          ['Marrakech → Agadir (Amskroud + Agadir)', '~220–250 km', 'MAD 79-98'],
+          ['Total Casablanca → Agadir (through ticket)', '~460–466 km', 'About MAD 172 (167 + 5)'],
         ],
       },
     },
@@ -102,7 +102,7 @@ const EN: BlogPost = {
     {
       heading: 'Driving Tips for the Casablanca–Agadir Route',
       paragraphs: [
-        'Tolls: the A7 motorway is tolled — total around MAD 164 (€15) for a standard car for the full Casablanca–Agadir stretch via Marrakech. All toll plazas accept cash; card lanes are available at major interchanges. Keep small denomination notes handy.',
+        'Tolls: the A7 motorway is tolled — total about MAD 172 for a standard car for the full Casablanca–Agadir stretch via Marrakech. All toll plazas accept cash; card lanes are available at major interchanges. Keep small denomination notes handy.',
         'Fuel: budget MAD 280–320 (€26–29) for fuel one-way in an economy car (6L/100km average). Petrol stations are frequent along the A7 — no need to worry about running low.',
         'Driving conditions: the A7 is well-maintained and safe, comparable to European motorways, with two lanes each direction and regular service areas. The High Atlas foothills section south of Marrakech has some gentle curves but nothing technical — any car handles it fine. Avoid driving the coastal route at night, as it passes through several towns with reduced visibility and local traffic.',
         'Speed limits: 120 km/h on the motorway, 60 km/h through towns and villages — radar enforcement is common, especially around Marrakech and Agadir approaches.',
@@ -111,7 +111,7 @@ const EN: BlogPost = {
         caption: 'Casablanca-Agadir — practical checklist',
         headers: ['Item', 'Detail'],
         rows: [
-          ['Toll budget (one-way)', 'MAD 164 (€15) via A7/Marrakech'],
+          ['Toll budget (one-way)', 'about MAD 172 via A7/Marrakech'],
           ['Fuel budget (one-way)', 'MAD 280–320 (€26–29), economy car'],
           ['Speed limit (motorway)', '120 km/h'],
           ['Speed limit (towns)', '60 km/h'],
@@ -131,6 +131,12 @@ const EN: BlogPost = {
         body: 'Pick up your car at Casablanca Airport (CMN) from 250 MAD/day (€23), unlimited mileage, free meet-and-greet 24/7. For the Atlas foothills section south of Marrakech, an economy car is fine on the A7 — you only need the Dacia Duster 4x4 if you plan to leave the motorway for mountain tracks. Book on WhatsApp for instant confirmation.',
       },
     },
+    {
+      heading: 'Plan the Rest of Your Drive',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/agadir-travel-guide/">Agadir travel guide</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -139,7 +145,7 @@ const EN: BlogPost = {
     },
     {
       question: 'What is the toll cost from Casablanca to Agadir?',
-      answer: 'The full A7 motorway toll for a standard Class 1 passenger car is approximately MAD 164 (€15) one way, covering Casablanca to Marrakech (MAD 110) and Marrakech to Agadir (MAD 54).',
+      answer: 'The full A7 motorway toll for a standard Class 1 passenger car is about MAD 172 one way, on ADM’s grid: 167 MAD from Nouaceur to Amskroud plus 5 MAD to Agadir. If you stop and exit at Marrakech, you pay the two sections separately (83-89 MAD, then 79-98 MAD).',
     },
     {
       question: 'Is it better to drive via Marrakech or via the coast to Agadir?',
@@ -169,7 +175,7 @@ const FR: BlogPost = {
   lang: 'fr',
   metaTitle: 'Casablanca Agadir en Voiture 2026 : Distance, Prix Péage & Temps Réel',
   title: 'Casablanca Agadir en Voiture 2026 : Distance, Prix Péage & Temps Réel',
-  metaDescription: 'Casablanca à Agadir en voiture : 460 km, 4h45-5h de route, péage ~164 MAD (15€). Itinéraire complet A7, arrêts recommandés, prix carburant et location de voiture depuis Casablanca.',
+  metaDescription: 'Casablanca à Agadir en voiture : 460 km, 4h45-5h de route, péage environ 172 MAD. Itinéraire complet A7, arrêts recommandés, prix carburant et location de voiture depuis Casablanca.',
   description: 'Tout pour conduire de Casablanca à Agadir en 2026 — distance, itinéraire autoroute, coût des péages, durée du trajet, arrêts pittoresques et conseils de location de voiture.',
   keyword: 'casablanca agadir en voiture',
   coverImage: COVER,
@@ -192,7 +198,7 @@ const FR: BlogPost = {
           ['Durée (autoroute, sans arrêt)', '4h45 – 5h00'],
           ['Distance (route côtière via Essaouira)', '~500 km'],
           ['Durée (route côtière, sans arrêt)', '6h30 – 7h00'],
-          ['Coût péage (voiture Classe 1, A7 complet)', '164 MAD (15€)'],
+          ['Coût péage (voiture Classe 1, A7 complet)', 'environ 172 MAD'],
           ['Coût carburant (voiture économique, aller)', '280–320 MAD (26–29€)'],
           ['Type de route', 'Autoroute A7 — goudronnée, 2 voies par sens'],
         ],
@@ -212,9 +218,9 @@ const FR: BlogPost = {
         caption: 'Itinéraire autoroute A7 — Casablanca à Agadir via Marrakech',
         headers: ['Segment', 'Distance', 'Péage (Classe 1)'],
         rows: [
-          ['Casablanca → Marrakech', '~240 km', '110 MAD (10€)'],
-          ['Marrakech → Agadir', '~220–250 km', '54 MAD (5€)'],
-          ['Total Casablanca → Agadir', '~460–466 km', '164 MAD (15€)'],
+          ['Casablanca → Marrakech (sortie Nouaceur)', '~240 km', '83-89 MAD'],
+          ['Marrakech → Agadir (Amskroud + Agadir)', '~220–250 km', '79-98 MAD'],
+          ['Total Casablanca → Agadir (trajet direct)', '~460–466 km', 'Environ 172 MAD (167 + 5)'],
         ],
       },
     },
@@ -260,7 +266,7 @@ const FR: BlogPost = {
     {
       heading: 'Conseils de conduite pour le trajet Casablanca–Agadir',
       paragraphs: [
-        'Péages : l\'autoroute A7 est à péage — environ 164 MAD (15€) au total pour une voiture standard sur tout le trajet Casablanca-Agadir via Marrakech. Tous les péages acceptent les espèces ; les voies carte sont disponibles aux principaux échangeurs. Gardez des petites coupures.',
+        'Péages : l\'autoroute A7 est à péage — environ environ 172 MAD au total pour une voiture standard sur tout le trajet Casablanca-Agadir via Marrakech. Tous les péages acceptent les espèces ; les voies carte sont disponibles aux principaux échangeurs. Gardez des petites coupures.',
         'Carburant : prévoyez 280–320 MAD (26–29€) de carburant à l\'aller pour une voiture économique (6L/100km en moyenne). Les stations sont fréquentes sur l\'A7.',
         'Conditions de conduite : l\'A7 est bien entretenue et sûre, comparable aux autoroutes européennes, avec deux voies par sens et des aires de service régulières. La section des contreforts du Haut Atlas au sud de Marrakech comporte quelques virages doux mais rien de technique. Évitez de conduire la route côtière de nuit.',
         'Limitations de vitesse : 120 km/h sur autoroute, 60 km/h dans les villes et villages — les radars sont fréquents, notamment près de Marrakech et d\'Agadir.',
@@ -269,7 +275,7 @@ const FR: BlogPost = {
         caption: 'Casablanca-Agadir — checklist pratique',
         headers: ['Élément', 'Détail'],
         rows: [
-          ['Budget péage (aller)', '164 MAD (15€) via A7/Marrakech'],
+          ['Budget péage (aller)', 'environ 172 MAD via A7/Marrakech'],
           ['Budget carburant (aller)', '280–320 MAD (26–29€), voiture économique'],
           ['Limite vitesse (autoroute)', '120 km/h'],
           ['Limite vitesse (villes)', '60 km/h'],
@@ -289,6 +295,12 @@ const FR: BlogPost = {
         body: 'Récupérez votre voiture à l\'aéroport de Casablanca (CMN) dès 250 MAD/jour (23€), kilométrage illimité, accueil gratuit 24h/24. Pour la section des contreforts de l\'Atlas au sud de Marrakech, une voiture économique convient sur l\'A7 — le Dacia Duster 4x4 n\'est nécessaire que si vous quittez l\'autoroute pour des pistes de montagne. Réservez sur WhatsApp.',
       },
     },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-agadir/">guide d\'Agadir</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -297,7 +309,7 @@ const FR: BlogPost = {
     },
     {
       question: 'Quel est le coût du péage de Casablanca à Agadir ?',
-      answer: 'Le péage complet de l\'autoroute A7 pour une voiture Classe 1 standard est d\'environ 164 MAD (15€) à l\'aller, couvrant Casablanca-Marrakech (110 MAD) et Marrakech-Agadir (54 MAD).',
+      answer: 'Le péage complet de l\'autoroute A7 pour une voiture Classe 1 standard est d\'environ environ 172 MAD à l\'aller, selon la grille ADM : 167 MAD de Nouaceur à Amskroud plus 5 MAD jusqu\'à Agadir. Si vous sortez à Marrakech, vous payez les deux tronçons séparément (83-89 MAD puis 79-98 MAD).',
     },
     {
       question: 'Vaut-il mieux passer par Marrakech ou par la côte pour aller à Agadir ?',
@@ -350,7 +362,7 @@ const AR: BlogPost = {
           ['مدة القيادة (طريق سريع، بدون توقف)', '4:45 – 5:00'],
           ['المسافة (طريق ساحلي عبر الصويرة)', '~500 كم'],
           ['مدة القيادة (طريق ساحلي، بدون توقف)', '6:30 – 7:00'],
-          ['تكلفة الرسوم (سيارة فئة 1، A7 كامل)', '164 درهم (15€)'],
+          ['تكلفة الرسوم (سيارة فئة 1، A7 كامل)', 'حوالي 172 درهماً'],
           ['تكلفة الوقود (سيارة اقتصادية، اتجاه واحد)', '280–320 درهم (26–29€)'],
           ['نوع الطريق', 'طريق سريع A7 — معبّد، حارتان في كل اتجاه'],
         ],
@@ -370,9 +382,9 @@ const AR: BlogPost = {
         caption: 'مسار الطريق السريع A7 — الدار البيضاء إلى أكادير عبر مراكش',
         headers: ['القسم', 'المسافة', 'الرسوم (فئة 1)'],
         rows: [
-          ['الدار البيضاء → مراكش', '~240 كم', '110 درهم (10€)'],
-          ['مراكش → أكادير', '~220–250 كم', '54 درهم (5€)'],
-          ['الإجمالي الدار البيضاء → أكادير', '~460–466 كم', '164 درهم (15€)'],
+          ['الدار البيضاء → مراكش (مخرج النواصر)', '~240 كم', '83-89 درهماً'],
+          ['مراكش → أكادير (أمسكرود + أكادير)', '~220–250 كم', '79-98 درهماً'],
+          ['الإجمالي الدار البيضاء → أكادير', '~460–466 كم', 'حوالي 172 درهماً'],
         ],
       },
     },
@@ -418,7 +430,7 @@ const AR: BlogPost = {
     {
       heading: 'نصائح القيادة لمسار الدار البيضاء-أكادير',
       paragraphs: [
-        'الرسوم: الطريق السريع A7 مدفوع — حوالي 164 درهم (15€) إجمالاً لسيارة عادية لكل مسار الدار البيضاء-أكادير عبر مراكش. جميع محطات الرسوم تقبل النقد؛ حارات البطاقة متاحة في التقاطعات الكبرى.',
+        'الرسوم: الطريق السريع A7 مدفوع — حوالي 172 درهماً إجمالاً لسيارة عادية لكل مسار الدار البيضاء-أكادير عبر مراكش. جميع محطات الرسوم تقبل النقد؛ حارات البطاقة متاحة في التقاطعات الكبرى.',
         'الوقود: خصص 280–320 درهم (26–29€) للوقود ذهاباً لسيارة اقتصادية (6 لتر/100كم متوسط). محطات البنزين متكررة على A7.',
         'ظروف القيادة: A7 معبّد جيداً وآمن، يشبه الطرق السريعة الأوروبية، بحارتين في كل اتجاه ومناطق خدمة منتظمة. قسم سفوح الأطلس الكبير جنوب مراكش به منحنيات خفيفة لكن لا شيء تقني. تجنب قيادة الطريق الساحلي ليلاً.',
         'حدود السرعة: 120 كم/س على الطريق السريع، 60 كم/س في المدن والقرى — الرادارات شائعة، خاصة قرب مراكش وأكادير.',
@@ -427,7 +439,7 @@ const AR: BlogPost = {
         caption: 'الدار البيضاء-أكادير — قائمة تحقق عملية',
         headers: ['العنصر', 'التفصيل'],
         rows: [
-          ['ميزانية الرسوم (اتجاه واحد)', '164 درهم (15€) عبر A7/مراكش'],
+          ['ميزانية الرسوم (اتجاه واحد)', 'حوالي 172 درهماً عبر A7/مراكش'],
           ['ميزانية الوقود (اتجاه واحد)', '280–320 درهم (26–29€)، سيارة اقتصادية'],
           ['حد السرعة (طريق سريع)', '120 كم/س'],
           ['حد السرعة (مدن)', '60 كم/س'],
@@ -447,6 +459,12 @@ const AR: BlogPost = {
         body: 'استلم سيارتك من مطار الدار البيضاء (CMN) من 250 درهم/يوم (23€)، كيلومترات غير محدودة، استقبال مجاني 24/7. لقسم سفوح الأطلس جنوب مراكش، سيارة اقتصادية كافية على A7 — تحتاج داشيا دوستر 4x4 فقط إذا غادرت الطريق السريع لمسارات جبلية. احجز عبر واتساب.',
       },
     },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-agadir/">دليل أكادير</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -455,7 +473,7 @@ const AR: BlogPost = {
     },
     {
       question: 'ما تكلفة رسوم الطريق من الدار البيضاء إلى أكادير؟',
-      answer: 'رسوم الطريق السريع A7 الكاملة لسيارة فئة 1 عادية حوالي 164 درهم (15€) ذهاباً، تشمل الدار البيضاء-مراكش (110 درهم) ومراكش-أكادير (54 درهم).',
+      answer: 'رسوم الطريق السريع A7 الكاملة لسيارة فئة 1 عادية حوالي 172 درهماً ذهاباً، حسب جدول ADM: 167 درهماً من النواصر إلى أمسكرود و5 دراهم إلى أكادير. وإذا خرجت في مراكش تؤدي المقطعين منفصلين (83-89 ثم 79-98 درهماً).',
     },
     {
       question: 'هل الأفضل القيادة عبر مراكش أم الساحل إلى أكادير؟',

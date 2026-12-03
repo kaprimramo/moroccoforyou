@@ -219,7 +219,7 @@ const EN: BlogPost = {
       },
       callout: {
         label: '🚗 Rent Your Car at CMN, Drive to Marrakech',
-        body: 'Pick up at Casablanca Airport (CMN), drive to Marrakech (2h30, MAD 78 toll), use the car for day trips, return to CMN at the end. Economy from 250 MAD/day (€23), Dacia Duster 4x4 from 350 MAD/day (€32) for Atlas and desert routes. +212 634 276 534',
+        body: 'Pick up at Casablanca Airport (CMN), drive to Marrakech (2h30, MAD 83-89 toll), use the car for day trips, return to CMN at the end. Economy from 250 MAD/day (€23), Dacia Duster 4x4 from 350 MAD/day (€32) for Atlas and desert routes. +212 634 276 534',
       },
     },
     {
@@ -286,7 +286,7 @@ const EN: BlogPost = {
     },
     {
       question: 'How do you get from Casablanca to Marrakech?',
-      answer: 'By rental car: 240 km on the A7 motorway, 2h30 drive, MAD 78 toll. By train: 3 hours from Casa Voyageurs, MAD 95 second class. By CTM bus: 3h30, MAD 100–120. Renting a car at Casablanca Airport (CMN) and driving to Marrakech is the most popular option for travelers who plan to do day trips from Marrakech.',
+      answer: 'By rental car: 240 km on the A7 motorway, 2h30 drive, MAD 83-89 toll. By train: 3 hours from Casa Voyageurs, MAD 95 second class. By CTM bus: 3h30, MAD 100–120. Renting a car at Casablanca Airport (CMN) and driving to Marrakech is the most popular option for travelers who plan to do day trips from Marrakech.',
     },
     {
       question: 'Should I visit Marrakech or Fes?',
@@ -296,7 +296,7 @@ const EN: BlogPost = {
   peopleAlsoAsk: [
     { question: 'Is Marrakech worth visiting in 2026?', answer: 'Yes — Marrakech remains one of the world\'s great travel destinations in 2026. The UNESCO medina, Jemaa el-Fnaa square, the souks, Majorelle Garden, and the Atlas Mountains access are all unchanged. The city is investing heavily in infrastructure ahead of the 2030 World Cup. Give it 3+ nights and approach it with realistic expectations about vendor pressure in the medina.' },
     { question: 'What is Marrakech famous for?', answer: 'Marrakech is famous for Jemaa el-Fnaa (UNESCO Intangible Heritage square), its vast medieval medina (UNESCO World Heritage), the Majorelle Garden and Yves Saint Laurent connection, the souks, traditional riads, the Koutoubia Mosque, and its position as the gateway to Atlas Mountains and Sahara day trips. It is Morocco\'s most visited city and the country\'s primary international tourism hub.' },
-    { question: 'How far is Marrakech from Casablanca?', answer: 'Marrakech is 240 km from Casablanca on the A7 motorway — approximately 2h30 to 3 hours driving. The toll is MAD 78 (€7). Renting a car at Casablanca Airport (CMN) and driving to Marrakech is the most popular and practical option for most international visitors to Morocco.' },
+    { question: 'How far is Marrakech from Casablanca?', answer: 'Marrakech is 240 km from Casablanca on the A7 motorway — approximately 2h30 to 3 hours driving. The toll is MAD 83-89. Renting a car at Casablanca Airport (CMN) and driving to Marrakech is the most popular and practical option for most international visitors to Morocco.' },
   ],
   relatedDestinations: ['marrakech', 'casablanca', 'fes', 'agadir'],
   relatedPosts: ['marrakech-street-food-guide', 'how-to-get-from-marrakech-to-chefchaouen', 'driving-from-marrakech-to-fes-self-drive', 'casablanca-to-marrakech-by-car', 'casablanca-travel-guide', 'chefchaouen-travel-guide', 'casablanca-airport-guide-cmn'],
@@ -506,7 +506,7 @@ const FR: BlogPost = {
       },
       callout: {
         label: '🚗 Louez à CMN, Conduisez jusqu\'à Marrakech',
-        body: 'Prise en charge à l\'aéroport de Casablanca (CMN), trajet jusqu\'à Marrakech (2h30, MAD 78 péage), utilisez la voiture pour les excursions, retour à CMN en fin de séjour. Économique dès 250 MAD/jour (23€), Dacia Duster 4x4 dès 350 MAD/jour (32€) pour l\'Atlas et le désert. +212 634 276 534',
+        body: 'Prise en charge à l\'aéroport de Casablanca (CMN), trajet jusqu\'à Marrakech (2h30, MAD 83-89 péage), utilisez la voiture pour les excursions, retour à CMN en fin de séjour. Économique dès 250 MAD/jour (23€), Dacia Duster 4x4 dès 350 MAD/jour (32€) pour l\'Atlas et le désert. +212 634 276 534',
       },
     },
     {
@@ -572,7 +572,7 @@ const FR: BlogPost = {
     },
     {
       question: 'Comment aller de Casablanca à Marrakech ?',
-      answer: 'En voiture de location : 240 km sur l\'autoroute A7, 2h30 de trajet, MAD 78 de péage. En train : 3 heures depuis Casa Voyageurs, MAD 95 en 2e classe. En bus CTM : 3h30, MAD 100–120. Louer une voiture à l\'aéroport de Casablanca (CMN) et conduire jusqu\'à Marrakech est l\'option la plus populaire pour les voyageurs qui prévoient des excursions depuis Marrakech.',
+      answer: 'En voiture de location : 240 km sur l\'autoroute A7, 2h30 de trajet, MAD 83-89 de péage. En train : 3 heures depuis Casa Voyageurs, MAD 95 en 2e classe. En bus CTM : 3h30, MAD 100–120. Louer une voiture à l\'aéroport de Casablanca (CMN) et conduire jusqu\'à Marrakech est l\'option la plus populaire pour les voyageurs qui prévoient des excursions depuis Marrakech.',
     },
     {
       question: 'Faut-il visiter Marrakech ou Fès ?',
@@ -582,7 +582,7 @@ const FR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'Marrakech vaut-il le détour en 2026 ?', answer: 'Oui — Marrakech reste l\'une des grandes destinations de voyage mondiales en 2026. La médina UNESCO, Jemaa el-Fnaa, les souks, le Jardin Majorelle et l\'accès à l\'Atlas sont inchangés. La ville investit massivement avant la Coupe du Monde 2030. Donnez-lui 3+ nuits et abordez-la avec des attentes réalistes sur la pression des vendeurs dans la médina.' },
     { question: 'Pour quoi Marrakech est-elle célèbre ?', answer: 'Marrakech est célèbre pour Jemaa el-Fnaa (Patrimoine Culturel Immatériel UNESCO), sa vaste médina médiévale (Patrimoine Mondial UNESCO), le Jardin Majorelle et le lien avec Yves Saint Laurent, les souks, les riads traditionnels, la mosquée Koutoubia et son accès aux excursions Atlas et Sahara. C\'est la ville la plus visitée du Maroc.' },
-    { question: 'Quelle est la distance entre Marrakech et Casablanca ?', answer: 'Marrakech est à 240 km de Casablanca sur l\'autoroute A7 — environ 2h30 à 3h de trajet. Le péage est de MAD 78 (7€). Louer une voiture à l\'aéroport de Casablanca (CMN) et conduire jusqu\'à Marrakech est l\'option la plus populaire et pratique pour la plupart des visiteurs internationaux au Maroc.' },
+    { question: 'Quelle est la distance entre Marrakech et Casablanca ?', answer: 'Marrakech est à 240 km de Casablanca sur l\'autoroute A7 — environ 2h30 à 3h de trajet. Le péage est de MAD 83-89. Louer une voiture à l\'aéroport de Casablanca (CMN) et conduire jusqu\'à Marrakech est l\'option la plus populaire et pratique pour la plupart des visiteurs internationaux au Maroc.' },
   ],
   relatedDestinations: ['marrakech', 'casablanca', 'fes', 'agadir'],
   relatedPosts: ['guide-gastronomique-marrakech', 'comment-aller-de-marrakech-a-chefchaouen', 'conduite-marrakech-fes', 'casablanca-agadir-en-voiture', 'guide-voyage-casablanca', 'guide-voyage-chefchaouen', 'guide-aeroport-casablanca-cmn'],
@@ -792,7 +792,7 @@ const AR: BlogPost = {
       },
       callout: {
         label: '🚗 استأجر من CMN، قُد إلى مراكش',
-        body: 'استلام في مطار الدار البيضاء (CMN)، قيادة لمراكش (2:30، MAD 78 رسوم)، استخدم السيارة للرحلات اليومية، عودة لـCMN في النهاية. اقتصادية من 250 درهم/يوم (23€)، داشيا دوستر 4x4 من 350 درهم/يوم (32€) للأطلس والصحراء. +212 634 276 534',
+        body: 'استلام في مطار الدار البيضاء (CMN)، قيادة لمراكش (2:30، MAD 83-89 رسوم)، استخدم السيارة للرحلات اليومية، عودة لـCMN في النهاية. اقتصادية من 250 درهم/يوم (23€)، داشيا دوستر 4x4 من 350 درهم/يوم (32€) للأطلس والصحراء. +212 634 276 534',
       },
     },
     {
@@ -858,7 +858,7 @@ const AR: BlogPost = {
     },
     {
       question: 'كيف تصل من الدار البيضاء إلى مراكش؟',
-      answer: 'بسيارة إيجار: 240 كم على الطريق السريع A7، 2:30 ساعة، رسوم MAD 78. بالقطار: 3 ساعات من محطة الدار البيضاء المسافرين، MAD 95 درجة ثانية. بحافلة CTM: 3:30 ساعة، MAD 100–120. استئجار سيارة من مطار الدار البيضاء (CMN) والقيادة لمراكش هو الخيار الأشيع للمسافرين الذين يخططون لرحلات يومية من مراكش.',
+      answer: 'بسيارة إيجار: 240 كم على الطريق السريع A7، 2:30 ساعة، رسوم MAD 83-89. بالقطار: 3 ساعات من محطة الدار البيضاء المسافرين، MAD 95 درجة ثانية. بحافلة CTM: 3:30 ساعة، MAD 100–120. استئجار سيارة من مطار الدار البيضاء (CMN) والقيادة لمراكش هو الخيار الأشيع للمسافرين الذين يخططون لرحلات يومية من مراكش.',
     },
     {
       question: 'هل أزور مراكش أم فاس؟',
@@ -868,7 +868,7 @@ const AR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'هل مراكش تستحق الزيارة في 2026؟', answer: 'نعم — مراكش تبقى واحدة من وجهات السفر العالمية العظيمة في 2026. المدينة العتيقة اليونسكو وجامع الفنا والأسواق وحديقة ماجوريل والوصول للأطلس كلها دون تغيير. المدينة تستثمر بكثافة قبل كأس العالم 2030. أعطها 3+ ليالٍ وتعامل معها بتوقعات واقعية حول ضغط البائعين في المدينة العتيقة.' },
     { question: 'بماذا تشتهر مراكش؟', answer: 'تشتهر مراكش بجامع الفنا (تراث ثقافي غير مادي يونسكو)، ومدينتها العتيقة القروسطية الواسعة (تراث عالمي يونسكو)، وحديقة ماجوريل والارتباط بإيف سان لوران، والأسواق، والرياضات التقليدية، ومسجد الكتبية، وموقعها كبوابة لرحلات جبال الأطلس والصحراء اليومية. إنها أكثر مدن المغرب زيارةً.' },
-    { question: 'ما المسافة بين مراكش والدار البيضاء؟', answer: 'مراكش على بعد 240 كم من الدار البيضاء على الطريق السريع A7 — حوالي 2:30 إلى 3 ساعات قيادة. الرسوم MAD 78 (7€). استئجار سيارة من مطار الدار البيضاء (CMN) والقيادة لمراكش هو الخيار الأشيع والأكثر عملية لمعظم الزوار الدوليين للمغرب.' },
+    { question: 'ما المسافة بين مراكش والدار البيضاء؟', answer: 'مراكش على بعد 240 كم من الدار البيضاء على الطريق السريع A7 — حوالي 2:30 إلى 3 ساعات قيادة. الرسوم MAD 83-89. استئجار سيارة من مطار الدار البيضاء (CMN) والقيادة لمراكش هو الخيار الأشيع والأكثر عملية لمعظم الزوار الدوليين للمغرب.' },
   ],
   relatedDestinations: ['marrakech', 'casablanca', 'fes', 'agadir'],
   relatedPosts: ['dalil-atiam-marakish', 'kayfa-nasil-min-marakish-ila-shafshawan', 'al-qiyadah-min-marakish-ila-fas', 'min-dar-al-bayda-ila-agadir-bis-sayyara', 'dalil-safar-dar-al-bayda', 'dalil-safar-shafshawan', 'dalil-matar-dar-al-bayda-cmn'],

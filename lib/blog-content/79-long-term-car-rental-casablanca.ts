@@ -114,6 +114,12 @@ const EN: BlogPost = {
         body: `See what recent clients say about our service and pickup before you decide: <a href="${GBP_LINK}" data-btn="primary">View on Google Maps →</a>. To discuss dates, car type and a monthly rate, message us directly: <a href="https://wa.me/212634276534" data-btn="whatsapp">WhatsApp us →</a>`,
       },
     },
+    {
+      heading: 'More Help for Your Casablanca Arrival',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca Airport (CMN) guide</a>, <a href="/blog/how-to-get-from-casablanca-airport-to-city-centre/">Casablanca Airport to the city</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -274,6 +280,12 @@ const FR: BlogPost = {
         body: `Voyez ce que disent nos clients récents sur le service et la prise en charge avant de décider : <a href="${GBP_LINK}" data-btn="primary">Voir sur Google Maps →</a>. Pour discuter dates, type de voiture et tarif mensuel, écrivez-nous directement : <a href="https://wa.me/212634276534" data-btn="whatsapp">WhatsApp →</a>`,
       },
     },
+    {
+      heading: 'Pour Bien Préparer Votre Arrivée à Casablanca',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/guide-aeroport-casablanca-cmn/">guide de l\'aéroport de Casablanca</a>, <a href="/blog/comment-aller-aeroport-casablanca-centre-ville/">aéroport de Casablanca - centre-ville</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/casablanca-rabat-en-voiture/">Casablanca Rabat en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: `Combien coûte la location d'une voiture à Casablanca pour un mois ?`, answer: `Les tarifs mensuels publiés à Casablanca démarrent autour de 6 500 MAD pour une économique, environ 9 900 MAD pour un SUV et environ 15 000 MAD pour un modèle de luxe, selon le loueur, la saison et la durée. Chez MoroccoForYou, les économiques en location mensuelle démarrent autour de 20 EUR par jour, et les autres catégories sont chiffrées selon le modèle et la durée.` },
@@ -401,6 +413,12 @@ const AR: BlogPost = {
         label: `⭐ اقرأ تقييمات العملاء الحقيقية`,
         body: `اطلع على ما يقوله عملاؤنا الأخيرون عن الخدمة والاستلام قبل أن تقرر: <a href="${GBP_LINK}" data-btn="primary">شاهد على خرائط جوجل ←</a>. لمناقشة التواريخ ونوع السيارة والسعر الشهري راسلنا مباشرة: <a href="https://wa.me/212634276534" data-btn="whatsapp">واتساب ←</a>`,
       },
+    },
+    {
+      heading: 'مساعدة إضافية لوصولك إلى الدار البيضاء',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>، <a href="/blog/kayfa-tasil-min-matar-al-dar-al-bayda-ila-al-madina/">من مطار الدار البيضاء إلى المدينة</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/qiyadat-al-sayyara-fi-al-maghrib/">القيادة في المغرب</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
     },
   ],
   faqs: [

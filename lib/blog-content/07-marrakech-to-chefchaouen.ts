@@ -92,6 +92,12 @@ const EN: BlogPost = {
         'Plan at least one full night in Chefchaouen — most day-trippers arrive 11am and leave 5pm, so the magic starts at dusk when the alleys empty.',
       ],
     },
+    {
+      heading: 'Plan the Rest of Your Drive',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -213,6 +219,12 @@ const FR: BlogPost = {
       paragraphs: [
         'La médina de Chefchaouen est piétonne. Le bus arrête à la gare routière, à 10 min à pied de Bab el-Aïn (porte principale). Petit taxi gare-porte 15 MAD. Votre riad enverra un porteur à la porte pour vous guider à travers les ruelles bleues.',
         'Prévoyez au moins une nuit complète — les excursionnistes arrivent 11h et repartent 17h, et la magie commence à la tombée du jour quand les ruelles se vident.',
+      ],
+    },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
   ],
@@ -339,6 +351,12 @@ const AR: BlogPost = {
       paragraphs: [
         'مدينة شفشاون العتيقة بلا سيارات. الحافلة تنزلك في المحطة المركزية، على بعد 10 دقائق مشيًا من باب العين (الباب الرئيس). تاكسي صغير من المحطة إلى الباب 15 درهم. سيرسل الرياض حمّالًا إلى الباب يدلّك عبر الأزقة الزرقاء.',
         'خصّص ليلة كاملة على الأقل — الأفواج اليومية تصل 11 وتغادر 17، والسحر يبدأ مع الغسق عندما تخلو الأزقة.',
+      ],
+    },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-shafshawan/">دليل شفشاون</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
       ],
     },
   ],

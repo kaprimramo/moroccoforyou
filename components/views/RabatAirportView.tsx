@@ -103,7 +103,7 @@ const COPY: Record<Locale, Copy> = {
       ['Tangier (A1)', 'About 247 km', 'About 2 h 35'],
       ['Chefchaouen', 'About 245 km', 'About 3 h 45'],
     ],
-    tableNote: 'Estimates without long stops. Motorway tolls were revised on 1 April 2026, so check the amount at the booth.',
+    tableNote: 'Estimates without long stops. Toll prices come from ADM’s published grid: for a car, about 25 MAD Rabat-Casablanca, 52 MAD to Fes and 82-92 MAD to Tangier.',
     whyTitle: 'Why rent at Rabat airport instead of taking a taxi',
     why: [
       { title: 'Cheaper than two taxi rides', body: 'The official airport taxi to Rabat downtown costs 150 MAD by day and 200 MAD by night. A rental car for the day costs about the same and stays with you for the whole trip.' },
@@ -177,7 +177,7 @@ const COPY: Record<Locale, Copy> = {
       ['Tanger (A1)', 'Environ 247 km', 'Environ 2 h 35'],
       ['Chefchaouen', 'Environ 245 km', 'Environ 3 h 45'],
     ],
-    tableNote: 'Estimations sans longs arrêts. Les péages autoroutiers ont été révisés le 1er avril 2026 : vérifiez le montant au péage.',
+    tableNote: 'Estimations sans longs arrêts. Péages selon la grille publiée par ADM : en voiture, environ 25 MAD Rabat-Casablanca, 52 MAD jusqu’à Fès et 82-92 MAD jusqu’à Tanger.',
     whyTitle: 'Pourquoi louer à l’aéroport de Rabat plutôt que prendre un taxi',
     why: [
       { title: 'Moins cher que deux taxis', body: 'Le taxi officiel de l’aéroport vers le centre de Rabat coûte 150 MAD le jour et 200 MAD la nuit. Une voiture de location pour la journée coûte à peu près autant et reste avec vous tout le séjour.' },
@@ -251,7 +251,7 @@ const COPY: Record<Locale, Copy> = {
       ['طنجة (A1)', 'حوالي 247 كم', 'حوالي ساعتين و35 دقيقة'],
       ['شفشاون', 'حوالي 245 كم', 'حوالي 3 ساعات و45 دقيقة'],
     ],
-    tableNote: 'تقديرات دون توقفات طويلة. تمت مراجعة رسوم الطرق السيارة في 1 أبريل 2026، لذا تحقق من المبلغ عند المحطة.',
+    tableNote: 'تقديرات دون توقفات طويلة. رسوم الطريق السيار حسب جدول ADM المنشور: للسيارة حوالي 25 درهماً الرباط-الدار البيضاء، و52 درهماً إلى فاس، و82-92 درهماً إلى طنجة.',
     whyTitle: 'لماذا تستأجر في مطار الرباط بدل أخذ سيارة أجرة',
     why: [
       { title: 'أرخص من رحلتي تاكسي', body: 'سيارة الأجرة الرسمية من المطار إلى وسط الرباط تكلف 150 درهم نهارًا و200 درهم ليلًا. سيارة مستأجرة ليوم كامل تكلف تقريبًا نفس المبلغ وتبقى معك طوال الرحلة.' },

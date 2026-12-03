@@ -749,7 +749,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: 'Fuel, tolls and motorway costs',
         paragraphs: [
           'Petrol (essence) costs around MAD 14–16 per litre (€1.30–€1.50). Diesel (gasoil) is MAD 13–15 per litre. A 1,500-km Morocco road trip in an economy car burns about €120–€160 of fuel.',
-          'Motorway tolls (Autoroute du Maroc) are paid in cash or by app at toll plazas. Examples: Casablanca → Marrakech MAD 78 (€7.30), Casa → Tangier MAD 153 (€14), Casa → Fes MAD 88 (€8.20). Keep small bills.',
+          'Motorway tolls (Autoroute du Maroc) are paid in cash or by app at toll plazas. Examples: Casablanca → Marrakech MAD 83-89, Casa → Tangier about MAD 107-117, Casa → Fes about MAD 77-82 (ADM grid). Keep small bills.',
         ],
       },
       {
@@ -1059,10 +1059,10 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
         list: [
           'Casablanca city centre: 35 min, 35 km, no toll.',
-          'Rabat: 1h20, 120 km, MAD 33 toll.',
-          'Marrakech: 2h30, 240 km, MAD 78 toll.',
-          'Fes: 3h30, 280 km, MAD 70 toll.',
-          'Tangier: 3h45, 360 km, MAD 153 toll.',
+          'Rabat: 1h20, 120 km, about MAD 32 toll (7 + 25).',
+          'Marrakech: 2h30, 240 km, MAD 83-89 toll.',
+          'Fes: 3h30, 280 km, about MAD 84 toll.',
+          'Tangier: 3h45, 360 km, about MAD 114-124 toll.',
           'El Jadida: 1h45, 120 km, MAD 20 toll.',
         ],
       },
@@ -1187,7 +1187,7 @@ BLOG_POSTS.push({
       heading: 'Carburant, péages et stationnement',
       paragraphs: [
         'L’essence sans plomb coûte 14-16 MAD le litre (1,30-1,50 €), le diesel 13-15 MAD. Un road trip de 1 500 km consomme environ 120-160 € de carburant en voiture économique. Faites le plein uniquement chez les marques nationales (Afriquia, Shell, Total, Vivo) — quelques stations indépendantes vendent du carburant frelaté.',
-        'Les péages d’autoroute (Autoroute du Maroc) se règlent en espèces ou par app aux gares. Exemples : Casa-Marrakech 78 MAD (7,30 €), Casa-Tanger 153 MAD (14 €), Casa-Fès 88 MAD (8,20 €). Gardez de la petite monnaie.',
+        'Les péages d’autoroute (Autoroute du Maroc) se règlent en espèces ou par app aux gares. Exemples : Casa-Marrakech 83-89 MAD, Casa-Tanger environ 107-117 MAD, Casa-Fès environ 77-82 MAD (grille ADM). Gardez de la petite monnaie.',
         'Stationnement en ville : un "gardien" (gilet jaune) vous indique une place, vous lui donnez 2-5 MAD à la sortie. C’est informel mais sûr.',
       ],
     },
@@ -1303,7 +1303,15 @@ export function blogPostingJsonLd(post: BlogPost, url: string) {
     description: post.description,
     image: post.coverImage,
     inLanguage: post.lang ?? 'en',
-    author: { '@type': 'Organization', name: post.author },
+    // Named authors ("Omar L. — ...") are a person with an About page; the
+    // older posts keep the editorial byline as an organisation.
+    author: /^(Omar|عمر)/.test(post.author)
+      ? {
+          '@type': 'Person',
+          name: post.author,
+          url: `https://www.moroccoforyou.com${post.lang === 'fr' ? '/fr' : post.lang === 'ar' ? '/ar' : ''}/about/`,
+        }
+      : { '@type': 'Organization', name: post.author },
     publisher: {
       '@type': 'Organization',
       name: 'MoroccoForYou',

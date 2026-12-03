@@ -10,9 +10,9 @@ const WA = `<a href="https://wa.me/212634276534">WhatsApp +212 634 276 534</a>`;
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rabat to Chefchaouen by Car 2026: Distance, Time, Cost & Driving Tips',
-  metaDescription: 'Driving from Rabat to Chefchaouen: about 245 km and roughly 3 h 45, fuel and toll around 340-500 MAD. Car vs bus vs train, mountain road tips, parking and when to arrive.',
-  title: 'Rabat to Chefchaouen by Car: Distance, Time, Cost and Driving Tips (2026)',
+  metaTitle: 'Rabat to Chefchaouen by Car 2027: 245 km, 3 h 45, Costs & Tips',
+  metaDescription: 'Rabat to Chefchaouen by car in 2027: about 245 km and 3 h 45, fuel and toll around 340-500 MAD. Car vs once-a-day CTM bus, Rif mountain road tips, parking, Rabat airport rental.',
+  title: 'Rabat to Chefchaouen by Car (2027): 245 km, 3 h 45, Real Costs, Mountain Road and Parking Tips',
   description: `Quick answer: Rabat to Chefchaouen is about 245 km by road and takes roughly 3 hours 45 minutes by car. Fuel plus toll typically comes to 340-500 MAD. The bus is slower at 4 to 5 hours and there is no direct train, so a car is the fastest and most flexible way, as long as you arrive before dark.`,
   keyword: 'rabat to chefchaouen by car',
   coverImage: COVER,
@@ -21,7 +21,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 8,
-  intro: `Quick answer: Rabat to Chefchaouen is about 245 km by road and takes roughly 3 hours 45 minutes by car. Fuel plus toll typically comes to 340-500 MAD for the whole trip. The CTM bus is slower, about 4 to 5 hours, and there is no direct train: the train-plus-bus option goes through Tangier. A car is therefore the fastest and most flexible way to get there, with one condition: the last stretch is a mountain road in the Rif, so plan to arrive in daylight. This guide covers the distance, real costs, how a car compares with the bus and train, and the practical points that matter once you reach the blue city: parking, timing and what to do with the rest of the day.`,
+  intro: `Quick answer: Rabat to Chefchaouen is about 245 km by road and takes roughly 3 hours 45 minutes by car. Fuel plus toll typically comes to 340-500 MAD for the whole trip. The CTM bus is slower, about 4 to 5 hours, and there is no direct train: the train-plus-bus option goes through Tangier. A car is therefore the fastest and most flexible way to get there, with one condition: the last stretch is a mountain road in the Rif, so plan to arrive in daylight. This guide covers the distance, real costs, how a car compares with the bus and train, and the practical points that matter once you reach the blue city: parking, timing and what to do with the rest of the day. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.`,
   sections: [
     {
       heading: 'Rabat to Chefchaouen by Car at a Glance',
@@ -29,7 +29,7 @@ const EN: BlogPost = {
         `Chefchaouen sits at about 600 metres in the foothills of the Rif Mountains, so unlike Rabat to Fes there is no straight expressway for the whole trip. You cover the flat northern plain first, then climb. The figures below are routing estimates, so treat them as realistic ranges and check your own route on the day.`,
       ],
       table: {
-        caption: 'Rabat to Chefchaouen by car: key facts 2026',
+        caption: 'Rabat to Chefchaouen by car: key facts 2027',
         headers: ['Detail', 'What to expect'],
         rows: [
           ['Distance', 'About 245 km by road'],
@@ -48,7 +48,7 @@ const EN: BlogPost = {
         `A car costs more than the bus for one person, but it is faster, you leave when you want, and it is the only option that lets you add stops on the way.`,
       ],
       table: {
-        caption: 'Rabat to Chefchaouen: car vs bus vs train 2026',
+        caption: 'Rabat to Chefchaouen: car vs bus vs train 2027',
         headers: ['Option', 'Time', 'Cost', 'Best for'],
         rows: [
           ['Rental car', 'About 3 h 45', 'Fuel + toll roughly 340-500 MAD, plus the rental', 'Groups, luggage, flexible timing'],
@@ -62,7 +62,7 @@ const EN: BlogPost = {
       heading: 'The Route and What the Drive Is Like',
       paragraphs: [
         `From Rabat you head north on the motorway and main roads across the Gharb plain, then turn inland towards the Rif. The last part climbs through hills and villages on a narrower road, with bends and slower traffic. Set Chefchaouen as your destination in Google Maps or Waze before you leave and let it choose the road for the day, because roadworks and conditions change.`,
-        `If you also want Tangier or Tetouan, drive north first: Chefchaouen is only about 109-112 km and under 2 hours from Tangier, so many travellers combine the two in one trip.`,
+        `If you also want Tangier or Tetouan, drive north first: Chefchaouen is only about 109-112 km and under 2 hours from Tangier, so many travellers combine the two in one trip. See <a href="/blog/rabat-to-tangier-by-car/">Rabat to Tangier by car</a> and our <a href="/blog/tangier-travel-guide/">Tangier travel guide</a>.`,
       ],
     },
     {
@@ -72,7 +72,7 @@ const EN: BlogPost = {
       ],
       list: [
         `Leave Rabat early so you reach Chefchaouen with daylight to spare, particularly from November to February.`,
-        `Fill the tank before the mountain section and carry some cash for tolls and parking.`,
+        `Fill the tank before the mountain section and carry some cash for tolls and parking. You only pay tolls on the motorway part of the trip: see <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>.`,
         `Slow down for bends, livestock and pedestrians in the villages near the road.`,
         `Keep rental papers, passport and driving licence with you for police checks.`,
         `Avoid the return drive in the dark if you can: leave Chefchaouen mid-afternoon.`,
@@ -81,7 +81,7 @@ const EN: BlogPost = {
     {
       heading: 'Parking in Chefchaouen',
       paragraphs: [
-        `Do not try to drive into the old medina. Park outside the old town and walk in: the blue streets are on foot only. Many hotels and riads offer parking or can point you to a nearby car park, so ask when you book.`,
+        `Do not try to drive into the old medina. Park outside the old town and walk in: the blue streets are on foot only. Many hotels and riads offer parking or can point you to a nearby car park, so ask when you book. Our guides to <a href="/blog/where-to-stay-chefchaouen-best-riads/">where to stay in Chefchaouen</a> and the <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a> help you pick a riad close to parking.`,
         `Be careful with informal helpers who point you to a spot and then claim it is private parking for a fee. Use official car parks or the parking of your accommodation, agree any price beforehand and never leave valuables visible in the car.`,
       ],
     },
@@ -150,9 +150,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Rabat Chefchaouen en Voiture 2026 : Distance, Durée, Coût et Conseils',
-  metaDescription: 'Rabat-Chefchaouen en voiture : environ 245 km et 3 h 45, carburant et péage autour de 340-500 MAD. Voiture, bus ou train, route de montagne, parking et heure d\'arrivée.',
-  title: 'Rabat Chefchaouen en Voiture : Distance, Durée, Coût et Conseils (2026)',
+  metaTitle: 'Rabat Chefchaouen en Voiture 2027 : 245 km, 3 h 45, Coût et Conseils',
+  metaDescription: 'Rabat Chefchaouen en voiture en 2027 : environ 245 km et 3 h 45, carburant et péage autour de 340-500 MAD. Voiture ou bus CTM, route du Rif, parking, location à l\'aéroport de Rabat.',
+  title: 'Rabat Chefchaouen en Voiture (2027) : 245 km, 3 h 45, Vrai Coût, Route de Montagne et Parking',
   description: `Réponse rapide : Rabat-Chefchaouen fait environ 245 km par la route et prend environ 3 h 45 en voiture. Carburant plus péage reviennent en général à 340-500 MAD. Le bus est plus lent, 4 à 5 heures, et il n'y a pas de train direct : la voiture est la solution la plus rapide et la plus souple, à condition d'arriver avant la nuit.`,
   keyword: 'rabat chefchaouen en voiture',
   coverImage: COVER,
@@ -161,7 +161,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 8,
-  intro: `Réponse rapide : Rabat-Chefchaouen fait environ 245 km par la route et prend environ 3 h 45 en voiture. Carburant plus péage reviennent en général à 340-500 MAD pour tout le trajet. Le bus CTM est plus lent, environ 4 à 5 heures, et il n'y a pas de train direct : l'option train plus bus passe par Tanger. La voiture est donc la solution la plus rapide et la plus souple, avec une condition : la dernière partie est une route de montagne dans le Rif, prévoyez d'arriver de jour. Ce guide couvre la distance, les vrais coûts, la comparaison voiture, bus et train, et les points pratiques une fois dans la ville bleue : parking, horaires et que faire du reste de la journée.`,
+  intro: `Réponse rapide : Rabat-Chefchaouen fait environ 245 km par la route et prend environ 3 h 45 en voiture. Carburant plus péage reviennent en général à 340-500 MAD pour tout le trajet. Le bus CTM est plus lent, environ 4 à 5 heures, et il n'y a pas de train direct : l'option train plus bus passe par Tanger. La voiture est donc la solution la plus rapide et la plus souple, avec une condition : la dernière partie est une route de montagne dans le Rif, prévoyez d'arriver de jour. Ce guide couvre la distance, les vrais coûts, la comparaison voiture, bus et train, et les points pratiques une fois dans la ville bleue : parking, horaires et que faire du reste de la journée. Si vous atterrissez à Rabat-Salé, vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l'aéroport Rabat-Salé (RBA)</a> avec MoroccoForYou Cars, remise aux arrivées.`,
   sections: [
     {
       heading: 'Rabat Chefchaouen en Voiture en un Coup d\'Œil',
@@ -169,7 +169,7 @@ const FR: BlogPost = {
         `Chefchaouen est située à environ 600 mètres d'altitude, au pied du Rif : contrairement à Rabat-Fès, il n'y a pas d'autoroute directe sur tout le trajet. Vous traversez d'abord la plaine du nord, puis vous montez. Les chiffres ci-dessous sont des estimations d'itinéraire : ce sont des fourchettes réalistes, à vérifier le jour J.`,
       ],
       table: {
-        caption: 'Rabat Chefchaouen en voiture : l\'essentiel 2026',
+        caption: 'Rabat Chefchaouen en voiture : l\'essentiel 2027',
         headers: ['Détail', 'À quoi s\'attendre'],
         rows: [
           ['Distance', 'Environ 245 km par la route'],
@@ -188,7 +188,7 @@ const FR: BlogPost = {
         `La voiture coûte plus cher que le bus pour une personne, mais elle est plus rapide, vous partez quand vous voulez et c'est la seule option qui permet d'ajouter des étapes.`,
       ],
       table: {
-        caption: 'Rabat Chefchaouen : voiture, bus ou train 2026',
+        caption: 'Rabat Chefchaouen : voiture, bus ou train 2027',
         headers: ['Option', 'Durée', 'Coût', 'Idéal pour'],
         rows: [
           ['Voiture de location', 'Environ 3 h 45', 'Carburant + péage environ 340-500 MAD, plus la location', 'Groupes, bagages, horaires libres'],
@@ -202,7 +202,7 @@ const FR: BlogPost = {
       heading: 'L\'Itinéraire et la Conduite',
       paragraphs: [
         `Depuis Rabat, vous roulez vers le nord sur l'autoroute et les routes principales à travers la plaine du Gharb, puis vous tournez vers l'intérieur en direction du Rif. La dernière partie monte à travers collines et villages sur une route plus étroite, avec des virages et une circulation plus lente. Entrez Chefchaouen comme destination dans Google Maps ou Waze avant de partir et laissez l'application choisir la route du jour, car travaux et conditions changent.`,
-        `Si vous voulez aussi Tanger ou Tétouan, partez d'abord vers le nord : Chefchaouen n'est qu'à environ 109-112 km et moins de 2 heures de Tanger, beaucoup de voyageurs combinent donc les deux.`,
+        `Si vous voulez aussi Tanger ou Tétouan, partez d'abord vers le nord : Chefchaouen n'est qu'à environ 109-112 km et moins de 2 heures de Tanger, beaucoup de voyageurs combinent donc les deux. Voir <a href="/blog/rabat-tanger-en-voiture/">Rabat Tanger en voiture</a> et notre <a href="/blog/guide-voyage-tanger/">guide de Tanger</a>.`,
       ],
     },
     {
@@ -212,7 +212,7 @@ const FR: BlogPost = {
       ],
       list: [
         `Partez tôt de Rabat pour arriver à Chefchaouen avec de la lumière, surtout de novembre à février.`,
-        `Faites le plein avant la section de montagne et gardez de l'argent liquide pour les péages et le parking.`,
+        `Faites le plein avant la section de montagne et gardez de l'argent liquide pour les péages et le parking. Le péage ne concerne que la partie autoroute : voir <a href="/blog/peage-autoroute-maroc-tarifs/">péage autoroute Maroc</a>.`,
         `Ralentissez dans les virages et pour le bétail et les piétons dans les villages près de la route.`,
         `Gardez papiers de location, passeport et permis sur vous en cas de contrôle.`,
         `Évitez le retour de nuit si possible : quittez Chefchaouen en milieu d'après-midi.`,
@@ -221,7 +221,7 @@ const FR: BlogPost = {
     {
       heading: 'Se Garer à Chefchaouen',
       paragraphs: [
-        `N'essayez pas d'entrer en voiture dans la médina. Garez-vous à l'extérieur de la vieille ville et marchez : les ruelles bleues sont piétonnes. Beaucoup d'hôtels et de riads proposent un parking ou peuvent vous indiquer un parking proche : demandez à la réservation.`,
+        `N'essayez pas d'entrer en voiture dans la médina. Garez-vous à l'extérieur de la vieille ville et marchez : les ruelles bleues sont piétonnes. Beaucoup d'hôtels et de riads proposent un parking ou peuvent vous indiquer un parking proche : demandez à la réservation. Nos guides <a href="/blog/ou-dormir-chefchaouen-meilleurs-riads/">où dormir à Chefchaouen</a> et le <a href="/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a> aident à choisir un riad proche d'un parking.`,
         `Méfiez-vous des personnes qui vous indiquent une place puis prétendent que c'est un parking privé payant. Utilisez les parkings officiels ou celui de votre hébergement, convenez du prix à l'avance et ne laissez jamais d'objets de valeur visibles dans la voiture.`,
       ],
     },
@@ -290,9 +290,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'من الرباط إلى شفشاون بالسيارة 2026: المسافة والمدة والتكلفة ونصائح القيادة',
-  metaDescription: 'القيادة من الرباط إلى شفشاون: نحو 245 كم وحوالي 3 ساعات و45 دقيقة، والوقود مع الأداء نحو 340-500 درهم. السيارة أم الحافلة أم القطار، ونصائح الطريق الجبلي والركن ووقت الوصول.',
-  title: 'من الرباط إلى شفشاون بالسيارة: المسافة والمدة والتكلفة ونصائح القيادة (2026)',
+  metaTitle: 'من الرباط إلى شفشاون بالسيارة 2027: 245 كم و3 ساعات و45 دقيقة والتكلفة',
+  metaDescription: 'من الرباط إلى شفشاون بالسيارة في 2027: نحو 245 كم وحوالي 3 ساعات و45 دقيقة، والوقود مع الأداء نحو 340-500 درهم. السيارة أم الحافلة أم القطار، ونصائح الطريق الجبلي والركن ووقت الوصول.',
+  title: 'من الرباط إلى شفشاون بالسيارة (2027): 245 كم و3 ساعات و45 دقيقة والتكلفة الحقيقية والطريق الجبلي والركن',
   description: 'إجابة سريعة: تبعد الرباط عن شفشاون نحو 245 كم بالطريق وتستغرق الرحلة حوالي 3 ساعات و45 دقيقة بالسيارة. الوقود مع الأداء يبلغان عادة 340 إلى 500 درهم. الحافلة أبطأ بين 4 و5 ساعات ولا يوجد قطار مباشر، فالسيارة أسرع وأكثر مرونة بشرط الوصول قبل الظلام.',
   keyword: 'من الرباط إلى شفشاون بالسيارة',
   coverImage: COVER,
@@ -301,7 +301,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 8,
-  intro: 'إجابة سريعة: تبعد الرباط عن شفشاون نحو 245 كم بالطريق وتستغرق الرحلة حوالي 3 ساعات و45 دقيقة بالسيارة. الوقود مع الأداء يبلغان عادة 340 إلى 500 درهم للرحلة كاملة. حافلة سي تي إم أبطأ، نحو 4 إلى 5 ساعات، ولا يوجد قطار مباشر: خيار القطار مع الحافلة يمر عبر طنجة. لذلك فالسيارة أسرع وأكثر مرونة، بشرط واحد: المقطع الأخير طريق جبلي في الريف، فخطط للوصول نهاراً. يغطي هذا الدليل المسافة والتكاليف الحقيقية والمقارنة بين السيارة والحافلة والقطار، والنقاط العملية عند الوصول إلى المدينة الزرقاء: الركن والتوقيت وما يمكن فعله في بقية اليوم.',
+  intro: 'إجابة سريعة: تبعد الرباط عن شفشاون نحو 245 كم بالطريق وتستغرق الرحلة حوالي 3 ساعات و45 دقيقة بالسيارة. الوقود مع الأداء يبلغان عادة 340 إلى 500 درهم للرحلة كاملة. حافلة سي تي إم أبطأ، نحو 4 إلى 5 ساعات، ولا يوجد قطار مباشر: خيار القطار مع الحافلة يمر عبر طنجة. لذلك فالسيارة أسرع وأكثر مرونة، بشرط واحد: المقطع الأخير طريق جبلي في الريف، فخطط للوصول نهاراً. يغطي هذا الدليل المسافة والتكاليف الحقيقية والمقارنة بين السيارة والحافلة والقطار، والنقاط العملية عند الوصول إلى المدينة الزرقاء: الركن والتوقيت وما يمكن فعله في بقية اليوم. إذا كنت ستصل إلى مطار الرباط-سلا، يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا (RBA)</a> مع MoroccoForYou Cars وتسلّمها عند الوصول.',
   sections: [
     {
       heading: 'من الرباط إلى شفشاون بالسيارة في نظرة سريعة',
@@ -309,7 +309,7 @@ const AR: BlogPost = {
         'تقع شفشاون على ارتفاع نحو 600 متر عند سفح جبال الريف، فعلى خلاف الرباط إلى فاس لا يوجد طريق سيار مباشر طوال الرحلة. تقطع أولاً السهل الشمالي المستوي ثم تصعد. الأرقام أدناه تقديرات مسارات، فاعتبرها نطاقات واقعية وتحقق من طريقك يوم السفر.',
       ],
       table: {
-        caption: 'من الرباط إلى شفشاون بالسيارة: أهم المعلومات 2026',
+        caption: 'من الرباط إلى شفشاون بالسيارة: أهم المعلومات 2027',
         headers: ['التفصيل', 'ما تتوقعه'],
         rows: [
           ['المسافة', 'نحو 245 كم بالطريق'],
@@ -328,7 +328,7 @@ const AR: BlogPost = {
         'السيارة أغلى من الحافلة لشخص واحد، لكنها أسرع وتنطلق متى شئت، وهي الخيار الوحيد الذي يتيح إضافة محطات في الطريق.',
       ],
       table: {
-        caption: 'من الرباط إلى شفشاون: السيارة أم الحافلة أم القطار 2026',
+        caption: 'من الرباط إلى شفشاون: السيارة أم الحافلة أم القطار 2027',
         headers: ['الخيار', 'المدة', 'التكلفة', 'الأنسب لـ'],
         rows: [
           ['سيارة إيجار', 'نحو 3 ساعات و45 دقيقة', 'الوقود + الأداء نحو 340-500 درهم، إضافة إلى الإيجار', 'المجموعات والحقائب والتوقيت المرن'],
@@ -342,7 +342,7 @@ const AR: BlogPost = {
       heading: 'الطريق وطبيعة القيادة',
       paragraphs: [
         'من الرباط تتجه شمالاً على الطريق السيار والطرق الرئيسية عبر سهل الغرب، ثم تنعطف نحو الداخل في اتجاه الريف. المقطع الأخير يصعد بين التلال والقرى على طريق أضيق فيه منعطفات وحركة أبطأ. حدد شفشاون وجهةً في خرائط جوجل أو واز قبل الانطلاق ودع التطبيق يختار طريق اليوم، لأن الأشغال والظروف تتغير.',
-        'وإن أردت طنجة أو تطوان أيضاً فاتجه شمالاً أولاً: تبعد شفشاون عن طنجة نحو 109-112 كم وأقل من ساعتين، لذلك يجمع كثير من المسافرين بينهما.',
+        'وإن أردت طنجة أو تطوان أيضاً فاتجه شمالاً أولاً: تبعد شفشاون عن طنجة نحو 109-112 كم وأقل من ساعتين، لذلك يجمع كثير من المسافرين بينهما. اطلع على <a href="/blog/min-al-ribat-ila-tanja-bis-sayyara/">من الرباط إلى طنجة بالسيارة</a> و<a href="/blog/dalil-safar-tanja/">دليل السفر إلى طنجة</a>.',
       ],
     },
     {
@@ -352,7 +352,7 @@ const AR: BlogPost = {
       ],
       list: [
         'غادر الرباط باكراً لتصل شفشاون وفي النهار بقية، خصوصاً من نونبر إلى فبراير.',
-        'املأ الخزان قبل المقطع الجبلي واحتفظ بنقود للأداء وموقف السيارات.',
+        'املأ الخزان قبل المقطع الجبلي واحتفظ بنقود للأداء وموقف السيارات. الأداء يخص جزء الطريق السيار فقط: اطلع على <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار في المغرب</a>.',
         'خفف السرعة عند المنعطفات وعند الماشية والمشاة في القرى المجاورة للطريق.',
         'احتفظ بأوراق الإيجار وجواز السفر ورخصة السياقة معك لأي مراقبة.',
         'تجنب العودة ليلاً إن أمكن: غادر شفشاون في منتصف العصر.',
@@ -361,7 +361,7 @@ const AR: BlogPost = {
     {
       heading: 'ركن السيارة في شفشاون',
       paragraphs: [
-        'لا تحاول دخول المدينة العتيقة بالسيارة. اركن خارج المدينة القديمة وادخل مشياً: الأزقة الزرقاء للمشاة فقط. كثير من الفنادق والرياضات توفر موقفاً أو تدلك على موقف قريب، فاسأل عند الحجز.',
+        'لا تحاول دخول المدينة العتيقة بالسيارة. اركن خارج المدينة القديمة وادخل مشياً: الأزقة الزرقاء للمشاة فقط. كثير من الفنادق والرياضات توفر موقفاً أو تدلك على موقف قريب، فاسأل عند الحجز. يساعدك <a href="/blog/ayna-tuqim-shafshawan/">أين تقيم في شفشاون</a> و<a href="/blog/dalil-safar-shafshawan/">دليل السفر إلى شفشاون</a> على اختيار رياض قريب من موقف.',
         'احذر من الأشخاص الذين يدلونك على مكان ثم يدّعون أنه موقف خاص بمقابل. استعمل المواقف الرسمية أو موقف إقامتك، واتفق على السعر مسبقاً، ولا تترك أغراضاً ثمينة ظاهرة في السيارة.',
       ],
     },

@@ -244,7 +244,7 @@ const EN: BlogPost = {
       },
       callout: {
         label: '🚗 Local Driving Advice CMN → Fes',
-        body: 'Pick up your rental car at CMN arrivals, take the A1 north toward Rabat, then A2 east to Fes. The motorway is excellent all the way. Toll: approximately MAD 70 (€6.50). Driving time: 3h30 without stops. With a stop at Volubilis or Meknes: 5–6 hours. MoroccoForYou Cars at CMN from 250 MAD/day: +212 634 276 534',
+        body: 'Pick up your rental car at CMN arrivals, take the A1 north toward Rabat, then A2 east to Fes. The motorway is excellent all the way. Toll: about MAD 84 from CMN (7 + 25 + 52 on ADM’s grid). Driving time: 3h30 without stops. With a stop at Volubilis or Meknes: 5–6 hours. MoroccoForYou Cars at CMN from 250 MAD/day: +212 634 276 534',
       },
     },
     {
@@ -315,7 +315,7 @@ const EN: BlogPost = {
     },
     {
       question: 'How do you get from Casablanca to Fes?',
-      answer: 'By rental car: 280 km on the A2 motorway from CMN, 3h30, toll approximately MAD 70. By ONCF train: 3h30 from Casa Voyageurs station, MAD 115 second class. By CTM bus: 4h30–5h, MAD 100–130. Renting at CMN and driving gives you the option of stopping at Meknes and Volubilis en route.',
+      answer: 'By rental car: 280 km on the A2 motorway from CMN, 3h30, toll about MAD 84. By ONCF train: 3h30 from Casa Voyageurs station, MAD 115 second class. By CTM bus: 4h30–5h, MAD 100–130. Renting at CMN and driving gives you the option of stopping at Meknes and Volubilis en route.',
     },
   ],
   peopleAlsoAsk: [
@@ -557,7 +557,7 @@ const FR: BlogPost = {
     },
     {
       question: 'Comment aller de Casablanca à Fès ?',
-      answer: 'En voiture de location : 280 km sur l\'A2 depuis CMN, 3h30, péage environ MAD 70. En train ONCF : 3h30 depuis Casa Voyageurs, MAD 115 en 2e classe. En bus CTM : 4h30–5h, MAD 100–130. Louer à CMN et conduire vous donne la possibilité de faire étape à Meknès et Volubilis.',
+      answer: 'En voiture de location : 280 km sur l\'A2 depuis CMN, 3h30, péage environ MAD 84. En train ONCF : 3h30 depuis Casa Voyageurs, MAD 115 en 2e classe. En bus CTM : 4h30–5h, MAD 100–130. Louer à CMN et conduire vous donne la possibilité de faire étape à Meknès et Volubilis.',
     },
   ],
   peopleAlsoAsk: [
@@ -844,7 +844,7 @@ const AR: BlogPost = {
     },
     {
       question: 'كيف تصل من الدار البيضاء إلى فاس؟',
-      answer: 'بسيارة إيجار: 280 كم على A2 من CMN، 3:30 ساعة، رسوم حوالي MAD 70. بقطار ONCF: 3:30 ساعة من محطة الدار البيضاء المسافرين، MAD 115 درجة ثانية. بحافلة CTM: 4:30–5 ساعات، MAD 100–130. الاستئجار من CMN والقيادة يمنحك إمكانية التوقف في مكناس وولوبيليس في الطريق.',
+      answer: 'بسيارة إيجار: 280 كم على A2 من CMN، 3:30 ساعة، رسوم حوالي 84 درهماً. بقطار ONCF: 3:30 ساعة من محطة الدار البيضاء المسافرين، MAD 115 درجة ثانية. بحافلة CTM: 4:30–5 ساعات، MAD 100–130. الاستئجار من CMN والقيادة يمنحك إمكانية التوقف في مكناس وولوبيليس في الطريق.',
     },
   ],
   peopleAlsoAsk: [

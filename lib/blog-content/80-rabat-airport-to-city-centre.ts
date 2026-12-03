@@ -10,9 +10,9 @@ const WA = `<a href="https://wa.me/212634276534">WhatsApp +212 634 276 534</a>`;
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rabat-Salé Airport to City Centre 2026: Taxi Fares, Bus, Train & Tram',
-  metaDescription: 'How to get from Rabat-Salé Airport (RBA) to Rabat city centre: official taxi fares (150 MAD day / 200 MAD night), the Alsa bus, train, tram, Uber and inDrive, private transfers and when a rental car is cheaper.',
-  title: 'How to Get From Rabat-Salé Airport to the City Centre (2026 Guide)',
+  metaTitle: 'Rabat Airport to City Centre 2027: 150 MAD Taxi, 25 MAD Bus',
+  metaDescription: 'Rabat-Salé Airport (RBA) to Rabat centre in 2027: official taxi 150 MAD day / 200 MAD night, 25 MAD bus, tram, apps, transfers, and when a rental car at the airport is cheaper.',
+  title: 'Rabat-Salé Airport to the City Centre (2027): Official Taxi Fares, 25 MAD Bus, Tram and Car Rental',
   description: `Quick answer: the fastest way from Rabat-Salé Airport (RBA) to central Rabat is a taxi from the official rank at the terminal exit. The airports authority ONDA posts fixed fares of 150 MAD by day and 200 MAD by night to Rabat downtown, and 100 / 150 MAD to Salé. The ride takes about 20-25 minutes. This guide compares every option, with real prices, and shows when a rental car beats a taxi.`,
   keyword: 'rabat airport to city centre',
   coverImage: COVER,
@@ -21,7 +21,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 9,
-  intro: `Quick answer: the fastest and simplest way from Rabat-Salé Airport (RBA) to central Rabat is a taxi from the official rank outside the terminal. The airports authority ONDA posts fixed fares of 150 MAD by day and 200 MAD by night to Rabat downtown (about €14-19), and 100 / 150 MAD to Salé. The ride takes roughly 20-25 minutes. The cheapest options are the Alsa airport bus to the train stations and the tram with a connection, but both are slower and awkward with luggage. The airport is in Salé, about 8-10 km northeast of the centre of Rabat, so no option takes long, and your choice mostly depends on luggage, arrival time and where you are heading next. If you plan to leave Rabat for Casablanca, Fes or Chefchaouen, jump to the section on when a rental car costs less than taxis.`,
+  intro: `Quick answer: the fastest and simplest way from Rabat-Salé Airport (RBA) to central Rabat is a taxi from the official rank outside the terminal. The airports authority ONDA posts fixed fares of 150 MAD by day and 200 MAD by night to Rabat downtown (about €14-19), and 100 / 150 MAD to Salé. The ride takes roughly 20-25 minutes. The cheapest options are the Alsa airport bus to the train stations and the tram with a connection, but both are slower and awkward with luggage. The airport is in Salé, about 8-10 km northeast of the centre of Rabat, so no option takes long, and your choice mostly depends on luggage, arrival time and where you are heading next. If you plan to leave Rabat for Casablanca, Fes or Chefchaouen, jump to the section on when a rental car costs less than taxis. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.`,
   sections: [
     {
       heading: 'Rabat Airport to City Centre: Every Option Compared',
@@ -29,11 +29,11 @@ const EN: BlogPost = {
         `Prices and times below combine official airport information with figures published by transfer and transport sites, so treat them as realistic ranges and confirm the amount before you pay.`,
       ],
       table: {
-        caption: 'Rabat-Salé Airport (RBA) to Rabat city centre: options, prices and times 2026',
+        caption: 'Rabat-Salé Airport (RBA) to Rabat city centre: options, prices and times 2027',
         headers: ['Option', 'Typical cost', 'Time', 'Best for', 'The catch'],
         rows: [
           ['Official airport taxi (petit taxi)', '150 MAD day / 200 MAD night to Rabat downtown (about €14-19)', '20-25 min', 'Most travellers, luggage, late arrivals', 'Check the posted fare before you get in'],
-          ['Alsa bus (line AE)', 'Roughly 7-25 MAD, depending on the source', '30-40 min', 'Solo travellers on a budget', 'Frequency follows flight schedules, not practical with several bags'],
+          ['Alsa bus (line AE)', '25 MAD single fare, card accepted (ONDA, January 2026)', '30-40 min', 'Solo travellers on a budget', 'Check the next departure at the stop; not practical with several bags'],
           ['Bus + train (Gare Rabat-Agdal to Gare Rabat-Ville)', 'Bus fare plus a few dirhams for the train', '45-60 min', 'Travellers continuing by train', 'Two changes with luggage'],
           ['Tram line 2 (with a short taxi or bus link)', 'About 4-7 MAD for the tram', 'About 1 hour', 'Very tight budgets', 'Not direct from the terminal'],
           ['Ride-hailing (Uber, inDrive, Careem, Bolt)', 'App fare, varies', '20-30 min', 'Travellers who prefer app pricing', 'Drivers sometimes cannot pick up at the terminal'],
@@ -45,7 +45,7 @@ const EN: BlogPost = {
     {
       heading: 'Taxi From Rabat-Salé Airport: Fares and How It Works',
       paragraphs: [
-        `ONDA says a taxi station of about 30 cars waits at the exit gate of the airport and that fares are posted in the public hall and in the taxi park for every destination. The posted fares are 150 MAD by day and 200 MAD by night to Rabat downtown, and 100 MAD by day and 150 MAD by night to Salé.`,
+        `ONDA says a taxi station of about 30 cars waits at the exit gate of the airport and that fares are posted in the public hall and in the taxi park for every destination. The posted fares, also listed on <a href="https://onda.ma/en/Our-Airports/Rabat-Sale-Airport/Services">ONDA's Rabat-Salé Airport page</a>, are 150 MAD by day and 200 MAD by night to Rabat downtown, and 100 MAD by day and 150 MAD by night to Salé.`,
         `The cars are petit taxis, which carry up to three passengers and are metered inside the city. Transfer companies describe the night tariff as running from midnight to 5 am. Grand taxis, which take up to six passengers, are mainly used for longer trips such as Rabat to Casablanca.`,
       ],
       list: [
@@ -59,7 +59,7 @@ const EN: BlogPost = {
     {
       heading: 'Bus, Train and Tram From Rabat-Salé Airport',
       paragraphs: [
-        `The Alsa city bus, line AE, connects the airport with Gare Rabat-Ville, the main train station, and with Gare Rabat-Agdal. Transfer sites report a journey of 30-40 minutes. Fares quoted online range from a few dirhams up to about 25 MAD, so ask the driver. ONDA states that buses run according to flight schedules, which means you should not rely on a bus after a late arrival.`,
+        `The Alsa city bus, line AE, connects the airport with Gare Rabat-Ville, the main train station, and with Gare Rabat-Agdal. Transfer sites report a journey of 30-40 minutes. In January 2026 the airports authority ONDA announced a bus every 15 minutes at a single fare of 25 MAD, payable by bank card, as part of a plan to improve links between the airport and the capital. Its <a href="https://onda.ma/en/Our-Airports/Rabat-Sale-Airport/Services">Rabat-Salé Airport page</a> also says buses follow flight schedules, so check the next departure at the stop and do not count on a bus very late at night. ONDA's plan also added the Wetaxi service at the airport.`,
         `From Gare Rabat-Agdal, a short train hop of about six minutes takes you to Gare Rabat-Ville, where intercity trains to Casablanca, Marrakech, Fes and Tangier depart. If you are heading straight on to another city, this bus and train combination is the cheapest way to do it.`,
         `The Rabat-Salé tram is the cheapest way to reach the medina, Bab Chellah and Place Al Joulane. Line 2 starts at the Hôpital Moulay Abdellah stop, which you reach from the airport by a short taxi or bus ride, and the trip then takes about an hour in total. It works for travellers with one small bag and plenty of time.`,
       ],
@@ -77,16 +77,16 @@ const EN: BlogPost = {
         `Rabat is spread out, so the best option depends on where your hotel is. Use this table to match your destination with the simplest way to get there.`,
       ],
       table: {
-        caption: 'Best way from Rabat-Salé Airport by destination 2026',
+        caption: 'Best way from Rabat-Salé Airport by destination 2027',
         headers: ['Destination', 'Best option', 'Notes'],
         rows: [
           ['Gare Rabat-Ville and Avenue Mohammed V', 'Taxi (150 MAD day) or bus AE', 'About 9-10 km by road'],
           ['Agdal (hotels, university district)', 'Taxi or bus to Gare Rabat-Agdal', 'About 12 km by road'],
-          ['Medina and Kasbah des Oudayas', 'Taxi, or tram line 2 for budget travellers', 'The last stretch is on foot'],
+          ['Medina and Kasbah des Oudayas', 'Taxi, or tram line 2 for budget travellers', 'The last stretch is on foot; part of Rabat\'s <a href="https://whc.unesco.org/en/list/1401/">UNESCO World Heritage site</a>. See our <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>'],
           ['Hassan Tower and Mausoleum', 'Taxi', 'Central, short ride from the station'],
           ['Salé', 'Taxi (100 MAD day / 150 MAD night)', 'The airport itself is in Salé'],
           ['Temara and Skhirat', 'Taxi or pre-booked transfer', 'Transfer sites quote roughly €24-29'],
-          ['Casablanca', 'Train from Gare Rabat-Ville, taxi or a rental car', 'Taxi quotes run roughly €62-66 each way'],
+          ['Casablanca', 'Train from Gare Rabat-Ville, taxi or a rental car', 'Taxi quotes run roughly €62-66 each way; by car see <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>'],
         ],
       },
     },
@@ -119,7 +119,7 @@ const EN: BlogPost = {
     },
     {
       question: 'Is there a bus or train from Rabat airport to the city centre?',
-      answer: `There is no direct train to the terminal. The Alsa bus (line AE) links the airport with Gare Rabat-Ville and Gare Rabat-Agdal in roughly 30-40 minutes, but it follows flight schedules. From Gare Rabat-Agdal, a short train ride of about six minutes reaches Gare Rabat-Ville.`,
+      answer: `There is no direct train to the terminal. The Alsa bus (line AE) links the airport with Gare Rabat-Ville and Gare Rabat-Agdal in roughly 30-40 minutes for 25 MAD; check the next departure at the stop. From Gare Rabat-Agdal, a short train ride of about six minutes reaches Gare Rabat-Ville.`,
     },
     {
       question: 'Is Uber available at Rabat-Salé Airport?',
@@ -155,9 +155,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Aéroport Rabat-Salé vers le Centre-Ville 2026 : Taxi, Bus, Tram et Prix',
-  metaDescription: 'Comment aller de l\'aéroport Rabat-Salé (RBA) au centre de Rabat : tarif taxi officiel (150 MAD le jour / 200 MAD la nuit), bus Alsa, train, tramway, Uber et inDrive, transfert privé, et quand la voiture de location revient moins cher.',
-  title: 'Comment Aller de l\'Aéroport Rabat-Salé au Centre-Ville (Guide 2026)',
+  metaTitle: 'Aéroport Rabat-Salé - Centre-Ville 2027 : Taxi 150 MAD, Bus 25 MAD',
+  metaDescription: 'Aéroport Rabat-Salé (RBA) - centre de Rabat en 2027 : taxi officiel 150 MAD le jour / 200 MAD la nuit, bus 25 MAD, tram, applis, transferts, et quand louer une voiture à l\'aéroport.',
+  title: 'Aéroport Rabat-Salé au Centre-Ville (2027) : Tarifs Taxi Officiels, Bus 25 MAD, Tram et Location de Voiture',
   description: `Réponse rapide : le plus simple pour aller de l'aéroport Rabat-Salé (RBA) au centre de Rabat est le taxi de la station officielle à la sortie du terminal. L'ONDA affiche des tarifs fixes de 150 MAD le jour et 200 MAD la nuit vers le centre-ville de Rabat, et 100 / 150 MAD vers Salé. Le trajet dure environ 20 à 25 minutes. Ce guide compare toutes les options avec les prix et indique quand la voiture de location est plus avantageuse.`,
   keyword: 'aéroport rabat salé centre ville',
   coverImage: COVER,
@@ -166,7 +166,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 9,
-  intro: `Réponse rapide : le plus simple pour aller de l'aéroport Rabat-Salé (RBA) au centre de Rabat est le taxi de la station officielle devant le terminal. L'ONDA, l'office des aéroports, affiche des tarifs fixes de 150 MAD le jour et 200 MAD la nuit vers le centre-ville de Rabat (environ 14 à 19 €), et 100 / 150 MAD vers Salé. Le trajet dure environ 20 à 25 minutes. Les options les moins chères sont le bus Alsa vers les gares et le tramway avec une correspondance, mais elles sont plus lentes et peu pratiques avec des bagages. L'aéroport se trouve à Salé, à 8 à 10 km au nord-est du centre de Rabat : aucune option n'est longue, le choix dépend surtout de vos bagages, de votre heure d'arrivée et de votre destination suivante. Si vous comptez repartir vers Casablanca, Fès ou Chefchaouen, voyez la section sur le moment où une voiture de location coûte moins cher que les taxis.`,
+  intro: `Réponse rapide : le plus simple pour aller de l'aéroport Rabat-Salé (RBA) au centre de Rabat est le taxi de la station officielle devant le terminal. L'ONDA, l'office des aéroports, affiche des tarifs fixes de 150 MAD le jour et 200 MAD la nuit vers le centre-ville de Rabat (environ 14 à 19 €), et 100 / 150 MAD vers Salé. Le trajet dure environ 20 à 25 minutes. Les options les moins chères sont le bus Alsa vers les gares et le tramway avec une correspondance, mais elles sont plus lentes et peu pratiques avec des bagages. L'aéroport se trouve à Salé, à 8 à 10 km au nord-est du centre de Rabat : aucune option n'est longue, le choix dépend surtout de vos bagages, de votre heure d'arrivée et de votre destination suivante. Si vous comptez repartir vers Casablanca, Fès ou Chefchaouen, voyez la section sur le moment où une voiture de location coûte moins cher que les taxis. Si vous atterrissez à Rabat-Salé, vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l'aéroport Rabat-Salé (RBA)</a> avec MoroccoForYou Cars, remise aux arrivées.`,
   sections: [
     {
       heading: 'Aéroport de Rabat vers le Centre-Ville : Toutes les Options Comparées',
@@ -174,11 +174,11 @@ const FR: BlogPost = {
         `Les prix et durées ci-dessous combinent les informations officielles de l'aéroport et les chiffres publiés par des sites de transport et de transfert. Ce sont des fourchettes réalistes : confirmez le montant avant de payer.`,
       ],
       table: {
-        caption: 'Aéroport Rabat-Salé (RBA) vers le centre de Rabat : options, prix et durées 2026',
+        caption: 'Aéroport Rabat-Salé (RBA) vers le centre de Rabat : options, prix et durées 2027',
         headers: ['Option', 'Coût habituel', 'Durée', 'Idéal pour', 'Le piège'],
         rows: [
           ['Taxi officiel de l\'aéroport (petit taxi)', '150 MAD le jour / 200 MAD la nuit vers le centre (environ 14-19 €)', '20-25 min', 'La plupart des voyageurs, bagages, arrivées tardives', 'Vérifier le tarif affiché avant de monter'],
-          ['Bus Alsa (ligne AE)', 'Environ 7 à 25 MAD selon les sources', '30-40 min', 'Voyageurs seuls avec petit budget', 'Fréquence liée aux vols, peu pratique avec plusieurs valises'],
+          ['Bus Alsa (ligne AE)', 'Tarif unique 25 MAD, carte acceptée (ONDA, janvier 2026)', '30-40 min', 'Voyageurs seuls avec petit budget', 'Vérifiez le prochain départ à l\'arrêt ; peu pratique avec plusieurs valises'],
           ['Bus + train (Gare Rabat-Agdal vers Gare Rabat-Ville)', 'Billet de bus + quelques dirhams de train', '45-60 min', 'Ceux qui poursuivent en train', 'Deux changements avec les bagages'],
           ['Tramway ligne 2 (avec un court trajet en taxi ou bus)', 'Environ 4 à 7 MAD pour le tram', 'Environ 1 h', 'Très petits budgets', 'Pas direct depuis le terminal'],
           ['VTC (Uber, inDrive, Careem, Bolt)', 'Tarif de l\'application, variable', '20-30 min', 'Ceux qui préfèrent le prix de l\'appli', 'Les chauffeurs ne peuvent parfois pas charger au terminal'],
@@ -204,7 +204,7 @@ const FR: BlogPost = {
     {
       heading: 'Bus, Train et Tramway depuis l\'Aéroport Rabat-Salé',
       paragraphs: [
-        `Le bus urbain Alsa, ligne AE, relie l'aéroport à la Gare Rabat-Ville, la gare principale, et à la Gare Rabat-Agdal. Des sites de transfert annoncent 30 à 40 minutes de trajet. Les tarifs cités en ligne vont de quelques dirhams jusqu'à environ 25 MAD : demandez au chauffeur. L'ONDA précise que les bus circulent selon les horaires des vols, donc ne comptez pas sur un bus après une arrivée tardive.`,
+        `Le bus urbain Alsa, ligne AE, relie l'aéroport à la Gare Rabat-Ville, la gare principale, et à la Gare Rabat-Agdal. Des sites de transfert annoncent 30 à 40 minutes de trajet. En janvier 2026, l'ONDA a annoncé un bus toutes les 15 minutes au tarif unique de 25 MAD, payable par carte bancaire, dans le cadre d'un plan pour mieux relier l'aéroport à la capitale. Sa <a href="https://onda.ma/en/Our-Airports/Rabat-Sale-Airport/Services">page de l'aéroport Rabat-Salé</a> précise aussi que les bus suivent les horaires des vols : vérifiez le prochain départ à l'arrêt et ne comptez pas sur un bus très tard la nuit. Le même plan a ajouté le service Wetaxi à l'aéroport.`,
         `De la Gare Rabat-Agdal, un court trajet en train d'environ six minutes mène à la Gare Rabat-Ville, d'où partent les trains vers Casablanca, Marrakech, Fès et Tanger. Si vous poursuivez directement vers une autre ville, la combinaison bus et train est la moins chère.`,
         `Le tramway Rabat-Salé est le moyen le moins cher d'atteindre la médina, Bab Chellah et la Place Al Joulane. La ligne 2 commence à l'arrêt Hôpital Moulay Abdellah, que l'on rejoint depuis l'aéroport par un court trajet en taxi ou en bus, pour environ une heure au total. Cela convient avec un petit bagage et du temps.`,
       ],
@@ -222,16 +222,16 @@ const FR: BlogPost = {
         `Rabat est étendue : la meilleure option dépend de l'endroit où se trouve votre hôtel. Ce tableau associe chaque destination à la façon la plus simple d'y aller.`,
       ],
       table: {
-        caption: 'Meilleur moyen depuis l\'aéroport Rabat-Salé selon la destination 2026',
+        caption: 'Meilleur moyen depuis l\'aéroport Rabat-Salé selon la destination 2027',
         headers: ['Destination', 'Meilleure option', 'Remarques'],
         rows: [
           ['Gare Rabat-Ville et avenue Mohammed V', 'Taxi (150 MAD le jour) ou bus AE', 'Environ 9-10 km par la route'],
           ['Agdal (hôtels, quartier universitaire)', 'Taxi ou bus vers la Gare Rabat-Agdal', 'Environ 12 km par la route'],
-          ['Médina et Kasbah des Oudayas', 'Taxi, ou tramway ligne 2 pour petits budgets', 'Le dernier tronçon se fait à pied'],
+          ['Médina et Kasbah des Oudayas', 'Taxi, ou tramway ligne 2 pour petits budgets', 'Le dernier tronçon se fait à pied ; site <a href="https://whc.unesco.org/en/list/1401/">inscrit au patrimoine mondial de l\'UNESCO</a>. Voir notre <a href="/blog/guide-voyage-rabat/">guide de Rabat</a>'],
           ['Tour Hassan et Mausolée', 'Taxi', 'Central, court trajet depuis la gare'],
           ['Salé', 'Taxi (100 MAD le jour / 150 MAD la nuit)', 'L\'aéroport est lui-même à Salé'],
           ['Témara et Skhirat', 'Taxi ou transfert réservé', 'Les sites de transfert annoncent environ 24-29 €'],
-          ['Casablanca', 'Train depuis la Gare Rabat-Ville, taxi ou voiture de location', 'Les devis de taxi tournent autour de 62-66 € par trajet'],
+          ['Casablanca', 'Train depuis la Gare Rabat-Ville, taxi ou voiture de location', 'Les devis de taxi tournent autour de 62-66 € par trajet ; en voiture, voir <a href="/blog/casablanca-rabat-en-voiture/">Casablanca Rabat en voiture</a>'],
         ],
       },
     },
@@ -264,7 +264,7 @@ const FR: BlogPost = {
     },
     {
       question: 'Y a-t-il un bus ou un train de l\'aéroport de Rabat au centre-ville ?',
-      answer: `Il n'y a pas de train direct jusqu'au terminal. Le bus Alsa (ligne AE) relie l'aéroport à la Gare Rabat-Ville et à la Gare Rabat-Agdal en 30 à 40 minutes environ, mais il suit les horaires des vols. De la Gare Rabat-Agdal, un train d'environ six minutes rejoint la Gare Rabat-Ville.`,
+      answer: `Il n'y a pas de train direct jusqu'au terminal. Le bus Alsa (ligne AE) relie l'aéroport à la Gare Rabat-Ville et à la Gare Rabat-Agdal en 30 à 40 minutes environ pour 25 MAD ; vérifiez le prochain départ à l'arrêt. De la Gare Rabat-Agdal, un train d'environ six minutes rejoint la Gare Rabat-Ville.`,
     },
     {
       question: 'Uber fonctionne-t-il à l\'aéroport Rabat-Salé ?',
@@ -300,9 +300,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'من مطار الرباط سلا إلى وسط المدينة 2026: التاكسي والحافلة والترام والأسعار',
-  metaDescription: 'كيف تصل من مطار الرباط سلا (RBA) إلى وسط الرباط: تعرفة التاكسي الرسمية (150 درهماً نهاراً و200 ليلاً)، حافلة ألسا، القطار، الترام، أوبر وإن درايف، النقل الخاص ومتى يكون استئجار سيارة أرخص.',
-  title: 'كيف تصل من مطار الرباط سلا إلى وسط المدينة (دليل 2026)',
+  metaTitle: 'من مطار الرباط سلا إلى وسط المدينة 2027: تاكسي 150 درهماً وحافلة 25',
+  metaDescription: 'كيف تصل من مطار الرباط سلا (RBA) إلى وسط الرباط: تعرفة التاكسي الرسمية (150 درهماً نهاراً و200 ليلاً)، حافلة 25 درهماً، القطار، الترام، أوبر وإن درايف، النقل الخاص ومتى يكون استئجار سيارة أرخص.',
+  title: 'من مطار الرباط سلا إلى وسط المدينة (2027): تعرفة التاكسي الرسمية وحافلة 25 درهماً والترام وكراء السيارات',
   description: 'إجابة سريعة: أسهل طريقة من مطار الرباط سلا (RBA) إلى وسط الرباط هي التاكسي من المحطة الرسمية عند مخرج المبنى. يعلن المكتب الوطني للمطارات تعرفة ثابتة قدرها 150 درهماً نهاراً و200 درهم ليلاً إلى وسط الرباط، و100 و150 درهماً إلى سلا. تستغرق الرحلة نحو 20 إلى 25 دقيقة. يقارن هذا الدليل كل الخيارات بالأسعار ويبين متى تكون سيارة الإيجار أوفر.',
   keyword: 'مطار الرباط سلا إلى وسط المدينة',
   coverImage: COVER,
@@ -311,7 +311,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 9,
-  intro: 'إجابة سريعة: أسهل وأسرع طريقة من مطار الرباط سلا (RBA) إلى وسط الرباط هي التاكسي من المحطة الرسمية أمام المبنى. يعلن المكتب الوطني للمطارات تعرفة ثابتة قدرها 150 درهماً نهاراً و200 درهم ليلاً إلى وسط الرباط (نحو 14 إلى 19 يورو)، و100 و150 درهماً إلى سلا. تستغرق الرحلة نحو 20 إلى 25 دقيقة. أرخص الخيارات هي حافلة ألسا إلى المحطات والترام مع وسيلة وصل، لكنها أبطأ وغير مريحة مع الحقائب. المطار في سلا على بعد 8 إلى 10 كيلومترات شمال شرق وسط الرباط، فلا يوجد خيار طويل، ويتوقف الاختيار على أمتعتك ووقت وصولك ووجهتك التالية. وإن كنت ستغادر الرباط نحو الدار البيضاء أو فاس أو شفشاون فانتقل إلى قسم متى تكون سيارة الإيجار أرخص من التاكسي.',
+  intro: 'إجابة سريعة: أسهل وأسرع طريقة من مطار الرباط سلا (RBA) إلى وسط الرباط هي التاكسي من المحطة الرسمية أمام المبنى. يعلن المكتب الوطني للمطارات تعرفة ثابتة قدرها 150 درهماً نهاراً و200 درهم ليلاً إلى وسط الرباط (نحو 14 إلى 19 يورو)، و100 و150 درهماً إلى سلا. تستغرق الرحلة نحو 20 إلى 25 دقيقة. أرخص الخيارات هي حافلة ألسا إلى المحطات والترام مع وسيلة وصل، لكنها أبطأ وغير مريحة مع الحقائب. المطار في سلا على بعد 8 إلى 10 كيلومترات شمال شرق وسط الرباط، فلا يوجد خيار طويل، ويتوقف الاختيار على أمتعتك ووقت وصولك ووجهتك التالية. وإن كنت ستغادر الرباط نحو الدار البيضاء أو فاس أو شفشاون فانتقل إلى قسم متى تكون سيارة الإيجار أرخص من التاكسي. إذا كنت ستصل إلى مطار الرباط-سلا، يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا (RBA)</a> مع MoroccoForYou Cars وتسلّمها عند الوصول.',
   sections: [
     {
       heading: 'من مطار الرباط إلى وسط المدينة: مقارنة كل الخيارات',
@@ -319,11 +319,11 @@ const AR: BlogPost = {
         'تجمع الأسعار والأوقات أدناه بين معلومات المطار الرسمية وأرقام منشورة في مواقع النقل والتحويلات، فاعتبرها نطاقات واقعية وتأكد من المبلغ قبل الدفع.',
       ],
       table: {
-        caption: 'من مطار الرباط سلا (RBA) إلى وسط الرباط: الخيارات والأسعار والأوقات 2026',
+        caption: 'من مطار الرباط سلا (RBA) إلى وسط الرباط: الخيارات والأسعار والأوقات 2027',
         headers: ['الخيار', 'التكلفة المعتادة', 'المدة', 'الأنسب لـ', 'العيب'],
         rows: [
           ['تاكسي المطار الرسمي (تاكسي صغير)', '150 درهماً نهاراً / 200 ليلاً إلى وسط الرباط (نحو 14-19 يورو)', '20-25 دقيقة', 'أغلب المسافرين والحقائب والوصول المتأخر', 'تأكد من التعرفة المعلنة قبل الركوب'],
-          ['حافلة ألسا (الخط AE)', 'نحو 7 إلى 25 درهماً حسب المصدر', '30-40 دقيقة', 'مسافر وحده بميزانية محدودة', 'مواعيدها مرتبطة بالرحلات وغير عملية مع حقائب كثيرة'],
+          ['حافلة ألسا (الخط AE)', 'سعر موحد 25 درهماً مع قبول البطاقة (ONDA، يناير 2026)', '30-40 دقيقة', 'مسافر وحده بميزانية محدودة', 'تحقق من الرحلة التالية في المحطة؛ غير عملية مع حقائب كثيرة'],
           ['حافلة + قطار (محطة الرباط أكدال إلى محطة الرباط المدينة)', 'تذكرة الحافلة + بضعة دراهم للقطار', '45-60 دقيقة', 'من يواصل بالقطار', 'تغييران مع الحقائب'],
           ['الترام الخط 2 (مع تاكسي أو حافلة قصيرة)', 'نحو 4 إلى 7 دراهم للترام', 'نحو ساعة', 'ميزانيات ضيقة جداً', 'ليس مباشراً من المبنى'],
           ['تطبيقات النقل (أوبر، إن درايف، كريم، بولت)', 'سعر التطبيق ويتغير', '20-30 دقيقة', 'من يفضل تسعير التطبيق', 'السائقون أحياناً لا يستطيعون الالتقاط عند المبنى'],
@@ -349,7 +349,7 @@ const AR: BlogPost = {
     {
       heading: 'الحافلة والقطار والترام من مطار الرباط سلا',
       paragraphs: [
-        'تربط حافلة ألسا الحضرية، الخط AE، المطار بمحطة الرباط المدينة، المحطة الرئيسية، وبمحطة الرباط أكدال. وتذكر مواقع النقل رحلة من 30 إلى 40 دقيقة. وتتراوح الأسعار المنشورة على الإنترنت من بضعة دراهم إلى نحو 25 درهماً، فاسأل السائق. ويوضح المكتب الوطني للمطارات أن الحافلات تعمل بحسب جداول الرحلات، فلا تعتمد عليها بعد وصول متأخر.',
+        'تربط حافلة ألسا الحضرية، الخط AE، المطار بمحطة الرباط المدينة، المحطة الرئيسية، وبمحطة الرباط أكدال. وتذكر مواقع النقل رحلة من 30 إلى 40 دقيقة. وفي يناير 2026 أعلن المكتب الوطني للمطارات (ONDA) عن حافلة كل 15 دقيقة بسعر موحد قدره 25 درهماً مع إمكانية الأداء بالبطاقة البنكية، ضمن خطة لتحسين الربط بين المطار والعاصمة. وتذكر <a href="https://onda.ma/en/Our-Airports/Rabat-Sale-Airport/Services">صفحة مطار الرباط-سلا</a> أيضاً أن الحافلات تتبع جداول الرحلات، فتحقق من الرحلة التالية في المحطة ولا تعتمد على الحافلة في وقت متأخر جداً من الليل. وأضافت الخطة نفسها خدمة Wetaxi في المطار.',
         'من محطة الرباط أكدال، رحلة قطار قصيرة نحو ست دقائق تصل إلى محطة الرباط المدينة حيث تنطلق القطارات إلى الدار البيضاء ومراكش وفاس وطنجة. وإن كنت ستتابع مباشرة إلى مدينة أخرى فالحافلة مع القطار أرخص طريقة.',
         'ترام الرباط سلا أرخص وسيلة للوصول إلى المدينة العتيقة وباب شالة وساحة الجولان. يبدأ الخط 2 من محطة مستشفى مولاي عبد الله التي تصل إليها من المطار بتاكسي أو حافلة قصيرة، وتستغرق الرحلة نحو ساعة في المجموع. يناسب من معه حقيبة صغيرة ووقت كافٍ.',
       ],
@@ -367,16 +367,16 @@ const AR: BlogPost = {
         'الرباط مدينة ممتدة، فأفضل خيار يتوقف على مكان فندقك. استعمل هذا الجدول لمطابقة وجهتك بأبسط طريقة للوصول إليها.',
       ],
       table: {
-        caption: 'أفضل وسيلة من مطار الرباط سلا حسب الوجهة 2026',
+        caption: 'أفضل وسيلة من مطار الرباط سلا حسب الوجهة 2027',
         headers: ['الوجهة', 'أفضل خيار', 'ملاحظات'],
         rows: [
           ['محطة الرباط المدينة وشارع محمد الخامس', 'تاكسي (150 درهماً نهاراً) أو الحافلة AE', 'نحو 9-10 كم بالطريق'],
           ['أكدال (الفنادق والحي الجامعي)', 'تاكسي أو حافلة إلى محطة أكدال', 'نحو 12 كم بالطريق'],
-          ['المدينة العتيقة وقصبة الأودايا', 'تاكسي، أو الترام الخط 2 لمن ميزانيته محدودة', 'المقطع الأخير مشياً'],
+          ['المدينة العتيقة وقصبة الأودايا', 'تاكسي، أو الترام الخط 2 لمن ميزانيته محدودة', 'المقطع الأخير مشياً؛ ضمن <a href="https://whc.unesco.org/en/list/1401/">موقع التراث العالمي لليونسكو</a> بالرباط. اطلع على <a href="/blog/dalil-safar-ribat/">دليل السفر إلى الرباط</a>'],
           ['برج حسان والضريح', 'تاكسي', 'وسط المدينة، رحلة قصيرة من المحطة'],
           ['سلا', 'تاكسي (100 درهم نهاراً / 150 ليلاً)', 'المطار نفسه في سلا'],
           ['تمارة وسخيرات', 'تاكسي أو نقل محجوز', 'تذكر مواقع النقل نحو 24-29 يورو'],
-          ['الدار البيضاء', 'قطار من محطة الرباط المدينة أو تاكسي أو سيارة إيجار', 'عروض التاكسي نحو 62-66 يورو للاتجاه الواحد'],
+          ['الدار البيضاء', 'قطار من محطة الرباط المدينة أو تاكسي أو سيارة إيجار', 'عروض التاكسي نحو 62-66 يورو للاتجاه الواحد؛ بالسيارة اطلع على <a href="/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>'],
         ],
       },
     },
@@ -401,7 +401,7 @@ const AR: BlogPost = {
   faqs: [
     { question: 'كيف أصل من مطار الرباط إلى وسط المدينة؟', answer: 'أسهل طريقة هي التاكسي من المحطة الرسمية عند مخرج المبنى: 150 درهماً نهاراً و200 ليلاً إلى وسط الرباط في نحو 20 إلى 25 دقيقة. الخيارات الأرخص هي حافلة ألسا (الخط AE) إلى محطة الرباط المدينة أو أكدال، والترام مع وسيلة وصل، لكنها أبطأ.' },
     { question: 'كم سعر التاكسي من مطار الرباط سلا إلى الرباط؟', answer: 'يعلن المكتب الوطني للمطارات 150 درهماً نهاراً و200 ليلاً إلى وسط الرباط، و100 نهاراً و150 ليلاً إلى سلا. أي نحو 14 يورو نهاراً و19 ليلاً إلى الوسط. تأكد من التعرفة قبل الركوب.' },
-    { question: 'هل توجد حافلة أو قطار من مطار الرباط إلى وسط المدينة؟', answer: 'لا يوجد قطار مباشر إلى المبنى. تربط حافلة ألسا (الخط AE) المطار بمحطة الرباط المدينة ومحطة أكدال في نحو 30 إلى 40 دقيقة، لكنها تتبع جداول الرحلات. ومن محطة أكدال يصل قطار نحو ست دقائق إلى محطة الرباط المدينة.' },
+    { question: 'هل توجد حافلة أو قطار من مطار الرباط إلى وسط المدينة؟', answer: 'لا يوجد قطار مباشر إلى المبنى. تربط حافلة ألسا (الخط AE) المطار بمحطة الرباط المدينة ومحطة أكدال في نحو 30 إلى 40 دقيقة مقابل 25 درهماً؛ تحقق من الرحلة التالية في المحطة. ومن محطة أكدال يصل قطار نحو ست دقائق إلى محطة الرباط المدينة.' },
     { question: 'هل تعمل أوبر في مطار الرباط سلا؟', answer: 'عادت أوبر إلى المغرب في أواخر 2025، وتعمل إن درايف وكريم وبولت أيضاً في المدن الكبرى. أحياناً لا يستطيع السائقون الالتقاط مباشرة عند المبنى فقد تلتقي بهم في نقطة قريبة. احتفظ بمحطة التاكسي كخطة بديلة.' },
     { question: 'كم تبعد مطار الرباط سلا عن وسط المدينة؟', answer: 'المطار في سلا على بعد 8 إلى 10 كيلومترات شمال شرق وسط الرباط. بالطريق نحو 9-10 كم إلى محطة الرباط المدينة و12 كم إلى أكدال، أي 20 إلى 25 دقيقة بالتاكسي حسب حركة السير.' },
     { question: 'هل تعمل تاكسيات مطار الرباط بالعداد؟', answer: 'في المطار تُطبق تعرفة ثابتة معلنة إلى الوسط. داخل المدينة تعمل التاكسيات الصغيرة بالعداد. إن رفض سائق التعرفة المعلنة أو العداد فانتقل إلى السيارة التالية في الصف بدل التفاوض على سعر أعلى.' },

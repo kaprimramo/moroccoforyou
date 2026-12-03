@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-09-21',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
-  intro: 'Quick answer: Rabat-Salé Airport (RBA), 8km northeast of the capital, hosts the usual international chains — Hertz, Sixt, Europcar, Avis, Budget, Thrifty — alongside local Moroccan agencies, mostly with counters in or near the arrivals hall. Prices genuinely average around 28-32€/day for a compact car. What actually causes problems isn\'t usually the daily rate — it\'s what happens after booking: several travelers report being offered a paid "upgrade" at the counter that wasn\'t on the original contract, surprise charges at pickup or drop-off, and in a few documented cases, a provider with no real desk at the airport at all, just a phone number that "belongs to a different company." This guide covers every model with real pricing, exactly what documents you need, and how to avoid these specific, reported problems.',
+  intro: 'Quick answer: Rabat-Salé Airport (RBA), 8km northeast of the capital, hosts the usual international chains — Hertz, Sixt, Europcar, Avis, Budget, Thrifty — alongside local Moroccan agencies, mostly with counters in or near the arrivals hall. Prices genuinely average around 28-32€/day for a compact car. What actually causes problems isn\'t usually the daily rate — it\'s what happens after booking: several travelers report being offered a paid "upgrade" at the counter that wasn\'t on the original contract, surprise charges at pickup or drop-off, and in a few documented cases, a provider with no real desk at the airport at all, just a phone number that "belongs to a different company." This guide covers every model with real pricing, exactly what documents you need, and how to avoid these specific, reported problems. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.',
   sections: [
     {
       heading: 'Every Car Model at Rabat-Salé Airport — Real Prices',
@@ -89,6 +89,12 @@ const EN: BlogPost = {
         'Car rental counters at Rabat-Salé Airport are typically located in the arrivals area of the single terminal building. Signage can be inconsistent, so if you don\'t see your provider\'s desk immediately, ask airport staff — most agencies operate from a designated area near the exit or baggage claim.',
       ],
     },
+    {
+      heading: 'Driving From Rabat-Salé Airport: Where Next',
+      paragraphs: [
+        'Once you have the car, the airport sits close to the A1 and A2 motorways. These guides cover the most common first drives from RBA: <a href="/blog/how-to-get-from-rabat-airport-to-city-centre/">Rabat-Salé Airport to the city centre</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>, <a href="/blog/rabat-to-tangier-by-car/">Rabat to Tangier by car</a> and <a href="/blog/rabat-to-chefchaouen-by-car/">Rabat to Chefchaouen by car</a>. For toll prices on every route, see <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -140,7 +146,7 @@ const FR: BlogPost = {
   updatedISO: '2026-09-21',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
-  intro: 'Réponse rapide : l\'aéroport Rabat-Salé (RBA), à 8km au nord-est de la capitale, héberge les chaînes internationales habituelles — Hertz, Sixt, Europcar, Avis, Budget, Thrifty — aux côtés d\'agences marocaines locales. Les prix moyens tournent vraiment autour de 28-32€/jour pour une compacte. Ce qui cause réellement des problèmes n\'est généralement pas le tarif journalier — c\'est ce qui se passe après la réservation : des voyageurs rapportent des "upgrades" payants au comptoir non prévus au contrat initial, des frais surprises au retrait ou au retour, et dans quelques cas documentés, un prestataire sans vrai comptoir à l\'aéroport du tout.',
+  intro: 'Réponse rapide : l\'aéroport Rabat-Salé (RBA), à 8km au nord-est de la capitale, héberge les chaînes internationales habituelles — Hertz, Sixt, Europcar, Avis, Budget, Thrifty — aux côtés d\'agences marocaines locales. Les prix moyens tournent vraiment autour de 28-32€/jour pour une compacte. Ce qui cause réellement des problèmes n\'est généralement pas le tarif journalier — c\'est ce qui se passe après la réservation : des voyageurs rapportent des "upgrades" payants au comptoir non prévus au contrat initial, des frais surprises au retrait ou au retour, et dans quelques cas documentés, un prestataire sans vrai comptoir à l\'aéroport du tout. Si vous atterrissez à Rabat-Salé, vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l\'aéroport Rabat-Salé (RBA)</a> avec MoroccoForYou Cars, remise aux arrivées.',
   sections: [
     {
       heading: 'Chaque Modèle à l\'Aéroport Rabat-Salé — Vrais Prix',
@@ -199,6 +205,12 @@ const FR: BlogPost = {
       heading: 'Où Récupérer Votre Voiture à RBA',
       paragraphs: ['Les comptoirs de location de voiture à l\'aéroport Rabat-Salé se trouvent typiquement dans la zone d\'arrivée du terminal unique.'],
     },
+    {
+      heading: 'Depuis l\'Aéroport Rabat-Salé : Où Aller Ensuite',
+      paragraphs: [
+        'Une fois la voiture récupérée, l\'aéroport est proche des autoroutes A1 et A2. Ces guides couvrent les premiers trajets les plus courants depuis RBA : <a href="/blog/aeroport-rabat-sale-centre-ville-taxi-bus-tram/">aéroport Rabat-Salé - centre-ville</a>, <a href="/blog/rabat-fes-en-voiture/">Rabat Fès en voiture</a>, <a href="/blog/rabat-tanger-en-voiture/">Rabat Tanger en voiture</a> et <a href="/blog/rabat-chefchaouen-en-voiture/">Rabat Chefchaouen en voiture</a>. Pour les péages sur chaque trajet, voir <a href="/blog/peage-autoroute-maroc-tarifs/">péage autoroute Maroc</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coûte la location d\'une voiture à l\'aéroport Rabat-Salé ?', answer: 'Les compactes coûtent en moyenne autour de 28-32€/jour, avec des modèles économiques parfois disponibles dès environ 26€/jour.' },
@@ -232,7 +244,7 @@ const AR: BlogPost = {
   updatedISO: '2026-09-21',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
-  intro: 'إجابة سريعة: يستضيف مطار الرباط-سلا (RBA)، على بعد 8 كم شمال شرق العاصمة، السلاسل الدولية المعتادة — هيرتز وسيكست ويوروكار وأفيس وبدجت وثريفتي — إلى جانب وكالات مغربية محلية. الأسعار تبلغ فعلاً حوالي 28-32€/يوم لسيارة مدمجة بالمتوسط. ما يسبب المشاكل فعلاً ليس عادةً السعر اليومي — بل ما يحدث بعد الحجز: عدة مسافرين أبلغوا عن عروض "ترقية" مدفوعة بالمكتب لم تكن بالعقد الأصلي، ورسوم مفاجئة عند الاستلام أو الإرجاع.',
+  intro: 'إجابة سريعة: يستضيف مطار الرباط-سلا (RBA)، على بعد 8 كم شمال شرق العاصمة، السلاسل الدولية المعتادة — هيرتز وسيكست ويوروكار وأفيس وبدجت وثريفتي — إلى جانب وكالات مغربية محلية. الأسعار تبلغ فعلاً حوالي 28-32€/يوم لسيارة مدمجة بالمتوسط. ما يسبب المشاكل فعلاً ليس عادةً السعر اليومي — بل ما يحدث بعد الحجز: عدة مسافرين أبلغوا عن عروض "ترقية" مدفوعة بالمكتب لم تكن بالعقد الأصلي، ورسوم مفاجئة عند الاستلام أو الإرجاع. إذا كنت ستصل إلى مطار الرباط-سلا، يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا (RBA)</a> مع MoroccoForYou Cars وتسلّمها عند الوصول.',
   sections: [
     {
       heading: 'كل موديل سيارة بمطار الرباط-سلا — أسعار حقيقية',
@@ -290,6 +302,12 @@ const AR: BlogPost = {
     {
       heading: 'أين تستلم سيارتك بRBA',
       paragraphs: ['مكاتب تأجير السيارات بمطار الرباط-سلا تقع عادةً بمنطقة الوصول بالصالة الواحدة.'],
+    },
+    {
+      heading: 'من مطار الرباط-سلا: إلى أين بعد ذلك',
+      paragraphs: [
+        'بعد استلام السيارة، تجد المطار قريباً من الطريقين السيارين A1 وA2. تغطي هذه الأدلة أكثر الرحلات الأولى شيوعاً من المطار: <a href="/blog/min-matar-al-ribat-sala-ila-wasat-al-madina/">من مطار الرباط-سلا إلى وسط المدينة</a>، و<a href="/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>، و<a href="/blog/min-al-ribat-ila-tanja-bis-sayyara/">من الرباط إلى طنجة بالسيارة</a>، و<a href="/blog/min-al-ribat-ila-shafshawan-bis-sayyara/">من الرباط إلى شفشاون بالسيارة</a>. ولرسوم الطريق السيار في كل مسار، اطلع على <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار في المغرب</a>.',
+      ],
     },
   ],
   faqs: [

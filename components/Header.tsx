@@ -31,7 +31,7 @@ export function Header({
           aria-label="MoroccoForYou"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.svg" alt="MoroccoForYou" className="h-9 w-auto md:h-10" />
+          <img src="/logo.svg" alt="MoroccoForYou" width={160} height={40} className="h-9 w-auto md:h-10" />
         </Link>
 
         {/* Desktop navigation */}

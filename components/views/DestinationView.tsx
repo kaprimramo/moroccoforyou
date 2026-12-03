@@ -20,6 +20,7 @@ import { CarCard } from '@/components/CarCard';
 import { LocaleShell } from '@/components/LocaleShell';
 import { breadcrumbJsonLd, faqJsonLd, touristDestinationJsonLd } from '@/lib/seo';
 import { notFound } from 'next/navigation';
+import { pexelsSrcSet } from '@/lib/img';
 
 export function DestinationView({ slug, locale }: { slug: string; locale: Locale }) {
   const d = getDestination(slug);
@@ -118,7 +119,12 @@ export function DestinationView({ slug, locale }: { slug: string; locale: Locale
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={hero}
+              srcSet={pexelsSrcSet(hero)}
+              sizes="(min-width: 768px) 50vw, 100vw"
               alt={`${name}, Morocco — ${d.tagline[locale]}`}
+              width={1600}
+              height={1200}
+              fetchPriority="high"
               className="h-full w-full object-cover"
             />
           </div>
@@ -216,8 +222,13 @@ export function DestinationView({ slug, locale }: { slug: string; locale: Locale
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={src}
+                  srcSet={pexelsSrcSet(src, [480, 800])}
+                  sizes="(min-width: 768px) 33vw, 50vw"
                   alt={`${name} — photo ${i + 1}`}
+                  width={800}
+                  height={600}
                   loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover transition hover:scale-105"
                 />
               </div>

@@ -6,6 +6,7 @@ import { DESTINATIONS } from '@/lib/destinations';
 import { BLOG_POSTS, blogUrl, getBlogPostsByLang } from '@/lib/blog';
 import { blogAlternateUrls } from '@/lib/blog-seo';
 import { LOCALES, localizedUrl, type Locale } from '@/lib/i18n';
+import { INFO_PAGE_PATHS, INFO_PAGES_UPDATED } from '@/lib/info-pages';
 
 /** Last meaningful content change for pages that aren't driven by dated data.
  * Bump the relevant entry when you actually change that page.
@@ -61,6 +62,12 @@ const LOCALIZED_PATHS: {
     lastModified: fixed(PAGE_UPDATED.rentACar),
   },
   { path: '/blog/', priority: 0.8, changeFrequency: 'weekly', lastModified: blogIndexUpdated },
+  ...Object.values(INFO_PAGE_PATHS).map((path) => ({
+    path,
+    priority: 0.4,
+    changeFrequency: 'monthly' as const,
+    lastModified: fixed(INFO_PAGES_UPDATED),
+  })),
   ...DESTINATIONS.map((d) => ({
     path: `/destinations/${d.slug}/`,
     priority: 0.8,

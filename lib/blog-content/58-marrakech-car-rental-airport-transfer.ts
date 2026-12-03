@@ -119,6 +119,12 @@ const EN: BlogPost = {
         'The medina itself (Jemaa el-Fnaa) is reachable in under 20 minutes — genuinely close by any major-city airport standard.',
       ],
     },
+    {
+      heading: 'Plan the Rest of Your Trip',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -255,6 +261,12 @@ const FR: BlogPost = {
         'La médina elle-même (Jemaa el-Fna) est accessible en moins de 20 minutes.',
       ],
     },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coûte la location d\'une voiture à l\'aéroport de Marrakech ?', answer: 'Les agences marocaines locales démarrent à MAD 200-250/jour (18-23€) pour une économique, tandis que les chaînes internationales tournent typiquement à MAD 350-500/jour (32-46€).' },
@@ -374,6 +386,12 @@ const AR: BlogPost = {
         'حدائق المنارة على مسافة قصيرة من المطار — بساتين زيتون وبركة عاكسة بإطلالة على الأطلس.',
         'مركز تسوق المنارة، في الطريق للمدينة، خيار مألوف لقهوة سريعة.',
         'المدينة العتيقة نفسها (جامع الفنا) قابلة للوصول في أقل من 20 دقيقة.',
+      ],
+    },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
       ],
     },
   ],

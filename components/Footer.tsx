@@ -4,6 +4,7 @@ import { dict } from '@/lib/dictionaries';
 import {
   blogIndexPath,
   casablancaRentACarPath,
+  localePath,
   destinationPath,
   plannerPath,
   rentACarPath,
@@ -88,6 +89,21 @@ export function Footer({ locale }: { locale: Locale }) {
             <li>WhatsApp: +212 634 276 534</li>
             <li>Email: hello@moroccoforyou.com</li>
             <li>{t.footer.languages}</li>
+            <li className="pt-2">
+              <Link href={localePath(locale, '/about/')} className="hover:text-white">
+                {t.footer.about}
+              </Link>
+            </li>
+            <li>
+              <Link href={localePath(locale, '/contact/')} className="hover:text-white">
+                {t.footer.contactPage}
+              </Link>
+            </li>
+            <li>
+              <Link href={localePath(locale, '/privacy/')} className="hover:text-white">
+                {t.footer.privacy}
+              </Link>
+            </li>
           </ul>
         </div>
       </div>

@@ -52,7 +52,7 @@ const EN: BlogPost = {
         caption: 'Morocco road trip routes at a glance',
         headers: ['Route', 'Distance', 'Drive time', 'Road type / toll', 'Highlights'],
         rows: [
-          ['Casablanca → Marrakech', '240 km', '3 h', 'Highway A7 (~80 MAD toll)', 'Easy dual carriageway'],
+          ['Casablanca → Marrakech', '240 km', '3 h', 'Highway A7 (~83-89 MAD toll)', 'Easy dual carriageway'],
           ['Marrakech → Fes via Ifrane', '500 km', '6 h', 'National roads N8/N24', 'Atlas mountains, cedar forest'],
           ['Marrakech → Merzouga', '560 km', '8–9 h', 'Mountain pass N9 / desert', 'Tizi n\'Tichka (2,260m), Sahara'],
           ['Agadir → Essaouira', '170 km', '2.5 h', 'Coastal highway N1', 'Atlantic views, argan goats'],
@@ -63,7 +63,7 @@ const EN: BlogPost = {
     {
       heading: 'Petrol, Tolls and Parking in Morocco',
       paragraphs: [
-        'Petrol prices mid-2026: unleaded 13–14 MAD/litre (≈€1.15–1.25), diesel 12–13 MAD/litre (≈€1.05–1.15). Casablanca–Marrakech highway toll ≈80 MAD (€7) one way. Budget 150–300 MAD/day for tolls on longer routes. Use guarded car parks (gardiens de parking) in cities — 5–10 MAD/hour — and never leave valuables visible.',
+        'Petrol prices mid-2026: unleaded 13–14 MAD/litre (≈€1.15–1.25), diesel 12–13 MAD/litre (≈€1.05–1.15). Casablanca–Marrakech highway toll ≈83-89 MAD one way. Budget 150–300 MAD/day for tolls on longer routes. Use guarded car parks (gardiens de parking) in cities — 5–10 MAD/hour — and never leave valuables visible.',
       ],
     },
     {
@@ -80,6 +80,12 @@ const EN: BlogPost = {
       heading: 'What to Do in a Car Accident in Morocco',
       paragraphs: [
         'Call police (190) or gendarmerie (177). Complete a constat amiable (accident report) — your rental agency provides this. Do not move vehicles for significant accidents until police arrive. Contact your rental agency immediately. Check your rental agreement covers comprehensive insurance before signing.',
+      ],
+    },
+    {
+      heading: 'Plan the Rest of Your Drive',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/fes-travel-guide/">Fes travel guide</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
   ],
@@ -108,7 +114,7 @@ const EN: BlogPost = {
   peopleAlsoAsk: [
     { question: 'How much does it cost to rent a car in Morocco?', answer: 'From 320 MAD/day (€29) for economy cars at Casablanca Airport CMN with MoroccoForYou Cars, including unlimited mileage.' },
     { question: 'Do I need a 4x4 to drive in Morocco?', answer: 'Only for unpaved desert tracks near Merzouga. All main tourist routes are paved and accessible with a standard car.' },
-    { question: 'Are there toll roads in Morocco?', answer: 'Yes — major highways have toll booths. Casablanca–Marrakech costs around 80 MAD (€7) one way.' },
+    { question: 'Are there toll roads in Morocco?', answer: 'Yes — major highways have toll booths. Casablanca–Marrakech costs around 83-89 MAD one way.' },
   ],
   relatedDestinations: ['casablanca', 'marrakech', 'fes', 'chefchaouen', 'sahara-merzouga'],
   relatedPosts: ['rent-a-car-morocco-tips-and-advice', 'morocco-travel-tips-first-time-visitors', 'casablanca-airport-car-rental'],
@@ -161,7 +167,7 @@ const FR: BlogPost = {
         caption: 'Routes de road trip au Maroc en un coup d\'œil',
         headers: ['Route', 'Distance', 'Durée', 'Type de route / péage', 'Points forts'],
         rows: [
-          ['Casablanca → Marrakech', '240 km', '3 h', 'Autoroute A7 (~80 MAD)', '2x2 voies confortable'],
+          ['Casablanca → Marrakech', '240 km', '3 h', 'Autoroute A7 (~83-89 MAD)', '2x2 voies confortable'],
           ['Marrakech → Fès via Ifrane', '500 km', '6 h', 'Routes nationales N8/N24', 'Moyen-Atlas, cèdres'],
           ['Marrakech → Merzouga', '560 km', '8–9 h', 'Col N9 / piste désert', 'Tizi n\'Tichka (2 260m), Sahara'],
           ['Agadir → Essaouira', '170 km', '2,5 h', 'Côtière N1', 'Vue Atlantique, arganiers'],
@@ -172,7 +178,7 @@ const FR: BlogPost = {
     {
       heading: 'Carburant, péages et stationnement au Maroc',
       paragraphs: [
-        'Prix du carburant mi-2026 : essence sans plomb 13–14 MAD/litre (≈1,15–1,25€), diesel 12–13 MAD/litre (≈1,05–1,15€). Péage Casablanca–Marrakech ≈80 MAD (7€) aller simple. Prévoyez 150–300 MAD/jour de péages sur les longues routes. En ville, utilisez les parkings gardés (gardiens de parking) — 5–10 MAD/heure — et ne laissez jamais d\'objets de valeur visibles.',
+        'Prix du carburant mi-2026 : essence sans plomb 13–14 MAD/litre (≈1,15–1,25€), diesel 12–13 MAD/litre (≈1,05–1,15€). Péage Casablanca–Marrakech ≈83-89 MAD aller simple. Prévoyez 150–300 MAD/jour de péages sur les longues routes. En ville, utilisez les parkings gardés (gardiens de parking) — 5–10 MAD/heure — et ne laissez jamais d\'objets de valeur visibles.',
       ],
     },
     {
@@ -189,6 +195,12 @@ const FR: BlogPost = {
       heading: 'Que faire en cas d\'accident au Maroc ?',
       paragraphs: [
         'Appelez la police (190) ou la gendarmerie (177). Remplissez un constat amiable — votre agence de location en fournit un. Ne déplacez pas les véhicules pour les accidents importants avant l\'arrivée de la police. Contactez votre agence immédiatement. Vérifiez que votre contrat inclut une assurance tous risques avant de signer.',
+      ],
+    },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-fes/">guide de Fès</a>, <a href="/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
   ],
@@ -217,7 +229,7 @@ const FR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'Combien coûte la location d\'une voiture au Maroc ?', answer: 'À partir de 320 MAD/jour (29€) pour une citadine à l\'aéroport CMN avec MoroccoForYou Cars, kilométrage illimité inclus.' },
     { question: 'Faut-il un 4x4 pour conduire au Maroc ?', answer: 'Seulement pour les pistes non goudronnées près de Merzouga. Tous les grands itinéraires touristiques sont goudronnés.' },
-    { question: 'Y a-t-il des autoroutes à péage au Maroc ?', answer: 'Oui — les principales autoroutes ont des péages. Casablanca–Marrakech coûte environ 80 MAD (7€) aller simple.' },
+    { question: 'Y a-t-il des autoroutes à péage au Maroc ?', answer: 'Oui — les principales autoroutes ont des péages. Casablanca–Marrakech coûte environ 83-89 MAD aller simple.' },
   ],
   relatedDestinations: ['casablanca', 'marrakech', 'fes', 'chefchaouen', 'sahara-merzouga'],
   relatedPosts: ['guide-pour-louer-une-voiture-au-maroc-pour-la-premiere-fois', 'conseils-premier-voyage-au-maroc'],
@@ -270,7 +282,7 @@ const AR: BlogPost = {
         caption: 'مسارات الرحلات البرية في المغرب دفعة واحدة',
         headers: ['المسار', 'المسافة', 'وقت القيادة', 'نوع الطريق / رسوم', 'أبرز المعالم'],
         rows: [
-          ['الدار البيضاء ← مراكش', '240 كم', '3 س', 'طريق سريع A7 (~80 درهم)', 'طريق مزدوج مريح'],
+          ['الدار البيضاء ← مراكش', '240 كم', '3 س', 'طريق سريع A7 (~83-89 درهماً)', 'طريق مزدوج مريح'],
           ['مراكش ← فاس عبر إفران', '500 كم', '6 س', 'طرق وطنية N8/N24', 'أطلس الأوسط، غابات الأرز'],
           ['مراكش ← مرزوقة', '560 كم', '8–9 س', 'ممر جبلي N9 / طريق صحراوي', 'تيزي نتيشكا (2260م)، الصحراء'],
           ['أغادير ← الصويرة', '170 كم', '2.5 س', 'طريق ساحلي N1', 'المحيط الأطلسي، أشجار الأركان'],
@@ -281,7 +293,7 @@ const AR: BlogPost = {
     {
       heading: 'الوقود والرسوم والمواقف في المغرب',
       paragraphs: [
-        'أسعار الوقود منتصف 2026: بنزين عادي 13–14 درهم/لتر (≈1.15–1.25€)، ديزل 12–13 درهم/لتر (≈1.05–1.15€). رسوم الطريق السريع الدار البيضاء–مراكش ≈80 درهم (7€) ذهابًا. خصص 150–300 درهم/يوم للرسوم في الرحلات الطويلة. في المدن، استخدم المواقف المحروسة (حارس موقف) — 5–10 دراهم/ساعة — ولا تترك أغراضًا ثمينة ظاهرة.',
+        'أسعار الوقود منتصف 2026: بنزين عادي 13–14 درهم/لتر (≈1.15–1.25€)، ديزل 12–13 درهم/لتر (≈1.05–1.15€). رسوم الطريق السريع الدار البيضاء–مراكش ≈83-89 درهماً ذهابًا. خصص 150–300 درهم/يوم للرسوم في الرحلات الطويلة. في المدن، استخدم المواقف المحروسة (حارس موقف) — 5–10 دراهم/ساعة — ولا تترك أغراضًا ثمينة ظاهرة.',
       ],
     },
     {
@@ -298,6 +310,12 @@ const AR: BlogPost = {
       heading: 'ماذا تفعل في حالة حادث سير بالمغرب؟',
       paragraphs: [
         'اتصل بالشرطة (190) أو الدرك الملكي (177). أكمل استمارة constat amiable — شركة الاستئجار توفرها. لا تحرّك السيارات في الحوادث الكبيرة حتى وصول الشرطة. اتصل بشركة الاستئجار فورًا. تأكد أن عقد الاستئجار يشمل تأمينًا شاملًا قبل التوقيع.',
+      ],
+    },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-fas/">دليل فاس</a>، <a href="/blog/dalil-safar-shafshawan/">دليل شفشاون</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
       ],
     },
   ],
@@ -326,7 +344,7 @@ const AR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'كم تكلف استئجار سيارة في المغرب؟', answer: 'ابتداءً من 320 درهم/يوم (29€) لسيارة اقتصادية من مطار CMN مع MoroccoForYou Cars، بكيلومترات غير محدودة.' },
     { question: 'هل أحتاج سيارة دفع رباعي في المغرب؟', answer: 'فقط للمسالك الترابية قرب مرزوقة. جميع المسارات السياحية الرئيسية مُعبَّدة.' },
-    { question: 'هل توجد طرق سريعة برسوم في المغرب؟', answer: 'نعم — الطرق السريعة الكبرى بها رسوم. الدار البيضاء–مراكش حوالي 80 درهم (7€) ذهابًا.' },
+    { question: 'هل توجد طرق سريعة برسوم في المغرب؟', answer: 'نعم — الطرق السريعة الكبرى بها رسوم. الدار البيضاء–مراكش حوالي 83-89 درهماً ذهابًا.' },
   ],
   relatedDestinations: ['casablanca', 'marrakech', 'fes', 'chefchaouen', 'sahara-merzouga'],
   relatedPosts: ['rent-a-car-morocco-tips-and-advice', 'morocco-travel-tips-first-time-visitors'],

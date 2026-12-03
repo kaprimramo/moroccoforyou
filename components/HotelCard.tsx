@@ -10,7 +10,10 @@ export function HotelCard({ hotel, destinationName }: { hotel: Hotel; destinatio
         <img
           src={hotel.image}
           alt={`${hotel.name} — ${destinationName}`}
+          width={800}
+          height={500}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover"
         />
         <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-brand-night/80">

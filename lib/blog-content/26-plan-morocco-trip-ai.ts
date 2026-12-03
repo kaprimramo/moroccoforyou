@@ -130,7 +130,7 @@ const EN: BlogPost = {
       heading: 'How to Use AI to Plan a Morocco Road Trip',
       paragraphs: [
         'For travelers who want to drive Morocco independently, AI is particularly useful for route planning — but needs local correction for driving times and road conditions. The prompt that works best is the road trip prompt (Prompt 3 above), combined with this follow-up: "Now check this route for any sections of unpaved road, mountain passes that require 4x4, and toll road costs on the A7."',
-        'For the Casablanca–Marrakech–Fes loop (the most popular road trip in Morocco), AI gives reliably accurate guidance: all A7 motorway, fully paved, toll approximately 110 MAD Casablanca to Marrakech. For off-motorway routes — Dades Valley, Draa Valley, Todra Gorges — always verify road conditions with a local before departure.',
+        'For the Casablanca–Marrakech–Fes loop (the most popular road trip in Morocco), AI gives reliably accurate guidance: all A7 motorway, fully paved, toll 83-89 MAD on ADM’s grid Casablanca to Marrakech. For off-motorway routes — Dades Valley, Draa Valley, Todra Gorges — always verify road conditions with a local before departure.',
         'Car rental tip: pick up at Casablanca Airport (CMN) rather than a city centre agency — airport pickups are faster, prices are competitive, and you avoid city traffic immediately. MoroccoForYou Cars offers free meet-and-greet at CMN 24/7, economy cars from 250 MAD/day (€23), unlimited mileage. Book via WhatsApp — we reply within 1 hour and can cross-check your AI-generated road trip route before you drive it.',
       ],
       callout: {
@@ -303,7 +303,7 @@ const FR: BlogPost = {
       heading: 'Comment utiliser l\'IA pour planifier un road trip au Maroc',
       paragraphs: [
         'Pour les voyageurs souhaitant conduire le Maroc en autonomie, l\'IA est particulièrement utile pour la planification d\'itinéraires — mais nécessite une correction locale pour les temps de conduite et l\'état des routes. Le prompt le plus efficace est le prompt road trip (Prompt 3 ci-dessus), combiné avec ce suivi : "Maintenant vérifiez cet itinéraire pour les sections de route non goudronnée, les cols de montagne nécessitant un 4x4, et les coûts de péage sur l\'A7."',
-        'Pour la boucle Casablanca–Marrakech–Fès (le road trip le plus populaire au Maroc), l\'IA donne des indications fiables : tout autoroute A7, entièrement goudronnée, péage environ 110 MAD Casablanca–Marrakech. Pour les routes hors autoroute — Vallée du Dadès, Vallée du Draa, Gorges du Todra — vérifiez toujours l\'état des routes avec un local avant de partir.',
+        'Pour la boucle Casablanca–Marrakech–Fès (le road trip le plus populaire au Maroc), l\'IA donne des indications fiables : tout autoroute A7, entièrement goudronnée, péage 83-89 MAD selon la grille ADM Casablanca–Marrakech. Pour les routes hors autoroute — Vallée du Dadès, Vallée du Draa, Gorges du Todra — vérifiez toujours l\'état des routes avec un local avant de partir.',
         'Conseil location voiture : récupérez à l\'aéroport de Casablanca (CMN) plutôt qu\'en agence centre-ville — prise en charge plus rapide, prix compétitifs, et vous évitez immédiatement le trafic urbain. MoroccoForYou Cars offre un accueil gratuit à CMN 24h/24, voitures économiques dès 250 MAD/jour (23€), kilométrage illimité. Réservez sur WhatsApp — nous répondons sous 1 heure et pouvons vérifier votre road trip IA avant que vous le conduisiez.',
       ],
       callout: {
@@ -468,7 +468,7 @@ const AR: BlogPost = {
       heading: 'كيف تستخدم الذكاء الاصطناعي لتخطيط رحلة برية بالمغرب',
       paragraphs: [
         'للمسافرين الراغبين في قيادة المغرب باستقلالية، الذكاء الاصطناعي مفيد بشكل خاص لتخطيط المسارات — لكنه يحتاج تصحيحاً محلياً لأوقات القيادة وحالة الطرق. البرومبت الأكثر فاعلية هو برومبت الرحلة البرية (البرومبت 3 أعلاه)، مدعوماً بهذا المتابعة: "الآن تحقق من هذا المسار لأي أقسام طرق غير معبّدة، وممرات جبلية تتطلب 4x4، وتكاليف الرسوم على الطريق السريع A7."',
-        'لحلقة الدار البيضاء–مراكش–فاس (أكثر الرحلات البرية شعبية بالمغرب)، يقدم الذكاء الاصطناعي إرشادات موثوقة: طريق سريع A7 بالكامل، معبّد كلياً، رسوم حوالي 110 درهم الدار البيضاء–مراكش. للطرق خارج الطريق السريع — وادي الدادس، وادي درعة، محاجر تودرا — تحقق دائماً من حالة الطرق مع شخص محلي قبل المغادرة.',
+        'لحلقة الدار البيضاء–مراكش–فاس (أكثر الرحلات البرية شعبية بالمغرب)، يقدم الذكاء الاصطناعي إرشادات موثوقة: طريق سريع A7 بالكامل، معبّد كلياً، رسوم 83-89 درهماً حسب جدول ADM الدار البيضاء–مراكش. للطرق خارج الطريق السريع — وادي الدادس، وادي درعة، محاجر تودرا — تحقق دائماً من حالة الطرق مع شخص محلي قبل المغادرة.',
         'نصيحة استئجار السيارة: استلم من مطار الدار البيضاء (CMN) بدلاً من وكالة وسط المدينة — الاستلام من المطار أسرع والأسعار تنافسية وتتجنب حركة مرور المدينة فوراً. MoroccoForYou Cars تقدم استقبالاً مجانياً في CMN 24/7، سيارات اقتصادية من 250 درهم/يوم (23€)، كيلومترات غير محدودة. احجز عبر واتساب — نرد خلال ساعة ويمكننا التحقق من مسار رحلتك البرية قبل أن تقودها.',
       ],
       callout: {

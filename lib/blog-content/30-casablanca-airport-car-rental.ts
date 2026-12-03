@@ -72,13 +72,13 @@ const EN: BlogPost = {
         headers: ['Destination', 'Distance', 'Real driving time', 'Motorway toll', 'Car recommended'],
         rows: [
           ['Casablanca city centre', '35 km', '35–45 min', 'No toll', 'Any economy car'],
-          ['Rabat', '120 km', '1h20–1h45', 'MAD 33 (€3)', 'Any economy car'],
-          ['Marrakech', '240 km', '2h30–3h00', 'MAD 78 (€7)', 'Any economy car'],
+          ['Rabat', '120 km', '1h20–1h45', '~MAD 32 (7 + 25)', 'Any economy car'],
+          ['Marrakech', '240 km', '2h30–3h00', 'MAD 83-89', 'Any economy car'],
           ['Fes', '280 km', '3h30–4h00', 'MAD 70 (€6.5)', 'Any economy car'],
           ['Tangier', '360 km', '3h45–4h30', 'MAD 153 (€14)', 'Any economy car'],
           ['Agadir', '480 km', '5h00–5h30', 'MAD 164 (€15)', 'Economy or Accent'],
-          ['Ouarzazate (via Tichka)', '360 km', '5h00–6h00', 'MAD 78 + mountain road', 'Dacia Duster 4x4'],
-          ['Merzouga (Sahara)', '600 km', '8h00–9h00', 'MAD 78 + desert roads', 'Dacia Duster 4x4'],
+          ['Ouarzazate (via Tichka)', '360 km', '5h00–6h00', 'MAD 83-89 + mountain road', 'Dacia Duster 4x4'],
+          ['Merzouga (Sahara)', '600 km', '8h00–9h00', 'MAD 83-89 + desert roads', 'Dacia Duster 4x4'],
           ['Chefchaouen', '350 km', '4h00–4h30', 'MAD 120 (€11)', 'Any economy car'],
           ['Essaouira', '370 km', '4h00–4h30', 'MAD 100 (€9)', 'Any economy car'],
         ],
@@ -180,8 +180,8 @@ const EN: BlogPost = {
         headers: ['Route', 'Distance', 'Toll (MAD)', 'Toll (€)', 'Fuel cost (economy car)'],
         rows: [
           ['CMN → Casablanca centre', '35 km', 'No toll', '—', '~MAD 29 (€2.7)'],
-          ['CMN → Rabat', '120 km', 'MAD 33', '€3', '~MAD 100 (€9)'],
-          ['CMN → Marrakech', '240 km', 'MAD 78', '€7', '~MAD 202 (€19)'],
+          ['CMN → Rabat', '120 km', '~MAD 32 (7 + 25)', '€3', '~MAD 100 (€9)'],
+          ['CMN → Marrakech', '240 km', 'MAD 83-89', '€8', '~MAD 210 (€19)'],
           ['CMN → Fes', '280 km', 'MAD 70', '€6.5', '~MAD 235 (€22)'],
           ['CMN → Tangier', '360 km', 'MAD 153', '€14', '~MAD 302 (€28)'],
           ['CMN → Agadir', '480 km', 'MAD 164', '€15', '~MAD 403 (€37)'],
@@ -214,6 +214,12 @@ const EN: BlogPost = {
       heading: 'Customer Questions — FAQ',
       paragraphs: [
         'The 8 questions we receive most often from travelers booking car rental at Casablanca Airport.',
+      ],
+    },
+    {
+      heading: 'More Help for Your Casablanca Arrival',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca Airport (CMN) guide</a>, <a href="/blog/how-to-get-from-casablanca-airport-to-city-centre/">Casablanca Airport to the city</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
       ],
     },
   ],
@@ -327,13 +333,13 @@ const FR: BlogPost = {
         headers: ['Destination', 'Distance', 'Temps réel', 'Péage autoroute', 'Voiture recommandée'],
         rows: [
           ['Centre de Casablanca', '35 km', '35–45 min', 'Pas de péage', 'Toute voiture économique'],
-          ['Rabat', '120 km', '1h20–1h45', 'MAD 33 (3€)', 'Toute voiture économique'],
-          ['Marrakech', '240 km', '2h30–3h00', 'MAD 78 (7€)', 'Toute voiture économique'],
+          ['Rabat', '120 km', '1h20–1h45', '~MAD 32 (7 + 25)', 'Toute voiture économique'],
+          ['Marrakech', '240 km', '2h30–3h00', 'MAD 83-89', 'Toute voiture économique'],
           ['Fès', '280 km', '3h30–4h00', 'MAD 70 (6,5€)', 'Toute voiture économique'],
           ['Tanger', '360 km', '3h45–4h30', 'MAD 153 (14€)', 'Toute voiture économique'],
           ['Agadir', '480 km', '5h00–5h30', 'MAD 164 (15€)', 'Économique ou Accent'],
-          ['Ouarzazate (via Tichka)', '360 km', '5h00–6h00', 'MAD 78 + route montagne', 'Dacia Duster 4x4'],
-          ['Merzouga (Sahara)', '600 km', '8h00–9h00', 'MAD 78 + routes désert', 'Dacia Duster 4x4'],
+          ['Ouarzazate (via Tichka)', '360 km', '5h00–6h00', 'MAD 83-89 + route montagne', 'Dacia Duster 4x4'],
+          ['Merzouga (Sahara)', '600 km', '8h00–9h00', 'MAD 83-89 + routes désert', 'Dacia Duster 4x4'],
           ['Chefchaouen', '350 km', '4h00–4h30', 'MAD 120 (11€)', 'Toute voiture économique'],
           ['Essaouira', '370 km', '4h00–4h30', 'MAD 100 (9€)', 'Toute voiture économique'],
         ],
@@ -446,6 +452,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour Bien Préparer Votre Arrivée à Casablanca',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/guide-aeroport-casablanca-cmn/">guide de l\'aéroport de Casablanca</a>, <a href="/blog/comment-aller-aeroport-casablanca-centre-ville/">aéroport de Casablanca - centre-ville</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/casablanca-rabat-en-voiture/">Casablanca Rabat en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -555,13 +567,13 @@ const FR: BlogPost = {
         headers: ['الوجهة', 'المسافة', 'وقت القيادة الحقيقي', 'رسوم الطريق السريع', 'السيارة الموصى بها'],
         rows: [
           ['وسط الدار البيضاء', '35 كم', '35–45 دقيقة', 'بلا رسوم', 'أي سيارة اقتصادية'],
-          ['الرباط', '120 كم', '1:20–1:45 ساعة', 'MAD 33 (3€)', 'أي سيارة اقتصادية'],
-          ['مراكش', '240 كم', '2:30–3:00 ساعة', 'MAD 78 (7€)', 'أي سيارة اقتصادية'],
+          ['الرباط', '120 كم', '1:20–1:45 ساعة', '~MAD 32 (7 + 25)', 'أي سيارة اقتصادية'],
+          ['مراكش', '240 كم', '2:30–3:00 ساعة', 'MAD 83-89', 'أي سيارة اقتصادية'],
           ['فاس', '280 كم', '3:30–4:00 ساعة', 'MAD 70 (6.5€)', 'أي سيارة اقتصادية'],
           ['طنجة', '360 كم', '3:45–4:30 ساعة', 'MAD 153 (14€)', 'أي سيارة اقتصادية'],
           ['أكادير', '480 كم', '5:00–5:30 ساعة', 'MAD 164 (15€)', 'اقتصادية أو أكسنت'],
-          ['ورززات (عبر تيشكا)', '360 كم', '5:00–6:00 ساعة', 'MAD 78 + طريق جبلي', 'داشيا دوستر 4x4'],
-          ['مرزوقة (الصحراء)', '600 كم', '8:00–9:00 ساعة', 'MAD 78 + طرق صحراء', 'داشيا دوستر 4x4'],
+          ['ورززات (عبر تيشكا)', '360 كم', '5:00–6:00 ساعة', 'MAD 83-89 + طريق جبلي', 'داشيا دوستر 4x4'],
+          ['مرزوقة (الصحراء)', '600 كم', '8:00–9:00 ساعة', 'MAD 83-89 + طرق صحراء', 'داشيا دوستر 4x4'],
           ['شفشاون', '350 كم', '4:00–4:30 ساعة', 'MAD 120 (11€)', 'أي سيارة اقتصادية'],
           ['الصويرة', '370 كم', '4:00–4:30 ساعة', 'MAD 100 (9€)', 'أي سيارة اقتصادية'],
         ],
@@ -673,6 +685,12 @@ const FR: BlogPost = {
           ['لا استقبال، ضائع في المطار', 'البحث عن الوكالة في مطار غير مألوف منتصف الليل', 'سائق بلافتة عند مخرج الوصول — دائماً'],
         ],
       },
+    },
+    {
+      heading: 'مساعدة إضافية لوصولك إلى الدار البيضاء',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>، <a href="/blog/kayfa-tasil-min-matar-al-dar-al-bayda-ila-al-madina/">من مطار الدار البيضاء إلى المدينة</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/qiyadat-al-sayyara-fi-al-maghrib/">القيادة في المغرب</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
     },
   ],
   faqs: [

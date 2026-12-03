@@ -58,7 +58,7 @@ const EN: BlogPost = {
       },
       callout: {
         label: '💰 Toll Costs',
-        body: 'Expect approximately MAD 200-250 (€18-23) in total tolls for the full Marrakech-Chefchaouen motorway route, payable by cash or card at toll booths. Fuel for the full round trip in an economy car runs roughly MAD 700-900 (€65-83) at 2026 prices of ~14-15 MAD/litre.',
+        body: 'Expect approximately about MAD 130-170 in total tolls for the full Marrakech-Chefchaouen motorway route, payable by cash or card at toll booths. Fuel for the full round trip in an economy car runs roughly MAD 700-900 (€65-83) at 2026 prices of ~14-15 MAD/litre.',
       },
     },
     {
@@ -99,7 +99,7 @@ const EN: BlogPost = {
         caption: 'Marrakech to Chefchaouen — all options compared 2026',
         headers: ['Method', 'Time', 'Approximate cost', 'Best for'],
         rows: [
-          ['Self-drive (motorway route)', '7-7.5 hours (or 2 days split)', 'MAD 700-900 fuel + MAD 200-250 tolls', 'Flexibility, stops along the way, continuing onward by car'],
+          ['Self-drive (motorway route)', '7-7.5 hours (or 2 days split)', 'MAD 700-900 fuel + MAD 130-170 tolls', 'Flexibility, stops along the way, continuing onward by car'],
           ['Fly to Tangier + rental car/taxi', '~50 min flight + 1-1.5 hours drive', '€40-70 flight + car/taxi', 'Time-limited travelers wanting to skip the long drive'],
           ['Fly to Tangier + CTM bus', '~50 min flight + ~3 hours bus', '€40-70 flight + MAD 50 bus', 'Budget travelers without a rental car'],
           ['Train + bus (via Casablanca/Tangier or Rabat)', '9-10 hours total', 'MAD 230-500', 'No car needed, but genuinely the slowest option'],
@@ -126,6 +126,12 @@ const EN: BlogPost = {
         'Watch for speed cameras approaching towns along the motorway, particularly around Casablanca and Rabat.',
       ],
     },
+    {
+      heading: 'Plan the Rest of Your Drive',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -142,7 +148,7 @@ const EN: BlogPost = {
     },
     {
       question: 'How much do tolls cost from Marrakech to Chefchaouen?',
-      answer: 'Expect approximately MAD 200-250 (€18-23) in total tolls for the full motorway route, payable by cash or card at toll booths along the A7 and A1.',
+      answer: 'Expect approximately about MAD 130-170 in total tolls for the full motorway route, payable by cash or card at toll booths along the A7 and A1.',
     },
     {
       question: 'Is there a faster way than driving the whole route?',
@@ -207,7 +213,7 @@ const FR: BlogPost = {
       },
       callout: {
         label: '💰 Coûts de Péage',
-        body: 'Prévoyez environ MAD 200-250 (18-23€) de péages totaux. Le carburant pour l\'aller-retour complet coûte environ MAD 700-900 (65-83€).',
+        body: 'Prévoyez environ about MAD 130-170 de péages totaux. Le carburant pour l\'aller-retour complet coûte environ MAD 700-900 (65-83€).',
       },
     },
     {
@@ -264,12 +270,18 @@ const FR: BlogPost = {
         'La plupart des voitures de location au Maroc roulent au diesel — confirmez au retrait.',
       ],
     },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quelle est la distance Marrakech-Chefchaouen en voiture ?', answer: '560-580 km via l\'autoroute directe par Casablanca et Rabat, ou 600-680 km via l\'itinéraire panoramique intérieur. 7-7,5 heures de conduite pure sur autoroute, ou 8-9 heures sur l\'itinéraire panoramique.' },
     { question: 'Peut-on faire Marrakech-Chefchaouen en un jour ?', answer: 'Techniquement oui — 7-9 heures de conduite selon l\'itinéraire — mais ce n\'est pas confortable en une journée. Nous recommandons diviser sur 2 jours avec une nuit à Rabat.' },
     { question: 'Quel est le meilleur itinéraire ?', answer: 'Pour la plupart des voyageurs, l\'itinéraire autoroutier via Casablanca et Rabat (A7 puis A1) est le meilleur — plus rapide, mieux entretenu.' },
-    { question: 'Combien coûtent les péages ?', answer: 'Environ MAD 200-250 (18-23€) au total pour l\'itinéraire autoroutier complet.' },
+    { question: 'Combien coûtent les péages ?', answer: 'Environ about MAD 130-170 au total pour l\'itinéraire autoroutier complet.' },
     { question: 'Existe-t-il un moyen plus rapide que conduire tout le trajet ?', answer: 'Oui — voler de Marrakech (RAK) à Tanger (TNG) prend environ 50 minutes et coûte souvent moins de 50€, réduisant le temps total à 2-4 heures au lieu de 7-9.' },
   ],
   peopleAlsoAsk: [
@@ -330,7 +342,7 @@ const AR: BlogPost = {
       },
       callout: {
         label: '💰 تكاليف الرسوم',
-        body: 'توقع حوالي MAD 200-250 (18-23€) رسوماً إجمالية. الوقود للرحلة الكاملة ذهاباً وإياباً حوالي MAD 700-900.',
+        body: 'توقع حوالي about MAD 130-170 رسوماً إجمالية. الوقود للرحلة الكاملة ذهاباً وإياباً حوالي MAD 700-900.',
       },
     },
     {
@@ -385,12 +397,18 @@ const AR: BlogPost = {
         'رخصة قيادة دولية مطلوبة مع رخصتك الوطنية.',
       ],
     },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-shafshawan/">دليل شفشاون</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'كم تبعد مراكش عن شفشاون بالسيارة؟', answer: '560-580 كم عبر الطريق السريع المباشر بالدار البيضاء والرباط، أو 600-680 كم عبر المسار الداخلي الخلاب. 7-7.5 ساعة قيادة خالصة على الطريق السريع.' },
     { question: 'هل يمكن القيادة من مراكش لشفشاون بيوم واحد؟', answer: 'تقنياً نعم — 7-9 ساعات حسب المسار — لكنها ليست مريحة بيوم واحد. نوصي بالتقسيم على يومين مع مبيت بالرباط.' },
     { question: 'ما أفضل مسار؟', answer: 'لمعظم المسافرين، مسار الطريق السريع عبر الدار البيضاء والرباط هو الأفضل.' },
-    { question: 'كم تكلفة الرسوم؟', answer: 'حوالي MAD 200-250 (18-23€) إجمالاً لمسار الطريق السريع الكامل.' },
+    { question: 'كم تكلفة الرسوم؟', answer: 'حوالي about MAD 130-170 إجمالاً لمسار الطريق السريع الكامل.' },
     { question: 'هل توجد طريقة أسرع من قيادة كامل المسار؟', answer: 'نعم — الطيران من مراكش (RAK) لطنجة (TNG) يستغرق حوالي 50 دقيقة.' },
   ],
   peopleAlsoAsk: [

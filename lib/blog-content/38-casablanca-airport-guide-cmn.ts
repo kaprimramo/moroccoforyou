@@ -124,8 +124,8 @@ const EN: BlogPost = {
         headers: ['Destination', 'Distance', 'Drive time', 'Toll', 'Car needed'],
         rows: [
           ['Casablanca city centre', '30 km', '35–45 min', 'No toll', 'Any car'],
-          ['Rabat', '120 km', '1h20–1h45', 'MAD 33', 'Any car'],
-          ['Marrakech', '240 km', '2h30–3h00', 'MAD 78', 'Any car'],
+          ['Rabat', '120 km', '1h20–1h45', '~MAD 32 (7 + 25)', 'Any car'],
+          ['Marrakech', '240 km', '2h30–3h00', 'MAD 83-89', 'Any car'],
           ['Fes', '280 km', '3h30–4h00', 'MAD 70', 'Any car'],
           ['Tangier', '360 km', '3h45–4h30', 'MAD 153', 'Any car'],
           ['Chefchaouen', '350 km', '4h00–4h30', 'MAD 120', 'Any car'],
@@ -373,8 +373,8 @@ const FR: BlogPost = {
         headers: ['Destination', 'Distance', 'Temps de trajet', 'Péage', 'Voiture'],
         rows: [
           ['Centre de Casablanca', '30 km', '35–45 min', 'Pas de péage', 'Toute voiture'],
-          ['Rabat', '120 km', '1h20–1h45', 'MAD 33', 'Toute voiture'],
-          ['Marrakech', '240 km', '2h30–3h00', 'MAD 78', 'Toute voiture'],
+          ['Rabat', '120 km', '1h20–1h45', '~MAD 32 (7 + 25)', 'Toute voiture'],
+          ['Marrakech', '240 km', '2h30–3h00', 'MAD 83-89', 'Toute voiture'],
           ['Fès', '280 km', '3h30–4h00', 'MAD 70', 'Toute voiture'],
           ['Tanger', '360 km', '3h45–4h30', 'MAD 153', 'Toute voiture'],
           ['Chefchaouen', '350 km', '4h00–4h30', 'MAD 120', 'Toute voiture'],
@@ -616,8 +616,8 @@ const AR: BlogPost = {
         headers: ['الوجهة', 'المسافة', 'وقت القيادة', 'الرسوم', 'السيارة'],
         rows: [
           ['وسط الدار البيضاء', '30 كم', '35–45 دقيقة', 'بلا رسوم', 'أي سيارة'],
-          ['الرباط', '120 كم', '1:20–1:45 ساعة', 'MAD 33', 'أي سيارة'],
-          ['مراكش', '240 كم', '2:30–3:00 ساعة', 'MAD 78', 'أي سيارة'],
+          ['الرباط', '120 كم', '1:20–1:45 ساعة', '~MAD 32 (7 + 25)', 'أي سيارة'],
+          ['مراكش', '240 كم', '2:30–3:00 ساعة', 'MAD 83-89', 'أي سيارة'],
           ['فاس', '280 كم', '3:30–4:00 ساعة', 'MAD 70', 'أي سيارة'],
           ['طنجة', '360 كم', '3:45–4:30 ساعة', 'MAD 153', 'أي سيارة'],
           ['شفشاون', '350 كم', '4:00–4:30 ساعة', 'MAD 120', 'أي سيارة'],

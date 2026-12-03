@@ -3,6 +3,7 @@ import type { Destination } from '@/lib/destinations';
 import type { Locale } from '@/lib/i18n';
 import { destinationPath } from '@/lib/paths';
 import { getHero } from '@/lib/destination-media';
+import { pexelsSrcSet } from '@/lib/img';
 
 export function DestinationCard({
   destination,
@@ -21,7 +22,12 @@ export function DestinationCard({
         <img
           src={getHero(destination.slug)}
           alt={`${destination.name[locale]} — ${destination.tagline[locale]}`}
+          srcSet={pexelsSrcSet(getHero(destination.slug))}
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          width={800}
+          height={600}
           loading="lazy"
+          decoding="async"
           className="h-full w-full object-cover transition group-hover:scale-105"
         />
       </div>

@@ -105,7 +105,7 @@ const EN: BlogPost = {
       heading: 'Driving in Morocco — What German Tourists Need to Know',
       paragraphs: [
         'Morocco drives on the right side of the road — same as Germany (Rechtsverkehr). Speed limits are 120 km/h on motorways (Autobahn equivalent), 100 km/h on national roads, and 40–60 km/h in towns. Speed cameras (Radarkontrollen) are common, especially near Marrakech, Casablanca and Rabat.',
-        'The A7 motorway (Casablanca–Marrakech–Agadir) is Morocco\'s main highway and is comparable to a German Bundesautobahn — well-maintained, dual carriageway, with rest areas. Toll fees (Mautgebühren) apply: approximately MAD 110 (€10) for Casablanca to Marrakech, MAD 164 (€15) for the full Casablanca to Agadir route.',
+        'The A7 motorway (Casablanca–Marrakech–Agadir) is Morocco\'s main highway and is comparable to a German Bundesautobahn — well-maintained, dual carriageway, with rest areas. Toll fees (Mautgebühren) apply: approximately MAD 83-89 for Casablanca to Marrakech, about MAD 172 for the full Casablanca to Agadir route.',
         'German tourists often note that Moroccan city driving — particularly in Casablanca and Marrakech medina areas — requires more attention than German city driving. Pedestrian crossings are not always observed, motorbikes filter through traffic, and GPS navigation sometimes struggles with medina alley networks. Our recommendation: park outside medinas and explore on foot.',
       ],
       table: {
@@ -314,7 +314,7 @@ const FR: BlogPost = {
       heading: 'Conduire au Maroc — ce que les touristes allemands doivent savoir',
       paragraphs: [
         'Le Maroc conduit à droite — comme en Allemagne (Rechtsverkehr). Les limitations de vitesse sont 120 km/h sur autoroute, 100 km/h sur routes nationales, et 40–60 km/h en ville. Les radars (Radarkontrollen) sont fréquents, notamment près de Marrakech, Casablanca et Rabat.',
-        'L\'autoroute A7 (Casablanca–Marrakech–Agadir) est comparable à une Bundesautobahn allemande — bien entretenue, double voie, avec aires de service. Les péages (Mautgebühren) s\'appliquent : environ MAD 110 (10€) de Casablanca à Marrakech.',
+        'L\'autoroute A7 (Casablanca–Marrakech–Agadir) est comparable à une Bundesautobahn allemande — bien entretenue, double voie, avec aires de service. Les péages (Mautgebühren) s\'appliquent : environ MAD 83-89 de Casablanca à Marrakech.',
         'Les touristes allemands notent souvent que la conduite urbaine marocaine — particulièrement dans les médinas de Casablanca et Marrakech — demande plus d\'attention. Notre recommandation : garez-vous en dehors des médinas et explorez à pied.',
       ],
       table: {
@@ -488,7 +488,7 @@ const AR: BlogPost = {
       heading: 'القيادة في المغرب — ما يحتاج السياح الألمان معرفته',
       paragraphs: [
         'المغرب يسير على اليمين — كألمانيا (Rechtsverkehr). حدود السرعة: 120 كم/س على الطرق السريعة، 100 كم/س على الطرق الوطنية، و40–60 كم/س في المدن. الرادارات (Radarkontrollen) شائعة، خاصة قرب مراكش والدار البيضاء والرباط.',
-        'الطريق السريع A7 (الدار البيضاء–مراكش–أكادير) مماثل للـBundesautobahn الألمانية — جيد الصيانة، ازدواجي، مع مناطق خدمة. رسوم الطريق (Mautgebühren) تُطبَّق: حوالي MAD 110 (10 يورو) من الدار البيضاء إلى مراكش.',
+        'الطريق السريع A7 (الدار البيضاء–مراكش–أكادير) مماثل للـBundesautobahn الألمانية — جيد الصيانة، ازدواجي، مع مناطق خدمة. رسوم الطريق (Mautgebühren) تُطبَّق: حوالي MAD 83-89 من الدار البيضاء إلى مراكش.',
         'يلاحظ السياح الألمان أن القيادة الحضرية المغربية — خاصة في مدن الدار البيضاء ومراكش — تتطلب انتباهاً أكثر. توصيتنا: اركن خارج المدن العتيقة واستكشفها سيراً على الأقدام.',
       ],
       table: {

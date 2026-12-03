@@ -127,6 +127,9 @@ export type Dictionary = {
     privateDrivers: string;
     aiPlanner: string;
     carRentalCasablanca: string;
+    about: string;
+    contactPage: string;
+    privacy: string;
   };
   notFound: {
     eyebrow: string;
@@ -271,6 +274,9 @@ const en: Dictionary = {
     privateDrivers: 'Private drivers',
     aiPlanner: 'AI trip planner',
     carRentalCasablanca: 'Car rental — Casablanca airport (CMN)',
+    about: 'About us',
+    contactPage: 'Contact',
+    privacy: 'Privacy policy',
   },
   notFound: {
     eyebrow: '404',
@@ -415,6 +421,9 @@ const fr: Dictionary = {
     privateDrivers: 'Chauffeurs privés',
     aiPlanner: 'Planificateur IA',
     carRentalCasablanca: 'Location de voiture — Aéroport de Casablanca (CMN)',
+    about: 'À propos',
+    contactPage: 'Contact',
+    privacy: 'Confidentialité',
   },
   notFound: {
     eyebrow: '404',
@@ -558,6 +567,9 @@ const ar: Dictionary = {
     privateDrivers: 'سائقون خاصون',
     aiPlanner: 'مخطط رحلة بالذكاء الاصطناعي',
     carRentalCasablanca: 'تأجير السيارات — مطار الدار البيضاء (CMN)',
+    about: 'من نحن',
+    contactPage: 'اتصل بنا',
+    privacy: 'سياسة الخصوصية',
   },
   notFound: {
     eyebrow: '404',

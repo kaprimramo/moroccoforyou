@@ -34,9 +34,9 @@ const EN: BlogPost = {
           ['Distance', '240 km'],
           ['Drive time (normal)', '2h15–2h30'],
           ['Drive time (peak hours)', '2h45–3h15'],
-          ['Motorway toll', '78 MAD (€7.10)'],
+          ['Motorway toll', '83-89 MAD'],
           ['Fuel cost (economy car)', '~130 MAD (€12)'],
-          ['Total cost (toll + fuel)', '~208 MAD (€19)'],
+          ['Total cost (toll + fuel)', '~215 MAD (€20)'],
           ['Road type', 'Full motorway A7 — no mountain sections'],
           ['Best departure time', '7am–9am or after 7pm'],
         ],
@@ -46,7 +46,7 @@ const EN: BlogPost = {
       heading: 'The Route: CMN Airport to Marrakech Step by Step',
       paragraphs: [
         'Exit the airport car park and follow signs for "Autoroute / A7 / Marrakech". You will join the motorway within 5 minutes. The A7 runs south from Casablanca directly to Marrakech — no junctions to worry about, no confusion. Set Google Maps to "Marrakech Medina" before you leave.',
-        'The first toll plaza appears about 20 km from the airport. Pay in cash — 78 MAD total (you may pay in two instalments at separate toll booths). Keep small bills: 50 MAD and 100 MAD notes are ideal. The motorway ends at the Marrakech Nord junction — follow "Centre Ville" or your riad address from there.',
+        'The first toll plaza appears about 20 km from the airport. Pay in cash — 83-89 MAD on ADM’s grid (Nouaceur to Marrakech, depending on the exit). Keep small bills: 50 MAD and 100 MAD notes are ideal. The motorway ends at the Marrakech Nord junction — follow "Centre Ville" or your riad address from there.',
       ],
       callout: {
         label: '🇲🇦 Local Insider Tip',
@@ -62,7 +62,7 @@ const EN: BlogPost = {
         caption: 'Full cost breakdown — CMN to Marrakech by car 2026',
         headers: ['Cost item', 'MAD', 'EUR', 'Notes'],
         rows: [
-          ['Motorway toll (A7)', '78 MAD', '€7.10', 'Paid in cash at toll plazas'],
+          ['Motorway toll (A7)', '83-89 MAD', '€8', 'Paid in cash at toll plazas'],
           ['Fuel — economy car (Clio/Sandero)', '~130 MAD', '€12', 'Based on 6L/100km at 14 MAD/litre'],
           ['Fuel — SUV (Dacia Duster)', '~180 MAD', '€16', 'Based on 8L/100km'],
           ['Fuel — 7-seater (Lodgy)', '~200 MAD', '€18', 'Based on 9L/100km'],
@@ -122,6 +122,12 @@ const EN: BlogPost = {
         body: 'Never leave valuables visible in a parked car in Marrakech — not even a bag on the back seat. Use the guarded car parks (gardien) even for short stops. The fee is 5–10 MAD for a few hours and 20–30 MAD overnight.',
       },
     },
+    {
+      heading: 'Plan the Rest of Your Drive',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -130,7 +136,7 @@ const EN: BlogPost = {
     },
     {
       question: 'How much does it cost to drive from Casablanca Airport to Marrakech?',
-      answer: 'Motorway toll: 78 MAD (€7.10). Fuel for an economy car: approximately 130 MAD (€12). Total driving cost: around 208 MAD (€19), excluding car rental.',
+      answer: 'Motorway toll: 83-89 MAD. Fuel for an economy car: approximately 130 MAD (€12). Total driving cost: around 208 MAD (€19), excluding car rental.',
     },
     {
       question: 'Is it easy to drive from Casablanca Airport to Marrakech?',
@@ -183,9 +189,9 @@ const FR: BlogPost = {
           ['Distance', '240 km'],
           ['Durée (conditions normales)', '2h15–2h30'],
           ['Durée (heures de pointe)', '2h45–3h15'],
-          ['Péage autoroute', '78 MAD (7,10€)'],
+          ['Péage autoroute', '83-89 MAD'],
           ['Carburant (voiture économique)', '~130 MAD (12€)'],
-          ['Coût total (péage + carburant)', '~208 MAD (19€)'],
+          ['Coût total (péage + carburant)', '~215 MAD (20€)'],
           ['Type de route', 'Autoroute A7 complète — pas de sections montagneuses'],
           ['Meilleure heure de départ', '7h–9h ou après 19h'],
         ],
@@ -195,7 +201,7 @@ const FR: BlogPost = {
       heading: 'L\'itinéraire : aéroport CMN à Marrakech étape par étape',
       paragraphs: [
         'Sortez du parking de l\'aéroport et suivez les panneaux "Autoroute / A7 / Marrakech". Vous rejoindrez l\'autoroute en 5 minutes. L\'A7 descend directement vers le sud de Casablanca à Marrakech — pas d\'échangeurs compliqués. Programmez "Marrakech Médina" sur Google Maps avant de partir.',
-        'Le premier péage apparaît environ 20 km après l\'aéroport. Payez en espèces — 78 MAD au total (en deux fois sur deux péages distincts). Gardez des petites coupures : billets de 50 et 100 MAD idéaux. L\'autoroute se termine à l\'échangeur Marrakech Nord — suivez "Centre Ville" ou l\'adresse de votre riad.',
+        'Le premier péage apparaît environ 20 km après l\'aéroport. Payez en espèces — 83-89 MAD selon la grille ADM (Nouaceur - Marrakech, selon la sortie). Gardez des petites coupures : billets de 50 et 100 MAD idéaux. L\'autoroute se termine à l\'échangeur Marrakech Nord — suivez "Centre Ville" ou l\'adresse de votre riad.',
       ],
       callout: {
         label: '🇲🇦 Astuce locale',
@@ -211,7 +217,7 @@ const FR: BlogPost = {
         caption: 'Détail complet des coûts — CMN à Marrakech en voiture 2026',
         headers: ['Poste de dépense', 'MAD', 'EUR', 'Notes'],
         rows: [
-          ['Péage autoroute (A7)', '78 MAD', '7,10€', 'Payé en espèces aux gares de péage'],
+          ['Péage autoroute (A7)', '83-89 MAD', '8€', 'Payé en espèces aux gares de péage'],
           ['Carburant — voiture éco (Clio/Sandero)', '~130 MAD', '12€', 'Base 6L/100km à 14 MAD/litre'],
           ['Carburant — SUV (Dacia Duster)', '~180 MAD', '16€', 'Base 8L/100km'],
           ['Carburant — 7 places (Lodgy)', '~200 MAD', '18€', 'Base 9L/100km'],
@@ -271,6 +277,12 @@ const FR: BlogPost = {
         body: 'Ne laissez jamais d\'objets de valeur visibles dans une voiture garée à Marrakech. Utilisez les parkings gardés même pour de courts arrêts — 5–10 MAD pour quelques heures, 20–30 MAD la nuit.',
       },
     },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -279,7 +291,7 @@ const FR: BlogPost = {
     },
     {
       question: 'Combien coûte le trajet de l\'aéroport de Casablanca à Marrakech en voiture ?',
-      answer: 'Péage autoroute : 78 MAD (7,10€). Carburant pour une voiture économique : environ 130 MAD (12€). Coût total de conduite : environ 208 MAD (19€), hors location de voiture.',
+      answer: 'Péage autoroute : 83-89 MAD. Carburant pour une voiture économique : environ 130 MAD (12€). Coût total de conduite : environ 208 MAD (19€), hors location de voiture.',
     },
     {
       question: 'Est-il facile de conduire de l\'aéroport de Casablanca à Marrakech ?',
@@ -332,9 +344,9 @@ const AR: BlogPost = {
           ['المسافة', '240 كم'],
           ['وقت القيادة (عادي)', '2.15–2.30 ساعة'],
           ['وقت القيادة (ذروة)', '2.45–3.15 ساعة'],
-          ['رسوم الطريق السريع', '78 درهم (7.10€)'],
+          ['رسوم الطريق السريع', '83-89 درهماً'],
           ['الوقود (سيارة اقتصادية)', '~130 درهم (12€)'],
-          ['التكلفة الإجمالية (رسوم + وقود)', '~208 درهم (19€)'],
+          ['التكلفة الإجمالية (رسوم + وقود)', '~215 درهماً (20€)'],
           ['نوع الطريق', 'طريق سريع A7 كامل — بدون أقسام جبلية'],
           ['أفضل وقت للمغادرة', '7 صباحاً–9 صباحاً أو بعد 7 مساءً'],
         ],
@@ -344,7 +356,7 @@ const AR: BlogPost = {
       heading: 'المسار: مطار CMN إلى مراكش خطوة بخطوة',
       paragraphs: [
         'اخرج من مواقف المطار واتبع لافتات "طريق سريع / A7 / مراكش". ستنضم للطريق السريع في 5 دقائق. A7 يمتد جنوباً مباشرةً من الدار البيضاء إلى مراكش — بدون تقاطعات معقدة. برمج "مراكش المدينة" على خرائط Google قبل المغادرة.',
-        'أول نقطة دفع الرسوم تظهر بعد حوالي 20 كم من المطار. ادفع نقداً — 78 درهم إجمالاً. احتفظ بأوراق نقدية صغيرة: أوراق 50 و100 درهم مثالية. ينتهي الطريق السريع عند مفترق مراكش الشمال — اتبع "وسط المدينة" أو عنوان رياضك.',
+        'أول نقطة دفع الرسوم تظهر بعد حوالي 20 كم من المطار. ادفع نقداً — 83-89 درهماً حسب جدول ADM (النواصر - مراكش حسب المخرج). احتفظ بأوراق نقدية صغيرة: أوراق 50 و100 درهم مثالية. ينتهي الطريق السريع عند مفترق مراكش الشمال — اتبع "وسط المدينة" أو عنوان رياضك.',
       ],
       callout: {
         label: '🇲🇦 نصيحة محلية',
@@ -360,7 +372,7 @@ const AR: BlogPost = {
         caption: 'تفصيل كامل للتكاليف — CMN إلى مراكش بالسيارة 2026',
         headers: ['بند التكلفة', 'درهم', 'يورو', 'ملاحظات'],
         rows: [
-          ['رسوم الطريق السريع (A7)', '78 درهم', '7.10€', 'تُدفع نقداً عند نقاط الدفع'],
+          ['رسوم الطريق السريع (A7)', '83-89 درهماً', '8€', 'تُدفع نقداً عند نقاط الدفع'],
           ['الوقود — سيارة اقتصادية (كليو/ساندرو)', '~130 درهم', '12€', 'بمعدل 6 لتر/100كم بـ14 درهم/لتر'],
           ['الوقود — SUV (داشيا دوستر)', '~180 درهم', '16€', 'بمعدل 8 لتر/100كم'],
           ['الوقود — 7 ركاب (لودجي)', '~200 درهم', '18€', 'بمعدل 9 لتر/100كم'],
@@ -420,6 +432,12 @@ const AR: BlogPost = {
         body: 'لا تترك أبداً أغراضاً ثمينة ظاهرة في سيارة مركونة بمراكش. استخدم المواقف المحروسة حتى للتوقفات القصيرة — 5–10 درهم لبضع ساعات، 20–30 درهم ليلاً.',
       },
     },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -428,7 +446,7 @@ const AR: BlogPost = {
     },
     {
       question: 'كم يكلف القيادة من مطار الدار البيضاء إلى مراكش؟',
-      answer: 'رسوم الطريق السريع: 78 درهم (7.10€). الوقود لسيارة اقتصادية: حوالي 130 درهم (12€). إجمالي تكلفة القيادة: حوالي 208 درهم (19€)، دون تأجير السيارة.',
+      answer: 'رسوم الطريق السريع: 83-89 درهماً. الوقود لسيارة اقتصادية: حوالي 130 درهم (12€). إجمالي تكلفة القيادة: حوالي 208 درهم (19€)، دون تأجير السيارة.',
     },
     {
       question: 'هل من السهل القيادة من مطار الدار البيضاء إلى مراكش؟',

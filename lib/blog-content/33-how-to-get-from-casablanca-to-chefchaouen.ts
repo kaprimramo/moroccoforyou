@@ -105,6 +105,12 @@ const EN: BlogPost = {
         body: 'Click the link below to connect instantly with our terminal manager on duty. Lock in your zero-deposit rental car with full all-inclusive coverage. Free personalized pickup right at the Casablanca Airport (CMN) arrival gates. 🟢 [Click Here to Chat on WhatsApp](https://wa.me/212634276534?text=Hi%20MoroccoForYou%20I%20want%20to%20rent%20a%20car%20from%20Casablanca%20Airport%20to%20drive%20to%20Chefchaouen) or send a direct text message to: +212 634 276 534',
       },
     },
+    {
+      heading: 'Plan the Rest of Your Drive',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -209,6 +215,12 @@ const FR: BlogPost = {
         body: 'Cliquez sur le lien ci-dessous pour planifier votre livraison gratuite avec notre responsable à l’Aéroport de Casablanca (CMN). Zéro caution, zéro stress. 🟢 [Cliquez ici pour chatter sur WhatsApp](https://wa.me/212634276534?text=Bonjour%20MoroccoForYou%20je%20souhaite%20louer%20une%20voiture%20de%20Casablanca%20a%20Chefchaouen) ou envoyez un message au : +212 634 276 534',
       },
     },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -307,6 +319,12 @@ const AR: BlogPost = {
         label: '💬 تواصل فوري عبر الواتساب: احجز سيارتك وتجنب المفاجآت',
         body: 'اضغط على الرابط أدناه للتحدث مباشرة مع مدير الصالة بالمطار. أمن حجزك الآن مع ميزة الإعفاء من الوديعة المالية والتوصيل المجاني لبوابة المطار (CMN). 🟢 [اضغط هنا للمحادثة الفورية عبر الواتساب](https://wa.me/212634276534?text=مرحبا%20MoroccoForYou%20أرغب%20في%20حجز%20سيارة%20من%20مطار%20كازا%20للتوجه%20إلى%20شيفشاون) أو راسلنا مباشرة على الرقم: +212 634 276 534',
       },
+    },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-shafshawan/">دليل شفشاون</a>، <a href="/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
     },
   ],
   faqs: [

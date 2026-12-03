@@ -249,7 +249,7 @@ const EN: BlogPost = {
   peopleAlsoAsk: [
     { question: 'Is Casablanca safe for tourists?', answer: 'Yes — Casablanca is generally safe for tourists with standard urban precautions. The main tourist areas (Corniche, Hassan II Mosque, city centre, Maarif) are well-policed and well-lit. Exercise normal awareness around the old medina and avoid poorly-lit alleys at night. Casablanca has less aggressive souk vendor culture than Marrakech — most visitors find it easier to navigate independently.' },
     { question: 'What is Casablanca famous for in Morocco?', answer: 'Casablanca is famous for the Hassan II Mosque (one of the world\'s largest), its Art Deco colonial architecture, the Corniche beachfront, Rick\'s Café (inspired by the 1942 film), and as Morocco\'s economic and business capital. It is also known internationally for the 1942 Humphrey Bogart film — though the film was shot entirely in Hollywood.' },
-    { question: 'How far is Casablanca from Marrakech?', answer: 'Casablanca to Marrakech is 240 km by the A7 motorway — approximately 2 hours 30 minutes to 3 hours driving. The toll is approximately 78 MAD (€7). A MoroccoForYou rental car picked up at CMN airport makes the Casablanca–Marrakech connection the most flexible and convenient option for most travelers.' },
+    { question: 'How far is Casablanca from Marrakech?', answer: 'Casablanca to Marrakech is 240 km by the A7 motorway — approximately 2 hours 30 minutes to 3 hours driving. The toll is 83-89 MAD on ADM’s grid. A MoroccoForYou rental car picked up at CMN airport makes the Casablanca–Marrakech connection the most flexible and convenient option for most travelers.' },
   ],
   relatedDestinations: ['casablanca', 'rabat', 'marrakech', 'agadir'],
   relatedPosts: ['casablanca-airport-car-rental', 'things-to-do-in-casablanca-one-day', 'casablanca-to-rabat-by-car', 'casablanca-to-agadir-by-car', 'best-car-to-rent-in-casablanca-morocco'],
@@ -499,7 +499,7 @@ const FR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'Casablanca est-elle sûre pour les touristes ?', answer: 'Oui — Casablanca est généralement sûre pour les touristes avec des précautions urbaines standard. Les zones touristiques principales (Corniche, Mosquée Hassan II, centre-ville, Maârif) sont bien surveillées et bien éclairées. Casablanca a moins de culture vendeur agressive que Marrakech.' },
     { question: 'Pour quoi Casablanca est-elle célèbre au Maroc ?', answer: 'Casablanca est célèbre pour la Mosquée Hassan II, son architecture coloniale Art Déco, la Corniche, Rick\'s Café et comme capitale économique et commerciale du Maroc. Elle est aussi connue internationalement pour le film de 1942 avec Humphrey Bogart — bien que le film ait été entièrement tourné à Hollywood.' },
-    { question: 'Quelle est la distance entre Casablanca et Marrakech ?', answer: 'Casablanca à Marrakech fait 240 km via l\'autoroute A7 — environ 2h30 à 3h de trajet. Le péage est d\'environ 78 MAD (7€). Une voiture de location MoroccoForYou prise à l\'aéroport CMN rend la connexion Casablanca–Marrakech la plus flexible et pratique.' },
+    { question: 'Quelle est la distance entre Casablanca et Marrakech ?', answer: 'Casablanca à Marrakech fait 240 km via l\'autoroute A7 — environ 2h30 à 3h de trajet. Le péage est d\'de 83 à 89 MAD selon la grille ADM. Une voiture de location MoroccoForYou prise à l\'aéroport CMN rend la connexion Casablanca–Marrakech la plus flexible et pratique.' },
   ],
   relatedDestinations: ['casablanca', 'rabat', 'marrakech', 'agadir'],
   relatedPosts: ['location-voiture-aeroport-casablanca-cmn', 'que-faire-a-casablanca-en-une-journee', 'casablanca-rabat-en-voiture', 'casablanca-agadir-en-voiture', 'meilleure-voiture-louer-casablanca-maroc'],
@@ -748,7 +748,7 @@ const AR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'هل الدار البيضاء آمنة للسياح؟', answer: 'نعم — الدار البيضاء آمنة بشكل عام للسياح مع احتياطات حضرية عادية. المناطق السياحية الرئيسية (الكورنيش، مسجد الحسن الثاني، وسط المدينة، المعاريف) مراقبة جيداً ومضاءة. الدار البيضاء لديها ثقافة ضغط بائع أسواق أقل عدوانية من مراكش.' },
     { question: 'بماذا تشتهر الدار البيضاء في المغرب؟', answer: 'تشتهر الدار البيضاء بمسجد الحسن الثاني، وعمارتها الاستعمارية الآر ديكو، والكورنيش، وريك كافيه وعاصمتها الاقتصادية والتجارية للمغرب. معروفة دولياً أيضاً بفيلم هامفري بوغارت 1942 — رغم أن الفيلم صُوِّر كلياً في هوليوود.' },
-    { question: 'ما المسافة بين الدار البيضاء ومراكش؟', answer: 'الدار البيضاء إلى مراكش 240 كم عبر الطريق السريع A7 — حوالي 2.5 إلى 3 ساعات قيادة. الرسوم حوالي 78 درهم (7€). سيارة إيجار MoroccoForYou تُستلم من مطار CMN تجعل رابط الدار البيضاء–مراكش الخيار الأكثر مرونة وعملية.' },
+    { question: 'ما المسافة بين الدار البيضاء ومراكش؟', answer: 'الدار البيضاء إلى مراكش 240 كم عبر الطريق السريع A7 — حوالي 2.5 إلى 3 ساعات قيادة. الرسوم 83-89 درهماً حسب جدول ADM. سيارة إيجار MoroccoForYou تُستلم من مطار CMN تجعل رابط الدار البيضاء–مراكش الخيار الأكثر مرونة وعملية.' },
   ],
   relatedDestinations: ['casablanca', 'rabat', 'marrakech', 'agadir'],
   relatedPosts: ['istajar-sayyara-matar-dar-al-bayda-cmn', 'ma-tafal-fi-dar-al-bayda-fi-yawm-wahid', 'min-dar-al-bayda-ila-al-ribat-bis-sayyara', 'min-dar-al-bayda-ila-agadir-bis-sayyara', 'afdal-sayyara-listajar-fi-dar-al-bayda'],

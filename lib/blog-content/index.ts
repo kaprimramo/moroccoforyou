@@ -85,3 +85,4 @@ import './80-rabat-airport-to-city-centre';
 import './81-rabat-to-fes-by-car';
 import './82-rabat-to-chefchaouen-by-car';
 import './83-rabat-to-tangier-by-car';
+import './84-morocco-motorway-tolls';

@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-08-19',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
-  intro: 'Quick answer: Rabat has approximately 1,387 hotels, with the Ville Nouvelle (modern city centre) as the go-to area for convenience — close to attractions, restaurants and shops, and offering everything from budget-friendly options to international 4-star chains. For beachfront luxury, Harhoura south of the city hosts standout resort properties like Conrad Rabat Arzana. Fairmont La Marina Rabat Sale consistently posts the strongest guest ratings (8.9-9.4/10), while ONOMO Hotel Rabat Terminus offers reliable 4-star comfort in a historic, century-old building right on Avenue Mohammed V. This guide compares real 2026 prices and ratings so you can book with confidence.',
+  intro: 'Quick answer: Rabat has approximately 1,387 hotels, with the Ville Nouvelle (modern city centre) as the go-to area for convenience — close to attractions, restaurants and shops, and offering everything from budget-friendly options to international 4-star chains. For beachfront luxury, Harhoura south of the city hosts standout resort properties like Conrad Rabat Arzana. Fairmont La Marina Rabat Sale consistently posts the strongest guest ratings (8.9-9.4/10), while ONOMO Hotel Rabat Terminus offers reliable 4-star comfort in a historic, century-old building right on Avenue Mohammed V. This guide compares real 2026 prices and ratings so you can book with confidence. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.',
   sections: [
     {
       heading: 'Rabat Accommodation Areas — Quick Overview',
@@ -89,10 +89,10 @@ const EN: BlogPost = {
     },
     {
       heading: 'Getting to Rabat and Your Hotel',
-      paragraphs: ['For the full picture on reaching Rabat, whether flying into Rabat-Sale Airport or driving from Casablanca, see our complete guides.'],
+      paragraphs: ['For the full picture on reaching Rabat, whether flying into Rabat-Sale Airport or driving from Casablanca, see our complete guides. Flying in? See <a href="/blog/how-to-get-from-rabat-airport-to-city-centre/">Rabat-Salé Airport to the city centre</a> for official taxi fares and the 25 MAD bus, or <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport</a>.'],
       callout: {
         label: '🚗 Renting a Car for Your Rabat Trip',
-        body: 'We arrange rental cars with free meet & greet at Rabat-Sale Airport (RBA) or Casablanca Airport (CMN) — economy from MAD 250/day (€23). See our full <a href="/blog/rabat-travel-guide">Rabat Travel Guide</a> and <a href="/blog/location-voiture-aeroport-rabat-rba">Rabat Airport Guide</a>, or message us on WhatsApp: <a href="https://wa.me/212634276534">+212 634 276 534</a>',
+        body: 'We arrange rental cars with free meet & greet at Rabat-Sale Airport (RBA) or Casablanca Airport (CMN) — economy from MAD 250/day (€23). See our full <a href="/blog/rabat-travel-guide">Rabat Travel Guide</a> and <a href="/blog/rabat-airport-guide-rba">Rabat Airport Guide</a>, or message us on WhatsApp: <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
   ],
@@ -142,7 +142,7 @@ const FR: BlogPost = {
   updatedISO: '2026-08-19',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
-  intro: 'Réponse rapide : Rabat compte environ 1 387 hôtels, avec la Ville Nouvelle (centre-ville moderne) comme zone la plus pratique — proche des attractions, restaurants et boutiques. Pour le luxe en bord de mer, Harhoura au sud de la ville accueille des propriétés resort remarquables comme Conrad Rabat Arzana. Fairmont La Marina Rabat Salé affiche constamment les notes clients les plus fortes (8,9-9,4/10).',
+  intro: 'Réponse rapide : Rabat compte environ 1 387 hôtels, avec la Ville Nouvelle (centre-ville moderne) comme zone la plus pratique — proche des attractions, restaurants et boutiques. Pour le luxe en bord de mer, Harhoura au sud de la ville accueille des propriétés resort remarquables comme Conrad Rabat Arzana. Fairmont La Marina Rabat Salé affiche constamment les notes clients les plus fortes (8,9-9,4/10). Si vous atterrissez à Rabat-Salé, vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l\'aéroport Rabat-Salé (RBA)</a> avec MoroccoForYou Cars, remise aux arrivées.',
   sections: [
     {
       heading: 'Zones d\'Hébergement à Rabat — Aperçu Rapide',
@@ -208,7 +208,7 @@ const FR: BlogPost = {
     },
     {
       heading: 'Rejoindre Rabat et Votre Hôtel',
-      paragraphs: ['Pour le tableau complet sur comment rejoindre Rabat, voir nos guides complets.'],
+      paragraphs: ['Pour le tableau complet sur comment rejoindre Rabat, voir nos guides complets. En avion ? Voir <a href="/blog/aeroport-rabat-sale-centre-ville-taxi-bus-tram/">aéroport Rabat-Salé - centre-ville</a> pour les tarifs taxi officiels et le bus à 25 MAD, ou <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l\'aéroport de Rabat</a>.'],
       callout: {
         label: '🚗 Louer une Voiture pour Votre Voyage à Rabat',
         body: 'Nous organisons des locations avec accueil gratuit à l\'aéroport de Rabat-Salé (RBA) ou Casablanca (CMN) — économique dès MAD 250/jour (23€). Voir notre <a href="/blog/guide-voyage-rabat">Guide Voyage Rabat</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
@@ -246,7 +246,7 @@ const AR: BlogPost = {
   updatedISO: '2026-08-19',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
-  intro: 'إجابة سريعة: تضم الرباط حوالي 1,387 فندقاً، مع المدينة الجديدة كالمنطقة الأكثر عملية — قرب المعالم والمطاعم والمحلات. للفخامة البحرية، تستضيف بحرحورة جنوب المدينة عقارات منتجع بارزة كـكونراد الرباط أرزانة. فيرمونت لا مارينا الرباط سلا يحقق باستمرار أقوى تقييمات (8.9-9.4/10).',
+  intro: 'إجابة سريعة: تضم الرباط حوالي 1,387 فندقاً، مع المدينة الجديدة كالمنطقة الأكثر عملية — قرب المعالم والمطاعم والمحلات. للفخامة البحرية، تستضيف بحرحورة جنوب المدينة عقارات منتجع بارزة كـكونراد الرباط أرزانة. فيرمونت لا مارينا الرباط سلا يحقق باستمرار أقوى تقييمات (8.9-9.4/10). إذا كنت ستصل إلى مطار الرباط-سلا، يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا (RBA)</a> مع MoroccoForYou Cars وتسلّمها عند الوصول.',
   sections: [
     {
       heading: 'مناطق الإقامة بالرباط — نظرة سريعة',
@@ -311,7 +311,7 @@ const AR: BlogPost = {
     },
     {
       heading: 'الوصول للرباط وفندقك',
-      paragraphs: ['للصورة الكاملة عن الوصول للرباط، راجع أدلتنا الشاملة.'],
+      paragraphs: ['للصورة الكاملة عن الوصول للرباط، راجع أدلتنا الشاملة. ستصل بالطائرة؟ اطلع على <a href="/blog/min-matar-al-ribat-sala-ila-wasat-al-madina/">من مطار الرباط-سلا إلى وسط المدينة</a> لتعرفة التاكسي الرسمية وحافلة 25 درهماً، أو <a href="/ar/rent-a-car/rabat-airport/">استأجر سيارة في مطار الرباط</a>.'],
       callout: {
         label: '🚗 استأجر سيارة لرحلتك للرباط',
         body: 'نرتب تأجير سيارات باستقبال مجاني بمطار الرباط-سلا (RBA) أو الدار البيضاء (CMN) — من MAD 250/يوم (23€). راجع <a href="/blog/dalil-safar-ribat">دليل السفر للرباط</a>، أو راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',

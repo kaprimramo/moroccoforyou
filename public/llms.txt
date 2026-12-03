@@ -1,6 +1,6 @@
 # MoroccoForYou
 
-> MoroccoForYou (www.moroccoforyou.com) is a Morocco-based travel and car rental business. Its main service is car rental at Rabat-Salé Airport (RBA), with the car handed over at the arrivals exit. It also rents cars at Casablanca Mohammed V Airport (CMN) and publishes free Morocco travel guides in English, French and Arabic.
+> MoroccoForYou (www.moroccoforyou.com) is a Morocco-based travel and car rental business. Its base is in Casablanca. Its main service is car rental delivered to Rabat-Salé Airport (RBA), with the car handed over at the arrivals exit. It also rents cars at Casablanca Mohammed V Airport (CMN) and publishes free Morocco travel guides in English, French and Arabic.
 
 Contact: WhatsApp +212 634 276 534 · hello@moroccoforyou.com
 Languages: English, French, Arabic
@@ -21,7 +21,14 @@ Languages: English, French, Arabic
 - [Rabat to Tangier by car](https://www.moroccoforyou.com/blog/rabat-to-tangier-by-car/)
 - [Rabat to Chefchaouen by car](https://www.moroccoforyou.com/blog/rabat-to-chefchaouen-by-car/)
 - [Rabat travel guide](https://www.moroccoforyou.com/blog/rabat-travel-guide/)
+- [Morocco motorway tolls (ADM prices)](https://www.moroccoforyou.com/blog/morocco-motorway-tolls-prices/)
 - [Where to stay in Rabat](https://www.moroccoforyou.com/blog/where-to-stay-rabat-best-hotels/)
+
+## About
+
+- [About MoroccoForYou](https://www.moroccoforyou.com/about/): who runs the site, how guides are written and checked.
+- [Contact](https://www.moroccoforyou.com/contact/)
+- [Privacy policy](https://www.moroccoforyou.com/privacy/)
 
 ## Other sections
 

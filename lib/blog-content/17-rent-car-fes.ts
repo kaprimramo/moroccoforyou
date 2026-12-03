@@ -124,6 +124,12 @@ const EN: BlogPost = {
         'Fes → Tangier: adds 500 MAD. Drive via Chefchaouen for the most scenic route.',
       ],
     },
+    {
+      heading: 'Plan the Rest of Your Trip',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/fes-travel-guide/">Fes travel guide</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -274,6 +280,12 @@ const FR: BlogPost = {
         'Fès → Tanger : supplément 500 MAD. Via Chefchaouen pour l\'itinéraire le plus pittoresque.',
       ],
     },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/guide-voyage-fes/">guide de Fès</a>, <a href="/blog/rabat-fes-en-voiture/">Rabat Fès en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -422,6 +434,12 @@ const AR: BlogPost = {
         'استئجار ذهاب فقط (استلام من فاس، تسليم في مراكش أو الدار البيضاء أو طنجة) متوفر من معظم الوكالات مع رسوم إضافية 400–700 درهم (37–64€). أكثر مسارات ذهاب فقط شيوعاً من FEZ:',
         'فاس → مراكش: شائع جداً، يضاف حوالي 500 درهم. اصل لفاس، قُد جنوباً عبر جبال الأطلس والصحراء، سلّم في مراكش. الحلقة الكلاسيكية للمغرب.',
         'فاس → طنجة: يضاف 500 درهم. عبر شفشاون للمسار الأكثر جمالاً.',
+      ],
+    },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/dalil-safar-fas/">دليل فاس</a>، <a href="/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
       ],
     },
   ],

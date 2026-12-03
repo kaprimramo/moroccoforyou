@@ -46,10 +46,10 @@ const EN: BlogPost = {
         caption: 'Direct motorway route: Marrakech to Fes — costs and times',
         headers: ['Segment', 'Distance', 'Drive time', 'Toll cost (MAD)'],
         rows: [
-          ['Marrakech → Casablanca (A7)', '240 km', '2h30', '78 MAD (€7)'],
-          ['Casablanca → Rabat (A1)', '90 km', '1h', '33 MAD (€3)'],
-          ['Rabat → Fes (A2)', '200 km', '2h', '70 MAD (€6.50)'],
-          ['Total', '530 km', '5h30–6h', '181 MAD (€16.50)'],
+          ['Marrakech → Casablanca (A7)', '240 km', '2h30', '83-89 MAD'],
+          ['Casablanca → Rabat (A1)', '90 km', '1h', '25 MAD'],
+          ['Rabat → Fes (A2)', '200 km', '2h', '52 MAD'],
+          ['Total', '530 km', '5h30–6h', '160-166 MAD'],
         ],
       },
       callout: {
@@ -142,6 +142,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the Rest of Your Drive',
+      paragraphs: [
+        'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/fes-travel-guide/">Fes travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -215,10 +221,10 @@ const FR: BlogPost = {
         caption: 'Route autoroute directe : Marrakech à Fès — coûts et durées',
         headers: ['Tronçon', 'Distance', 'Durée', 'Péage (MAD)'],
         rows: [
-          ['Marrakech → Casablanca (A7)', '240 km', '2h30', '78 MAD (7€)'],
-          ['Casablanca → Rabat (A1)', '90 km', '1h', '33 MAD (3€)'],
-          ['Rabat → Fès (A2)', '200 km', '2h', '70 MAD (6,50€)'],
-          ['Total', '530 km', '5h30–6h', '181 MAD (16,50€)'],
+          ['Marrakech → Casablanca (A7)', '240 km', '2h30', '83-89 MAD'],
+          ['Casablanca → Rabat (A1)', '90 km', '1h', '25 MAD'],
+          ['Rabat → Fès (A2)', '200 km', '2h', '52 MAD'],
+          ['Total', '530 km', '5h30–6h', '160-166 MAD'],
         ],
       },
       callout: {
@@ -311,6 +317,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour Préparer la Suite',
+      paragraphs: [
+        'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-fes/">guide de Fès</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -384,10 +396,10 @@ const AR: BlogPost = {
         caption: 'الطريق السريع المباشر: مراكش إلى فاس — التكاليف والأوقات',
         headers: ['القطعة', 'المسافة', 'وقت القيادة', 'رسوم الطريق (درهم)'],
         rows: [
-          ['مراكش → الدار البيضاء (A7)', '240 كم', '2.5 ساعة', '78 درهم (7€)'],
-          ['الدار البيضاء → الرباط (A1)', '90 كم', '1 ساعة', '33 درهم (3€)'],
-          ['الرباط → فاس (A2)', '200 كم', '2 ساعة', '70 درهم (6.50€)'],
-          ['المجموع', '530 كم', '5.5–6 ساعات', '181 درهم (16.50€)'],
+          ['مراكش → الدار البيضاء (A7)', '240 كم', '2.5 ساعة', '83-89 درهماً'],
+          ['الدار البيضاء → الرباط (A1)', '90 كم', '1 ساعة', '25 درهماً'],
+          ['الرباط → فاس (A2)', '200 كم', '2 ساعة', '52 درهماً'],
+          ['المجموع', '530 كم', '5.5–6 ساعات', '160-166 درهماً'],
         ],
       },
       callout: {
@@ -479,6 +491,12 @@ const AR: BlogPost = {
           ['ميدلت → فاس عبر إفران', 'جيد', 'سهل', '✅ مناسب'],
         ],
       },
+    },
+    {
+      heading: 'للتخطيط لبقية الرحلة',
+      paragraphs: [
+        'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-fas/">دليل فاس</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
     },
   ],
   faqs: [

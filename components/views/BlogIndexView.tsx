@@ -7,6 +7,7 @@ import { getBlogPostsByLang, blogPath } from '@/lib/blog';
 import { homePath } from '@/lib/paths';
 import type { Locale } from '@/lib/i18n';
 import { LocaleShell } from '@/components/LocaleShell';
+import { pexelsSrcSet } from '@/lib/img';
 
 const LABELS: Record<Locale, {
   eyebrow: string;
@@ -94,8 +95,13 @@ export function BlogIndexView({ locale }: { locale: Locale }) {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={p.coverImage}
+                    srcSet={pexelsSrcSet(p.coverImage, [480, 800])}
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                     alt={p.coverAlt ?? p.title}
+                    width={800}
+                    height={500}
                     loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition group-hover:scale-105"
                   />
                 </div>

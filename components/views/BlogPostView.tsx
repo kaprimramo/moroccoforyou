@@ -24,6 +24,7 @@ import { destinationPath, homePath } from '@/lib/paths';
 import { localizedUrl, type Locale } from '@/lib/i18n';
 import { notFound } from 'next/navigation';
 import { LocaleShell } from '../LocaleShell'; // 👈 Zدنا l-import dyal l-Shell dyalk hna (9add l-path ila b3id)
+import { pexelsSrcSet } from '@/lib/img';
 
 type Params = { slug: string };
 
@@ -218,7 +219,12 @@ export function BlogPostView({
         <div className="mt-8 aspect-[16/9] overflow-hidden rounded-2xl bg-brand-sand">
           <img
             src={post.coverImage}
+            srcSet={pexelsSrcSet(post.coverImage)}
+            sizes="(min-width: 1024px) 1024px, 100vw"
             alt={post.coverAlt ?? post.title}
+            width={1600}
+            height={900}
+            fetchPriority="high"
             className="h-full w-full object-cover"
           />
         </div>
@@ -368,8 +374,13 @@ export function BlogPostView({
                   <div className="aspect-[16/10] overflow-hidden bg-brand-sand">
                     <img
                       src={p.coverImage}
+                      srcSet={pexelsSrcSet(p.coverImage, [480, 800])}
+                      sizes="(min-width: 640px) 33vw, 100vw"
                       alt={p.coverAlt ?? p.title}
+                      width={800}
+                      height={500}
                       loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover transition group-hover:scale-105"
                     />
                   </div>

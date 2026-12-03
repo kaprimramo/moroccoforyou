@@ -28,7 +28,7 @@ const EN: BlogPost = {
     {
       heading: 'Should you do Fes medina self-guided or with a guide?',
       paragraphs: [
-        'For first-time visitors to [Fes](/destinations/fes/), we recommend a 4-hour licensed guide on day 1 (MAD 250–350 / £20–28) to learn the layout, then self-guided exploration on day 2 and beyond. Going pure self-guided from day one is possible but you will lose time finding the major monuments, and you will get more attention from touts trying to "help".',
+        'For first-time visitors to <a href="/destinations/fes/">Fes</a>, we recommend a 4-hour licensed guide on day 1 (MAD 250–350 / £20–28) to learn the layout, then self-guided exploration on day 2 and beyond. Going pure self-guided from day one is possible but you will lose time finding the major monuments, and you will get more attention from touts trying to "help".',
         'This guide assumes you have at least a basic sense of where the main gates are. The route is designed to be doable as a first-day self-guided walk if you’re willing to use Google Maps liberally and not panic when you get briefly lost (which you will).',
       ],
       callout: {
@@ -161,7 +161,7 @@ const FR: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
   intro:
-    'Une visite libre de la médina de [Fès](/destinations/fes/) en 2026 est tout à fait réalisable — et souvent plus agréable au jour 2 après une demi-journée avec guide officiel le jour 1. L’itinéraire ci-dessous est une marche de 4 heures sur l’artère principale Talaa Kebira, depuis Bab Boujloud (la porte bleue) jusqu’aux tanneries Chouara et retour, avec 7 arrêts incontournables, prix réels 2026 et la phrase exacte à dire pour refuser le classique "les tanneries sont fermées aujourd’hui". Téléchargez la carte sur votre téléphone avant — le GPS rame dans les ruelles.',
+    'Une visite libre de la médina de <a href="/fr/destinations/fes/">Fès</a> en 2026 est tout à fait réalisable — et souvent plus agréable au jour 2 après une demi-journée avec guide officiel le jour 1. L’itinéraire ci-dessous est une marche de 4 heures sur l’artère principale Talaa Kebira, depuis Bab Boujloud (la porte bleue) jusqu’aux tanneries Chouara et retour, avec 7 arrêts incontournables, prix réels 2026 et la phrase exacte à dire pour refuser le classique "les tanneries sont fermées aujourd’hui". Téléchargez la carte sur votre téléphone avant — le GPS rame dans les ruelles.',
   sections: [
     {
       heading: 'Visite libre ou guide officiel ?',
@@ -299,7 +299,7 @@ const AR: BlogPost = {
   author: 'فريق MoroccoForYou',
   readingMinutes: 12,
   intro:
-    'جولة حرة في مدينة [فاس](/destinations/fes/) العتيقة في 2026 ممكنة تمامًا — وغالبًا أمتع في اليوم الثاني بعد نصف يوم مع مرشد مرخّص في اليوم الأول. المسار التالي مشي 4 ساعات على الشريان الرئيس طلعة الكبيرة من باب بوجلود (الباب الأزرق) إلى مدابغ شوارة وعودة، بسبع محطات لا تُفوّت، وبأسعار 2026 الحقيقية، وبالعبارة الدقيقة لرفض الحيلة الشهيرة «المدابغ مغلقة اليوم». حمّل الخريطة على هاتفك قبل الدخول — GPS يضعف داخل الأزقة.',
+    'جولة حرة في مدينة <a href="/ar/destinations/fes/">فاس</a> العتيقة في 2026 ممكنة تمامًا — وغالبًا أمتع في اليوم الثاني بعد نصف يوم مع مرشد مرخّص في اليوم الأول. المسار التالي مشي 4 ساعات على الشريان الرئيس طلعة الكبيرة من باب بوجلود (الباب الأزرق) إلى مدابغ شوارة وعودة، بسبع محطات لا تُفوّت، وبأسعار 2026 الحقيقية، وبالعبارة الدقيقة لرفض الحيلة الشهيرة «المدابغ مغلقة اليوم». حمّل الخريطة على هاتفك قبل الدخول — GPS يضعف داخل الأزقة.',
   sections: [
     {
       heading: 'حرة أم مع مرشد؟',

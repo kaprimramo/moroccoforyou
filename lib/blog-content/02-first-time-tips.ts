@@ -62,7 +62,7 @@ const EN: BlogPost = {
     {
       heading: 'Food safety and what to actually eat',
       paragraphs: [
-        'Moroccan food is mostly very safe — tagines simmer for hours, breads come hot from the oven, and busy stalls in [Marrakech](/destinations/marrakech/)’s Jemaa el-Fnaa turn over food too fast for problems. Common-sense rules apply: avoid pre-cut fruit from street carts, drink bottled water (€0.30 per 1.5L), and use the busier stalls (queueing locals are the best signal).',
+        'Moroccan food is mostly very safe — tagines simmer for hours, breads come hot from the oven, and busy stalls in <a href="/destinations/marrakech/">Marrakech</a>’s Jemaa el-Fnaa turn over food too fast for problems. Common-sense rules apply: avoid pre-cut fruit from street carts, drink bottled water (€0.30 per 1.5L), and use the busier stalls (queueing locals are the best signal).',
         'Try at least once: pastilla (sweet-savoury pigeon or chicken pie) in Fes, tangia (slow-cooked beef pot) in Marrakech, fresh sardines grilled at the port in Essaouira, and harira soup anywhere.',
       ],
     },
@@ -89,7 +89,7 @@ const EN: BlogPost = {
     {
       heading: 'Getting around: when to walk, when to taxi, when to drive',
       paragraphs: [
-        'In Marrakech, Fes and Chefchaouen, the medina is car-free and you walk. Petit-taxis cover modern districts and intercity hops within a region. For the long Sahara loop or the Casablanca → Fes → Chefchaouen leg, hire a private driver or [rent a car from Casablanca Airport](/rent-a-car/casablanca-airport/) — the motorway network between Casa, Rabat, Tangier, Fes and Marrakech is excellent.',
+        'In Marrakech, Fes and Chefchaouen, the medina is car-free and you walk. Petit-taxis cover modern districts and intercity hops within a region. For the long Sahara loop or the Casablanca → Fes → Chefchaouen leg, hire a private driver or <a href="/rent-a-car/casablanca-airport/">rent a car from Casablanca Airport</a> — the motorway network between Casa, Rabat, Tangier, Fes and Marrakech is excellent.',
         'Do not drive into the medinas. Park outside the gates (your riad will tell you which one) and let porters meet you.',
       ],
     },
@@ -190,7 +190,7 @@ const FR: BlogPost = {
     {
       heading: 'Manger en sécurité et que goûter',
       paragraphs: [
-        'La cuisine marocaine est globalement très sûre — les tajines mijotent des heures, le pain sort tout chaud, et les stands actifs de Jemaa el-Fna à [Marrakech](/destinations/marrakech/) renouvellent les plats trop vite pour poser problème. Règles de bon sens : évitez les fruits prédécoupés des chariots, buvez en bouteille (3 MAD le 1,5L) et préférez les stands où des Marocains font la queue.',
+        'La cuisine marocaine est globalement très sûre — les tajines mijotent des heures, le pain sort tout chaud, et les stands actifs de Jemaa el-Fna à <a href="/fr/destinations/marrakech/">Marrakech</a> renouvellent les plats trop vite pour poser problème. Règles de bon sens : évitez les fruits prédécoupés des chariots, buvez en bouteille (3 MAD le 1,5L) et préférez les stands où des Marocains font la queue.',
         'À goûter au moins une fois : la pastilla (au pigeon ou au poulet) à Fès, la tangia (jarre de bœuf à l’étuvée) à Marrakech, les sardines fraîches grillées au port à Essaouira, et la harira partout.',
       ],
     },
@@ -217,7 +217,7 @@ const FR: BlogPost = {
     {
       heading: 'Se déplacer : marche, taxi ou voiture ?',
       paragraphs: [
-        'À Marrakech, Fès et [Chefchaouen](/destinations/chefchaouen/), la médina est piétonne, on marche. Les petits taxis couvrent les quartiers modernes et les courts trajets intra-régionaux. Pour la boucle Sahara ou la liaison Casablanca → Fès → Chefchaouen, prenez un chauffeur privé ou [louez une voiture à l’aéroport de Casablanca](/rent-a-car/casablanca-airport/) — le réseau autoroutier Casa-Rabat-Tanger-Fès-Marrakech est excellent.',
+        'À Marrakech, Fès et <a href="/fr/destinations/chefchaouen/">Chefchaouen</a>, la médina est piétonne, on marche. Les petits taxis couvrent les quartiers modernes et les courts trajets intra-régionaux. Pour la boucle Sahara ou la liaison Casablanca → Fès → Chefchaouen, prenez un chauffeur privé ou <a href="/fr/rent-a-car/casablanca-airport/">louez une voiture à l’aéroport de Casablanca</a> — le réseau autoroutier Casa-Rabat-Tanger-Fès-Marrakech est excellent.',
         'Ne conduisez pas dans les médinas. Garez-vous hors des portes (votre riad vous indiquera laquelle) et laissez les porteurs vous accueillir.',
       ],
     },
@@ -319,7 +319,7 @@ const AR: BlogPost = {
       heading: 'الأكل الحلال وسلامة الطعام',
       paragraphs: [
         'كل الأكل في المغرب حلال افتراضيًا — لا حاجة للسؤال في المطاعم العادية. اللحوم تُذبح وفق الشريعة. تجنّب فقط المطاعم الفرنسية الراقية في الفنادق الكبرى إن كانت تقدّم لحم خنزير ضمن قائمتها (ستجد إشارة واضحة).',
-        'الطاجين والكسكس وحساء الحريرة آمنة جدًا لأنها تطبخ ساعات. تجنّب الفواكه المقطّعة من العربات وتشرب الماء المعدني (3 درهم/قارورة 1.5 لتر). جرّب على الأقل: البسطيلة في [فاس](/destinations/fes/)، الطنجية في [مراكش](/destinations/marrakech/)، السردين المشوي على ميناء الصويرة، والحريرة في أي مكان.',
+        'الطاجين والكسكس وحساء الحريرة آمنة جدًا لأنها تطبخ ساعات. تجنّب الفواكه المقطّعة من العربات وتشرب الماء المعدني (3 درهم/قارورة 1.5 لتر). جرّب على الأقل: البسطيلة في <a href="/ar/destinations/fes/">فاس</a>، الطنجية في <a href="/ar/destinations/marrakech/">مراكش</a>، السردين المشوي على ميناء الصويرة، والحريرة في أي مكان.',
       ],
     },
     {
@@ -352,7 +352,7 @@ const AR: BlogPost = {
     {
       heading: 'التنقّل: مشيًا أم تاكسي أم سيارة؟',
       paragraphs: [
-        'في مراكش وفاس وشفشاون، المدينة العتيقة بلا سيارات وتُمشى. سيارات الأجرة الصغيرة تغطي الأحياء الحديثة والتنقلات داخل الإقليم. لحلقة الصحراء أو الانتقال من الدار البيضاء إلى فاس فشفشاون، خذ سائقًا خاصًا أو [استأجر سيارة من مطار الدار البيضاء](/rent-a-car/casablanca-airport/) — شبكة الطرق السيارة بين الدار البيضاء والرباط وطنجة وفاس ومراكش ممتازة.',
+        'في مراكش وفاس وشفشاون، المدينة العتيقة بلا سيارات وتُمشى. سيارات الأجرة الصغيرة تغطي الأحياء الحديثة والتنقلات داخل الإقليم. لحلقة الصحراء أو الانتقال من الدار البيضاء إلى فاس فشفشاون، خذ سائقًا خاصًا أو <a href="/ar/rent-a-car/casablanca-airport/">استأجر سيارة من مطار الدار البيضاء</a> — شبكة الطرق السيارة بين الدار البيضاء والرباط وطنجة وفاس ومراكش ممتازة.',
         'لا تدخل بالسيارة إلى المدينة العتيقة. اركن خارج الأبواب (الرياض سيدلّك على الباب الصحيح) ويستقبلك الحمّالون.',
       ],
     },

@@ -43,8 +43,8 @@ const EN: BlogPost = {
     {
       heading: 'The MoroccoForYou Solution: Full Comprehensive Insurance (Zero Excess)',
       paragraphs: [
-        'This is where moroccoforyou.com changes the game. Unlike global brokers who play semantic games with the word "deposit," we operate on absolute transparency. When you book our premium zero-deposit package, you are covered by an **All-Inclusive Comprehensive Insurance (Assurance Tous Risques)**.',
-        'What does this mean in plain English? **Every single scratch, bumper dent, or accidental window crack that happens during your trip is 100% covered.** Because there is zero financial liability on your shoulders, we do not need to lock thousands of Euros on your credit card. You get a stress-free journey from day one.',
+        'This is where moroccoforyou.com changes the game. Unlike global brokers who play semantic games with the word "deposit," we operate on absolute transparency. When you book our premium zero-deposit package, you are covered by an <strong>All-Inclusive Comprehensive Insurance (Assurance Tous Risques)</strong>.',
+        'What does this mean in plain English? <strong>Every single scratch, bumper dent, or accidental window crack that happens during your trip is 100% covered.</strong> Because there is zero financial liability on your shoulders, we do not need to lock thousands of Euros on your credit card. You get a stress-free journey from day one.',
       ],
       callout: {
         label: '🟢 THE GREEN LIGHT: What is Included?',
@@ -79,7 +79,7 @@ const EN: BlogPost = {
       heading: 'No Deposit Car Rental Marrakech & Agadir Delivery Rules',
       paragraphs: [
         'Planning a grand tour across the country? If your itinerary requires collecting your car in Casablanca and returning it for a no deposit car rental marrakech framework, or dropping it off in Agadir, multi-city logistics must be transparent. While global brands charge high hidden one-way cross-city fees, local operators balance fleets smoothly.',
-        'Before heading out on your Moroccan road trip, make sure to read up on our local guidelines like our comprehensive guide on [Morocco Cultural Rules for Couples and Tourists](/blog/morocco-cultural-rules-couples-tourists) to ensure your driving and hotel check-ins go completely smooth.',
+        'Before heading out on your Moroccan road trip, make sure to read up on our local guidelines like our comprehensive guide on <a href="/blog/morocco-cultural-rules-couples-tourists/">Morocco Cultural Rules for Couples and Tourists</a> to ensure your driving and hotel check-ins go completely smooth.',
       ],
     },
     {
@@ -89,7 +89,7 @@ const EN: BlogPost = {
       ],
       callout: {
         label: '💬 CHAT ON WHATSAPP: Skip the Counter Scams Instantly',
-        body: 'Click the link below to chat with our terminal manager right now. Secure your zero-deposit vehicle with 100% comprehensive scratch-and-dent insurance. Free CMN Airport Meet & Greet, clear transparent pricing, and zero paperwork surprises. 🟢 [Click to Chat on WhatsApp](https://wa.me/212634276534?text=Hi%20MoroccoForYou%20I%20want%20to%20book%20a%20car%20with%20no%20deposit%20and%20full%20insurance) or message +212 634 276 534',
+        body: 'Click the link below to chat with our terminal manager right now. Secure your zero-deposit vehicle with 100% comprehensive scratch-and-dent insurance. Free CMN Airport Meet & Greet, clear transparent pricing, and zero paperwork surprises. 🟢 <a href="https://wa.me/212634276534?text=Hi%20MoroccoForYou%20I%20want%20to%20book%20a%20car%20with%20no%20deposit%20and%20full%20insurance">Click to Chat on WhatsApp</a> or message +212 634 276 534',
       },
     },
     {
@@ -178,8 +178,8 @@ const FR: BlogPost = {
     {
       heading: 'Zéro Franchise, Assurance Tous Risques : La Garantie MoroccoForYou',
       paragraphs: [
-        'Pour éviter cette extorsion légale, moroccoforyou.com a mis en place un système basé sur la confiance et la sérénité. Nous incluons d’office une **Assurance Tous Risques complète (Zero Excess)** dans notre formule sans caution.',
-        'Le principe est simple et transparent : **chaque rayure, chaque petit impact sur la carrosserie, un pneu crevé ou un éclat sur le pare-brise est couvert à 100 %**. Puisque vous n’avez aucune responsabilité financière en cas de pépin, nous n’avons aucune raison technique de bloquer des milliers d’euros sur votre compte bancaire. Vous récupérez vos clés en quelques minutes et commencez vos vacances l’esprit léger.',
+        'Pour éviter cette extorsion légale, moroccoforyou.com a mis en place un système basé sur la confiance et la sérénité. Nous incluons d’office une <strong>Assurance Tous Risques complète (Zero Excess)</strong> dans notre formule sans caution.',
+        'Le principe est simple et transparent : <strong>chaque rayure, chaque petit impact sur la carrosserie, un pneu crevé ou un éclat sur le pare-brise est couvert à 100 %</strong>. Puisque vous n’avez aucune responsabilité financière en cas de pépin, nous n’avons aucune raison technique de bloquer des milliers d’euros sur votre compte bancaire. Vous récupérez vos clés en quelques minutes et commencez vos vacances l’esprit léger.',
       ],
       callout: {
         label: '🟢 L’ALTERNATIVE TOUT COMPRIS : Ce qui est inclus',
@@ -207,14 +207,14 @@ const FR: BlogPost = {
       heading: 'Une Question sur votre Voyage ? Discutez avec notre IA Experte du Maroc !',
       paragraphs: [
         'Nous savons que planifier un voyage dans un nouveau pays soulève de nombreuses interrogations qui vont bien au-delà de la simple logistique automobile. Quel itinéraire choisir ? Quelles sont les spécificités de conduite à Casablanca, Marrakech ou Agadir ?',
-        '**Exclusivité MoroccoForYou :** Nous avons intégré sur notre plateforme un **Assistant IA ultra-intelligent et expert du Maroc**. Disponible 24h/24, notre IA possède toutes les réponses à vos questions culturelles, routières et administratives. Que vous vous interrogiez sur l’étiquette locale ou les plus beaux spots hors des sentiers battus, notre IA vous répond instantanément pour vous guider comme un local.',
+        '<strong>Exclusivité MoroccoForYou :</strong> Nous avons intégré sur notre plateforme un <strong>Assistant IA ultra-intelligent et expert du Maroc</strong>. Disponible 24h/24, notre IA possède toutes les réponses à vos questions culturelles, routières et administratives. Que vous vous interrogiez sur l’étiquette locale ou les plus beaux spots hors des sentiers battus, notre IA vous répond instantanément pour vous guider comme un local.',
       ],
     },
     {
       heading: 'Planifiez votre Road Trip de Casablanca à Marrakech sans encombres',
       paragraphs: [
         'Le Maroc se découvre à son propre rythme. Récupérer votre véhicule à Casablanca pour ensuite faire un road trip et le restituer via un service de location de voiture à Marrakech ou Agadir est le choix préféré des voyageurs français. Cela évite la rigidité des transports en commun et les négociations fatigantes avec les grands taxis.',
-        'Avant de prendre la route, nous vous conseillons vivement de jeter un coup d’œil à nos guides pratiques, notamment notre dossier complet sur les [Règles Culturelles au Maroc pour Couples et Touristes](/blog/morocco-cultural-rules-couples-tourists) pour voyager en totale conformité avec les usages locaux.',
+        'Avant de prendre la route, nous vous conseillons vivement de jeter un coup d’œil à nos guides pratiques, notamment notre dossier complet sur les <a href="/fr/blog/maroc-regles-culturelles-couples-touristes/">Règles Culturelles au Maroc pour Couples et Touristes</a> pour voyager en totale conformité avec les usages locaux.',
       ],
     },
     {
@@ -224,7 +224,7 @@ const FR: BlogPost = {
       ],
       callout: {
         label: '💬 RÉSERVATION DIRECTE : Évitez les files d’attente dès maintenant',
-        body: 'Contactez notre gestionnaire de terminal en direct sur WhatsApp. Bloquez votre voiture avec assurance tous risques incluse. Accueil gratuit personnalisé à l’aéroport (CMN). 🟢 [Cliquez ici pour discuter sur WhatsApp](https://wa.me/212634276534?text=Bonjour%20MoroccoForYou%20je%20souhaite%20reserver%20une%20voiture%20sans%20caution%20avec%20assurance%20tous%20risques) ou envoyez un message au +212 634 276 534',
+        body: 'Contactez notre gestionnaire de terminal en direct sur WhatsApp. Bloquez votre voiture avec assurance tous risques incluse. Accueil gratuit personnalisé à l’aéroport (CMN). 🟢 <a href="https://wa.me/212634276534?text=Bonjour%20MoroccoForYou%20je%20souhaite%20reserver%20une%20voiture%20sans%20caution%20avec%20assurance%20tous%20risques">Cliquez ici pour discuter sur WhatsApp</a> ou envoyez un message au +212 634 276 534',
       },
     },
     {
@@ -303,9 +303,9 @@ const AR: BlogPost = {
       heading: 'استقبال ملوكي مخصص لأشقائنا من دول الخليج العربي',
       paragraphs: [
         'نحن في MoroccoForYou ندرك تماماً قيمة الوقت والراحة لعملائنا، لذا صممنا نظام استقبال فريد يضمن لك استلام سيارتك في المطار فور خروجك من بوابة الوصول مباشرة وبدون أي انتظار:',
-        '🇦🇪 **من دولة الإمارات العربية المتحدة إلى المغرب:** نوفر لأشقائنا في الإمارات تجربة استثنائية؛ بمجرد هبوط طائرتك القادمة من دبي أو أبوظبي في مطار محمد الخامس، تجد مندوبنا في انتظارك حاملاً لوحة باسمك لتسليمك مفاتيح سيارتك فوراً، تجسيداً للعلاقات الطيبة والتعامل الراقي المتبادل بين البلدين منذ عقود.',
-        '🇸🇦 **من المملكة العربية السعودية إلى كازابلانكا:** لعملائنا القادمين من الرياض، جدة، أو الدمام، ندرك شغفكم بالتميز والراحة العائلية. سيارتك المختار (سواء كانت عائلية أو اقتصادية) ستكون مجهزة، معقمة، وواقفة أمام بوابة صالة المطار مباشرة، لتنطلق في رحلتك دون تضييع دقيقة واحدة في طوابير الصالات المعقدة.',
-        '🇶🇦 🇰ʷ **من قطر والكويت الحبيبتين:** يسعدنا تقديم الخدمة الفاخرة ذاتها لضيوفنا من الدوحة والكويت؛ حيث نوفر مرونة كاملة في خيارات السداد وتسهيلات إدارية تجعل من قيادتك في ربوع المغرب متعة حقيقية خالية من أية ضغوط بنكية.',
+        '🇦🇪 <strong>من دولة الإمارات العربية المتحدة إلى المغرب:</strong> نوفر لأشقائنا في الإمارات تجربة استثنائية؛ بمجرد هبوط طائرتك القادمة من دبي أو أبوظبي في مطار محمد الخامس، تجد مندوبنا في انتظارك حاملاً لوحة باسمك لتسليمك مفاتيح سيارتك فوراً، تجسيداً للعلاقات الطيبة والتعامل الراقي المتبادل بين البلدين منذ عقود.',
+        '🇸🇦 <strong>من المملكة العربية السعودية إلى كازابلانكا:</strong> لعملائنا القادمين من الرياض، جدة، أو الدمام، ندرك شغفكم بالتميز والراحة العائلية. سيارتك المختار (سواء كانت عائلية أو اقتصادية) ستكون مجهزة، معقمة، وواقفة أمام بوابة صالة المطار مباشرة، لتنطلق في رحلتك دون تضييع دقيقة واحدة في طوابير الصالات المعقدة.',
+        '🇶🇦 🇰ʷ <strong>من قطر والكويت الحبيبتين:</strong> يسعدنا تقديم الخدمة الفاخرة ذاتها لضيوفنا من الدوحة والكويت؛ حيث نوفر مرونة كاملة في خيارات السداد وتسهيلات إدارية تجعل من قيادتك في ربوع المغرب متعة حقيقية خالية من أية ضغوط بنكية.',
       ],
       callout: {
         label: '🟢 الميزة الذهبية: تأمين شامل "توس ريسك" ضد جميع الصدمات',
@@ -333,14 +333,14 @@ const AR: BlogPost = {
       heading: 'استعن بمساعدنا الذكي للاستفسار عن أي معلومة في المغرب',
       paragraphs: [
         'نعلم أن السفر إلى بلد جديد قد يصحبه رغبة في استكشاف تفاصيل ثقافية أو جغرافية دقيقة؛ مثل أفضل مسارات الطرق بين المدن، وأماكن المطاعم العائلية الراقية، أو حتى القوانين الثقافية المحلية.',
-        '**خدمة حصرية مضافة:** وفرنا لكم على منصتنا moroccoforyou.com **مساعداً ذكياً بالذكاء الاصطناعي (AI Assistant)** متاح على مدار الساعة. هذا المساعد مبرمج كخبير محلي ملم بكل تفاصيل المغرب؛ يمكنك سؤاله عن أي معلومة تخطر ببالك وسيجيبك في ثوانٍ معدودة لتسافر بمعرفة وثقة تامة كأنك أحد أهل البلد.',
+        '<strong>خدمة حصرية مضافة:</strong> وفرنا لكم على منصتنا moroccoforyou.com <strong>مساعداً ذكياً بالذكاء الاصطناعي (AI Assistant)</strong> متاح على مدار الساعة. هذا المساعد مبرمج كخبير محلي ملم بكل تفاصيل المغرب؛ يمكنك سؤاله عن أي معلومة تخطر ببالك وسيجيبك في ثوانٍ معدودة لتسافر بمعرفة وثقة تامة كأنك أحد أهل البلد.',
       ],
     },
     {
       heading: 'جولاتكم بين كازا ومراكش بسيارة إيجار مريحة وآمنة',
       paragraphs: [
         'الاستمتاع برحلة برية من الدار البيضاء نحو منتجعات مراكش أو شواطئ أكادير هو الخيار المفضل للأشقاء من الخليج. يغنيكم الـ airport car rental المباشر عن مشقة التنقل بوسائل النقل العامة أو التفاوض المرهق مع سيارات الأجرة.',
-        'وقبل انطلاقكم في جولاتكم الساحرة، ننصحكم بزيارة أدلتنا الثقافية المتميزة، ومن أبرزها دليلنا الشامل حول [القواعد الثقافية بالمغرب للأزواج والسياح](/blog/morocco-cultural-rules-couples-tourists) لضمان إقامة مريحة ومتوافقة تماماً مع الأعراف المحلية المستمدة من روح الضيافة المغربية.',
+        'وقبل انطلاقكم في جولاتكم الساحرة، ننصحكم بزيارة أدلتنا الثقافية المتميزة، ومن أبرزها دليلنا الشامل حول <a href="/ar/blog/al-maghrib-qawanin-thaqafiya-lil-suwwah-wal-azwaj/">القواعد الثقافية بالمغرب للأزواج والسياح</a> لضمان إقامة مريحة ومتوافقة تماماً مع الأعراف المحلية المستمدة من روح الضيافة المغربية.',
       ],
     },
     {
@@ -350,7 +350,7 @@ const AR: BlogPost = {
       ],
       callout: {
         label: '💬 تواصل معنا مباشرة عبر الواتساب واحجز رحلتك بلا قلق',
-        body: 'اضغط على الرابط أدناه للتحدث مباشرة مع مدير الصالة بالمطار. أمن سيارتك الآن مع ميزة الإعفاء من الوديعة المالية والتأمين الشامل الذهبي ضد الصدمات والخدوش. استقبال مجاني مخصص في مطار (CMN). 🟢 [اضغط هنا للمحادثة الفورية عبر الواتساب](https://wa.me/212634276534?text=مرحبا%20MoroccoForYou%20أرغب%20في%20حجز%20سيارة%20تأمين%20شامل%20بدون%20وديعة%20مالية) أو أرسل رسالة نصية للرقم: +212 634 276 534',
+        body: 'اضغط على الرابط أدناه للتحدث مباشرة مع مدير الصالة بالمطار. أمن سيارتك الآن مع ميزة الإعفاء من الوديعة المالية والتأمين الشامل الذهبي ضد الصدمات والخدوش. استقبال مجاني مخصص في مطار (CMN). 🟢 <a href="https://wa.me/212634276534?text=مرحبا%20MoroccoForYou%20أرغب%20في%20حجز%20سيارة%20تأمين%20شامل%20بدون%20وديعة%20مالية">اضغط هنا للمحادثة الفورية عبر الواتساب</a> أو أرسل رسالة نصية للرقم: +212 634 276 534',
       },
     },
     {

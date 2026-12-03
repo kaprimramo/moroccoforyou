@@ -23,7 +23,7 @@ const EN: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
   intro:
-    'The best place to eat in [Marrakech](/destinations/marrakech/) is not the rooftop restaurant your hotel will recommend — it’s the numbered food stalls of Jemaa el-Fnaa at sunset, where steam, lanterns and the call of competing vendors turn dinner into theatre. This 2026 street food guide tells you exactly what to order in Marrakech, which stalls are safe (most of them), what to skip, and how much it really costs. Prices below are real, gathered on a normal Tuesday in May 2026.',
+    'The best place to eat in <a href="/destinations/marrakech/">Marrakech</a> is not the rooftop restaurant your hotel will recommend — it’s the numbered food stalls of Jemaa el-Fnaa at sunset, where steam, lanterns and the call of competing vendors turn dinner into theatre. This 2026 street food guide tells you exactly what to order in Marrakech, which stalls are safe (most of them), what to skip, and how much it really costs. Prices below are real, gathered on a normal Tuesday in May 2026.',
   sections: [
     {
       heading: 'The 8 things you must try in Marrakech',
@@ -164,7 +164,7 @@ const FR: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
   intro:
-    'Le meilleur endroit pour manger à [Marrakech](/destinations/marrakech/) n’est pas le rooftop conseillé par votre hôtel — ce sont les stands numérotés de Jemaa el-Fna au coucher du soleil, quand la vapeur, les lanternes et les cris concurrents transforment le dîner en spectacle. Ce guide 2026 de la cuisine de rue à Marrakech vous dit exactement quoi commander, quels stands éviter et combien tout cela coûte vraiment. Tous les prix mentionnés ont été relevés un mardi normal de mai 2026.',
+    'Le meilleur endroit pour manger à <a href="/fr/destinations/marrakech/">Marrakech</a> n’est pas le rooftop conseillé par votre hôtel — ce sont les stands numérotés de Jemaa el-Fna au coucher du soleil, quand la vapeur, les lanternes et les cris concurrents transforment le dîner en spectacle. Ce guide 2026 de la cuisine de rue à Marrakech vous dit exactement quoi commander, quels stands éviter et combien tout cela coûte vraiment. Tous les prix mentionnés ont été relevés un mardi normal de mai 2026.',
   sections: [
     {
       heading: 'Les 8 plats à goûter absolument à Marrakech',
@@ -305,7 +305,7 @@ const AR: BlogPost = {
   author: 'فريق MoroccoForYou',
   readingMinutes: 11,
   intro:
-    'أفضل مكان لتذوّق الطعام في [مراكش](/destinations/marrakech/) ليس مطعم السطح الذي يوصي به فندقك — بل أكشاك ساحة جامع الفنا الترقيمية عند الغروب، حيث البخار والفوانيس وأصوات الباعة تحوّل العشاء إلى مسرح. كل الطعام في الأكشاك حلال افتراضيًا (المغرب بلد مسلم). في هذا الدليل 2026 ستجد ما تطلبه في مراكش، الأكشاك التي ينصح بها أهل المدينة، الأسعار الحقيقية بالدرهم، والحيل لتأكل بأمان. الأسعار جُمعت يوم ثلاثاء عادي من ماي 2026.',
+    'أفضل مكان لتذوّق الطعام في <a href="/ar/destinations/marrakech/">مراكش</a> ليس مطعم السطح الذي يوصي به فندقك — بل أكشاك ساحة جامع الفنا الترقيمية عند الغروب، حيث البخار والفوانيس وأصوات الباعة تحوّل العشاء إلى مسرح. كل الطعام في الأكشاك حلال افتراضيًا (المغرب بلد مسلم). في هذا الدليل 2026 ستجد ما تطلبه في مراكش، الأكشاك التي ينصح بها أهل المدينة، الأسعار الحقيقية بالدرهم، والحيل لتأكل بأمان. الأسعار جُمعت يوم ثلاثاء عادي من ماي 2026.',
   sections: [
     {
       heading: 'ثمانية أطباق لا بد من تجربتها في مراكش',

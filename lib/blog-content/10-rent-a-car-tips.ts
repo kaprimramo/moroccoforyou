@@ -63,7 +63,7 @@ const EN: BlogPost = {
       heading: 'Pick the right company — local vs international',
       paragraphs: [
         'International brands at airports: Hertz, Avis, Europcar, Sixt, Enterprise, Budget. Predictable, English-speaking, slightly more expensive, with consistent insurance terms.',
-        'Local Moroccan agencies: Medloc, Sara Car, [MoroccoForYou Cars](/rent-a-car/casablanca-airport/), BSP Auto. Cheaper, often deliver to your airport or hotel free, and personal service. Quality varies; book through a referrer (your riad, a vetted travel agency) to avoid amateurs.',
+        'Local Moroccan agencies: Medloc, Sara Car, <a href="/rent-a-car/casablanca-airport/">MoroccoForYou Cars</a>, BSP Auto. Cheaper, often deliver to your airport or hotel free, and personal service. Quality varies; book through a referrer (your riad, a vetted travel agency) to avoid amateurs.',
       ],
     },
     {
@@ -229,7 +229,7 @@ const AR: BlogPost = {
       heading: 'اختيار الشركة — محلية أم دولية',
       paragraphs: [
         'العلامات الدولية في المطارات: Hertz، Avis، Europcar، Sixt، Enterprise، Budget. متوقعة، تتحدث الإنجليزية، أغلى قليلًا، بشروط تأمين موحّدة.',
-        'الوكالات المغربية المحلية: Medloc، Sara Car، [MoroccoForYou Cars](/rent-a-car/casablanca-airport/)، BSP Auto. أرخص، تسلّم عادةً في المطار أو الفندق مجانًا، وخدمة شخصية. الجودة تتفاوت؛ احجز عبر وسيط (الرياض، وكالة سفر موصى بها) لتجنّب الهواة.',
+        'الوكالات المغربية المحلية: Medloc، Sara Car، <a href="/ar/rent-a-car/casablanca-airport/">MoroccoForYou Cars</a>، BSP Auto. أرخص، تسلّم عادةً في المطار أو الفندق مجانًا، وخدمة شخصية. الجودة تتفاوت؛ احجز عبر وسيط (الرياض، وكالة سفر موصى بها) لتجنّب الهواة.',
       ],
     },
     {

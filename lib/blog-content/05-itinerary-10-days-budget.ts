@@ -23,12 +23,12 @@ const EN: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 13,
   intro:
-    'A 10-day Morocco itinerary in 2026 costs between £550 and £2,400 per person excluding flights, depending on whether you travel budget, mid-range or luxury. The route below — Marrakech → Sahara at Merzouga → Fes → [Chefchaouen](/destinations/chefchaouen/) → fly home from Tangier — is the one we plan most often for UK, US and Australian travellers. Below is the day-by-day plan plus a transparent cost breakdown in each budget tier so you can pick what fits.',
+    'A 10-day Morocco itinerary in 2026 costs between £550 and £2,400 per person excluding flights, depending on whether you travel budget, mid-range or luxury. The route below — Marrakech → Sahara at Merzouga → Fes → <a href="/destinations/chefchaouen/">Chefchaouen</a> → fly home from Tangier — is the one we plan most often for UK, US and Australian travellers. Below is the day-by-day plan plus a transparent cost breakdown in each budget tier so you can pick what fits.',
   sections: [
     {
       heading: 'The 10-day Morocco route at a glance',
       paragraphs: [
-        'Fly into Marrakech (RAK), out of Tangier (TNG) or Fes (FEZ) to avoid backtracking. The route covers two imperial cities, the desert and the blue town, with one full rest day in the middle and no day repeated. Driving is via a private driver (recommended) or a self-driven [rental from Casablanca Airport](/rent-a-car/casablanca-airport/) if you’re confident on the mountain roads.',
+        'Fly into Marrakech (RAK), out of Tangier (TNG) or Fes (FEZ) to avoid backtracking. The route covers two imperial cities, the desert and the blue town, with one full rest day in the middle and no day repeated. Driving is via a private driver (recommended) or a self-driven <a href="/rent-a-car/casablanca-airport/">rental from Casablanca Airport</a> if you’re confident on the mountain roads.',
       ],
       list: [
         'Day 1: Land Marrakech (RAK). Riad check-in. Sunset on Jemaa el-Fnaa.',
@@ -78,7 +78,7 @@ const EN: BlogPost = {
       heading: 'Days 2–3 — Marrakech and the road south',
       paragraphs: [
         'Day 2 stays in Marrakech: Bahia Palace (MAD 70), Saadian Tombs (MAD 70), Ben Youssef Madrasa (MAD 50), then souks. Afternoon rest at the riad and a hammam (MAD 250–600 depending on standard) before a rooftop dinner.',
-        'Day 3 starts at 8am crossing the Tichka pass to [Aït Ben Haddou](/destinations/marrakech/) (4 hours including photo stops). Lunch facing the ksar, climb to the top granary, then 30 minutes to Ouarzazate for the night. Stay at Le Berbère Palace or a kasbah in Skoura.',
+        'Day 3 starts at 8am crossing the Tichka pass to <a href="/destinations/marrakech/">Aït Ben Haddou</a> (4 hours including photo stops). Lunch facing the ksar, climb to the top granary, then 30 minutes to Ouarzazate for the night. Stay at Le Berbère Palace or a kasbah in Skoura.',
       ],
     },
     {
@@ -91,7 +91,7 @@ const EN: BlogPost = {
     {
       heading: 'Day 5 — the long drive to Fes',
       paragraphs: [
-        'Sunrise on a high dune (5:30–6:30am depending on season), camels back, breakfast at the hotel, on the road by 9am. Erfoud → Midelt (lunch stop with mountain views) → Ifrane (the "Switzerland of Morocco") → [Fes](/destinations/fes/). Arrive 6–7pm. Long but scenic. Share the driving if you self-drive.',
+        'Sunrise on a high dune (5:30–6:30am depending on season), camels back, breakfast at the hotel, on the road by 9am. Erfoud → Midelt (lunch stop with mountain views) → Ifrane (the "Switzerland of Morocco") → <a href="/destinations/fes/">Fes</a>. Arrive 6–7pm. Long but scenic. Share the driving if you self-drive.',
       ],
     },
     {
@@ -174,12 +174,12 @@ const FR: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 13,
   intro:
-    'Un itinéraire Maroc 10 jours avec budget en 2026 coûte entre 650 € et 2 800 € par personne hors vol, selon que vous voyagez sac à dos, milieu de gamme ou luxe. L’itinéraire ci-dessous — [Marrakech](/destinations/marrakech/) → Sahara à Merzouga → [Fès](/destinations/fes/) → [Chefchaouen](/destinations/chefchaouen/) → vol retour depuis Tanger — est celui que nous concevons le plus souvent pour les voyageurs français, belges et suisses. Vous trouverez ci-dessous le plan jour par jour et une ventilation transparente en trois budgets pour choisir le vôtre.',
+    'Un itinéraire Maroc 10 jours avec budget en 2026 coûte entre 650 € et 2 800 € par personne hors vol, selon que vous voyagez sac à dos, milieu de gamme ou luxe. L’itinéraire ci-dessous — <a href="/fr/destinations/marrakech/">Marrakech</a> → Sahara à Merzouga → <a href="/fr/destinations/fes/">Fès</a> → <a href="/fr/destinations/chefchaouen/">Chefchaouen</a> → vol retour depuis Tanger — est celui que nous concevons le plus souvent pour les voyageurs français, belges et suisses. Vous trouverez ci-dessous le plan jour par jour et une ventilation transparente en trois budgets pour choisir le vôtre.',
   sections: [
     {
       heading: 'Le parcours 10 jours en un coup d’œil',
       paragraphs: [
-        'Arrivée à Marrakech (RAK), départ depuis Tanger (TNG) ou Fès (FEZ) pour éviter le retour à vide. Le circuit couvre deux villes impériales, le désert et la ville bleue, avec une vraie journée de repos au milieu et aucun jour doublé. Trajets en chauffeur privé (conseillé) ou en [location de voiture depuis l’aéroport de Casablanca](/rent-a-car/casablanca-airport/) si vous êtes à l’aise sur les routes de montagne.',
+        'Arrivée à Marrakech (RAK), départ depuis Tanger (TNG) ou Fès (FEZ) pour éviter le retour à vide. Le circuit couvre deux villes impériales, le désert et la ville bleue, avec une vraie journée de repos au milieu et aucun jour doublé. Trajets en chauffeur privé (conseillé) ou en <a href="/fr/rent-a-car/casablanca-airport/">location de voiture depuis l’aéroport de Casablanca</a> si vous êtes à l’aise sur les routes de montagne.',
       ],
       list: [
         'Jour 1 : Arrivée Marrakech (RAK). Installation au riad. Coucher de soleil sur Jemaa el-Fna.',
@@ -242,7 +242,7 @@ const FR: BlogPost = {
     {
       heading: 'Jour 5 — la longue route vers Fès',
       paragraphs: [
-        'Lever du soleil sur une dune (5h30-6h30 selon saison), retour à dos de dromadaire, douche, départ 9h. Erfoud → Midelt (déjeuner avec vue sur les montagnes) → Ifrane (la "Suisse marocaine") → [Fès](/destinations/fes/). Arrivée 18-19h. Longue mais magnifique. Alternez la conduite si vous êtes en voiture de location.',
+        'Lever du soleil sur une dune (5h30-6h30 selon saison), retour à dos de dromadaire, douche, départ 9h. Erfoud → Midelt (déjeuner avec vue sur les montagnes) → Ifrane (la "Suisse marocaine") → <a href="/fr/destinations/fes/">Fès</a>. Arrivée 18-19h. Longue mais magnifique. Alternez la conduite si vous êtes en voiture de location.',
       ],
     },
     {
@@ -325,12 +325,12 @@ const AR: BlogPost = {
   author: 'فريق MoroccoForYou',
   readingMinutes: 13,
   intro:
-    'برنامج 10 أيام في المغرب لعام 2026 يكلّف بين 2700 و 11500 ريال للفرد دون تذكرة الطيران، حسب اختيارك بين الاقتصادي والمتوسط والفاخر. المسار التالي — [مراكش](/destinations/marrakech/) → الصحراء في مرزوكة → [فاس](/destinations/fes/) → [شفشاون](/destinations/chefchaouen/) → العودة من طنجة — هو الأكثر طلبًا لدى زوارنا الخليجيين والسعوديين. تجد أدناه الخطة يومًا بيوم وتقسيمًا شفافًا للتكلفة بثلاثة مستويات.',
+    'برنامج 10 أيام في المغرب لعام 2026 يكلّف بين 2700 و 11500 ريال للفرد دون تذكرة الطيران، حسب اختيارك بين الاقتصادي والمتوسط والفاخر. المسار التالي — <a href="/ar/destinations/marrakech/">مراكش</a> → الصحراء في مرزوكة → <a href="/ar/destinations/fes/">فاس</a> → <a href="/ar/destinations/chefchaouen/">شفشاون</a> → العودة من طنجة — هو الأكثر طلبًا لدى زوارنا الخليجيين والسعوديين. تجد أدناه الخطة يومًا بيوم وتقسيمًا شفافًا للتكلفة بثلاثة مستويات.',
   sections: [
     {
       heading: 'مسار 10 أيام بنظرة سريعة',
       paragraphs: [
-        'الوصول إلى مراكش (RAK)، المغادرة من طنجة (TNG) أو فاس (FEZ) لتفادي الرجوع. يشمل المسار مدينتين إمبراطوريتين والصحراء والمدينة الزرقاء، مع يوم راحة كامل في المنتصف وبدون تكرار. التنقل بسائق خاص (موصى به) أو [استئجار سيارة من مطار الدار البيضاء](/rent-a-car/casablanca-airport/) إن كنت مرتاحًا في الطرق الجبلية.',
+        'الوصول إلى مراكش (RAK)، المغادرة من طنجة (TNG) أو فاس (FEZ) لتفادي الرجوع. يشمل المسار مدينتين إمبراطوريتين والصحراء والمدينة الزرقاء، مع يوم راحة كامل في المنتصف وبدون تكرار. التنقل بسائق خاص (موصى به) أو <a href="/ar/rent-a-car/casablanca-airport/">استئجار سيارة من مطار الدار البيضاء</a> إن كنت مرتاحًا في الطرق الجبلية.',
       ],
       list: [
         'اليوم 1: الوصول إلى مراكش (RAK). تسجيل دخول الرياض. غروب في ساحة جامع الفنا.',
@@ -393,7 +393,7 @@ const AR: BlogPost = {
     {
       heading: 'اليوم 5 — الطريق الطويل إلى فاس',
       paragraphs: [
-        'شروق الشمس على كثيب (5:30-6:30 حسب الموسم)، عودة بالجمل، إفطار في الفندق، الانطلاق التاسعة. الرشيدية → ميدلت (غداء بإطلالة جبلية) → إفران («سويسرا المغرب») → [فاس](/destinations/fes/). الوصول 6-7 مساء. طويل لكن خلاب. تناوب على القيادة إن استأجرت سيارة.',
+        'شروق الشمس على كثيب (5:30-6:30 حسب الموسم)، عودة بالجمل، إفطار في الفندق، الانطلاق التاسعة. الرشيدية → ميدلت (غداء بإطلالة جبلية) → إفران («سويسرا المغرب») → <a href="/ar/destinations/fes/">فاس</a>. الوصول 6-7 مساء. طويل لكن خلاب. تناوب على القيادة إن استأجرت سيارة.',
       ],
     },
     {

@@ -32,7 +32,7 @@ const EN: BlogPost = {
       ],
       callout: {
         label: 'Local insider tip',
-        body: 'If you’re visiting Morocco between November and April and want to swim, fly to [Agadir](/destinations/casablanca/) and stick to the Atlantic — the Mediterranean is too cool in winter. From May to October either coast works, but the Mediterranean is the better family choice.',
+        body: 'If you’re visiting Morocco between November and April and want to swim, fly to <a href="/destinations/casablanca/">Agadir</a> and stick to the Atlantic — the Mediterranean is too cool in winter. From May to October either coast works, but the Mediterranean is the better family choice.',
       },
     },
     {
@@ -45,7 +45,7 @@ const EN: BlogPost = {
         '2. Cabo Negro / M’Diq (near Tetouan) — Spanish-influenced resort coast, calm, family-friendly, lots of beach clubs.',
         '3. Quemado (Al Hoceima) — small bay enclosed by cliffs, very calm, clear water, lifeguarded.',
         '4. Agadir Bay — 6 km of supervised sand, full resort facilities, family-friendly Atlantic.',
-        '5. Plage Achakar (15 km west of [Tangier](/destinations/casablanca/)) — long Atlantic sand, lifeguards in summer, fewer crowds than the city beach.',
+        '5. Plage Achakar (15 km west of <a href="/destinations/casablanca/">Tangier</a>) — long Atlantic sand, lifeguards in summer, fewer crowds than the city beach.',
         '6. Legzira (south Atlantic, near Sidi Ifni) — dramatic red-rock arches, cooler water, photogenic.',
         '7. Imsouane Bay (1h north of Agadir) — calm horseshoe bay with the longest right-hand wave in Africa for surfers, but also gentle swim area at the harbour end.',
       ],
@@ -86,7 +86,7 @@ const EN: BlogPost = {
     {
       heading: 'Best beach for a quiet day',
       paragraphs: [
-        'Skip Casablanca’s city beach (busy, average) and head 30 km south to Plage de Dar Bouazza or Plage de Tamaris. From [Essaouira](/destinations/casablanca/), drive 25 km south to Sidi Kaouki for a long, almost-empty Atlantic stretch with horses and camels. From Tangier, Plage Achakar is cleaner and calmer than the city beach.',
+        'Skip Casablanca’s city beach (busy, average) and head 30 km south to Plage de Dar Bouazza or Plage de Tamaris. From <a href="/destinations/casablanca/">Essaouira</a>, drive 25 km south to Sidi Kaouki for a long, almost-empty Atlantic stretch with horses and camels. From Tangier, Plage Achakar is cleaner and calmer than the city beach.',
       ],
     },
     {
@@ -99,7 +99,7 @@ const EN: BlogPost = {
     {
       heading: 'Getting to Morocco’s beaches',
       paragraphs: [
-        'Agadir has its own airport (AGA), with direct flights from London, Paris, Madrid and most European hubs. Saidia and the Mediterranean coast are best reached by flying into Oujda (OUD) or driving from Casablanca (4 hours). For Essaouira and Taghazout, fly into Marrakech (RAK) or rent a car — see our [Casablanca Airport rental guide](/rent-a-car/casablanca-airport/) if you want maximum flexibility.',
+        'Agadir has its own airport (AGA), with direct flights from London, Paris, Madrid and most European hubs. Saidia and the Mediterranean coast are best reached by flying into Oujda (OUD) or driving from Casablanca (4 hours). For Essaouira and Taghazout, fly into Marrakech (RAK) or rent a car — see our <a href="/rent-a-car/casablanca-airport/">Casablanca Airport rental guide</a> if you want maximum flexibility.',
       ],
     },
   ],
@@ -233,7 +233,7 @@ const FR: BlogPost = {
     {
       heading: 'Comment rejoindre les plages marocaines',
       paragraphs: [
-        'Agadir a son aéroport (AGA), avec vols directs Paris, Lyon, Bruxelles, Genève, Marseille. Saidia et la Méditerranée passent par Oujda (OUD) ou par la route depuis Casablanca (4h). Pour Essaouira et Taghazout, Marrakech (RAK) ou [location de voiture](/rent-a-car/casablanca-airport/) pour la flexibilité maximale.',
+        'Agadir a son aéroport (AGA), avec vols directs Paris, Lyon, Bruxelles, Genève, Marseille. Saidia et la Méditerranée passent par Oujda (OUD) ou par la route depuis Casablanca (4h). Pour Essaouira et Taghazout, Marrakech (RAK) ou <a href="/fr/rent-a-car/casablanca-airport/">location de voiture</a> pour la flexibilité maximale.',
       ],
     },
   ],
@@ -367,7 +367,7 @@ const AR: BlogPost = {
     {
       heading: 'الوصول إلى الشواطئ المغربية',
       paragraphs: [
-        'لأكادير مطارها (AGA) برحلات مباشرة من معظم عواصم الخليج عبر الدار البيضاء. السعيدية والمتوسط يُفضّل دخولهما عبر وجدة (OUD) أو طريقًا من الدار البيضاء (4 ساعات). للصويرة وتغازوت، اطلب من مراكش (RAK) أو [استأجر سيارة من مطار الدار البيضاء](/rent-a-car/casablanca-airport/) لمرونة أقصى.',
+        'لأكادير مطارها (AGA) برحلات مباشرة من معظم عواصم الخليج عبر الدار البيضاء. السعيدية والمتوسط يُفضّل دخولهما عبر وجدة (OUD) أو طريقًا من الدار البيضاء (4 ساعات). للصويرة وتغازوت، اطلب من مراكش (RAK) أو <a href="/ar/rent-a-car/casablanca-airport/">استأجر سيارة من مطار الدار البيضاء</a> لمرونة أقصى.',
       ],
     },
   ],

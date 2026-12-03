@@ -22,7 +22,7 @@ const EN: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
   intro:
-    'The Morocco dress code in 2026 is relaxed but real: cover shoulders and knees in medinas and rural areas, anything goes at resort pools and beach clubs, and mosque visits require closed-toe shoes and modest dress (and you can only enter Hassan II in Casablanca anyway). Below is what to actually wear in [Marrakech](/destinations/marrakech/), Fes, Chefchaouen, the Sahara and the coast — by season, by gender, with a real packing list. The takeaway: think "summer in Italy plus a long-sleeve linen shirt" and you’re 90% there.',
+    'The Morocco dress code in 2026 is relaxed but real: cover shoulders and knees in medinas and rural areas, anything goes at resort pools and beach clubs, and mosque visits require closed-toe shoes and modest dress (and you can only enter Hassan II in Casablanca anyway). Below is what to actually wear in <a href="/destinations/marrakech/">Marrakech</a>, Fes, Chefchaouen, the Sahara and the coast — by season, by gender, with a real packing list. The takeaway: think "summer in Italy plus a long-sleeve linen shirt" and you’re 90% there.',
   sections: [
     {
       heading: 'The big picture: how Moroccans actually dress in 2026',
@@ -154,7 +154,7 @@ const FR: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
   intro:
-    'Le code vestimentaire au Maroc en 2026 est détendu mais réel : épaules et genoux couverts dans les médinas et les zones rurales, tout est permis aux piscines d’hôtel et beach clubs, et la visite des mosquées exige chaussures fermées et tenue modeste (et seul Hassan II à Casablanca est ouvert aux non-musulmans de toute façon). Voici ci-dessous ce qu’il faut vraiment porter à [Marrakech](/destinations/marrakech/), Fès, Chefchaouen, au Sahara et sur la côte — par saison, par genre, avec une vraie liste d’affaires. À retenir : pensez "été en Italie + une chemise de lin manches longues" et vous y êtes.',
+    'Le code vestimentaire au Maroc en 2026 est détendu mais réel : épaules et genoux couverts dans les médinas et les zones rurales, tout est permis aux piscines d’hôtel et beach clubs, et la visite des mosquées exige chaussures fermées et tenue modeste (et seul Hassan II à Casablanca est ouvert aux non-musulmans de toute façon). Voici ci-dessous ce qu’il faut vraiment porter à <a href="/fr/destinations/marrakech/">Marrakech</a>, Fès, Chefchaouen, au Sahara et sur la côte — par saison, par genre, avec une vraie liste d’affaires. À retenir : pensez "été en Italie + une chemise de lin manches longues" et vous y êtes.',
   sections: [
     {
       heading: 'Vue d’ensemble : comment s’habillent vraiment les Marocains en 2026',
@@ -286,7 +286,7 @@ const AR: BlogPost = {
   author: 'فريق MoroccoForYou',
   readingMinutes: 10,
   intro:
-    'قواعد اللباس في المغرب لعام 2026 معتدلة لكنها حقيقية: تغطية الأكتاف والركبتين في المدن العتيقة والقرى، حرية كاملة في مسابح الفنادق وأندية الشاطئ، وزيارة المساجد تتطلّب حذاءً مغلقًا ولباسًا محتشمًا (المسجد الوحيد المفتوح لغير المسلمين هو الحسن الثاني بالدار البيضاء على أي حال). أدناه ما يُرتدى فعلًا في [مراكش](/destinations/marrakech/) وفاس وشفشاون والصحراء والساحل — حسب الفصل والجنس، مع قائمة سفر واقعية. الخلاصة: «صيف إيطاليا + قميص كتّان بأكمام طويلة» وأنت في 90% من المطلوب.',
+    'قواعد اللباس في المغرب لعام 2026 معتدلة لكنها حقيقية: تغطية الأكتاف والركبتين في المدن العتيقة والقرى، حرية كاملة في مسابح الفنادق وأندية الشاطئ، وزيارة المساجد تتطلّب حذاءً مغلقًا ولباسًا محتشمًا (المسجد الوحيد المفتوح لغير المسلمين هو الحسن الثاني بالدار البيضاء على أي حال). أدناه ما يُرتدى فعلًا في <a href="/ar/destinations/marrakech/">مراكش</a> وفاس وشفشاون والصحراء والساحل — حسب الفصل والجنس، مع قائمة سفر واقعية. الخلاصة: «صيف إيطاليا + قميص كتّان بأكمام طويلة» وأنت في 90% من المطلوب.',
   sections: [
     {
       heading: 'الصورة الكبيرة: كيف يلبس المغاربة فعلًا في 2026',

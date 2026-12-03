@@ -21,7 +21,7 @@ const EN: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
   intro:
-    'The most popular way to get from [Marrakech](/destinations/marrakech/) to [Chefchaouen](/destinations/chefchaouen/) in 2026 is the overnight CTM bus (11 hours, £20, 1 transfer) or a private car with stop in Fes (12+ hours driving spread over 2 days, £180–£240 split). There is no direct flight, and no direct train. The 580 km journey crosses three regions of Morocco, and the best route depends on whether you have the time to break it up. Below is the honest comparison of all four ways, with 2026 prices and what travellers actually choose.',
+    'The most popular way to get from <a href="/destinations/marrakech/">Marrakech</a> to <a href="/destinations/chefchaouen/">Chefchaouen</a> in 2026 is the overnight CTM bus (11 hours, £20, 1 transfer) or a private car with stop in Fes (12+ hours driving spread over 2 days, £180–£240 split). There is no direct flight, and no direct train. The 580 km journey crosses three regions of Morocco, and the best route depends on whether you have the time to break it up. Below is the honest comparison of all four ways, with 2026 prices and what travellers actually choose.',
   sections: [
     {
       heading: 'The 4 ways to get from Marrakech to Chefchaouen',
@@ -60,8 +60,8 @@ const EN: BlogPost = {
     {
       heading: 'Option 3: Private car with a stop in Fes (recommended)',
       paragraphs: [
-        'The most popular option among our travellers. Day 1: Marrakech → Fes (5h on the motorway via Casablanca, £80–100 split, including the toll), 2 nights in Fes. Day 2 onwards: explore the [Fes medina](/destinations/fes/) with a guide. Day 3 or later: Fes → Chefchaouen (4h, £80–100 split). Total driving 9 hours spread over 3 days; you also get the second imperial city for free.',
-        'You can do this with a private driver from [MoroccoForYou Cars](/rent-a-car/casablanca-airport/) or self-driven in a rental. Motorway driving Marrakech-Fes is easy; the Fes-Chefchaouen leg climbs into the Rif mountains and is more demanding.',
+        'The most popular option among our travellers. Day 1: Marrakech → Fes (5h on the motorway via Casablanca, £80–100 split, including the toll), 2 nights in Fes. Day 2 onwards: explore the <a href="/destinations/fes/">Fes medina</a> with a guide. Day 3 or later: Fes → Chefchaouen (4h, £80–100 split). Total driving 9 hours spread over 3 days; you also get the second imperial city for free.',
+        'You can do this with a private driver from <a href="/rent-a-car/casablanca-airport/">MoroccoForYou Cars</a> or self-driven in a rental. Motorway driving Marrakech-Fes is easy; the Fes-Chefchaouen leg climbs into the Rif mountains and is more demanding.',
       ],
     },
     {
@@ -128,7 +128,7 @@ const EN: BlogPost = {
   ],
   peopleAlsoAsk: [
     { question: 'Is it safe to take the night bus in Morocco?', answer: 'Yes — CTM is the national operator with safe, modern buses and a strong safety record. Solo female travellers commonly use it.' },
-    { question: 'Can I rent a car to drive Marrakech to Chefchaouen?', answer: 'Yes — see our [Casablanca Airport car rental guide](/rent-a-car/casablanca-airport/). Most rentals allow Morocco-wide driving and one-way drop-off in Fes or Tangier for a fee.' },
+    { question: 'Can I rent a car to drive Marrakech to Chefchaouen?', answer: 'Yes — see our <a href="/rent-a-car/casablanca-airport/">Casablanca Airport car rental guide</a>. Most rentals allow Morocco-wide driving and one-way drop-off in Fes or Tangier for a fee.' },
     { question: 'What is the best stop between Marrakech and Chefchaouen?', answer: 'Fes — the most beautiful medieval city in Morocco. Spend at least 2 nights there.' },
   ],
   relatedDestinations: ['marrakech', 'fes', 'chefchaouen', 'tangier'],
@@ -150,7 +150,7 @@ const FR: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
   intro:
-    'L’option la plus populaire pour aller de [Marrakech](/destinations/marrakech/) à [Chefchaouen](/destinations/chefchaouen/) en 2026 est le bus CTM de nuit (11 heures, 22 €, 1 trajet) ou la voiture privée avec étape à Fès (12 heures de route réparties sur 2 jours, 180-240 € à partager). Pas de vol direct, pas de train direct. Les 580 km traversent trois régions du Maroc et le bon choix dépend de votre temps. Voici la comparaison honnête des quatre options, avec prix 2026 et ce que choisissent vraiment nos voyageurs.',
+    'L’option la plus populaire pour aller de <a href="/fr/destinations/marrakech/">Marrakech</a> à <a href="/fr/destinations/chefchaouen/">Chefchaouen</a> en 2026 est le bus CTM de nuit (11 heures, 22 €, 1 trajet) ou la voiture privée avec étape à Fès (12 heures de route réparties sur 2 jours, 180-240 € à partager). Pas de vol direct, pas de train direct. Les 580 km traversent trois régions du Maroc et le bon choix dépend de votre temps. Voici la comparaison honnête des quatre options, avec prix 2026 et ce que choisissent vraiment nos voyageurs.',
   sections: [
     {
       heading: 'Les 4 façons d’aller de Marrakech à Chefchaouen',
@@ -189,8 +189,8 @@ const FR: BlogPost = {
     {
       heading: 'Option 3 : Voiture privée avec étape à Fès (recommandé)',
       paragraphs: [
-        'L’option la plus choisie par nos voyageurs. Jour 1 : Marrakech → Fès (5h sur autoroute par Casablanca, 80-100 € à partager, péage inclus), 2 nuits à Fès. Jour 2 : médina de [Fès](/destinations/fes/) avec guide. Jour 3 ou plus : Fès → Chefchaouen (4h, 80-100 € à partager). Total 9h de route sur 3 jours, et la deuxième ville impériale en cadeau.',
-        'Possible avec chauffeur privé via [MoroccoForYou Cars](/rent-a-car/casablanca-airport/) ou en location de voiture. La portion Marrakech-Fès se fait facilement sur autoroute ; Fès-Chefchaouen grimpe dans le Rif et demande plus d’attention.',
+        'L’option la plus choisie par nos voyageurs. Jour 1 : Marrakech → Fès (5h sur autoroute par Casablanca, 80-100 € à partager, péage inclus), 2 nuits à Fès. Jour 2 : médina de <a href="/fr/destinations/fes/">Fès</a> avec guide. Jour 3 ou plus : Fès → Chefchaouen (4h, 80-100 € à partager). Total 9h de route sur 3 jours, et la deuxième ville impériale en cadeau.',
+        'Possible avec chauffeur privé via <a href="/fr/rent-a-car/casablanca-airport/">MoroccoForYou Cars</a> ou en location de voiture. La portion Marrakech-Fès se fait facilement sur autoroute ; Fès-Chefchaouen grimpe dans le Rif et demande plus d’attention.',
       ],
     },
     {
@@ -257,7 +257,7 @@ const FR: BlogPost = {
   ],
   peopleAlsoAsk: [
     { question: 'Le bus de nuit est-il sûr au Maroc ?', answer: 'Oui — CTM est l’opérateur national, modernes, sûrs, bon historique. Les voyageuses solo le prennent couramment.' },
-    { question: 'Peut-on louer une voiture pour ce trajet ?', answer: 'Oui — voir notre [guide location à l’aéroport de Casablanca](/rent-a-car/casablanca-airport/). La plupart des locations permettent toute conduite au Maroc et rendu à Fès ou Tanger moyennant frais.' },
+    { question: 'Peut-on louer une voiture pour ce trajet ?', answer: 'Oui — voir notre <a href="/fr/rent-a-car/casablanca-airport/">guide location à l’aéroport de Casablanca</a>. La plupart des locations permettent toute conduite au Maroc et rendu à Fès ou Tanger moyennant frais.' },
     { question: 'Quelle est la meilleure étape entre Marrakech et Chefchaouen ?', answer: 'Fès — la plus belle ville médiévale du Maroc. Comptez 2 nuits minimum.' },
   ],
   relatedDestinations: ['marrakech', 'fes', 'chefchaouen', 'tangier'],
@@ -282,7 +282,7 @@ const AR: BlogPost = {
   author: 'فريق MoroccoForYou',
   readingMinutes: 9,
   intro:
-    'الخيار الأكثر شعبية للانتقال من [مراكش](/destinations/marrakech/) إلى [شفشاون](/destinations/chefchaouen/) في 2026 هو حافلة CTM الليلية المباشرة (11 ساعة، نحو 90 ريالًا) أو سيارة خاصة بمبيت في فاس (12 ساعة قيادة موزّعة على يومين، 700-950 ريالًا تُقسَم). لا يوجد طيران مباشر ولا قطار مباشر. الرحلة 580 كم تمر بثلاث جهات مغربية، والخيار الأنسب يعتمد على وقتك. هنا مقارنة صريحة للخيارات الأربعة بأسعار 2026.',
+    'الخيار الأكثر شعبية للانتقال من <a href="/ar/destinations/marrakech/">مراكش</a> إلى <a href="/ar/destinations/chefchaouen/">شفشاون</a> في 2026 هو حافلة CTM الليلية المباشرة (11 ساعة، نحو 90 ريالًا) أو سيارة خاصة بمبيت في فاس (12 ساعة قيادة موزّعة على يومين، 700-950 ريالًا تُقسَم). لا يوجد طيران مباشر ولا قطار مباشر. الرحلة 580 كم تمر بثلاث جهات مغربية، والخيار الأنسب يعتمد على وقتك. هنا مقارنة صريحة للخيارات الأربعة بأسعار 2026.',
   sections: [
     {
       heading: 'الطرق الأربع للانتقال',
@@ -321,8 +321,8 @@ const AR: BlogPost = {
     {
       heading: 'الخيار 3: سيارة خاصة بمبيت في فاس (موصى به)',
       paragraphs: [
-        'الأكثر اختيارًا عند زوارنا. اليوم 1: مراكش → فاس (5 ساعات على الطريق السيار عبر الدار البيضاء، 320-400 ريالًا تُقسَم، شاملة العبور)، ليلتان في فاس. اليوم 2: مدينة [فاس](/destinations/fes/) العتيقة مع مرشد. اليوم 3 فأكثر: فاس → شفشاون (4 ساعات، 320-400 ريالًا تُقسَم). الإجمالي 9 ساعات قيادة موزّعة على 3 أيام، وتحصل على المدينة الإمبراطورية الثانية مجانًا.',
-        'يمكن ذلك مع سائق خاص من [MoroccoForYou Cars](/rent-a-car/casablanca-airport/) أو بسيارة مستأجرة. الطريق السيار مراكش-فاس سهل؛ فاس-شفشاون يصعد في الريف ويحتاج تركيزًا أكبر.',
+        'الأكثر اختيارًا عند زوارنا. اليوم 1: مراكش → فاس (5 ساعات على الطريق السيار عبر الدار البيضاء، 320-400 ريالًا تُقسَم، شاملة العبور)، ليلتان في فاس. اليوم 2: مدينة <a href="/ar/destinations/fes/">فاس</a> العتيقة مع مرشد. اليوم 3 فأكثر: فاس → شفشاون (4 ساعات، 320-400 ريالًا تُقسَم). الإجمالي 9 ساعات قيادة موزّعة على 3 أيام، وتحصل على المدينة الإمبراطورية الثانية مجانًا.',
+        'يمكن ذلك مع سائق خاص من <a href="/ar/rent-a-car/casablanca-airport/">MoroccoForYou Cars</a> أو بسيارة مستأجرة. الطريق السيار مراكش-فاس سهل؛ فاس-شفشاون يصعد في الريف ويحتاج تركيزًا أكبر.',
       ],
     },
     {
@@ -389,7 +389,7 @@ const AR: BlogPost = {
   ],
   peopleAlsoAsk: [
     { question: 'هل الحافلة الليلية آمنة في المغرب؟', answer: 'نعم — CTM المشغّل الوطني بحافلات حديثة آمنة وسجل قوي. المسافرات منفردات يستعملنها بكثرة.' },
-    { question: 'هل أستطيع استئجار سيارة للرحلة؟', answer: 'نعم — انظر [دليلنا لإيجار السيارة من مطار الدار البيضاء](/rent-a-car/casablanca-airport/). معظم العقود تتيح القيادة في كل المغرب والتسليم في فاس أو طنجة برسم.' },
+    { question: 'هل أستطيع استئجار سيارة للرحلة؟', answer: 'نعم — انظر <a href="/ar/rent-a-car/casablanca-airport/">دليلنا لإيجار السيارة من مطار الدار البيضاء</a>. معظم العقود تتيح القيادة في كل المغرب والتسليم في فاس أو طنجة برسم.' },
     { question: 'ما أفضل محطة بين مراكش وشفشاون؟', answer: 'فاس — أجمل مدينة قروسطية في المغرب. خصّص لها ليلتين على الأقل.' },
   ],
   relatedDestinations: ['marrakech', 'fes', 'chefchaouen', 'tangier'],

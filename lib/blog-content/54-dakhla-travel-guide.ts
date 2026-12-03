@@ -349,7 +349,7 @@ const FR: BlogPost = {
       paragraphs: ['Qu\'importe où vous logez, une voiture de location apporte une vraie flexibilité.'],
       callout: {
         label: '🚗 Réservez Votre Location Voiture Dakhla',
-        body: 'Nous organisons des locations pour prise en charge à Dakhla ou à l\'aéroport de Casablanca. Dacia Duster 4x4 recommandé — dès MAD 350/jour (32€). Voir notre <a href="/destinations/dakhla">page voyage Dakhla</a>, ou WhatsApp : +212 634 276 534',
+        body: 'Nous organisons des locations pour prise en charge à Dakhla ou à l\'aéroport de Casablanca. Dacia Duster 4x4 recommandé — dès MAD 350/jour (32€). Voir notre <a href="/fr/destinations/dakhla">page voyage Dakhla</a>, ou WhatsApp : +212 634 276 534',
       },
     },
   ],
@@ -510,7 +510,7 @@ const AR: BlogPost = {
       paragraphs: ['أينما أقمت، سيارة إيجار تضيف مرونة حقيقية.'],
       callout: {
         label: '🚗 احجز تأجير سيارتك بالداخلة',
-        body: 'نرتب تأجير سيارات للاستلام بالداخلة أو مطار الدار البيضاء. داشيا دوستر 4x4 موصى بها — من MAD 350/يوم (32€). راجع <a href="/destinations/dakhla">صفحة رحلة الداخلة</a>، أو واتساب: +212 634 276 534',
+        body: 'نرتب تأجير سيارات للاستلام بالداخلة أو مطار الدار البيضاء. داشيا دوستر 4x4 موصى بها — من MAD 350/يوم (32€). راجع <a href="/ar/destinations/dakhla">صفحة رحلة الداخلة</a>، أو واتساب: +212 634 276 534',
       },
     },
   ],

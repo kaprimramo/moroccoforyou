@@ -40,7 +40,7 @@ const EN: BlogPost = {
       heading: 'Where to stay — riads as a safety choice',
       paragraphs: [
         'For solo women, the single best decision you make is your accommodation. Pick a small riad (4–10 rooms) inside the medina that includes a free arrival meet-and-greet at the nearest gate. This solves three problems at once: you’re met by someone who knows you, the porter walks you through the alleys with your luggage, and from day two you’re a face the neighbourhood recognises.',
-        'Specifically recommended for solo women: riads with a female host or female front-of-house team (very common in [Marrakech](/destinations/marrakech/) and [Chefchaouen](/destinations/chefchaouen/)), a hammam on site, and an enclosed rooftop. Examples mentioned by our female guests: Riad Yasmine and Riad Star in Marrakech, Riad Be Marrakech, Dar Antonio in Chefchaouen.',
+        'Specifically recommended for solo women: riads with a female host or female front-of-house team (very common in <a href="/destinations/marrakech/">Marrakech</a> and <a href="/destinations/chefchaouen/">Chefchaouen</a>), a hammam on site, and an enclosed rooftop. Examples mentioned by our female guests: Riad Yasmine and Riad Star in Marrakech, Riad Be Marrakech, Dar Antonio in Chefchaouen.',
       ],
     },
     {
@@ -73,7 +73,7 @@ const EN: BlogPost = {
       heading: 'Taxis, drivers and intercity transport',
       paragraphs: [
         'Petit-taxis are the everyday workhorse — red in Casablanca, beige in Marrakech, blue in Fes, turquoise in Chefchaouen, etc. Always insist on the meter ("compteur s’il vous plaît"). If the driver refuses, get out and take another. Minimum daytime fare is MAD 20; night fare is 50% higher and that’s legitimate. Female solo travellers can prefer the front passenger seat (more legroom, easier to see the meter) or the rear if they want more privacy.',
-        'For longer trips (Marrakech → Sahara, Fes → Chefchaouen), use a vetted private driver booked through your riad or [MoroccoForYou Cars](/rent-a-car/casablanca-airport/). The same agency drivers do hundreds of trips a year and accountability is built in. We have female drivers on request.',
+        'For longer trips (Marrakech → Sahara, Fes → Chefchaouen), use a vetted private driver booked through your riad or <a href="/rent-a-car/casablanca-airport/">MoroccoForYou Cars</a>. The same agency drivers do hundreds of trips a year and accountability is built in. We have female drivers on request.',
       ],
     },
     {
@@ -87,7 +87,7 @@ const EN: BlogPost = {
       heading: 'Cafés, restaurants and the "women’s seating" question',
       paragraphs: [
         'You will notice in Casablanca and Rabat that working-class cafés on a Monday afternoon are mostly men. This is cultural rather than restrictive — women can absolutely sit, the staff will serve you politely, but you may prefer mid-range and tourist cafés where the gender mix is balanced. Restaurants in tourist areas are universally mixed and welcoming.',
-        'Eating alone in [Marrakech](/destinations/marrakech/) at a Jemaa el-Fnaa food stall is fine and common. Sit at one of the busier stalls (queue = good), order what the table next to you ordered, and enjoy.',
+        'Eating alone in <a href="/destinations/marrakech/">Marrakech</a> at a Jemaa el-Fnaa food stall is fine and common. Sit at one of the busier stalls (queue = good), order what the table next to you ordered, and enjoy.',
       ],
     },
     {
@@ -169,7 +169,7 @@ const FR: BlogPost = {
       heading: 'Où dormir — le riad comme choix de sécurité',
       paragraphs: [
         'Pour une voyageuse solo, votre meilleure décision est l’hébergement. Choisissez un petit riad (4 à 10 chambres) dans la médina, qui inclut une prise en charge gratuite à la porte la plus proche. Trois problèmes résolus d’un coup : vous êtes accueillie par quelqu’un qui vous attend, un porteur vous guide jusqu’au riad avec vos bagages, et dès le deuxième jour vous êtes un visage que le quartier reconnaît.',
-        'Recommandé pour les femmes seules : riads avec hôtesse ou équipe féminine en accueil (très courant à [Marrakech](/destinations/marrakech/) et [Chefchaouen](/destinations/chefchaouen/)), hammam sur place et terrasse fermée. Exemples cités par nos clientes : Riad Yasmine et Riad Star à Marrakech, Riad Be Marrakech, Dar Antonio à Chefchaouen.',
+        'Recommandé pour les femmes seules : riads avec hôtesse ou équipe féminine en accueil (très courant à <a href="/fr/destinations/marrakech/">Marrakech</a> et <a href="/fr/destinations/chefchaouen/">Chefchaouen</a>), hammam sur place et terrasse fermée. Exemples cités par nos clientes : Riad Yasmine et Riad Star à Marrakech, Riad Be Marrakech, Dar Antonio à Chefchaouen.',
       ],
     },
     {
@@ -202,7 +202,7 @@ const FR: BlogPost = {
       heading: 'Taxis, chauffeurs et trajets longue distance',
       paragraphs: [
         'Les petits taxis sont le quotidien — rouges à Casablanca, beiges à Marrakech, bleus à Fès, turquoise à Chefchaouen. Exigez toujours le compteur. Si le chauffeur refuse, descendez et prenez le suivant. Course minimum de jour 20 MAD ; nuit majorée de 50 %, c’est légal. En solo, beaucoup de femmes préfèrent l’avant (plus de place, compteur visible) ou l’arrière pour plus d’intimité — les deux conviennent.',
-        'Pour les trajets longs (Marrakech → Sahara, Fès → Chefchaouen), passez par un chauffeur privé vérifié via votre riad ou [MoroccoForYou Cars](/rent-a-car/casablanca-airport/). Les mêmes chauffeurs font des centaines de trajets/an et la traçabilité est intégrée. Chauffeures femmes disponibles sur demande.',
+        'Pour les trajets longs (Marrakech → Sahara, Fès → Chefchaouen), passez par un chauffeur privé vérifié via votre riad ou <a href="/fr/rent-a-car/casablanca-airport/">MoroccoForYou Cars</a>. Les mêmes chauffeurs font des centaines de trajets/an et la traçabilité est intégrée. Chauffeures femmes disponibles sur demande.',
       ],
     },
     {
@@ -216,7 +216,7 @@ const FR: BlogPost = {
       heading: 'Cafés, restaurants et la "question des terrasses"',
       paragraphs: [
         'À Casablanca ou Rabat, les cafés populaires sont majoritairement masculins en semaine. C’est culturel et non restrictif — vous pouvez vous y asseoir, le serveur sera correct, mais beaucoup de voyageuses préfèrent les cafés milieu de gamme et touristiques où la mixité est meilleure. Tous les restaurants des zones touristiques sont parfaitement mixtes.',
-        'Manger seule à Jemaa el-Fna à [Marrakech](/destinations/marrakech/) est tout à fait courant. Asseyez-vous à un stand où des Marocains font la queue, commandez ce que mange la table à côté, et profitez.',
+        'Manger seule à Jemaa el-Fna à <a href="/fr/destinations/marrakech/">Marrakech</a> est tout à fait courant. Asseyez-vous à un stand où des Marocains font la queue, commandez ce que mange la table à côté, et profitez.',
       ],
     },
     {
@@ -298,7 +298,7 @@ const AR: BlogPost = {
       heading: 'أين تقيمين — الرياض كقرار أمان',
       paragraphs: [
         'القرار الأهم للمسافرة منفردة هو السكن. اختاري رياضًا صغيرًا (4-10 غرف) داخل المدينة العتيقة، يشمل استقبالًا مجانيًا عند أقرب باب. ثلاث مشكلات تُحَل دفعة واحدة: شخص يعرفك ينتظرك، حمّال يرافقك بالحقائب عبر الأزقة، ومن اليوم الثاني تصبحين وجهًا يعرفه أهل الحي.',
-        'موصى به للمسافرات منفردات: رياضات بإدارة نسائية أو فريق استقبال نسائي (شائعة في [مراكش](/destinations/marrakech/) و[شفشاون](/destinations/chefchaouen/))، مع حمّام داخلي وسطح مغلق. أمثلة ذكرتها زائراتنا: Riad Yasmine وRiad Star بمراكش، وDar Antonio بشفشاون.',
+        'موصى به للمسافرات منفردات: رياضات بإدارة نسائية أو فريق استقبال نسائي (شائعة في <a href="/ar/destinations/marrakech/">مراكش</a> و<a href="/ar/destinations/chefchaouen/">شفشاون</a>)، مع حمّام داخلي وسطح مغلق. أمثلة ذكرتها زائراتنا: Riad Yasmine وRiad Star بمراكش، وDar Antonio بشفشاون.',
       ],
     },
     {
@@ -331,7 +331,7 @@ const AR: BlogPost = {
       heading: 'سيارات الأجرة والسائقون والتنقلات الطويلة',
       paragraphs: [
         'سيارات الأجرة الصغيرة هي اليومي — حمراء بالدار البيضاء، بيج بمراكش، زرقاء بفاس، فيروزية بشفشاون. اطلبي العدّاد دائمًا. إن رفض السائق، انزلي وخذي التالي. الحد الأدنى نهارًا 20 درهم؛ بالليل زيادة 50% وذلك قانوني. منفردة، كثيرات يفضّلن الجلوس أمامًا (مساحة أكبر، رؤية العداد) أو خلفًا للخصوصية.',
-        'للرحلات الطويلة (مراكش → الصحراء، فاس → شفشاون)، استعملي سائقًا خاصًا موصى به عبر الرياض أو [MoroccoForYou Cars](/rent-a-car/casablanca-airport/). نفس السائقين ينجزون مئات الرحلات سنويًا والمسؤولية واضحة. سائقات نساء متاحات عند الطلب.',
+        'للرحلات الطويلة (مراكش → الصحراء، فاس → شفشاون)، استعملي سائقًا خاصًا موصى به عبر الرياض أو <a href="/ar/rent-a-car/casablanca-airport/">MoroccoForYou Cars</a>. نفس السائقين ينجزون مئات الرحلات سنويًا والمسؤولية واضحة. سائقات نساء متاحات عند الطلب.',
       ],
     },
     {
@@ -345,7 +345,7 @@ const AR: BlogPost = {
       heading: 'المقاهي والمطاعم وأسئلة الجلوس',
       paragraphs: [
         'ستلاحظين في الدار البيضاء أو الرباط أن المقاهي الشعبية يومًا اثنين بعد الزوال غالبها رجال. هذا ثقافي لا تقييدي — يمكنك الجلوس وسيخدمك النادل باحترام، لكن كثير من الزائرات يفضّلن المقاهي السياحية والمتوسطة حيث المزيج بين الجنسين متوازن. مطاعم المناطق السياحية كلها مختلطة وودودة.',
-        'الأكل منفردة في ساحة جامع الفنا ب[مراكش](/destinations/marrakech/) عادي وشائع. اجلسي عند كشك يصطف فيه المغاربة، اطلبي ما تطلبه الطاولة المجاورة، واستمتعي.',
+        'الأكل منفردة في ساحة جامع الفنا ب<a href="/ar/destinations/marrakech/">مراكش</a> عادي وشائع. اجلسي عند كشك يصطف فيه المغاربة، اطلبي ما تطلبه الطاولة المجاورة، واستمتعي.',
       ],
     },
     {

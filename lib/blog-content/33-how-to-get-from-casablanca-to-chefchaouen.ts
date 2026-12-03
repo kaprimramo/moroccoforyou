@@ -44,10 +44,10 @@ const EN: BlogPost = {
       heading: 'The 4 Best Ways to Travel from Casablanca to Chefchaouen',
       paragraphs: [
         'Every traveler has a different style, budget, and risk tolerance. Let’s look at the raw data and operational details for all four transportation options available in 2026.',
-        '**Option 1: The CTM Bus (The Rigid Budget Choice)** — You can take a taxi from Casablanca Airport to the CTM Bus Station in downtown Casablanca (Gare Routière Far). CTM runs direct buses to Chefchaouen, but they only operate 1 or 2 departures per day. If your flight is delayed by even 30 minutes, you will miss your connection, forcing you to spend an unplanned night in Casablanca.',
-        '**Option 2: The Train + Bus Combo (The High-Speed Split)** — You can catch the ultra-modern Al Boraq high-speed train from Casablanca Voyageurs station up to Tangier. From Tangier, you must exit the train station, take a local grand taxi to the bus depot, and catch a secondary regional bus or taxi to Chefchaouen. While the train ride is world-class, the constant transferring of heavy luggage makes this option exhausting for families and couples.',
-        '**Option 3: Private Driver Service (The Luxury Hands-Off Experience)** — Booking a dedicated private chauffeur from Casablanca to Chefchaouen offers maximum comfort. You sit back in a premium Mercedes Van or SUV while a professional local driver handles the chaotic traffic. While luxurious, it is the most expensive route and doesn’t give you the freedom to explore side locations on your own schedule.',
-        '**Option 4: Independent Car Rental (The Ultimate Freedom)** — Renting a car directly from Casablanca Airport remains the absolute best choice. It allows you to skip public terminals entirely. You can stop whenever you want—whether to photograph the historic walls of Asilah, grab local mint tea in Ouezzane, or pull over safely in the mountain passes to admire the panoramic valley views.',
+        '<strong>Option 1: The CTM Bus (The Rigid Budget Choice)</strong> — You can take a taxi from Casablanca Airport to the CTM Bus Station in downtown Casablanca (Gare Routière Far). CTM runs direct buses to Chefchaouen, but they only operate 1 or 2 departures per day. If your flight is delayed by even 30 minutes, you will miss your connection, forcing you to spend an unplanned night in Casablanca.',
+        '<strong>Option 2: The Train + Bus Combo (The High-Speed Split)</strong> — You can catch the ultra-modern Al Boraq high-speed train from Casablanca Voyageurs station up to Tangier. From Tangier, you must exit the train station, take a local grand taxi to the bus depot, and catch a secondary regional bus or taxi to Chefchaouen. While the train ride is world-class, the constant transferring of heavy luggage makes this option exhausting for families and couples.',
+        '<strong>Option 3: Private Driver Service (The Luxury Hands-Off Experience)</strong> — Booking a dedicated private chauffeur from Casablanca to Chefchaouen offers maximum comfort. You sit back in a premium Mercedes Van or SUV while a professional local driver handles the chaotic traffic. While luxurious, it is the most expensive route and doesn’t give you the freedom to explore side locations on your own schedule.',
+        '<strong>Option 4: Independent Car Rental (The Ultimate Freedom)</strong> — Renting a car directly from Casablanca Airport remains the absolute best choice. It allows you to skip public terminals entirely. You can stop whenever you want—whether to photograph the historic walls of Asilah, grab local mint tea in Ouezzane, or pull over safely in the mountain passes to admire the panoramic valley views.',
       ],
     },
     {
@@ -71,7 +71,7 @@ const EN: BlogPost = {
       paragraphs: [
         'If you decide that renting a car is the logical choice, your first instinct might be to look up global corporate rental booking engines at the airport terminal. However, the legacy airport desks apply rigid international banking rules that heavily penalize holiday travelers.',
         'When you book an automated package, they require a premium international credit card to lock down a massive deductible franchise block (often between €1,500 and €3,000). If your card says "DEBIT" on the front—which is standard for most European and UK bank accounts—they will reject your card at the counter and force you to buy emergency, high-priced localized coverage before handing over the keys.',
-        '**The MoroccoForYou Difference:** We break this broken system by providing an **All-Inclusive Comprehensive Insurance (Assurance Tous Risques)**. When you book your zero-deposit vehicle through moroccoforyou.com, we remove the franchise barrier entirely. No massive cash locks, no hidden desk fees, and absolute peace of mind while driving through mountain curves.',
+        '<strong>The MoroccoForYou Difference:</strong> We break this broken system by providing an <strong>All-Inclusive Comprehensive Insurance (Assurance Tous Risques)</strong>. When you book your zero-deposit vehicle through moroccoforyou.com, we remove the franchise barrier entirely. No massive cash locks, no hidden desk fees, and absolute peace of mind while driving through mountain curves.',
       ],
       callout: {
         label: '🟢 PREMIUM MEET & GREET DELIVERY',
@@ -82,17 +82,17 @@ const EN: BlogPost = {
       heading: 'Ask Our Live AI Assistant Anything About Your Road Trip!',
       paragraphs: [
         'Driving across Morocco for the first time naturally brings up highly specific questions. Where are the best highway rest stops between Rabat and Kenitra? Is it safe to drive through the Rif mountains after dark? What are the parking rules inside the narrow streets of Chefchaouen?',
-        '**Exclusive Platform Feature:** To ensure you travel with absolute confidence, we have integrated an advanced **AI Travel Assistant** directly into our platform at moroccoforyou.com. Our AI is an expert on Moroccan geography, road rules, cultural norms, and local hidden gems. Available 24/7, you can ask our interactive AI any question about your itinerary and get instant, accurate local answers in real-time.',
+        '<strong>Exclusive Platform Feature:</strong> To ensure you travel with absolute confidence, we have integrated an advanced <strong>AI Travel Assistant</strong> directly into our platform at moroccoforyou.com. Our AI is an expert on Moroccan geography, road rules, cultural norms, and local hidden gems. Available 24/7, you can ask our interactive AI any question about your itinerary and get instant, accurate local answers in real-time.',
       ],
     },
     {
       heading: 'Essential Driving Tips for the Casablanca to Chefchaouen Highway',
       paragraphs: [
         'If you are taking the wheel yourself, keep these professional local driving rules in mind to guarantee a flawless road trip:',
-        '1. **Respect the Speed Cameras:** Morocco’s highway network is strictly monitored by sophisticated laser speed traps. The limit is 120 km/h on toll roads and drops down immediately to 100 km/h or 80 km/h on national roads approaching intersections.',
-        '2. **Keep Small Cash for Tolls:** While major toll gates accept card payments, having 50-100 MAD in loose paper cash is highly recommended for smoother transit through the rural exit gates.',
-        '3. **Avoid Night Driving in the Rif:** The mountain roads leading up into Chefchaouen do not have overhead lighting, and local livestock or unlit vehicles can occasionally appear around sharp turns. Plan your departure from Casablanca before 11:00 AM so you arrive in the Blue City under beautiful, safe midday sunlight.',
-        '4. **Review Local Regulations:** To maintain complete peace of mind during your hotel stays and city tours, make sure to read our comprehensive [Morocco Cultural Rules for Couples and Tourists](/blog/morocco-cultural-rules-couples-tourists) layout to ensure your journey aligns perfectly with local hospitality customs.',
+        '1. <strong>Respect the Speed Cameras:</strong> Morocco’s highway network is strictly monitored by sophisticated laser speed traps. The limit is 120 km/h on toll roads and drops down immediately to 100 km/h or 80 km/h on national roads approaching intersections.',
+        '2. <strong>Keep Small Cash for Tolls:</strong> While major toll gates accept card payments, having 50-100 MAD in loose paper cash is highly recommended for smoother transit through the rural exit gates.',
+        '3. <strong>Avoid Night Driving in the Rif:</strong> The mountain roads leading up into Chefchaouen do not have overhead lighting, and local livestock or unlit vehicles can occasionally appear around sharp turns. Plan your departure from Casablanca before 11:00 AM so you arrive in the Blue City under beautiful, safe midday sunlight.',
+        '4. <strong>Review Local Regulations:</strong> To maintain complete peace of mind during your hotel stays and city tours, make sure to read our comprehensive <a href="/blog/morocco-cultural-rules-couples-tourists/">Morocco Cultural Rules for Couples and Tourists</a> layout to ensure your journey aligns perfectly with local hospitality customs.',
       ],
     },
     {
@@ -103,7 +103,7 @@ const EN: BlogPost = {
       ],
       callout: {
         label: '💬 DIRECT WHATSAPP RESERVATION: Fast & Hassle-Free',
-        body: 'Click the link below to connect instantly with our terminal manager on duty. Lock in your zero-deposit rental car with full all-inclusive coverage. Free personalized pickup right at the Casablanca Airport (CMN) arrival gates. 🟢 [Click Here to Chat on WhatsApp](https://wa.me/212634276534?text=Hi%20MoroccoForYou%20I%20want%20to%20rent%20a%20car%20from%20Casablanca%20Airport%20to%20drive%20to%20Chefchaouen) or send a direct text message to: +212 634 276 534',
+        body: 'Click the link below to connect instantly with our terminal manager on duty. Lock in your zero-deposit rental car with full all-inclusive coverage. Free personalized pickup right at the Casablanca Airport (CMN) arrival gates. 🟢 <a href="https://wa.me/212634276534?text=Hi%20MoroccoForYou%20I%20want%20to%20rent%20a%20car%20from%20Casablanca%20Airport%20to%20drive%20to%20Chefchaouen">Click Here to Chat on WhatsApp</a> or send a direct text message to: +212 634 276 534',
       },
     },
     {
@@ -174,17 +174,17 @@ const FR: BlogPost = {
     {
       heading: 'Les 4 Options pour Relier Casablanca à Chefchaouen',
       paragraphs: [
-        '**Option 1 : Le Bus CTM (Économique mais Rigide)** — Prenez un taxi de l’aéroport vers la gare routière CTM au centre-ville de Casablanca. Les bus directs pour Chefchaouen sont très limités (1 à 2 départs par jour). Le moindre retard de vol vous fera rater la correspondance, vous bloquant une nuit à Casa.',
-        '**Option 2 : Le Combiné Train Al Boraq + Bus (Le plus Rapide en Rails)** — Prenez le TGV Al Boraq de la gare Casablanca Voyageurs jusqu’à Tanger. De là, vous devez prendre un grand taxi vers la gare routière de Tanger, puis un bus ou un autre taxi vers Chefchaouen. C’est rapide sur les rails, mais le transport des bagages à chaque étape est épuisant pour les familles.',
-        '**Option 3 : Chauffeur Privé (Le Confort Haut de Gamme)** — Réserver un véhicule avec chauffeur privé de Casablanca à Chefchaouen vous assure un confort total. Vous vous détendez dans un van Mercedes pendant qu’un professionnel gère la route. C’est l’option la plus coûteuse et elle réduit votre autonomie pour improviser des arrêts en chemin.',
-        '**Option 4 : La Location de Voiture Indépendante (Le Choix de la Liberté)** — Récupérer une voiture directement à l’aéroport de Casablanca reste la solution royale. Vous évitez les terminaux publics. Vous vous arrêtez où vous voulez : photographier les remparts d’Asilah, savourer un thé à Ouezzane, ou admirer les panoramas splendides des vallées du Rif.',
+        '<strong>Option 1 : Le Bus CTM (Économique mais Rigide)</strong> — Prenez un taxi de l’aéroport vers la gare routière CTM au centre-ville de Casablanca. Les bus directs pour Chefchaouen sont très limités (1 à 2 départs par jour). Le moindre retard de vol vous fera rater la correspondance, vous bloquant une nuit à Casa.',
+        '<strong>Option 2 : Le Combiné Train Al Boraq + Bus (Le plus Rapide en Rails)</strong> — Prenez le TGV Al Boraq de la gare Casablanca Voyageurs jusqu’à Tanger. De là, vous devez prendre un grand taxi vers la gare routière de Tanger, puis un bus ou un autre taxi vers Chefchaouen. C’est rapide sur les rails, mais le transport des bagages à chaque étape est épuisant pour les familles.',
+        '<strong>Option 3 : Chauffeur Privé (Le Confort Haut de Gamme)</strong> — Réserver un véhicule avec chauffeur privé de Casablanca à Chefchaouen vous assure un confort total. Vous vous détendez dans un van Mercedes pendant qu’un professionnel gère la route. C’est l’option la plus coûteuse et elle réduit votre autonomie pour improviser des arrêts en chemin.',
+        '<strong>Option 4 : La Location de Voiture Indépendante (Le Choix de la Liberté)</strong> — Récupérer une voiture directement à l’aéroport de Casablanca reste la solution royale. Vous évitez les terminaux publics. Vous vous arrêtez où vous voulez : photographier les remparts d’Asilah, savourer un thé à Ouezzane, ou admirer les panoramas splendides des vallées du Rif.',
       ],
     },
     {
       heading: 'Pourquoi les Loueurs Internationaux Classiques Compliquent le Voyage',
       paragraphs: [
         'Si vous choisissez de louer une voiture, évitez le piège des comptoirs internationaux de l’aéroport qui exigent une carte de "CRÉDIT" pour bloquer une franchise exorbitante (entre 1 500 € et 3 000 €). Si votre carte porte la mention "DÉBIT" (comme la majorité des cartes bancaires françaises courantes), ils vous forceront à acheter une assurance locale hors de prix au guichet.',
-        '**La Solution MoroccoForYou :** Nous incluons une **Assurance Tous Risques complète (Zero Excess)**. Aucun dépôt de garantie n’est bloqué sur votre carte bancaire, pas de frais cachés au comptoir, et une sécurité totale sur les routes sinueuses du Rif.',
+        '<strong>La Solution MoroccoForYou :</strong> Nous incluons une <strong>Assurance Tous Risques complète (Zero Excess)</strong>. Aucun dépôt de garantie n’est bloqué sur votre carte bancaire, pas de frais cachés au comptoir, et une sécurité totale sur les routes sinueuses du Rif.',
       ],
       callout: {
         label: '🟢 LIVRAISON DIRECTE EN "MEET & GREET"',
@@ -195,16 +195,16 @@ const FR: BlogPost = {
       heading: 'Posez vos Questions à notre Assistant IA Expert du Maroc !',
       paragraphs: [
         'Conduire au Maroc pour la première fois suscite des questions légitimes : Où s’arrêter sur l’autoroute entre Rabat et Kénitra ? Est-il sûr de rouler dans le Rif la nuit ? Où se garer à Chefchaouen ?',
-        '**Exclusivité de notre Site :** Nous avons intégré un **Assistant Voyage IA interactif** disponible 24h/24 sur moroccoforyou.com. Conçu comme un guide local, il répond instantanément à toutes vos questions sur les itinéraires, le code de la route et les meilleures adresses.',
+        '<strong>Exclusivité de notre Site :</strong> Nous avons intégré un <strong>Assistant Voyage IA interactif</strong> disponible 24h/24 sur moroccoforyou.com. Conçu comme un guide local, il répond instantanément à toutes vos questions sur les itinéraires, le code de la route et les meilleures adresses.',
       ],
     },
     {
       heading: 'Conseils de Conduite Essentiels pour l’Itinéraire',
       paragraphs: [
-        '1. **Radars de Vitesse :** L’autoroute est limitée à 120 km/h et est truffée de radars mobiles. Sur les nationales, la limite descend rapidement à 100 ou 80 km/h.',
-        '2. **Monnaie pour les Péages :** Même si les cartes sont acceptées, prévoyez toujours 50 à 100 MAD en espèces pour les petites barrières de péage rurales.',
-        '3. **Évitez la Conduite Nocturne dans le Rif :** Les routes de montagne ne sont pas éclairées. Partez de Casablanca avant 11h00 pour arriver à Chefchaouen avant le coucher du soleil et profiter des paysages en toute sécurité.',
-        '4. **Respectez les Usages :** Pour un séjour serein dans les hôtels et riads, consultez notre guide sur les [Règles Culturelles au Maroc pour Couples et Touristes](/blog/morocco-cultural-rules-couples-tourists).',
+        '1. <strong>Radars de Vitesse :</strong> L’autoroute est limitée à 120 km/h et est truffée de radars mobiles. Sur les nationales, la limite descend rapidement à 100 ou 80 km/h.',
+        '2. <strong>Monnaie pour les Péages :</strong> Même si les cartes sont acceptées, prévoyez toujours 50 à 100 MAD en espèces pour les petites barrières de péage rurales.',
+        '3. <strong>Évitez la Conduite Nocturne dans le Rif :</strong> Les routes de montagne ne sont pas éclairées. Partez de Casablanca avant 11h00 pour arriver à Chefchaouen avant le coucher du soleil et profiter des paysages en toute sécurité.',
+        '4. <strong>Respectez les Usages :</strong> Pour un séjour serein dans les hôtels et riads, consultez notre guide sur les <a href="/fr/blog/maroc-regles-culturelles-couples-touristes/">Règles Culturelles au Maroc pour Couples et Touristes</a>.',
       ],
     },
     {
@@ -214,7 +214,7 @@ const FR: BlogPost = {
       ],
       callout: {
         label: '💬 RÉSERVATION WHATSAPP DIRECTE : Simple & Rapide',
-        body: 'Cliquez sur le lien ci-dessous pour planifier votre livraison gratuite avec notre responsable à l’Aéroport de Casablanca (CMN). Zéro caution, zéro stress. 🟢 [Cliquez ici pour chatter sur WhatsApp](https://wa.me/212634276534?text=Bonjour%20MoroccoForYou%20je%20souhaite%20louer%20une%20voiture%20de%20Casablanca%20a%20Chefchaouen) ou envoyez un message au : +212 634 276 534',
+        body: 'Cliquez sur le lien ci-dessous pour planifier votre livraison gratuite avec notre responsable à l’Aéroport de Casablanca (CMN). Zéro caution, zéro stress. 🟢 <a href="https://wa.me/212634276534?text=Bonjour%20MoroccoForYou%20je%20souhaite%20louer%20une%20voiture%20de%20Casablanca%20a%20Chefchaouen">Cliquez ici pour chatter sur WhatsApp</a> ou envoyez un message au : +212 634 276 534',
       },
     },
     {
@@ -280,17 +280,17 @@ const AR: BlogPost = {
     {
       heading: 'أفضل 4 طرق للسفر من الدار البيضاء إلى شيفشاون',
       paragraphs: [
-        '**الخيار 1: حافلات CTM (الخيار الاقتصادي المقيد):** يمكنك استقلال طاكسي من المطار إلى محطة حافلات ستيام بوسط الدار البيضاء. توفر الشركة رحلات مباشرة لكنها محدودة جداً (رحلة أو رحلتين في اليوم). أي تأخر في رحلتك الجوية سيفوت عليك الحافلة ويجبرك على المبيت في كازا.',
-        '**الخيار 2: قطار البراق الفائق السرعة + حافلة (الربط المزدوج):** يمكنك ركوب قطار البراق السريع من محطة "الدار البيضاء المسافرين" إلى طنجة، ومن هناك تأخذ سيارة أجرة كبيرة إلى محطة الحافلات بطنجة لتستقل حافلة أخرى نحو شيفشاون. الخيار سريع على السكك الحديدية، لكن نقل الأمتعة بين المحطات المتعددة مرهق للعائلات.',
-        '**الخيار 3: خدمة السائق الخاص (الراحة الفاخرة):** حجز سيارة مع chauffeur خاص من كازا إلى شيفشاون يضمن لك راحة ملكية تامة داخل سيارة فان فخمة دون القلق من حركة المرور؛ لكنه يظل الخيار الأعلى تكلفة ويحرمك من حرية التوقف العفوي لاستكشاف المناطق الساحلية.',
-        '**الخيار 4: استئجار سيارة مستقلة (الحرية المطلقة):** استلام سيارتك مباشرة من مطار كازابلانكا هو الحل الأمثل عالمياً. يغنيك عن المحطات العامة ويسمح لك بالتوقف متى شئت؛ لالتقاط صور لأسوار أصيلة البحرية، أو ارتشاف الشاي بمدينة وزان، والاستمتاع بمناظر جبال الريف الساحرة.',
+        '<strong>الخيار 1: حافلات CTM (الخيار الاقتصادي المقيد):</strong> يمكنك استقلال طاكسي من المطار إلى محطة حافلات ستيام بوسط الدار البيضاء. توفر الشركة رحلات مباشرة لكنها محدودة جداً (رحلة أو رحلتين في اليوم). أي تأخر في رحلتك الجوية سيفوت عليك الحافلة ويجبرك على المبيت في كازا.',
+        '<strong>الخيار 2: قطار البراق الفائق السرعة + حافلة (الربط المزدوج):</strong> يمكنك ركوب قطار البراق السريع من محطة "الدار البيضاء المسافرين" إلى طنجة، ومن هناك تأخذ سيارة أجرة كبيرة إلى محطة الحافلات بطنجة لتستقل حافلة أخرى نحو شيفشاون. الخيار سريع على السكك الحديدية، لكن نقل الأمتعة بين المحطات المتعددة مرهق للعائلات.',
+        '<strong>الخيار 3: خدمة السائق الخاص (الراحة الفاخرة):</strong> حجز سيارة مع chauffeur خاص من كازا إلى شيفشاون يضمن لك راحة ملكية تامة داخل سيارة فان فخمة دون القلق من حركة المرور؛ لكنه يظل الخيار الأعلى تكلفة ويحرمك من حرية التوقف العفوي لاستكشاف المناطق الساحلية.',
+        '<strong>الخيار 4: استئجار سيارة مستقلة (الحرية المطلقة):</strong> استلام سيارتك مباشرة من مطار كازابلانكا هو الحل الأمثل عالمياً. يغنيك عن المحطات العامة ويسمح لك بالتوقف متى شئت؛ لالتقاط صور لأسوار أصيلة البحرية، أو ارتشاف الشاي بمدينة وزان، والاستمتاع بمناظر جبال الريف الساحرة.',
       ],
     },
     {
       heading: 'لماذا تفشل مكاتب المطار العالمية في تلبية راحة السياح؟',
       paragraphs: [
         'عند التفكير في الاستئجار، قد تتجه للشركات الدولية التقليدية بالمطار، لكن شروطهم تفرض وجود بطاقة ائتمانية (Credit Card) حصرية لحظر مبالغ ضخمة كضمان للفرنشايز تتراوح بين 1500 إلى 3000 يورو. إذا كانت بطاقتك بنظام الدفع المباشر (Debit)، فسيتم إلزامك بشراء تأمينات مرتفعة السعر جداً عند شباك الاستلام.',
-        '**حل منتدى MoroccoForYou:** نحن نكسر هذا الروتين المعقد عبر تقديم **تأمين شامل ذهبي (Assurance Tous Risques)** يغطي كافة الأضرار؛ وبذلك يتم إعفاؤك تماماً من طلب وديعة الضمان أو حظر مبالغ على بطاقتك البنكية، لتقود نحو الجوهرة الزرقاء باطمئنان مالي كامل.',
+        '<strong>حل منتدى MoroccoForYou:</strong> نحن نكسر هذا الروتين المعقد عبر تقديم <strong>تأمين شامل ذهبي (Assurance Tous Risques)</strong> يغطي كافة الأضرار؛ وبذلك يتم إعفاؤك تماماً من طلب وديعة الضمان أو حظر مبالغ على بطاقتك البنكية، لتقود نحو الجوهرة الزرقاء باطمئنان مالي كامل.',
       ],
       callout: {
         label: '🟢 خدمة الاستقبال المباشر Meet & Greet',
@@ -301,16 +301,16 @@ const AR: BlogPost = {
       heading: 'استعن بمساعدنا الذكي للإجابة عن أي استفسار مروري بالمغرب',
       paragraphs: [
         'القيادة في بلد جديد لأول مرة قد تولد لديك تساؤلات دقيقة: أين توجد أفضل باحات الاستراحة على الطريق السيار؟ هل القيادة ليلآً آمنة في جبال الريف؟ أين يمكنني إيقاف السيارة بأمان حول قصبة شيفشاون؟',
-        '**ميزة حصرية بالمنصة:** لنسهل عليك رحلتك، وفرنا **مساعد سفر تفاعلي بالذكاء الاصطناعي (AI Travel Assistant)** متاح على مدار الساعة بموقعنا moroccoforyou.com. هذا المساعد ملم بكافة تفاصيل الطرق، الفنادق، السلامة المرورية، والتقاليد المحلية ليوجهك كخبير سياحي محلي.',
+        '<strong>ميزة حصرية بالمنصة:</strong> لنسهل عليك رحلتك، وفرنا <strong>مساعد سفر تفاعلي بالذكاء الاصطناعي (AI Travel Assistant)</strong> متاح على مدار الساعة بموقعنا moroccoforyou.com. هذا المساعد ملم بكافة تفاصيل الطرق، الفنادق، السلامة المرورية، والتقاليد المحلية ليوجهك كخبير سياحي محلي.',
       ],
     },
     {
       heading: 'نصائح ذهبية للقيادة الآمنة من الدار البيضاء إلى شيفشاون',
       paragraphs: [
-        '1. **الانتباه لرادارات السرعة:** شبكة الطرق السيارة بالمغرب مراقبة بصرامة بواسطة رادارات ليزر حديثة. السرعة المحددة هي 120 كم/س في الطريق السيار وتنخفض إلى 100 أو 80 كم/س في الطرق الوطنية وعند المقاطع الحضرية.',
-        '2. **تجهيز النقد للبريد والتول:** رغم قبول البطاقات البنكية، يُنصح دائماً بالاحتفاظ بمبلغ 50 إلى 100 درهم نقداً لتسريع عبور محطات الأداء بالطرق السيار الريفية.',
-        '3. **تجنب القيادة الليلية في المرتفعات:** الطرق الجبلية الصاعدة لشيفشاون تفتقر للإضاءة العلوية، وقد تظهر مركبات محلية بطيئة بطرق المنعرجات. انطلق من كازا قبل الساعة 11:00 صباحاً لتصل تحت أشعة الشمس الواضحة.',
-        '4. **الاطلاع على الضوابط المحلية:** لضمان إقامة متوافقة تماماً مع الأعراف والتقاليد المحلية العريقة، تفضل بقراءة دليلنا الكامل حول [القواعد الثقافية بالمغرب للأزواج والسياح](/blog/morocco-cultural-rules-couples-tourists).',
+        '1. <strong>الانتباه لرادارات السرعة:</strong> شبكة الطرق السيارة بالمغرب مراقبة بصرامة بواسطة رادارات ليزر حديثة. السرعة المحددة هي 120 كم/س في الطريق السيار وتنخفض إلى 100 أو 80 كم/س في الطرق الوطنية وعند المقاطع الحضرية.',
+        '2. <strong>تجهيز النقد للبريد والتول:</strong> رغم قبول البطاقات البنكية، يُنصح دائماً بالاحتفاظ بمبلغ 50 إلى 100 درهم نقداً لتسريع عبور محطات الأداء بالطرق السيار الريفية.',
+        '3. <strong>تجنب القيادة الليلية في المرتفعات:</strong> الطرق الجبلية الصاعدة لشيفشاون تفتقر للإضاءة العلوية، وقد تظهر مركبات محلية بطيئة بطرق المنعرجات. انطلق من كازا قبل الساعة 11:00 صباحاً لتصل تحت أشعة الشمس الواضحة.',
+        '4. <strong>الاطلاع على الضوابط المحلية:</strong> لضمان إقامة متوافقة تماماً مع الأعراف والتقاليد المحلية العريقة، تفضل بقراءة دليلنا الكامل حول <a href="/ar/blog/al-maghrib-qawanin-thaqafiya-lil-suwwah-wal-azwaj/">القواعد الثقافية بالمغرب للأزواج والسياح</a>.',
       ],
     },
     {
@@ -320,7 +320,7 @@ const AR: BlogPost = {
       ],
       callout: {
         label: '💬 تواصل فوري عبر الواتساب: احجز سيارتك وتجنب المفاجآت',
-        body: 'اضغط على الرابط أدناه للتحدث مباشرة مع مدير الصالة بالمطار. أمن حجزك الآن مع ميزة الإعفاء من الوديعة المالية والتوصيل المجاني لبوابة المطار (CMN). 🟢 [اضغط هنا للمحادثة الفورية عبر الواتساب](https://wa.me/212634276534?text=مرحبا%20MoroccoForYou%20أرغب%20في%20حجز%20سيارة%20من%20مطار%20كازا%20للتوجه%20إلى%20شيفشاون) أو راسلنا مباشرة على الرقم: +212 634 276 534',
+        body: 'اضغط على الرابط أدناه للتحدث مباشرة مع مدير الصالة بالمطار. أمن حجزك الآن مع ميزة الإعفاء من الوديعة المالية والتوصيل المجاني لبوابة المطار (CMN). 🟢 <a href="https://wa.me/212634276534?text=مرحبا%20MoroccoForYou%20أرغب%20في%20حجز%20سيارة%20من%20مطار%20كازا%20للتوجه%20إلى%20شيفشاون">اضغط هنا للمحادثة الفورية عبر الواتساب</a> أو راسلنا مباشرة على الرقم: +212 634 276 534',
       },
     },
     {

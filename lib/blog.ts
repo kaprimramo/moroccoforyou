@@ -1182,9 +1182,12 @@ export const BLOG_POSTS: BlogPost[] = [
 BLOG_POSTS.push({
   slug: 'guide-pour-louer-une-voiture-au-maroc-pour-la-premiere-fois',
   lang: 'fr',
-  title: 'Louer une voiture au Maroc pour la première fois — Le guide 2026',
+  title: 'Louer une voiture au Maroc pour la première fois — Le guide 2027',
+  metaTitle: 'Louer une voiture au Maroc : guide première fois 2027',
+  metaDescription:
+    'Louer une voiture au Maroc en 2027 : prix réels, aéroport ou ville, documents et permis international, assurances, conduite et pièges à éviter.',
   description:
-    'Le guide complet pour louer une voiture au Maroc en 2026 : prix réels par catégorie, où prendre la voiture (aéroport ou ville), documents, assurances, conduite, pièges à éviter et meilleurs itinéraires.',
+    'Le guide complet pour louer une voiture au Maroc en 2027 : prix réels par catégorie, où prendre la voiture (aéroport ou ville), documents, assurances, conduite, pièges à éviter et meilleurs itinéraires.',
   keyword: 'louer une voiture au maroc',
   coverImage: pex(30124130),
   publishedISO: '2026-04-22',
@@ -1192,7 +1195,7 @@ BLOG_POSTS.push({
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
   intro:
-    'Louer une voiture au Maroc est sans doute le moyen le plus libre — et souvent le plus économique — de visiter le pays : routes goudronnées, bonne signalisation, distances raisonnables et essence à 1,40 € le litre. Mais c’est aussi une expérience que les premiers voyageurs ratent parfois (sur-assurance imposée, dépôt bloqué deux mois, ou pire). Ce guide 2026 répond à toutes les questions qu’on nous pose sur WhatsApp avant un premier road trip marocain.',
+    'Réponse rapide : louer une voiture au Maroc est sans doute le moyen le plus libre — et souvent le plus économique — de visiter le pays : routes goudronnées, bonne signalisation, distances raisonnables et essence à 1,40 € le litre. Mais c’est aussi une expérience que les premiers voyageurs ratent parfois (sur-assurance imposée, dépôt bloqué deux mois, ou pire). Ce guide 2026 répond à toutes les questions qu’on nous pose sur WhatsApp avant un premier road trip marocain.',
   sections: [
     {
       heading: 'Où louer sa voiture : aéroport ou ville ?',
@@ -1218,7 +1221,7 @@ BLOG_POSTS.push({
       heading: 'Les documents indispensables',
       paragraphs: [
         'Pour louer au Maroc en 2026, vous avez besoin de trois choses : un passeport en cours de validité, un permis de conduire détenu depuis au moins 1 an, et une carte de crédit (Visa/Mastercard/Amex) au nom du conducteur pour le dépôt. Les cartes de débit sont rarement acceptées pour le dépôt.',
-        'Le permis international (IDP) est techniquement exigé par la loi marocaine, mais les permis européens, britanniques, américains, canadiens et du Golfe sont acceptés directement par toutes les agences. L’IDP est recommandé si votre permis est en alphabet non latin (arabe, cyrillique, chinois).',
+        'Les permis européens, américains, canadiens et du Golfe sont en général acceptés directement par les agences. Le permis international (IDP) reste conseillé, car la police peut le demander lors d’un contrôle ; il est indispensable si votre permis est en alphabet non latin (arabe, cyrillique, chinois) et exigé des conducteurs britanniques (modèle 1968). Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé</a>.',
       ],
     },
     {
@@ -1272,7 +1275,7 @@ BLOG_POSTS.push({
     {
       question: 'Faut-il un permis international pour conduire au Maroc ?',
       answer:
-        'Techniquement oui selon la loi marocaine, mais en pratique les permis européens, britanniques, américains et canadiens sont acceptés sans IDP par toutes les agences de location et la police. Le permis international est recommandé uniquement si votre permis est en alphabet non latin.',
+        'Les permis européens, américains et canadiens sont en général acceptés par les agences, mais la police peut demander un permis international lors d’un contrôle : l’avoir sur soi évite tout souci. Il est indispensable si votre permis est en alphabet non latin, et exigé des conducteurs britanniques (modèle 1968).',
     },
     {
       question: 'Combien coûte la location d’une voiture au Maroc par jour en 2026 ?',

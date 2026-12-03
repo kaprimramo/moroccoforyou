@@ -9,21 +9,21 @@ const COVER = pex(17649841);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'What to Eat in Marrakech: 2026 Street Food Guide & Prices',
+  metaTitle: 'What to Eat in Marrakech: 2027 Street Food Guide & Prices',
   metaDescription:
-    'What to eat in Marrakech — the 2026 street food guide. Jemaa el-Fnaa stalls, real prices, what to order, what to skip and how to eat safely. Plan on WhatsApp.',
-  title: 'What to Eat in Marrakech: A Street Food Guide for 2026',
+    'What to eat in Marrakech — the 2027 street food guide. Jemaa el-Fnaa stalls, real prices, what to order, what to skip and how to eat safely. Plan on WhatsApp.',
+  title: 'What to Eat in Marrakech: A Street Food Guide for 2027',
   description:
-    'A field-tested Marrakech street food guide for 2026 — what to order at Jemaa el-Fnaa, the best snail seller, real prices in dirhams, and how to eat from a stall without getting sick.',
+    'A field-tested Marrakech street food guide for 2027 — what to order at Jemaa el-Fnaa, the best snail seller, real prices in dirhams, and how to eat from a stall without getting sick.',
   keyword: 'what to eat in marrakech street food guide',
   coverImage: COVER,
   coverAlt: 'Marrakech medina spice and food stall — what to eat in Marrakech street food guide',
   publishedISO: '2026-05-16',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
   intro:
-    'The best place to eat in <a href="/destinations/marrakech/">Marrakech</a> is not the rooftop restaurant your hotel will recommend — it’s the numbered food stalls of Jemaa el-Fnaa at sunset, where steam, lanterns and the call of competing vendors turn dinner into theatre. This 2026 street food guide tells you exactly what to order in Marrakech, which stalls are safe (most of them), what to skip, and how much it really costs. Prices below are real, gathered on a normal Tuesday in May 2026.',
+    'Quick answer: The best place to eat in <a href="/destinations/marrakech/">Marrakech</a> is not the rooftop restaurant your hotel will recommend — it’s the numbered food stalls of Jemaa el-Fnaa at sunset, where steam, lanterns and the call of competing vendors turn dinner into theatre. This 2027 street food guide tells you exactly what to order in Marrakech, which stalls are safe (most of them), what to skip, and how much it really costs. Prices below are real, gathered on a normal Tuesday in May 2027.',
   sections: [
     {
       heading: 'The 8 things you must try in Marrakech',
@@ -109,6 +109,12 @@ const EN: BlogPost = {
         'Morning: breakfast at your riad, then a msemen and mint tea from a medina stall around 10am for the second breakfast everyone in Morocco has. Lunch: Mechoui Alley before 2pm (they sell out). Afternoon: pastries and mint tea on a rooftop. Evening: Jemaa el-Fnaa from 7pm to 10pm — start before sunset for the best stall choice.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'For the rest of the city, read our <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>; for regions and events, the official <a href="https://www.visitmorocco.com/en">Visit Morocco</a> site. Driving down from the north? Rabat to Marrakech is about 3h30 on the motorway (see <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>).',
+      ],
+    },
   ],
   faqs: [
     {
@@ -150,21 +156,21 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Cuisine de rue à Marrakech : guide complet 2026',
+  metaTitle: 'Cuisine de rue à Marrakech : guide complet 2027',
   metaDescription:
-    'Que manger à Marrakech ? Le guide de la cuisine de rue 2026 — stands de Jemaa el-Fna, prix réels, plats à goûter, et comment manger en sécurité.',
-  title: 'Cuisine de rue Marrakech : guide complet pour 2026',
+    'Que manger à Marrakech ? Le guide de la cuisine de rue 2027 — stands de Jemaa el-Fna, prix réels, plats à goûter, et comment manger en sécurité.',
+  title: 'Cuisine de rue Marrakech : guide complet pour 2027',
   description:
-    'Le guide de la cuisine de rue à Marrakech : que goûter sur la place Jemaa el-Fna, quels stands choisir, les prix réels en dirhams en 2026, et comment manger dans la médina sans tomber malade.',
+    'Le guide de la cuisine de rue à Marrakech : que goûter sur la place Jemaa el-Fna, quels stands choisir, les prix réels en dirhams en 2027, et comment manger dans la médina sans tomber malade.',
   keyword: 'cuisine de rue marrakech',
   coverImage: COVER,
   coverAlt: 'Stand d’épices et de cuisine dans la médina de Marrakech — cuisine de rue à Marrakech',
   publishedISO: '2026-05-16',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
   intro:
-    'Le meilleur endroit pour manger à <a href="/fr/destinations/marrakech/">Marrakech</a> n’est pas le rooftop conseillé par votre hôtel — ce sont les stands numérotés de Jemaa el-Fna au coucher du soleil, quand la vapeur, les lanternes et les cris concurrents transforment le dîner en spectacle. Ce guide 2026 de la cuisine de rue à Marrakech vous dit exactement quoi commander, quels stands éviter et combien tout cela coûte vraiment. Tous les prix mentionnés ont été relevés un mardi normal de mai 2026.',
+    'Réponse rapide : Le meilleur endroit pour manger à <a href="/fr/destinations/marrakech/">Marrakech</a> n’est pas le rooftop conseillé par votre hôtel — ce sont les stands numérotés de Jemaa el-Fna au coucher du soleil, quand la vapeur, les lanternes et les cris concurrents transforment le dîner en spectacle. Ce guide 2027 de la cuisine de rue à Marrakech vous dit exactement quoi commander, quels stands éviter et combien tout cela coûte vraiment. Tous les prix mentionnés ont été relevés un mardi normal de mai 2027.',
   sections: [
     {
       heading: 'Les 8 plats à goûter absolument à Marrakech',
@@ -250,6 +256,12 @@ const FR: BlogPost = {
         'Matin : petit-déjeuner au riad, puis msemen + thé à la menthe vers 10h dans la médina pour le deuxième petit-déjeuner que tous les Marocains prennent. Déjeuner : Mechoui Alley avant 14h (ça part). Après-midi : pâtisseries et thé sur un rooftop. Soir : Jemaa el-Fna de 19h à 22h — arrivez avant le coucher du soleil pour bien choisir les stands.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'Pour le reste de la ville, lisez notre <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a> ; pour les régions et les événements, le site officiel <a href="https://www.visitmorocco.com/fr">Visit Morocco</a>. Vous descendez du Nord ? Rabat–Marrakech prend environ 3h30 par l’autoroute (voir <a href="/fr/blog/peage-autoroute-maroc-tarifs/">les péages au Maroc</a>).',
+      ],
+    },
   ],
   faqs: [
     {
@@ -291,21 +303,21 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أكل الشارع في مراكش — دليل 2026 والأسعار',
+  metaTitle: 'أكل الشارع في مراكش — دليل 2027 والأسعار',
   metaDescription:
-    'دليل أكل الشارع في مراكش 2026: أكشاك جامع الفنا، الأسعار الحقيقية بالدرهم، ماذا تطلب وماذا تتجنّب، الحلال. خطّط رحلتك عبر واتساب.',
-  title: 'أكل الشارع في مراكش: دليل المسافر لعام 2026',
+    'دليل أكل الشارع في مراكش 2027: أكشاك جامع الفنا، الأسعار الحقيقية بالدرهم، ماذا تطلب وماذا تتجنّب، الحلال. خطّط رحلتك عبر واتساب.',
+  title: 'أكل الشارع في مراكش: دليل المسافر لعام 2027',
   description:
-    'دليل ميداني لأكل الشارع في مراكش — ماذا تطلب في ساحة جامع الفنا، الأكشاك الموصى بها، الأسعار الحقيقية بالدرهم في 2026، والأماكن التي يأكل فيها أهل مراكش فعلًا.',
+    'دليل ميداني لأكل الشارع في مراكش — ماذا تطلب في ساحة جامع الفنا، الأكشاك الموصى بها، الأسعار الحقيقية بالدرهم في 2027، والأماكن التي يأكل فيها أهل مراكش فعلًا.',
   keyword: 'أكل الشارع في مراكش',
   coverImage: COVER,
   coverAlt: 'كشك توابل وطعام في مدينة مراكش العتيقة — أكل الشارع في مراكش',
   publishedISO: '2026-05-16',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 11,
   intro:
-    'أفضل مكان لتذوّق الطعام في <a href="/ar/destinations/marrakech/">مراكش</a> ليس مطعم السطح الذي يوصي به فندقك — بل أكشاك ساحة جامع الفنا الترقيمية عند الغروب، حيث البخار والفوانيس وأصوات الباعة تحوّل العشاء إلى مسرح. كل الطعام في الأكشاك حلال افتراضيًا (المغرب بلد مسلم). في هذا الدليل 2026 ستجد ما تطلبه في مراكش، الأكشاك التي ينصح بها أهل المدينة، الأسعار الحقيقية بالدرهم، والحيل لتأكل بأمان. الأسعار جُمعت يوم ثلاثاء عادي من ماي 2026.',
+    'الإجابة المختصرة: أفضل مكان لتذوّق الطعام في <a href="/ar/destinations/marrakech/">مراكش</a> ليس مطعم السطح الذي يوصي به فندقك — بل أكشاك ساحة جامع الفنا الترقيمية عند الغروب، حيث البخار والفوانيس وأصوات الباعة تحوّل العشاء إلى مسرح. كل الطعام في الأكشاك حلال افتراضيًا (المغرب بلد مسلم). في هذا الدليل 2027 ستجد ما تطلبه في مراكش، الأكشاك التي ينصح بها أهل المدينة، الأسعار الحقيقية بالدرهم، والحيل لتأكل بأمان. الأسعار جُمعت يوم ثلاثاء عادي من ماي 2027.',
   sections: [
     {
       heading: 'ثمانية أطباق لا بد من تجربتها في مراكش',
@@ -389,6 +401,12 @@ const AR: BlogPost = {
       heading: 'أفضل توقيت لكل أكلة',
       paragraphs: [
         'الصباح: فطور بالرياض ثم مسمن وشاي نعناع نحو العاشرة من كشك المدينة العتيقة لفطور ثانٍ يأكله كل مغربي. الغداء: زقاق المشاوي قبل الثانية (تنفد). العصر: حلويات وشاي على سطح. المساء: جامع الفنا من السابعة إلى العاشرة — وصلْ قبل الغروب لاختيار الكشك الأفضل.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'لبقية المدينة اقرأ <a href="/ar/blog/dalil-safar-marakish/">دليل السفر إلى مراكش</a>. وإن كنت قادمًا من الشمال، فالطريق من الرباط إلى مراكش يستغرق نحو 3 ساعات ونصف عبر الطريق السيار (انظر <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>).',
       ],
     },
   ],

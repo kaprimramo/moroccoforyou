@@ -9,23 +9,23 @@ const COVER = pex(5472532);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Morocco Dress Code 2026: What to Wear (Real Advice, Not Stereotypes)',
-  title: 'Morocco Dress Code 2026: What to Wear (Real Advice, Not Stereotypes)',
-  metaDescription: 'What to actually wear in Morocco 2026: honest, practical dress code advice for men and women, city by city, from locals who live here — not generic travel-blog guessing.',
+  metaTitle: 'Morocco Dress Code 2027: What to Wear, Honestly',
+  title: 'Morocco Dress Code 2027: What to Wear (Real Advice, Not Stereotypes)',
+  metaDescription: 'What to actually wear in Morocco in 2027: practical dress code advice for men and women, city by city, from locals who live here.',
   description:
-    'The Morocco dress code in 2026, decoded — what to wear in the medinas, mosques, beaches, mountains and desert, for men and women. Packing list and seasonal notes.',
+    'The Morocco dress code in 2027, decoded — what to wear in the medinas, mosques, beaches, mountains and desert, for men and women. Packing list and seasonal notes.',
   keyword: 'morocco dress code what to wear',
   coverImage: COVER,
   coverAlt: 'Fes medina alley with traditional doors — Morocco dress code what to wear',
   publishedISO: '2026-05-20',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
   intro:
-    'The Morocco dress code in 2026 is relaxed but real: cover shoulders and knees in medinas and rural areas, anything goes at resort pools and beach clubs, and mosque visits require closed-toe shoes and modest dress (and you can only enter Hassan II in Casablanca anyway). Below is what to actually wear in <a href="/destinations/marrakech/">Marrakech</a>, Fes, Chefchaouen, the Sahara and the coast — by season, by gender, with a real packing list. The takeaway: think "summer in Italy plus a long-sleeve linen shirt" and you’re 90% there.',
+    'Quick answer: The Morocco dress code in 2027 is relaxed but real: cover shoulders and knees in medinas and rural areas, anything goes at resort pools and beach clubs, and mosque visits require closed-toe shoes and modest dress (and you can only enter Hassan II in Casablanca anyway). Below is what to actually wear in <a href="/destinations/marrakech/">Marrakech</a>, Fes, Chefchaouen, the Sahara and the coast — by season, by gender, with a real packing list. The takeaway: think "summer in Italy plus a long-sleeve linen shirt" and you’re 90% there.',
   sections: [
     {
-      heading: 'The big picture: how Moroccans actually dress in 2026',
+      heading: 'The big picture: how Moroccans actually dress in 2027',
       paragraphs: [
         'Moroccans wear a wide range of styles. In Casablanca and Rabat you’ll see jeans, dresses, blazers, hijabs and djellabas mixed in the same café. Marrakech medina is more traditional but still very mixed. Fes is the most conservative imperial city — women here mostly cover hair, men wear long trousers regardless of heat.',
         'Tourists are not expected to dress like locals. You ARE expected to cover shoulders and knees in medinas, rural villages and conservative neighbourhoods. The penalty for not doing it is mild — a few extra "bonjour gazelle" calls — not anything dangerous. But locals visibly relax when foreign visitors signal respect through dress.',
@@ -99,6 +99,12 @@ const EN: BlogPost = {
         'November–March: thermal layer for early mornings, light down jacket, waterproof shoes for Marrakech and Fes rain showers. April–June: same as core, plus extra sun protection. July–August: lightest, loosest fabrics (linen, gauze cotton), wide-brim hat. September–October: ideal — pack as for April-June.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Visiting the Hassan II Mosque? Visitors are asked to cover shoulders and knees; tour times are on the <a href="https://fmh2.ma/en/mosque/visits/paid-visits">Hassan II Foundation’s visits page</a>. In Rabat, dress is more relaxed than in Fes or Marrakech: see our <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -140,24 +146,24 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Maroc : comment s’habiller en 2026 — Guide vestimentaire',
+  metaTitle: 'Maroc : comment s’habiller en 2027 — Guide vestimentaire',
   metaDescription:
-    'Code vestimentaire au Maroc en 2026 : médinas, mosquées, plages, dîner. Liste d’affaires hommes et femmes par saison. Demandez sur WhatsApp.',
-  title: 'Maroc : comment s’habiller en 2026 — Code vestimentaire honnête',
+    'Code vestimentaire au Maroc en 2027 : médinas, mosquées, plages, dîner. Liste d’affaires hommes et femmes par saison. Demandez sur WhatsApp.',
+  title: 'Maroc : comment s’habiller en 2027 — Code vestimentaire honnête',
   description:
-    'Le code vestimentaire au Maroc en 2026, décodé — quoi porter en médina, à la mosquée, à la plage, en montagne et au désert, pour hommes et femmes, avec liste d’affaires par saison.',
+    'Le code vestimentaire au Maroc en 2027, décodé — quoi porter en médina, à la mosquée, à la plage, en montagne et au désert, pour hommes et femmes, avec liste d’affaires par saison.',
   keyword: 'maroc comment s’habiller code vestimentaire',
   coverImage: COVER,
   coverAlt: 'Ruelle de la médina de Fès avec portes traditionnelles — Maroc comment s’habiller code vestimentaire',
   publishedISO: '2026-05-20',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
   intro:
-    'Le code vestimentaire au Maroc en 2026 est détendu mais réel : épaules et genoux couverts dans les médinas et les zones rurales, tout est permis aux piscines d’hôtel et beach clubs, et la visite des mosquées exige chaussures fermées et tenue modeste (et seul Hassan II à Casablanca est ouvert aux non-musulmans de toute façon). Voici ci-dessous ce qu’il faut vraiment porter à <a href="/fr/destinations/marrakech/">Marrakech</a>, Fès, Chefchaouen, au Sahara et sur la côte — par saison, par genre, avec une vraie liste d’affaires. À retenir : pensez "été en Italie + une chemise de lin manches longues" et vous y êtes.',
+    'Réponse rapide : Le code vestimentaire au Maroc en 2027 est détendu mais réel : épaules et genoux couverts dans les médinas et les zones rurales, tout est permis aux piscines d’hôtel et beach clubs, et la visite des mosquées exige chaussures fermées et tenue modeste (et seul Hassan II à Casablanca est ouvert aux non-musulmans de toute façon). Voici ci-dessous ce qu’il faut vraiment porter à <a href="/fr/destinations/marrakech/">Marrakech</a>, Fès, Chefchaouen, au Sahara et sur la côte — par saison, par genre, avec une vraie liste d’affaires. À retenir : pensez "été en Italie + une chemise de lin manches longues" et vous y êtes.',
   sections: [
     {
-      heading: 'Vue d’ensemble : comment s’habillent vraiment les Marocains en 2026',
+      heading: 'Vue d’ensemble : comment s’habillent vraiment les Marocains en 2027',
       paragraphs: [
         'Les Marocains portent un large éventail de styles. À Casablanca ou Rabat, vous verrez jeans, robes, blazers, hijabs et djellabas dans le même café. La médina de Marrakech est plus traditionnelle mais reste très mélangée. Fès est la ville impériale la plus conservatrice — les femmes y couvrent largement les cheveux, les hommes portent un pantalon long quelle que soit la chaleur.',
         'On n’attend pas des touristes qu’ils s’habillent comme des locaux. On attend que vous couvriez épaules et genoux en médina, dans les villages et les quartiers conservateurs. La sanction d’une tenue inadaptée est légère — quelques "bonjour gazelle" en plus — pas dangereuse. Mais les locaux se détendent visiblement quand les visiteurs signalent le respect par la tenue.',
@@ -231,6 +237,12 @@ const FR: BlogPost = {
         'Novembre-mars : sous-couche thermique pour les premières heures, petite doudoune, chaussures imperméables (Marrakech et Fès peuvent recevoir des averses). Avril-juin : base + protection solaire renforcée. Juillet-août : tissus les plus légers (lin, coton léger), chapeau large. Septembre-octobre : idéal — base d’avril-juin.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'Visite de la mosquée Hassan II ? Épaules et genoux couverts ; horaires sur la <a href="https://fmh2.ma/en/mosque/visits/paid-visits">page des visites de la Fondation Hassan II</a>. À Rabat, la tenue est plus détendue qu’à Fès ou Marrakech : voyez notre <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -272,24 +284,24 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'لباس المغرب: ماذا ترتدي في 2026؟ دليل عملي',
+  metaTitle: 'لباس المغرب: ماذا ترتدي في 2027؟ دليل عملي',
   metaDescription:
-    'دليل اللباس في المغرب 2026: المدينة العتيقة، المساجد، الشاطئ، الصحراء، الجبل. قائمة سفر للرجال والنساء حسب الفصول. خطّط رحلتك عبر واتساب.',
-  title: 'لباس المغرب: ماذا ترتدي في 2026 — دليل عملي صريح',
+    'دليل اللباس في المغرب 2027: المدينة العتيقة، المساجد، الشاطئ، الصحراء، الجبل. قائمة سفر للرجال والنساء حسب الفصول. خطّط رحلتك عبر واتساب.',
+  title: 'لباس المغرب: ماذا ترتدي في 2027 — دليل عملي صريح',
   description:
-    'دليل اللباس في المغرب لعام 2026 — ماذا ترتدي في المدن العتيقة والمساجد والشاطئ والجبل والصحراء، للرجال والنساء، مع قائمة سفر حسب الفصل.',
+    'دليل اللباس في المغرب لعام 2027 — ماذا ترتدي في المدن العتيقة والمساجد والشاطئ والجبل والصحراء، للرجال والنساء، مع قائمة سفر حسب الفصل.',
   keyword: 'لباس المغرب ماذا ترتدي',
   coverImage: COVER,
   coverAlt: 'زقاق فاس العتيقة بأبواب تقليدية — لباس المغرب ماذا ترتدي',
   publishedISO: '2026-05-20',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 10,
   intro:
-    'قواعد اللباس في المغرب لعام 2026 معتدلة لكنها حقيقية: تغطية الأكتاف والركبتين في المدن العتيقة والقرى، حرية كاملة في مسابح الفنادق وأندية الشاطئ، وزيارة المساجد تتطلّب حذاءً مغلقًا ولباسًا محتشمًا (المسجد الوحيد المفتوح لغير المسلمين هو الحسن الثاني بالدار البيضاء على أي حال). أدناه ما يُرتدى فعلًا في <a href="/ar/destinations/marrakech/">مراكش</a> وفاس وشفشاون والصحراء والساحل — حسب الفصل والجنس، مع قائمة سفر واقعية. الخلاصة: «صيف إيطاليا + قميص كتّان بأكمام طويلة» وأنت في 90% من المطلوب.',
+    'الإجابة المختصرة: قواعد اللباس في المغرب لعام 2027 معتدلة لكنها حقيقية: تغطية الأكتاف والركبتين في المدن العتيقة والقرى، حرية كاملة في مسابح الفنادق وأندية الشاطئ، وزيارة المساجد تتطلّب حذاءً مغلقًا ولباسًا محتشمًا (المسجد الوحيد المفتوح لغير المسلمين هو الحسن الثاني بالدار البيضاء على أي حال). أدناه ما يُرتدى فعلًا في <a href="/ar/destinations/marrakech/">مراكش</a> وفاس وشفشاون والصحراء والساحل — حسب الفصل والجنس، مع قائمة سفر واقعية. الخلاصة: «صيف إيطاليا + قميص كتّان بأكمام طويلة» وأنت في 90% من المطلوب.',
   sections: [
     {
-      heading: 'الصورة الكبيرة: كيف يلبس المغاربة فعلًا في 2026',
+      heading: 'الصورة الكبيرة: كيف يلبس المغاربة فعلًا في 2027',
       paragraphs: [
         'يرتدي المغاربة طيفًا واسعًا من الأساليب. في الدار البيضاء والرباط ستجد جينزًا وفساتين وبليزرات وحجابات وجلابات في المقهى نفسه. مدينة مراكش العتيقة أكثر تقليدية لكنها تظل مختلطة. فاس أكثر المدن الإمبراطورية محافظة — النساء يغطين الشعر في الغالب والرجال يلبسون سراويل طويلة مهما كان الحر.',
         'ليس مطلوبًا من السياح أن يلبسوا كالمحليين. لكن مطلوب تغطية الأكتاف والركبتين في المدن العتيقة والقرى والأحياء المحافظة. ثمن عدم الالتزام خفيف — بضعة نداءات إضافية لا أكثر — ليس خطيرًا. لكن المحليين يرتاحون بصريًا حين يُبدي الزائر احترامًا بلباسه.',
@@ -361,6 +373,12 @@ const AR: BlogPost = {
       heading: 'إضافات حسب الفصل',
       paragraphs: [
         'نوفمبر-مارس: طبقة حرارية لأول الصباح، سترة ريش خفيفة، حذاء مقاوم للماء (مراكش وفاس قد تمطران). أبريل-يونيو: الأساس + حماية شمسية معزّزة. يوليو-أغسطس: أخف الأقمشة (كتان وقطن خفيف)، قبعة عريضة. سبتمبر-أكتوبر: مثالي — أساس أبريل-يونيو.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'في الرباط يكون اللباس أكثر مرونة منه في فاس أو مراكش، اطّلع على <a href="/ar/blog/dalil-safar-ribat/">دليل السفر إلى الرباط</a>.',
       ],
     },
   ],

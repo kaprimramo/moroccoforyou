@@ -15,24 +15,24 @@ const COVER = pex(37684069);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rent a Car Morocco Tips and Advice — Honest 2026 Guide',
+  metaTitle: 'Rent a Car Morocco Tips and Advice — Honest 2027 Guide',
   metaDescription:
-    'Rent a car Morocco tips and advice for 2026 — real prices, insurance traps, the best companies, what to drive where, and Morocco-specific road rules. Plan on WhatsApp.',
-  title: 'Rent a Car Morocco: Tips and Advice for 2026 First-Timers',
+    'Rent a car in Morocco in 2027: real prices, insurance traps, the best companies, which car for which road, IDP rules and local road rules.',
+  title: 'Rent a Car Morocco: Tips and Advice for 2027 First-Timers',
   description:
-    'Twenty practical rent-a-car-Morocco tips for 2026 — real prices, the insurance trap, which company to choose, what to drive on the Atlas vs the coast, and the documents you actually need.',
+    'Twenty practical rent-a-car-Morocco tips for 2027 — real prices, the insurance trap, which company to choose, what to drive on the Atlas vs the coast, and the documents you actually need.',
   keyword: 'rent a car morocco tips and advice',
   coverImage: COVER,
   coverAlt: 'Empty paved road through the Moroccan Atlas Mountains — rent a car Morocco tips and advice',
   publishedISO: '2026-05-22',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
   intro:
-    'The most important rent-a-car Morocco tip in 2026: book through a Morocco-based agency, not an international comparator, and refuse the "obligatory" extra insurance at the counter. Below are 20 practical tips covering what to drive, how to handle police checkpoints, what documents to bring, how to refuel, what the deposit hold actually means, and the single biggest mistake first-timers make (clue: it’s about insurance). All prices and rules are real for May 2026. If you only read one section, read the insurance one.',
+    'Quick answer: The most important rent-a-car Morocco tip in 2027: book through a Morocco-based agency, not an international comparator, and refuse the "obligatory" extra insurance at the counter. Below are 20 practical tips covering what to drive, how to handle police checkpoints, what documents to bring, how to refuel, what the deposit hold actually means, and the single biggest mistake first-timers make (clue: it’s about insurance). All prices and rules are real for May 2027. If you only read one section, read the insurance one.',
   sections: [
     {
-      heading: 'Real 2026 car rental prices in Morocco',
+      heading: 'Real 2027 car rental prices in Morocco',
       paragraphs: [
         'Average prices in low season (Nov–Mar) and high season (Easter, summer, Christmas). Booking 2–4 weeks ahead saves 30–50% over walk-up rates.',
       ],
@@ -73,9 +73,9 @@ const EN: BlogPost = {
       ],
       list: [
         'Valid passport (original, not a copy).',
-        'Driving licence held for at least 1 year. EU, UK, US, Canadian and most Gulf state licences are accepted directly. Arabic-script licences are required by law to be accompanied by an IDP.',
+        'Driving licence held for at least 1 year. EU, US, Canadian and most Gulf state licences are usually accepted at the desk. UK drivers need the 1968 International Driving Permit with their licence, according to <a href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security">UK government advice</a>, and licences in a non-Latin script should always come with an IDP.',
         'Credit card (Visa/Mastercard/Amex) in the driver’s name. Debit cards are rarely accepted for the deposit hold.',
-        'Optional but recommended: International Driving Permit (IDP), printed booking confirmation.',
+        'Recommended for everyone (required for UK drivers): International Driving Permit (IDP), plus a printed booking confirmation.',
       ],
     },
     {
@@ -140,6 +140,12 @@ const EN: BlogPost = {
         'If you decide mid-trip you’d rather have a driver, swap — most agencies can match you with one for the Sahara leg only.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Before you drive, read our <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a> and the real prices in <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a> (from the official <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">ADM grid</a>). Landing in the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -155,7 +161,7 @@ const EN: BlogPost = {
     {
       question: 'Do I need an International Driving Permit for Morocco?',
       answer:
-        'Technically yes by Moroccan law, but in practice EU, UK, US, Canadian and most Gulf state licences are accepted without an IDP. Bring an IDP only if your licence is in a non-Latin alphabet.',
+        'UK drivers need the 1968 IDP with their licence, according to the UK government. EU, US, Canadian and Gulf licences are usually accepted at rental desks, but police checkpoints can ask for an IDP, so carrying one is the safe choice; it is essential if your licence is in a non-Latin alphabet.',
     },
     {
       question: 'Can I cross from Morocco into Spain with a rental?',
@@ -181,24 +187,24 @@ const EN: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'نصائح استئجار سيارة في المغرب — دليل 2026',
+  metaTitle: 'نصائح استئجار سيارة في المغرب — دليل 2027',
   metaDescription:
-    'نصائح استئجار سيارة في المغرب 2026: الأسعار الحقيقية، فخّ التأمين، أفضل الشركات، أي سيارة لأي طريق، والوثائق المطلوبة. خطّط رحلتك عبر واتساب.',
-  title: 'نصائح استئجار سيارة في المغرب: دليل صريح للمسافر 2026',
+    'نصائح استئجار سيارة في المغرب 2027: الأسعار الحقيقية، فخّ التأمين، أفضل الشركات، أي سيارة لأي طريق، والوثائق المطلوبة. خطّط رحلتك عبر واتساب.',
+  title: 'نصائح استئجار سيارة في المغرب: دليل صريح للمسافر 2027',
   description:
-    'دليل ميداني لاستئجار سيارة في المغرب 2026 — الأسعار الحقيقية، فخّ التأمين عند الاستلام، الشركات الموثوقة، نوع السيارة المناسب لكل طريق، والوثائق المطلوبة.',
+    'دليل ميداني لاستئجار سيارة في المغرب 2027 — الأسعار الحقيقية، فخّ التأمين عند الاستلام، الشركات الموثوقة، نوع السيارة المناسب لكل طريق، والوثائق المطلوبة.',
   keyword: 'نصائح استئجار سيارة في المغرب',
   coverImage: COVER,
   coverAlt: 'طريق فارغ معبَّد في جبال الأطلس المغربية — نصائح استئجار سيارة في المغرب',
   publishedISO: '2026-05-22',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 12,
   intro:
-    'أهم نصيحة لاستئجار سيارة في المغرب لعام 2026: احجز عبر وكالة محلية مغربية لا عبر مقارن دولي، وارفض التأمين «الإلزامي» الإضافي عند الاستلام. أدناه 20 نصيحة عملية تشمل أي سيارة تختار، كيف تتعامل مع نقاط التفتيش، الوثائق المطلوبة، التعبئة، معنى الضمان المحتجز فعلًا، وأكبر خطأ يرتكبه الزائر لأول مرة (تلميح: متعلق بالتأمين). كل الأسعار والقواعد سارية لشهر ماي 2026.',
+    'الإجابة المختصرة: أهم نصيحة لاستئجار سيارة في المغرب لعام 2027: احجز عبر وكالة محلية مغربية لا عبر مقارن دولي، وارفض التأمين «الإلزامي» الإضافي عند الاستلام. أدناه 20 نصيحة عملية تشمل أي سيارة تختار، كيف تتعامل مع نقاط التفتيش، الوثائق المطلوبة، التعبئة، معنى الضمان المحتجز فعلًا، وأكبر خطأ يرتكبه الزائر لأول مرة (تلميح: متعلق بالتأمين). كل الأسعار والقواعد سارية لشهر ماي 2027.',
   sections: [
     {
-      heading: 'أسعار استئجار السيارات الحقيقية في المغرب 2026',
+      heading: 'أسعار استئجار السيارات الحقيقية في المغرب 2027',
       paragraphs: [
         'متوسطات الأسعار في الموسم المنخفض (نوفمبر-مارس) والذروة (الفصح، الصيف، عيد الميلاد). الحجز قبل أسبوعين إلى أربعة يوفّر 30-50% مقارنة بالاستلام الفوري.',
       ],
@@ -306,6 +312,12 @@ const AR: BlogPost = {
         'إن قرّرت في منتصف الرحلة أنك تفضّل سائقًا، استبدل — معظم الوكالات توفّر سائقًا لمرحلة الصحراء فقط.',
       ],
     },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'قبل القيادة اقرأ <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a> و<a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a> (من <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي</a>). إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -321,7 +333,7 @@ const AR: BlogPost = {
     {
       question: 'هل أحتاج رخصة دولية للقيادة في المغرب؟',
       answer:
-        'قانونيًا نعم، لكن عمليًا رخص الخليج وأوروبا وأمريكا الشمالية مقبولة دون IDP. أحضر IDP إذا كانت رخصتك بالعربية فقط أو بأبجدية غير لاتينية.',
+        'غالبًا ما تقبل شركات التأجير رخص الخليج وأوروبا وأمريكا الشمالية، لكن نقاط المراقبة قد تطلب الرخصة الدولية، لذا من الأفضل حملها. وهي ضرورية إذا كانت رخصتك بالعربية فقط أو بأبجدية غير لاتينية، ويشترطها البريطانيون (نموذج 1968).',
     },
     {
       question: 'هل يمكن العبور من المغرب إلى إسبانيا بسيارة الإيجار؟',

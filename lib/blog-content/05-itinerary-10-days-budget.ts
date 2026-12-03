@@ -9,21 +9,21 @@ const COVER = pex(30099211);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Morocco Itinerary 10 Days with Budget — 2026 Cost Breakdown',
+  metaTitle: 'Morocco Itinerary 10 Days with Budget — 2027 Cost Breakdown',
   metaDescription:
-    'A real Morocco itinerary 10 days with budget for 2026 — day-by-day route, accommodation, transport and food costs in £/€. Plan your trip on WhatsApp.',
-  title: 'Morocco Itinerary 10 Days with Budget: 2026 Real-Cost Plan',
+    'A real Morocco itinerary 10 days with budget for 2027 — day-by-day route, accommodation, transport and food costs in £/€. Plan your trip on WhatsApp.',
+  title: 'Morocco Itinerary 10 Days with Budget: 2027 Real-Cost Plan',
   description:
-    'A field-tested 10-day Morocco itinerary with real 2026 prices for budget, mid-range and luxury travellers — Marrakech, the Sahara, Fes and Chefchaouen with day-by-day spend.',
+    'A field-tested 10-day Morocco itinerary with real 2027 prices for budget, mid-range and luxury travellers — Marrakech, the Sahara, Fes and Chefchaouen with day-by-day spend.',
   keyword: 'morocco itinerary 10 days with budget',
   coverImage: COVER,
   coverAlt: 'Sahara dunes at sunrise — Morocco itinerary 10 days with budget',
   publishedISO: '2026-05-17',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 13,
   intro:
-    'A 10-day Morocco itinerary in 2026 costs between £550 and £2,400 per person excluding flights, depending on whether you travel budget, mid-range or luxury. The route below — Marrakech → Sahara at Merzouga → Fes → <a href="/destinations/chefchaouen/">Chefchaouen</a> → fly home from Tangier — is the one we plan most often for UK, US and Australian travellers. Below is the day-by-day plan plus a transparent cost breakdown in each budget tier so you can pick what fits.',
+    'Quick answer: A 10-day Morocco itinerary in 2027 costs between £550 and £2,400 per person excluding flights, depending on whether you travel budget, mid-range or luxury. The route below — Marrakech → Sahara at Merzouga → Fes → <a href="/destinations/chefchaouen/">Chefchaouen</a> → fly home from Tangier — is the one we plan most often for UK, US and Australian travellers. Below is the day-by-day plan plus a transparent cost breakdown in each budget tier so you can pick what fits.',
   sections: [
     {
       heading: 'The 10-day Morocco route at a glance',
@@ -119,6 +119,13 @@ const EN: BlogPost = {
         '2h30 drive to Tangier. If your flight is afternoon/evening, do the Kasbah and Café Hafa in the morning, lunch in the Petit Socco, then airport. If early flight, transfer overnight to Tangier the previous evening.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Budget for transport with the official sources: train tickets on <a href="https://www.oncf-voyages.ma/">ONCF Voyages</a> and motorway prices on the <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">ADM toll grid</a> (summarised in our <a href="/blog/morocco-motorway-tolls-prices/">Morocco tolls guide</a>).',
+        'To save a long transfer, fly home from <a href="/blog/rabat-airport-guide-rba/">Rabat-Salé Airport (RBA)</a>, about 2h30 from Fes; or start there and <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -160,21 +167,21 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Itinéraire Maroc 10 jours avec budget — Plan détaillé 2026',
+  metaTitle: 'Itinéraire Maroc 10 jours avec budget — Plan détaillé 2027',
   metaDescription:
-    'Itinéraire Maroc 10 jours avec budget 2026 : prix réels en euros par catégorie (sac à dos, milieu de gamme, luxe), jour par jour. Demandez votre devis sur WhatsApp.',
-  title: 'Itinéraire Maroc 10 jours avec budget : le plan 2026',
+    'Itinéraire Maroc 10 jours avec budget 2027 : prix réels en euros par catégorie (sac à dos, milieu de gamme, luxe), jour par jour. Demandez votre devis sur WhatsApp.',
+  title: 'Itinéraire Maroc 10 jours avec budget : le plan 2027',
   description:
-    'Un itinéraire 10 jours au Maroc éprouvé sur le terrain, avec budgets réels 2026 en euros — Marrakech, Sahara, Fès, Chefchaouen, et la décomposition du coût en sac à dos, milieu de gamme et luxe.',
+    'Un itinéraire 10 jours au Maroc éprouvé sur le terrain, avec budgets réels 2027 en euros — Marrakech, Sahara, Fès, Chefchaouen, et la décomposition du coût en sac à dos, milieu de gamme et luxe.',
   keyword: 'itinéraire maroc 10 jours avec budget',
   coverImage: COVER,
   coverAlt: 'Dunes du Sahara au lever du soleil — itinéraire Maroc 10 jours avec budget',
   publishedISO: '2026-05-17',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 13,
   intro:
-    'Un itinéraire Maroc 10 jours avec budget en 2026 coûte entre 650 € et 2 800 € par personne hors vol, selon que vous voyagez sac à dos, milieu de gamme ou luxe. L’itinéraire ci-dessous — <a href="/fr/destinations/marrakech/">Marrakech</a> → Sahara à Merzouga → <a href="/fr/destinations/fes/">Fès</a> → <a href="/fr/destinations/chefchaouen/">Chefchaouen</a> → vol retour depuis Tanger — est celui que nous concevons le plus souvent pour les voyageurs français, belges et suisses. Vous trouverez ci-dessous le plan jour par jour et une ventilation transparente en trois budgets pour choisir le vôtre.',
+    'Réponse rapide : Un itinéraire Maroc 10 jours avec budget en 2027 coûte entre 650 € et 2 800 € par personne hors vol, selon que vous voyagez sac à dos, milieu de gamme ou luxe. L’itinéraire ci-dessous — <a href="/fr/destinations/marrakech/">Marrakech</a> → Sahara à Merzouga → <a href="/fr/destinations/fes/">Fès</a> → <a href="/fr/destinations/chefchaouen/">Chefchaouen</a> → vol retour depuis Tanger — est celui que nous concevons le plus souvent pour les voyageurs français, belges et suisses. Vous trouverez ci-dessous le plan jour par jour et une ventilation transparente en trois budgets pour choisir le vôtre.',
   sections: [
     {
       heading: 'Le parcours 10 jours en un coup d’œil',
@@ -270,6 +277,13 @@ const FR: BlogPost = {
         '2h30 de route. Si vol après-midi/soir, Kasbah et Café Hafa le matin, déjeuner au Petit Socco, puis aéroport. Si vol matinal, transfert la veille au soir vers Tanger.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'Pour le budget transport, utilisez les sources officielles : billets de train sur <a href="https://www.oncf-voyages.ma/">ONCF Voyages</a> et péages sur la <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille tarifaire ADM</a> (résumée dans notre <a href="/fr/blog/peage-autoroute-maroc-tarifs/">guide des péages</a>).',
+        'Pour éviter un long transfert, repartez de <a href="/fr/blog/location-voiture-aeroport-rabat-rba/">l’aéroport Rabat-Salé (RBA)</a>, à environ 2h30 de Fès, ou commencez-y en <a href="/fr/rent-a-car/rabat-airport/">louant une voiture à l’aéroport de Rabat</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -311,21 +325,21 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'برنامج 10 أيام في المغرب بميزانية — دليل 2026',
+  metaTitle: 'برنامج 10 أيام في المغرب بميزانية — دليل 2027',
   metaDescription:
-    'برنامج 10 أيام في المغرب مع ميزانية مفصّلة بالدرهم والريال لعام 2026: مراكش، الصحراء، فاس، شفشاون. ثلاثة مستويات: اقتصادي، متوسط، وفاخر.',
-  title: 'برنامج 10 أيام في المغرب بميزانية مفصّلة لعام 2026',
+    'برنامج 10 أيام في المغرب مع ميزانية مفصّلة بالدرهم والريال لعام 2027: مراكش، الصحراء، فاس، شفشاون. ثلاثة مستويات: اقتصادي، متوسط، وفاخر.',
+  title: 'برنامج 10 أيام في المغرب بميزانية مفصّلة لعام 2027',
   description:
-    'برنامج 10 أيام في المغرب مع تكلفة حقيقية بالدرهم والريال لعام 2026 — مراكش، الصحراء، فاس، شفشاون، وتقسيم التكلفة على ثلاثة مستويات: اقتصادي، متوسط، وفاخر.',
+    'برنامج 10 أيام في المغرب مع تكلفة حقيقية بالدرهم والريال لعام 2027 — مراكش، الصحراء، فاس، شفشاون، وتقسيم التكلفة على ثلاثة مستويات: اقتصادي، متوسط، وفاخر.',
   keyword: 'برنامج 10 أيام في المغرب',
   coverImage: COVER,
   coverAlt: 'كثبان الصحراء عند الشروق — برنامج 10 أيام في المغرب مع ميزانية',
   publishedISO: '2026-05-17',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 13,
   intro:
-    'برنامج 10 أيام في المغرب لعام 2026 يكلّف بين 2700 و 11500 ريال للفرد دون تذكرة الطيران، حسب اختيارك بين الاقتصادي والمتوسط والفاخر. المسار التالي — <a href="/ar/destinations/marrakech/">مراكش</a> → الصحراء في مرزوكة → <a href="/ar/destinations/fes/">فاس</a> → <a href="/ar/destinations/chefchaouen/">شفشاون</a> → العودة من طنجة — هو الأكثر طلبًا لدى زوارنا الخليجيين والسعوديين. تجد أدناه الخطة يومًا بيوم وتقسيمًا شفافًا للتكلفة بثلاثة مستويات.',
+    'الإجابة المختصرة: برنامج 10 أيام في المغرب لعام 2027 يكلّف بين 2700 و 11500 ريال للفرد دون تذكرة الطيران، حسب اختيارك بين الاقتصادي والمتوسط والفاخر. المسار التالي — <a href="/ar/destinations/marrakech/">مراكش</a> → الصحراء في مرزوكة → <a href="/ar/destinations/fes/">فاس</a> → <a href="/ar/destinations/chefchaouen/">شفشاون</a> → العودة من طنجة — هو الأكثر طلبًا لدى زوارنا الخليجيين والسعوديين. تجد أدناه الخطة يومًا بيوم وتقسيمًا شفافًا للتكلفة بثلاثة مستويات.',
   sections: [
     {
       heading: 'مسار 10 أيام بنظرة سريعة',
@@ -419,6 +433,13 @@ const AR: BlogPost = {
       heading: 'اليوم 10 — شفشاون إلى طنجة',
       paragraphs: [
         '2:30 ساعة طريقًا. إن كانت رحلتك العصر/المساء، القصبة ومقهى حافة صباحًا، غداء في السوق الصغير، ثم المطار. إن كانت مبكرة، انتقل ليلًا إلى طنجة.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'لحساب ميزانية التنقل اعتمد على المصادر الرسمية: تذاكر القطار على <a href="https://www.oncf-voyages.ma/">موقع ONCF</a> وأسعار الطريق السيار على <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM</a> (ملخّص في <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">دليل رسوم الطريق السيار</a>).',
+        'لتوفير رحلة طويلة، غادر من <a href="/ar/blog/dalil-matar-al-ribat-rba/">مطار الرباط-سلا (RBA)</a> الذي يبعد نحو ساعتين ونصف عن فاس، أو ابدأ منه و<a href="/ar/rent-a-car/rabat-airport/">استأجر سيارة في مطار الرباط</a>.',
       ],
     },
   ],

@@ -9,21 +9,21 @@ const COVER = pex(29595710);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Fes Medina Walking Tour Self Guided — 2026 Step-by-Step',
+  metaTitle: 'Fes Medina Walking Tour Self Guided — 2027 Step-by-Step',
   metaDescription:
-    'A Fes medina walking tour self guided in 2026: 4-hour route with map points, prices, and the 7 must-see stops. No tout, no detours. Plan on WhatsApp.',
-  title: 'Fes Medina Walking Tour Self Guided: 2026 Step-by-Step Route',
+    'A Fes medina walking tour self guided in 2027: 4-hour route with map points, prices, and the 7 must-see stops. No tout, no detours. Plan on WhatsApp.',
+  title: 'Fes Medina Walking Tour Self Guided: 2027 Step-by-Step Route',
   description:
-    'A field-tested self-guided walking tour of the Fes medina (Fes el-Bali) for 2026 — 4 hours, 7 must-see stops, real prices, and how to navigate without getting lost or hassled.',
+    'A field-tested self-guided walking tour of the Fes medina (Fes el-Bali) for 2027 — 4 hours, 7 must-see stops, real prices, and how to navigate without getting lost or hassled.',
   keyword: 'fes medina walking tour self guided',
   coverImage: COVER,
   coverAlt: 'Fes medina rooftops with the Chouara tanneries below — Fes medina walking tour self guided',
   publishedISO: '2026-05-21',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
   intro:
-    'A self-guided Fes medina walking tour in 2026 is absolutely doable — and once you’ve done a half-day with a licensed guide first, often more enjoyable than a fully guided second day. The route below is a 4-hour walk down the medina’s main artery from Bab Boujloud (the blue gate) to the Chouara tanneries and back, taking in 7 must-see stops, with real 2026 entry prices and exactly when to refuse the inevitable "tannery is closed today" hustle. Save the map on your phone before you go in — GPS struggles in the alleys.',
+    'Quick answer: A self-guided Fes medina walking tour in 2027 is absolutely doable — and once you’ve done a half-day with a licensed guide first, often more enjoyable than a fully guided second day. The route below is a 4-hour walk down the medina’s main artery from Bab Boujloud (the blue gate) to the Chouara tanneries and back, taking in 7 must-see stops, with real 2027 entry prices and exactly when to refuse the inevitable "tannery is closed today" hustle. Save the map on your phone before you go in — GPS struggles in the alleys.',
   sections: [
     {
       heading: 'Should you do Fes medina self-guided or with a guide?',
@@ -62,7 +62,7 @@ const EN: BlogPost = {
       ],
     },
     {
-      heading: 'Real 2026 prices for the route',
+      heading: 'Real 2027 prices for the route',
       paragraphs: [
         'A self-guided walk costs almost nothing — entry fees are MAD 10–20 per monument. Compared to a guided tour at MAD 250–350, you save £20+ but lose the historical commentary and the smooth navigation.',
       ],
@@ -106,6 +106,12 @@ const EN: BlogPost = {
         'Start at 9am for the best light at the madrasas (interior courtyards are filled with sun until 11am). Avoid Friday afternoon when many shops close for prayer (12–2pm). Late afternoon is fine but you’ll lose the open-museum-courtyard light.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Fes el-Bali is a <a href="https://whc.unesco.org/en/list/170/">UNESCO World Heritage site</a>. The easiest way in from the capital is the A2 motorway: <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a> takes about 2h30, and you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat-Salé Airport</a>. Trains are on <a href="https://www.oncf-voyages.ma/">ONCF Voyages</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -147,21 +153,21 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Médina de Fès en visite libre — Itinéraire 2026',
+  metaTitle: 'Médina de Fès en visite libre — Itinéraire 2027',
   metaDescription:
-    'Médina de Fès en visite libre 2026 : itinéraire 4h, 7 arrêts incontournables, prix réels, et comment éviter les rabatteurs. Demandez sur WhatsApp.',
-  title: 'Médina de Fès : visite libre 2026, l’itinéraire pas à pas',
+    'Médina de Fès en visite libre 2027 : itinéraire 4h, 7 arrêts incontournables, prix réels, et comment éviter les rabatteurs. Demandez sur WhatsApp.',
+  title: 'Médina de Fès : visite libre 2027, l’itinéraire pas à pas',
   description:
-    'Un itinéraire éprouvé pour visiter la médina de Fès sans guide en 2026 — 4 heures, 7 arrêts essentiels, prix réels et comment naviguer sans se perdre ni se faire harceler.',
+    'Un itinéraire éprouvé pour visiter la médina de Fès sans guide en 2027 — 4 heures, 7 arrêts essentiels, prix réels et comment naviguer sans se perdre ni se faire harceler.',
   keyword: 'médina de fès visite libre',
   coverImage: COVER,
   coverAlt: 'Toits de la médina de Fès avec les tanneries Chouara — médina de Fès en visite libre',
   publishedISO: '2026-05-21',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
   intro:
-    'Une visite libre de la médina de <a href="/fr/destinations/fes/">Fès</a> en 2026 est tout à fait réalisable — et souvent plus agréable au jour 2 après une demi-journée avec guide officiel le jour 1. L’itinéraire ci-dessous est une marche de 4 heures sur l’artère principale Talaa Kebira, depuis Bab Boujloud (la porte bleue) jusqu’aux tanneries Chouara et retour, avec 7 arrêts incontournables, prix réels 2026 et la phrase exacte à dire pour refuser le classique "les tanneries sont fermées aujourd’hui". Téléchargez la carte sur votre téléphone avant — le GPS rame dans les ruelles.',
+    'Réponse rapide : Une visite libre de la médina de <a href="/fr/destinations/fes/">Fès</a> en 2027 est tout à fait réalisable — et souvent plus agréable au jour 2 après une demi-journée avec guide officiel le jour 1. L’itinéraire ci-dessous est une marche de 4 heures sur l’artère principale Talaa Kebira, depuis Bab Boujloud (la porte bleue) jusqu’aux tanneries Chouara et retour, avec 7 arrêts incontournables, prix réels 2027 et la phrase exacte à dire pour refuser le classique "les tanneries sont fermées aujourd’hui". Téléchargez la carte sur votre téléphone avant — le GPS rame dans les ruelles.',
   sections: [
     {
       heading: 'Visite libre ou guide officiel ?',
@@ -200,7 +206,7 @@ const FR: BlogPost = {
       ],
     },
     {
-      heading: 'Coût réel de l’itinéraire en 2026',
+      heading: 'Coût réel de l’itinéraire en 2027',
       paragraphs: [
         'Une visite libre coûte presque rien — les entrées font 10-20 MAD par monument. Comparé à un guide à 250-350 MAD, vous économisez 20-30 € mais perdez le commentaire historique et la navigation fluide.',
       ],
@@ -244,6 +250,12 @@ const FR: BlogPost = {
         'Départ 9h pour la meilleure lumière dans les médersas (les cours intérieures sont au soleil jusqu’à 11h). Évitez vendredi après-midi quand beaucoup ferment pour la prière (12-14h). Fin d’après-midi possible mais on perd la lumière des cours.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'Fès el-Bali est inscrite au <a href="https://whc.unesco.org/fr/list/170/">patrimoine mondial de l’UNESCO</a>. Depuis la capitale, prenez l’autoroute A2 : <a href="/fr/blog/rabat-fes-en-voiture/">Rabat–Fès en voiture</a> prend environ 2h30, et vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l’aéroport Rabat-Salé</a>. Trains sur <a href="https://www.oncf-voyages.ma/">ONCF Voyages</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -285,21 +297,21 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'جولة حرة في مدينة فاس العتيقة — دليل 2026',
+  metaTitle: 'جولة حرة في مدينة فاس العتيقة — دليل 2027',
   metaDescription:
-    'جولة حرة في مدينة فاس العتيقة 2026: مسار 4 ساعات بأهم 7 محطات، أسعار حقيقية، وكيف لا تتيه. خطّط رحلتك عبر واتساب.',
-  title: 'جولة حرة في مدينة فاس العتيقة: دليل خطوة بخطوة لعام 2026',
+    'جولة حرة في مدينة فاس العتيقة 2027: مسار 4 ساعات بأهم 7 محطات، أسعار حقيقية، وكيف لا تتيه. خطّط رحلتك عبر واتساب.',
+  title: 'جولة حرة في مدينة فاس العتيقة: دليل خطوة بخطوة لعام 2027',
   description:
-    'مسار ميداني لجولة حرة في مدينة فاس العتيقة لعام 2026 — 4 ساعات، 7 محطات لا تُفوّت، أسعار 2026 الحقيقية، وكيف تتجوّل دون أن تتيه أو يضايقك أحد.',
+    'مسار ميداني لجولة حرة في مدينة فاس العتيقة لعام 2027 — 4 ساعات، 7 محطات لا تُفوّت، أسعار 2027 الحقيقية، وكيف تتجوّل دون أن تتيه أو يضايقك أحد.',
   keyword: 'جولة حرة في مدينة فاس العتيقة',
   coverImage: COVER,
   coverAlt: 'سطوح مدينة فاس العتيقة وأسفلها مدابغ شوارة — جولة حرة في مدينة فاس العتيقة',
   publishedISO: '2026-05-21',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 12,
   intro:
-    'جولة حرة في مدينة <a href="/ar/destinations/fes/">فاس</a> العتيقة في 2026 ممكنة تمامًا — وغالبًا أمتع في اليوم الثاني بعد نصف يوم مع مرشد مرخّص في اليوم الأول. المسار التالي مشي 4 ساعات على الشريان الرئيس طلعة الكبيرة من باب بوجلود (الباب الأزرق) إلى مدابغ شوارة وعودة، بسبع محطات لا تُفوّت، وبأسعار 2026 الحقيقية، وبالعبارة الدقيقة لرفض الحيلة الشهيرة «المدابغ مغلقة اليوم». حمّل الخريطة على هاتفك قبل الدخول — GPS يضعف داخل الأزقة.',
+    'الإجابة المختصرة: جولة حرة في مدينة <a href="/ar/destinations/fes/">فاس</a> العتيقة في 2027 ممكنة تمامًا — وغالبًا أمتع في اليوم الثاني بعد نصف يوم مع مرشد مرخّص في اليوم الأول. المسار التالي مشي 4 ساعات على الشريان الرئيس طلعة الكبيرة من باب بوجلود (الباب الأزرق) إلى مدابغ شوارة وعودة، بسبع محطات لا تُفوّت، وبأسعار 2027 الحقيقية، وبالعبارة الدقيقة لرفض الحيلة الشهيرة «المدابغ مغلقة اليوم». حمّل الخريطة على هاتفك قبل الدخول — GPS يضعف داخل الأزقة.',
   sections: [
     {
       heading: 'حرة أم مع مرشد؟',
@@ -338,7 +350,7 @@ const AR: BlogPost = {
       ],
     },
     {
-      heading: 'التكلفة الحقيقية للمسار في 2026',
+      heading: 'التكلفة الحقيقية للمسار في 2027',
       paragraphs: [
         'الجولة الحرة لا تكلّف شيئًا تقريبًا — الدخول 10-20 درهمًا لكل معلم. مقارنة بمرشد بـ 250-350 درهمًا، توفّر 75-100 ريال لكنك تخسر السياق التاريخي وسهولة التنقل.',
       ],
@@ -380,6 +392,12 @@ const AR: BlogPost = {
       heading: 'أفضل توقيت للبدء',
       paragraphs: [
         'الانطلاق التاسعة لأفضل ضوء بالمدارس (الصحون الداخلية مغمورة بالشمس حتى الحادية عشرة). تجنّب الجمعة بعد الظهر حيث يغلق الكثيرون للصلاة (12-14). آخر العصر ممكن لكنك تخسر ضوء الصحون.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'فاس البالي مدرجة في <a href="https://whc.unesco.org/ar/list/170/">قائمة التراث العالمي لليونسكو</a>. أسهل طريق من العاصمة هو الطريق السيار A2: <a href="/ar/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a> نحو ساعتين ونصف، ويمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا</a>.',
       ],
     },
   ],

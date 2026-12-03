@@ -9,10 +9,10 @@ const COVER = pex(3889763);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Marrakech to Chefchaouen 2026: Distance, Route & Real Driving Time',
-  title: 'Marrakech to Chefchaouen 2026: Distance, Route & Real Driving Time',
+  metaTitle: 'Marrakech to Chefchaouen 2027: Distance and Driving Time',
+  title: 'Marrakech to Chefchaouen 2027: Distance, Route & Real Driving Time',
   metaDescription: 'Marrakech to Chefchaouen: 560-580 km via motorway, 7-7.5 hours driving. Complete route guide, toll costs, and why splitting the drive over 2 days beats one long day.',
-  description: 'The four ways to get from Marrakech to Chefchaouen in 2026 — direct overnight CTM bus, train + bus combo, private car, or fly-to-Fes-then-drive. Real prices, times, pros and cons.',
+  description: 'The four ways to get from Marrakech to Chefchaouen in 2027 — direct overnight CTM bus, train + bus combo, private car, or fly-to-Fes-then-drive. Real prices, times, pros and cons.',
   keyword: 'how to get from marrakech to chefchaouen',
   coverImage: COVER,
   coverAlt: 'Blue medina alley in Chefchaouen — how to get from Marrakech to Chefchaouen',
@@ -21,7 +21,7 @@ const EN: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
   intro:
-    'The most popular way to get from <a href="/destinations/marrakech/">Marrakech</a> to <a href="/destinations/chefchaouen/">Chefchaouen</a> in 2026 is the overnight CTM bus (11 hours, £20, 1 transfer) or a private car with stop in Fes (12+ hours driving spread over 2 days, £180–£240 split). There is no direct flight, and no direct train. The 580 km journey crosses three regions of Morocco, and the best route depends on whether you have the time to break it up. Below is the honest comparison of all four ways, with 2026 prices and what travellers actually choose.',
+    'Quick answer: The most popular way to get from <a href="/destinations/marrakech/">Marrakech</a> to <a href="/destinations/chefchaouen/">Chefchaouen</a> in 2027 is the overnight CTM bus (11 hours, £20, 1 transfer) or a private car with stop in Fes (12+ hours driving spread over 2 days, £180–£240 split). There is no direct flight, and no direct train. The 580 km journey crosses three regions of Morocco, and the best route depends on whether you have the time to break it up. Below is the honest comparison of all four ways, with 2027 prices and what travellers actually choose.',
   sections: [
     {
       heading: 'The 4 ways to get from Marrakech to Chefchaouen',
@@ -98,6 +98,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'If Chefchaouen is the main goal, consider flying into Rabat instead: <a href="/blog/rabat-to-chefchaouen-by-car/">Rabat to Chefchaouen by car</a> takes about 3h30, half the drive from Marrakech. Motorway prices are on the official <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">ADM toll grid</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -139,9 +145,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Marrakech à Chefchaouen 2026 : Distance, Itinéraire & Temps Réel',
-  title: 'Marrakech à Chefchaouen 2026 : Distance, Itinéraire & Temps Réel',
-  metaDescription: 'Marrakech à Chefchaouen : 560-580 km, 7-7,5h de route via autoroute. Guide complet de l\'itinéraire, coûts de péage, et pourquoi diviser le trajet sur 2 jours.',description: 'Les 4 façons d’aller de Marrakech à Chefchaouen en 2026 — bus CTM de nuit, train + bus, voiture privée avec étape à Fès, ou vol + route. Comparatif honnête en euros.',
+  metaTitle: 'Marrakech à Chefchaouen 2027 : distance et temps de route',
+  title: 'Marrakech à Chefchaouen 2027 : Distance, Itinéraire & Temps Réel',
+  metaDescription: 'Marrakech à Chefchaouen : 560-580 km, 7-7,5h de route via autoroute. Guide complet de l\'itinéraire, coûts de péage, et pourquoi diviser le trajet sur 2 jours.',description: 'Les 4 façons d’aller de Marrakech à Chefchaouen en 2027 — bus CTM de nuit, train + bus, voiture privée avec étape à Fès, ou vol + route. Comparatif honnête en euros.',
   keyword: 'comment aller de marrakech à chefchaouen',
   coverImage: COVER,
   coverAlt: 'Ruelle bleue de Chefchaouen — comment aller de Marrakech à Chefchaouen',
@@ -150,7 +156,7 @@ const FR: BlogPost = {
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
   intro:
-    'L’option la plus populaire pour aller de <a href="/fr/destinations/marrakech/">Marrakech</a> à <a href="/fr/destinations/chefchaouen/">Chefchaouen</a> en 2026 est le bus CTM de nuit (11 heures, 22 €, 1 trajet) ou la voiture privée avec étape à Fès (12 heures de route réparties sur 2 jours, 180-240 € à partager). Pas de vol direct, pas de train direct. Les 580 km traversent trois régions du Maroc et le bon choix dépend de votre temps. Voici la comparaison honnête des quatre options, avec prix 2026 et ce que choisissent vraiment nos voyageurs.',
+    'Réponse rapide : L’option la plus populaire pour aller de <a href="/fr/destinations/marrakech/">Marrakech</a> à <a href="/fr/destinations/chefchaouen/">Chefchaouen</a> en 2027 est le bus CTM de nuit (11 heures, 22 €, 1 trajet) ou la voiture privée avec étape à Fès (12 heures de route réparties sur 2 jours, 180-240 € à partager). Pas de vol direct, pas de train direct. Les 580 km traversent trois régions du Maroc et le bon choix dépend de votre temps. Voici la comparaison honnête des quatre options, avec prix 2027 et ce que choisissent vraiment nos voyageurs.',
   sections: [
     {
       heading: 'Les 4 façons d’aller de Marrakech à Chefchaouen',
@@ -227,6 +233,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'Si Chefchaouen est votre objectif principal, arrivez plutôt à Rabat : <a href="/fr/blog/rabat-chefchaouen-en-voiture/">Rabat–Chefchaouen en voiture</a> prend environ 3h30, la moitié du trajet depuis Marrakech. Les péages sont sur la <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle ADM</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -268,12 +280,12 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'كيف تنتقل من مراكش إلى شفشاون — دليل 2026',
+  metaTitle: 'كيف تنتقل من مراكش إلى شفشاون — دليل 2027',
   metaDescription:
-    'كيف تنتقل من مراكش إلى شفشاون في 2026: الحافلة الليلية، القطار، السيارة الخاصة، أو الطيران ثم القيادة. مقارنة بالأسعار والأوقات الحقيقية.',
-  title: 'كيف تنتقل من مراكش إلى شفشاون: دليل 2026 الكامل',
+    'كيف تنتقل من مراكش إلى شفشاون في 2027: الحافلة الليلية، القطار، السيارة الخاصة، أو الطيران ثم القيادة. مقارنة بالأسعار والأوقات الحقيقية.',
+  title: 'كيف تنتقل من مراكش إلى شفشاون: دليل 2027 الكامل',
   description:
-    'الطرق الأربع للانتقال من مراكش إلى شفشاون في 2026 — حافلة CTM ليلية، قطار + حافلة، سيارة خاصة بمبيت في فاس، أو طيران ثم قيادة. مقارنة صريحة بالدرهم والريال.',
+    'الطرق الأربع للانتقال من مراكش إلى شفشاون في 2027 — حافلة CTM ليلية، قطار + حافلة، سيارة خاصة بمبيت في فاس، أو طيران ثم قيادة. مقارنة صريحة بالدرهم والريال.',
   keyword: 'كيف تنتقل من مراكش إلى شفشاون',
   coverImage: COVER,
   coverAlt: 'زقاق أزرق في شفشاون — كيف تنتقل من مراكش إلى شفشاون',
@@ -282,7 +294,7 @@ const AR: BlogPost = {
   author: 'فريق MoroccoForYou',
   readingMinutes: 9,
   intro:
-    'الخيار الأكثر شعبية للانتقال من <a href="/ar/destinations/marrakech/">مراكش</a> إلى <a href="/ar/destinations/chefchaouen/">شفشاون</a> في 2026 هو حافلة CTM الليلية المباشرة (11 ساعة، نحو 90 ريالًا) أو سيارة خاصة بمبيت في فاس (12 ساعة قيادة موزّعة على يومين، 700-950 ريالًا تُقسَم). لا يوجد طيران مباشر ولا قطار مباشر. الرحلة 580 كم تمر بثلاث جهات مغربية، والخيار الأنسب يعتمد على وقتك. هنا مقارنة صريحة للخيارات الأربعة بأسعار 2026.',
+    'الإجابة المختصرة: الخيار الأكثر شعبية للانتقال من <a href="/ar/destinations/marrakech/">مراكش</a> إلى <a href="/ar/destinations/chefchaouen/">شفشاون</a> في 2027 هو حافلة CTM الليلية المباشرة (11 ساعة، نحو 90 ريالًا) أو سيارة خاصة بمبيت في فاس (12 ساعة قيادة موزّعة على يومين، 700-950 ريالًا تُقسَم). لا يوجد طيران مباشر ولا قطار مباشر. الرحلة 580 كم تمر بثلاث جهات مغربية، والخيار الأنسب يعتمد على وقتك. هنا مقارنة صريحة للخيارات الأربعة بأسعار 2027.',
   sections: [
     {
       heading: 'الطرق الأربع للانتقال',
@@ -357,6 +369,12 @@ const AR: BlogPost = {
       heading: 'للتخطيط لبقية الرحلة',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-shafshawan/">دليل شفشاون</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'إن كانت شفشاون وجهتك الرئيسية، ففكّر في الوصول إلى الرباط: <a href="/ar/blog/min-al-ribat-ila-shafshawan-bis-sayyara/">من الرباط إلى شفشاون بالسيارة</a> نحو 3 ساعات ونصف، أي نصف المسافة من مراكش. أسعار الطريق السيار في <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي</a>.',
       ],
     },
   ],

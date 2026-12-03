@@ -13,21 +13,21 @@ const COVER = pex(30355061);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Morocco Travel Tips First Time Visitors — 2026 Local Guide',
+  metaTitle: 'Morocco Travel Tips First Time Visitors — 2027 Local Guide',
   metaDescription:
-    'Essential Morocco travel tips for first time visitors in 2026: money, dress, scams, food, tipping and how to enjoy the medinas. Plan your trip on WhatsApp.',
-  title: 'Morocco Travel Tips First Time Visitors Need in 2026',
+    'Essential Morocco travel tips for first time visitors in 2027: money, dress, scams, food, tipping and how to enjoy the medinas. Plan your trip on WhatsApp.',
+  title: 'Morocco Travel Tips First Time Visitors Need in 2027',
   description:
     'The Morocco travel tips first time visitors actually need: money, dress code, scams to spot, medina etiquette, food safety, tipping and the small habits that change your trip.',
   keyword: 'morocco travel tips first time visitors',
   coverImage: COVER,
   coverAlt: 'Tangier kasbah at golden hour — Morocco travel tips for first time visitors',
   publishedISO: '2026-05-14',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
   intro:
-    'The single biggest Morocco travel tip for first time visitors is this: Morocco is friendlier and easier than the internet suggests, but the medina cities (Marrakech, Fes) reward people who arrive with a plan. Below are 25 field-tested tips for British, American and Australian travellers — covering money, dress code, the most common scams, food safety, tipping, Wi-Fi, photography etiquette and what to actually do when a stranger says "the tannery is closed today". Most are 30-second habits that will save you stress, money and the occasional argument.',
+    'Quick answer: The single biggest Morocco travel tip for first time visitors is this: Morocco is friendlier and easier than the internet suggests, but the medina cities (Marrakech, Fes) reward people who arrive with a plan. Below are 25 field-tested tips for British, American and Australian travellers — covering money, dress code, the most common scams, food safety, tipping, Wi-Fi, photography etiquette and what to actually do when a stranger says "the tannery is closed today". Most are 30-second habits that will save you stress, money and the occasional argument.',
   sections: [
     {
       heading: 'Money and payments — what to know before you land',
@@ -100,6 +100,13 @@ const EN: BlogPost = {
         'Ramadan dates shift each year. Restaurants in tourist areas stay open in daytime, but the rhythm of the country slows and souks reopen late afternoon. It is a beautiful time to visit if you’re flexible.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Check entry rules and safety advice on your government’s page before you fly, for example the <a href="https://www.gov.uk/foreign-travel-advice/morocco">UK Foreign Office advice for Morocco</a>; the national tourist board’s <a href="https://www.visitmorocco.com/en">Visit Morocco</a> site lists regions and events.',
+        'Flying into the capital? Rabat is the calmest first stop in Morocco: read our <a href="/blog/rabat-travel-guide/">Rabat travel guide</a> and, if you want to drive, see <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -141,21 +148,21 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Conseils premier voyage au Maroc — Guide local 2026',
+  metaTitle: 'Conseils premier voyage au Maroc — Guide local 2027',
   metaDescription:
-    'Tous les conseils pour un premier voyage au Maroc en 2026 : argent, tenue, arnaques, médinas, restaurants, taxis, pourboires. Vos questions, réponses locales.',
+    'Tous les conseils pour un premier voyage au Maroc en 2027 : argent, tenue, arnaques, médinas, restaurants, taxis, pourboires. Vos questions, réponses locales.',
   title: 'Conseils premier voyage au Maroc : ce qu’on ne vous dit pas',
   description:
-    'Les vrais conseils pour un premier voyage au Maroc en 2026 — argent et CB, code vestimentaire, arnaques classiques, étiquette dans les médinas, pourboires et sécurité, par une équipe basée à Casablanca.',
+    'Les vrais conseils pour un premier voyage au Maroc en 2027 — argent et CB, code vestimentaire, arnaques classiques, étiquette dans les médinas, pourboires et sécurité, par une équipe basée à Casablanca.',
   keyword: 'conseils premier voyage au maroc',
   coverImage: COVER,
   coverAlt: 'Kasbah de Tanger au coucher du soleil — conseils premier voyage au Maroc',
   publishedISO: '2026-05-14',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
   intro:
-    'Le conseil le plus important pour un premier voyage au Maroc : le pays est nettement plus accueillant et plus facile que ce que laisse penser internet, mais les médinas de Marrakech et de Fès se vivent mieux avec un minimum de préparation. Vous trouverez ici 25 conseils éprouvés pour les voyageurs français, belges et suisses — argent, tenue, arnaques classiques, médinas, restaurants, pourboires, eau et photo. Aucune n’est compliquée, toutes vous éviteront des malentendus.',
+    'Réponse rapide : Le conseil le plus important pour un premier voyage au Maroc : le pays est nettement plus accueillant et plus facile que ce que laisse penser internet, mais les médinas de Marrakech et de Fès se vivent mieux avec un minimum de préparation. Vous trouverez ici 25 conseils éprouvés pour les voyageurs français, belges et suisses — argent, tenue, arnaques classiques, médinas, restaurants, pourboires, eau et photo. Aucune n’est compliquée, toutes vous éviteront des malentendus.',
   sections: [
     {
       heading: 'L’argent — ce qu’il faut savoir avant d’atterrir',
@@ -228,6 +235,13 @@ const FR: BlogPost = {
         'Les dates du Ramadan changent chaque année. Les restaurants des zones touristiques restent ouverts en journée, mais le rythme du pays ralentit et les souks rouvrent en fin d’après-midi. C’est un moment magnifique pour visiter si vous êtes souple.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'Vérifiez les conditions d’entrée et les conseils de sécurité sur la page de votre gouvernement, par exemple <a href="https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/maroc/">Conseils aux voyageurs (France Diplomatie)</a> ; le site officiel <a href="https://www.visitmorocco.com/fr">Visit Morocco</a> présente les régions et les événements.',
+        'Vous arrivez à Rabat ? C’est l’étape la plus calme pour un premier voyage : lisez notre <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a> et, pour conduire, voyez la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -269,21 +283,21 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'نصائح لزيارة المغرب لأول مرة — دليل 2026',
+  metaTitle: 'نصائح لزيارة المغرب لأول مرة — دليل 2027',
   metaDescription:
-    'أهم نصائح زيارة المغرب لأول مرة في 2026: العملة، اللباس، الأمن، الأكل، الحلال، التسوق، المواصلات والمواقع الدينية. خطط رحلتك عبر واتساب.',
-  title: 'نصائح لزيارة المغرب لأول مرة: ما يجب معرفته في 2026',
+    'أهم نصائح زيارة المغرب لأول مرة في 2027: العملة، اللباس، الأمن، الأكل، الحلال، التسوق، المواصلات والمواقع الدينية. خطط رحلتك عبر واتساب.',
+  title: 'نصائح لزيارة المغرب لأول مرة: ما يجب معرفته في 2027',
   description:
     'دليل ميداني للمسافر الخليجي والسعودي والمغربي بالخارج في أول زيارة للمغرب: العملة، اللباس، الحلال، أوقات الصلاة، الأسعار الحقيقية، والمواصلات، بعيدًا عن الكليشيهات.',
   keyword: 'نصائح لزيارة المغرب لأول مرة',
   coverImage: COVER,
   coverAlt: 'قصبة طنجة عند الغروب — نصائح لزيارة المغرب لأول مرة',
   publishedISO: '2026-05-14',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 12,
   intro:
-    'إذا كانت زيارتك للمغرب هي الأولى، فالنصيحة الأهم: المغرب أسهل وأودّ بكثير مما يصوّره الإنترنت، لكن المدن العتيقة (مراكش، فاس) تكافئ الزائر الذي يصل بخطة بسيطة. هنا 25 نصيحة عملية موجّهة للمسافر الخليجي والسعودي والجالية المغربية بالخارج — تشمل العملة، اللباس، الأكل الحلال، أوقات الصلاة، التسوق، التاكسي، البقشيش، الإنترنت، والتصوير. أغلبها عادات بسيطة توفّر عليك أيامًا من التعلم بالمحاولة والخطأ.',
+    'الإجابة المختصرة: إذا كانت زيارتك للمغرب هي الأولى، فالنصيحة الأهم: المغرب أسهل وأودّ بكثير مما يصوّره الإنترنت، لكن المدن العتيقة (مراكش، فاس) تكافئ الزائر الذي يصل بخطة بسيطة. هنا 25 نصيحة عملية موجّهة للمسافر الخليجي والسعودي والجالية المغربية بالخارج — تشمل العملة، اللباس، الأكل الحلال، أوقات الصلاة، التسوق، التاكسي، البقشيش، الإنترنت، والتصوير. أغلبها عادات بسيطة توفّر عليك أيامًا من التعلم بالمحاولة والخطأ.',
   sections: [
     {
       heading: 'العملة والدفع — ما تحتاج معرفته قبل الوصول',
@@ -354,6 +368,13 @@ const AR: BlogPost = {
       paragraphs: [
         'في مراكش وفاس وشفشاون، المدينة العتيقة بلا سيارات وتُمشى. سيارات الأجرة الصغيرة تغطي الأحياء الحديثة والتنقلات داخل الإقليم. لحلقة الصحراء أو الانتقال من الدار البيضاء إلى فاس فشفشاون، خذ سائقًا خاصًا أو <a href="/ar/rent-a-car/casablanca-airport/">استأجر سيارة من مطار الدار البيضاء</a> — شبكة الطرق السيارة بين الدار البيضاء والرباط وطنجة وفاس ومراكش ممتازة.',
         'لا تدخل بالسيارة إلى المدينة العتيقة. اركن خارج الأبواب (الرياض سيدلّك على الباب الصحيح) ويستقبلك الحمّالون.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'تحقّق من شروط الدخول ونصائح السلامة على موقع حكومة بلدك قبل السفر، وتعرض <a href="https://www.visitmorocco.com/ar">بوابة المغرب السياحية الرسمية</a> المناطق والفعاليات.',
+        'إن كنت ستصل إلى العاصمة، فالرباط أهدأ محطة لزيارتك الأولى: اقرأ <a href="/ar/blog/dalil-safar-ribat/">دليل السفر إلى الرباط</a>، وإن أردت القيادة فاطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
       ],
     },
   ],

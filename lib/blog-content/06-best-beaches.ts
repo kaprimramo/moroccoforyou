@@ -9,20 +9,20 @@ const COVER = pex(18841386);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Beaches in Morocco for Swimming 2026: Top 10 Ranked & Compared',
-  title: 'Best Beaches in Morocco for Swimming 2026: Top 10 Ranked & Compared',
-  metaDescription: 'The 10 best swimming beaches in Morocco 2026: Agadir, Essaouira, Tangier and more. Real distances from Casablanca and Marrakech, water safety, and local tips for each.',
+  metaTitle: 'Best Beaches in Morocco for Swimming 2027: Top 10',
+  title: 'Best Beaches in Morocco for Swimming 2027: Top 10 Ranked & Compared',
+  metaDescription: 'The 10 best swimming beaches in Morocco for 2027: Agadir, Essaouira, Tangier, Rabat and more, with distances, water safety and local tips for each.',
   description:
     'The best beaches in Morocco for swimming — Atlantic and Mediterranean picks for families, surfers and quiet days, with water temperatures, season tips and how to get there.',
   keyword: 'best beaches in morocco for swimming',
   coverImage: COVER,
   coverAlt: 'Agadir beach with palm trees and gentle Atlantic waves — best beaches in Morocco for swimming',
   publishedISO: '2026-05-18',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
   intro:
-    'The best beaches in Morocco for swimming sit on two very different coastlines: the warm, calm Mediterranean north and the cooler, livelier Atlantic west. If your priority is swimming with kids, Saidia, Al Hoceima, M’Diq and Cabo Negro on the Mediterranean are unbeatable in summer. For year-round beach holidays, Agadir’s long bay and Taghazout’s coves are Morocco’s sunniest beach destinations. Below is a 2026 honest guide — which beaches actually work for swimming (not all do), water temperatures month-by-month, and where families, surfers and quiet-day seekers should each head.',
+    'Quick answer: The best beaches in Morocco for swimming sit on two very different coastlines: the warm, calm Mediterranean north and the cooler, livelier Atlantic west. If your priority is swimming with kids, Saidia, Al Hoceima, M’Diq and Cabo Negro on the Mediterranean are unbeatable in summer. For year-round beach holidays, Agadir’s long bay and Taghazout’s coves are Morocco’s sunniest beach destinations. Below is a 2027 honest guide — which beaches actually work for swimming (not all do), water temperatures month-by-month, and where families, surfers and quiet-day seekers should each head.',
   sections: [
     {
       heading: 'Atlantic or Mediterranean? The honest difference',
@@ -102,6 +102,12 @@ const EN: BlogPost = {
         'Agadir has its own airport (AGA), with direct flights from London, Paris, Madrid and most European hubs. Saidia and the Mediterranean coast are best reached by flying into Oujda (OUD) or driving from Casablanca (4 hours). For Essaouira and Taghazout, fly into Marrakech (RAK) or rent a car — see our <a href="/rent-a-car/casablanca-airport/">Casablanca Airport rental guide</a> if you want maximum flexibility.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Flying into the capital? The nearest beaches to <a href="/blog/rabat-airport-guide-rba/">Rabat-Salé Airport</a> are Rabat’s own city beach, Harhoura and Skhirat on the coast road south of Temara, all within about 30–40 minutes by car. You can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport</a> and drive straight there.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -143,20 +149,20 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleures Plages du Maroc pour se Baigner 2026 : Top 10 Classées',
-  title: 'Meilleures Plages du Maroc pour se Baigner 2026 : Top 10 Classées',
-  metaDescription: 'Les 10 meilleures plages du Maroc pour la baignade 2026 : Agadir, Essaouira, Tanger et plus. Distances réelles depuis Casablanca et Marrakech, sécurité et conseils locaux.',
+  metaTitle: 'Meilleures plages du Maroc pour se baigner 2027 : top 10',
+  title: 'Meilleures Plages du Maroc pour se Baigner 2027 : Top 10 Classées',
+  metaDescription: 'Les 10 meilleures plages du Maroc pour se baigner en 2027 : Agadir, Essaouira, Tanger, Rabat et plus, avec distances, sécurité et conseils locaux.',
   description:
     'Quelles sont les meilleures plages du Maroc pour nager ? Comparatif Atlantique vs Méditerranée, températures de l’eau mois par mois, plages familles, surf et coins tranquilles, par une équipe basée à Casablanca.',
   keyword: 'meilleures plages du maroc pour se baigner',
   coverImage: COVER,
   coverAlt: 'Plage d’Agadir avec palmiers et vagues douces de l’Atlantique — meilleures plages du Maroc pour se baigner',
   publishedISO: '2026-05-18',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
   intro:
-    'Les meilleures plages du Maroc pour se baigner se trouvent sur deux côtes très différentes : la Méditerranée calme et chaude au nord, et l’Atlantique plus frais et dynamique à l’ouest. Pour nager en famille, Saidia, Al Hoceima, M’Diq et Cabo Negro sur la Méditerranée sont imbattables en été. Pour une saison balnéaire toute l’année, Agadir et Taghazout sont les destinations les plus ensoleillées. Vous trouverez ci-dessous notre guide honnête 2026 — quelles plages fonctionnent vraiment pour la baignade, les températures de l’eau mois par mois et où vont familles, surfers et amateurs de calme.',
+    'Réponse rapide : Les meilleures plages du Maroc pour se baigner se trouvent sur deux côtes très différentes : la Méditerranée calme et chaude au nord, et l’Atlantique plus frais et dynamique à l’ouest. Pour nager en famille, Saidia, Al Hoceima, M’Diq et Cabo Negro sur la Méditerranée sont imbattables en été. Pour une saison balnéaire toute l’année, Agadir et Taghazout sont les destinations les plus ensoleillées. Vous trouverez ci-dessous notre guide honnête 2027 — quelles plages fonctionnent vraiment pour la baignade, les températures de l’eau mois par mois et où vont familles, surfers et amateurs de calme.',
   sections: [
     {
       heading: 'Atlantique ou Méditerranée ? La différence honnête',
@@ -236,6 +242,12 @@ const FR: BlogPost = {
         'Agadir a son aéroport (AGA), avec vols directs Paris, Lyon, Bruxelles, Genève, Marseille. Saidia et la Méditerranée passent par Oujda (OUD) ou par la route depuis Casablanca (4h). Pour Essaouira et Taghazout, Marrakech (RAK) ou <a href="/fr/rent-a-car/casablanca-airport/">location de voiture</a> pour la flexibilité maximale.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'Vous arrivez à Rabat ? Les plages les plus proches de <a href="/fr/blog/location-voiture-aeroport-rabat-rba/">l’aéroport Rabat-Salé</a> sont la plage de Rabat, Harhoura et Skhirat sur la route côtière au sud de Témara, à environ 30–40 minutes en voiture. <a href="/fr/rent-a-car/rabat-airport/">Louez une voiture à l’aéroport de Rabat</a> et partez directement.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -277,20 +289,20 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل شواطئ المغرب للسباحة 2026 — دليل كامل بالأسعار والمسافات',
-  title: 'أفضل شواطئ المغرب للسباحة 2026 — دليل كامل بالأسعار والمسافات',
-  metaDescription: 'أفضل 10 شواطئ للسباحة بالمغرب 2026: أكادير، الصويرة، طنجة والمزيد. مسافات حقيقية من الدار البيضاء ومراكش، ونصائح محلية لكل شاطئ.',
+  metaTitle: 'أفضل شواطئ المغرب للسباحة 2027 — دليل كامل بالأسعار والمسافات',
+  title: 'أفضل شواطئ المغرب للسباحة 2027 — دليل كامل بالأسعار والمسافات',
+  metaDescription: 'أفضل 10 شواطئ للسباحة بالمغرب 2027: أكادير، الصويرة، طنجة والمزيد. مسافات حقيقية من الدار البيضاء ومراكش، ونصائح محلية لكل شاطئ.',
   description:
-    'دليل ميداني لأفضل شواطئ المغرب للسباحة في 2026 — مقارنة بين شواطئ المتوسط والأطلسي، درجات حرارة الماء شهرًا بشهر، شواطئ العائلات والسرف.',
+    'دليل ميداني لأفضل شواطئ المغرب للسباحة في 2027 — مقارنة بين شواطئ المتوسط والأطلسي، درجات حرارة الماء شهرًا بشهر، شواطئ العائلات والسرف.',
   keyword: 'أفضل شواطئ المغرب للسباحة',
   coverImage: COVER,
   coverAlt: 'شاطئ أكادير بأشجار النخيل وموج أطلسي هادئ — أفضل شواطئ المغرب للسباحة',
   publishedISO: '2026-05-18',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 11,
   intro:
-    'أفضل شواطئ المغرب للسباحة موزّعة على ساحلين مختلفين تمامًا: المتوسط الدافئ والهادئ في الشمال، والأطلسي الأبرد والأكثر حيوية في الغرب. للسباحة العائلية، السعيدية والحسيمة والمضيق وكابو نيغرو على المتوسط هي الأفضل صيفًا. للعطلات الشاطئية على مدار السنة، أكادير وتغازوت هما الأكثر شمسًا في المغرب. الدليل التالي صريح لعام 2026 — أي الشواطئ تصلح فعلًا للسباحة، درجات حرارة الماء شهرًا بشهر، وأين تذهب العائلات والسرف ومن يبحث عن الهدوء.',
+    'الإجابة المختصرة: أفضل شواطئ المغرب للسباحة موزّعة على ساحلين مختلفين تمامًا: المتوسط الدافئ والهادئ في الشمال، والأطلسي الأبرد والأكثر حيوية في الغرب. للسباحة العائلية، السعيدية والحسيمة والمضيق وكابو نيغرو على المتوسط هي الأفضل صيفًا. للعطلات الشاطئية على مدار السنة، أكادير وتغازوت هما الأكثر شمسًا في المغرب. الدليل التالي صريح لعام 2027 — أي الشواطئ تصلح فعلًا للسباحة، درجات حرارة الماء شهرًا بشهر، وأين تذهب العائلات والسرف ومن يبحث عن الهدوء.',
   sections: [
     {
       heading: 'المتوسط أم الأطلسي؟ الفرق الصريح',
@@ -368,6 +380,12 @@ const AR: BlogPost = {
       heading: 'الوصول إلى الشواطئ المغربية',
       paragraphs: [
         'لأكادير مطارها (AGA) برحلات مباشرة من معظم عواصم الخليج عبر الدار البيضاء. السعيدية والمتوسط يُفضّل دخولهما عبر وجدة (OUD) أو طريقًا من الدار البيضاء (4 ساعات). للصويرة وتغازوت، اطلب من مراكش (RAK) أو <a href="/ar/rent-a-car/casablanca-airport/">استأجر سيارة من مطار الدار البيضاء</a> لمرونة أقصى.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'إن كنت ستصل إلى الرباط، فأقرب الشواطئ إلى <a href="/ar/blog/dalil-matar-al-ribat-rba/">مطار الرباط-سلا</a> هي شاطئ الرباط والهرهورة والصخيرات على الطريق الساحلي جنوب تمارة، على بعد 30 إلى 40 دقيقة تقريبًا بالسيارة. يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط</a> والانطلاق مباشرة.',
       ],
     },
   ],

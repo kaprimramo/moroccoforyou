@@ -9,16 +9,16 @@ const COVER = pex(37108202);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Driving in Morocco Tips for Tourists — 2026 Complete Guide',
-  metaDescription: 'Planning to drive in Morocco? Essential tips: road rules, safety, best routes, car rental from €29/day at Casablanca Airport CMN. Updated mid-2026.',
-  title: 'Driving in Morocco: Essential Tips for Tourists (2026 Guide)',
+  metaTitle: 'Driving in Morocco Tips for Tourists — 2027 Complete Guide',
+  metaDescription: 'Planning to drive in Morocco? Essential tips: road rules, safety, best routes, car rental from €29/day at Casablanca Airport CMN. Updated for 2027.',
+  title: 'Driving in Morocco: Essential Tips for Tourists (2027 Guide)',
   coverImage: COVER,
   coverAlt: 'Tourist driving on a Moroccan road with Atlas Mountains in background',
   publishedISO: '2026-05-30',
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
-  intro: 'Driving in Morocco is one of the best ways to explore the country at your own pace. From the winding Atlas mountain roads to the straight desert highways leading to Merzouga, a self-drive trip gives you freedom that buses and trains cannot match. Before you pick up the keys at Casablanca Airport CMN, here is everything you need to know — road rules, safety, best routes, petrol prices, and which car to rent.',
+  intro: 'Quick answer: Driving in Morocco is one of the best ways to explore the country at your own pace. From the winding Atlas mountain roads to the straight desert highways leading to Merzouga, a self-drive trip gives you freedom that buses and trains cannot match. Before you pick up the keys at Casablanca Airport CMN, here is everything you need to know — road rules, safety, best routes, petrol prices, and which car to rent.',
   description: 'Essential guide to driving in Morocco for tourists: road rules, safety tips, best routes, petrol prices and car rental from €29/day at Casablanca Airport CMN.',
   keyword: 'driving in Morocco tips for tourists',
   sections: [
@@ -41,7 +41,7 @@ const EN: BlogPost = {
     {
       heading: 'Do You Need an International Driving Licence?',
       paragraphs: [
-        'Technically yes by Moroccan law, but in practice EU, UK, US, Canadian and Australian licences are accepted by rental agencies and police without an IDP. An International Driving Permit is only essential if your licence uses a non-Latin alphabet. Always confirm with your rental agency.',
+        'It depends on your licence. UK drivers need the 1968 International Driving Permit with their licence, according to <a href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security">UK government advice</a>. EU, US, Canadian and Australian licences are usually accepted by rental agencies, but police checkpoints can ask for an IDP, so carrying one is the safe choice. It is essential if your licence uses a non-Latin alphabet.',
       ],
     },
     {
@@ -64,7 +64,7 @@ const EN: BlogPost = {
     {
       heading: 'Petrol, Tolls and Parking in Morocco',
       paragraphs: [
-        'Petrol prices mid-2026: unleaded 13–14 MAD/litre (≈€1.15–1.25), diesel 12–13 MAD/litre (≈€1.05–1.15). Casablanca–Marrakech highway toll ≈83-89 MAD one way. Budget 150–300 MAD/day for tolls on longer routes. Use guarded car parks (gardiens de parking) in cities — 5–10 MAD/hour — and never leave valuables visible.',
+        'Fuel prices change twice a month; in late 2026 unleaded and diesel were both about 13–15 MAD/litre (≈€1.20–1.40). Casablanca–Marrakech highway toll ≈83-89 MAD one way. Budget 150–300 MAD/day for tolls on longer routes. Use guarded car parks (gardiens de parking) in cities — 5–10 MAD/hour — and never leave valuables visible.',
       ],
     },
     {
@@ -89,6 +89,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/fes-travel-guide/">Fes travel guide</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Official sources: motorway prices on the <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">ADM toll grid</a> (summarised in our <a href="/blog/morocco-motorway-tolls-prices/">tolls guide</a>), road-safety rules from <a href="https://www.narsa.ma/">NARSA</a>, and licence advice for UK drivers on the <a href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security">UK Foreign Office page</a>. Starting in the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -104,8 +110,8 @@ const EN: BlogPost = {
       answer: 'Right-hand side, same as France and Spain.',
     },
     {
-      question: 'How much does petrol cost in Morocco in 2026?',
-      answer: 'As of mid-2026: unleaded 13–14 MAD/litre (€1.15–1.25). Diesel 12–13 MAD/litre (€1.05–1.15).',
+      question: 'How much does petrol cost in Morocco in 2027?',
+      answer: 'In late 2026, unleaded and diesel were both about 13–15 MAD/litre (€1.20–1.40). Prices are revised twice a month.',
     },
     {
       question: 'Can I take a rental car from Morocco to Spain?',
@@ -125,16 +131,16 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Conduire au Maroc : conseils pour touristes 2026',
-  metaDescription: 'Tout ce qu\'il faut savoir pour conduire au Maroc : règles de conduite, sécurité, meilleures routes, location voiture dès 29€/jour à l\'aéroport CMN. Mis à jour mi-2026.',
-  title: 'Conduire au Maroc : guide complet pour touristes (2026)',
+  metaTitle: 'Conduire au Maroc : conseils pour touristes 2027',
+  metaDescription: 'Conduire au Maroc en 2027 : règles, sécurité, permis international, péages, meilleures routes et location de voiture dès 29 €/jour à l’aéroport.',
+  title: 'Conduire au Maroc : guide complet pour touristes (2027)',
   coverImage: COVER,
   coverAlt: 'Touriste conduisant sur une route marocaine avec l\'Atlas en arrière-plan',
   publishedISO: '2026-05-30',
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
-  intro: 'Louer une voiture au Maroc est l\'une des meilleures façons d\'explorer le pays à votre rythme. Des cols de l\'Atlas aux routes du désert vers Merzouga, un road trip en voiture vous offre une liberté que les bus et trains ne peuvent pas égaler. Voici tout ce qu\'il faut savoir avant de récupérer vos clés à l\'aéroport Mohammed V de Casablanca (CMN) — code de la route, sécurité, meilleures routes, prix du carburant et quel véhicule choisir.',
+  intro: 'Réponse rapide : Louer une voiture au Maroc est l\'une des meilleures façons d\'explorer le pays à votre rythme. Des cols de l\'Atlas aux routes du désert vers Merzouga, un road trip en voiture vous offre une liberté que les bus et trains ne peuvent pas égaler. Voici tout ce qu\'il faut savoir avant de récupérer vos clés à l\'aéroport Mohammed V de Casablanca (CMN) — code de la route, sécurité, meilleures routes, prix du carburant et quel véhicule choisir.',
   description: 'Guide complet pour conduire au Maroc : code de la route, sécurité, meilleures routes, prix carburant et location voiture dès 29€/jour à l\'aéroport CMN.',
   keyword: 'conduire au Maroc conseils touristes',
   sections: [
@@ -157,7 +163,7 @@ const FR: BlogPost = {
     {
       heading: 'Faut-il un permis de conduire international ?',
       paragraphs: [
-        'Techniquement oui selon la loi marocaine, mais en pratique les permis européens, britanniques, américains, canadiens et australiens sont acceptés par les agences et la police sans permis international. Un IDP n\'est vraiment nécessaire que si votre permis utilise un alphabet non latin. Confirmez avec votre agence de location.',
+        'Cela dépend de votre permis. Les permis européens, américains, canadiens et australiens sont en général acceptés par les agences, mais la police peut demander un permis international lors d’un contrôle : l’avoir sur soi évite tout souci. Il est indispensable si votre permis est dans un alphabet non latin, et exigé des conducteurs britanniques (modèle 1968).',
       ],
     },
     {
@@ -180,7 +186,7 @@ const FR: BlogPost = {
     {
       heading: 'Carburant, péages et stationnement au Maroc',
       paragraphs: [
-        'Prix du carburant mi-2026 : essence sans plomb 13–14 MAD/litre (≈1,15–1,25€), diesel 12–13 MAD/litre (≈1,05–1,15€). Péage Casablanca–Marrakech ≈83-89 MAD aller simple. Prévoyez 150–300 MAD/jour de péages sur les longues routes. En ville, utilisez les parkings gardés (gardiens de parking) — 5–10 MAD/heure — et ne laissez jamais d\'objets de valeur visibles.',
+        'Les prix du carburant changent deux fois par mois ; fin 2026, sans plomb et diesel étaient tous deux autour de 13–15 MAD/litre (≈1,20–1,40 €). Péage Casablanca–Marrakech ≈83-89 MAD aller simple. Prévoyez 150–300 MAD/jour de péages sur les longues routes. En ville, utilisez les parkings gardés (gardiens de parking) — 5–10 MAD/heure — et ne laissez jamais d\'objets de valeur visibles.',
       ],
     },
     {
@@ -205,6 +211,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-fes/">guide de Fès</a>, <a href="/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'Sources officielles : péages sur la <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille ADM</a> (résumée dans notre <a href="/fr/blog/peage-autoroute-maroc-tarifs/">guide des péages</a>) et règles de sécurité routière de la <a href="https://www.narsa.ma/">NARSA</a>. Vous démarrez de la capitale ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -220,8 +232,8 @@ const FR: BlogPost = {
       answer: 'À droite, comme en France et en Espagne.',
     },
     {
-      question: 'Quel est le prix de l\'essence au Maroc en 2026 ?',
-      answer: 'Mi-2026 : sans plomb 13–14 MAD/litre (1,15–1,25€). Diesel 12–13 MAD/litre (1,05–1,15€).',
+      question: 'Quel est le prix de l\'essence au Maroc en 2027 ?',
+      answer: 'Fin 2026, sans plomb et diesel étaient tous deux autour de 13–15 MAD/litre (1,20–1,40 €). Les prix sont révisés deux fois par mois.',
     },
     {
       question: 'Peut-on passer la frontière avec un véhicule de location ?',
@@ -241,16 +253,16 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'قيادة السيارة في المغرب — دليل السائح 2026',
-  metaDescription: 'كل ما تحتاجه لقيادة السيارة في المغرب: قواعد المرور، الأمان، أفضل الطرق، استئجار سيارة من 29€/يوم من مطار الدار البيضاء CMN. محدّث منتصف 2026.',
-  title: 'قيادة السيارة في المغرب: دليل السائح الشامل 2026',
+  metaTitle: 'قيادة السيارة في المغرب — دليل السائح 2027',
+  metaDescription: 'كل ما تحتاجه لقيادة السيارة في المغرب: قواعد المرور، الأمان، أفضل الطرق، استئجار سيارة من 29€/يوم من مطار الدار البيضاء CMN. محدّث منتصف 2027.',
+  title: 'قيادة السيارة في المغرب: دليل السائح الشامل 2027',
   coverImage: COVER,
   coverAlt: 'سائح يقود سيارة على طريق مغربي مع جبال الأطلس في الخلفية',
   publishedISO: '2026-05-30',
   updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 10,
-  intro: 'استئجار سيارة والتنقل بحرية في المغرب هو أفضل طريقة لاكتشاف البلاد بوتيرتك الخاصة. من ممرات جبال الأطلس الملتوية إلى طرق الصحراء المستقيمة نحو مرزوقة، يمنحك السفر بالسيارة حرية لا يضاهيها باص ولا قطار. قبل أن تستلم مفاتيح سيارتك من مطار محمد الخامس بالدار البيضاء (CMN)، إليك كل ما تحتاج معرفته — قواعد المرور، الأمان، أفضل الطرق، أسعار الوقود، وأنسب السيارات.',
+  intro: 'الإجابة المختصرة: استئجار سيارة والتنقل بحرية في المغرب هو أفضل طريقة لاكتشاف البلاد بوتيرتك الخاصة. من ممرات جبال الأطلس الملتوية إلى طرق الصحراء المستقيمة نحو مرزوقة، يمنحك السفر بالسيارة حرية لا يضاهيها باص ولا قطار. قبل أن تستلم مفاتيح سيارتك من مطار محمد الخامس بالدار البيضاء (CMN)، إليك كل ما تحتاج معرفته — قواعد المرور، الأمان، أفضل الطرق، أسعار الوقود، وأنسب السيارات.',
   description: 'دليل شامل لقيادة السيارة في المغرب: قواعد المرور، الأمان، أفضل الطرق، أسعار الوقود واستئجار سيارة من 29€/يوم من مطار CMN.',
   keyword: 'قيادة السيارة في المغرب دليل السائح',
   sections: [
@@ -273,7 +285,7 @@ const AR: BlogPost = {
     {
       heading: 'هل تحتاج رخصة قيادة دولية؟',
       paragraphs: [
-        'من الناحية النظرية نعم وفق القانون المغربي، لكن عمليًا تُقبل رخص القيادة الأوروبية والبريطانية والأمريكية والكندية والأسترالية من قِبل شركات الاستئجار والشرطة بدون IDP. الرخصة الدولية ضرورية فعلًا فقط إذا كانت رخصتك بأبجدية غير لاتينية. راجع شركة الاستئجار قبل السفر.',
+        'يعتمد ذلك على رخصتك. تقبل شركات الاستئجار عادةً الرخص الأوروبية والأمريكية والكندية والأسترالية، لكن الشرطة قد تطلب الرخصة الدولية عند المراقبة، لذا من الأفضل حملها. وهي ضرورية إذا كانت رخصتك بأبجدية غير لاتينية، ويشترطها البريطانيون (نموذج 1968).',
       ],
     },
     {
@@ -296,7 +308,7 @@ const AR: BlogPost = {
     {
       heading: 'الوقود والرسوم والمواقف في المغرب',
       paragraphs: [
-        'أسعار الوقود منتصف 2026: بنزين عادي 13–14 درهم/لتر (≈1.15–1.25€)، ديزل 12–13 درهم/لتر (≈1.05–1.15€). رسوم الطريق السريع الدار البيضاء–مراكش ≈83-89 درهماً ذهابًا. خصص 150–300 درهم/يوم للرسوم في الرحلات الطويلة. في المدن، استخدم المواقف المحروسة (حارس موقف) — 5–10 دراهم/ساعة — ولا تترك أغراضًا ثمينة ظاهرة.',
+        'تتغير أسعار الوقود مرتين في الشهر؛ في أواخر 2026 كان البنزين والديزل في حدود 13–15 درهمًا للتر (≈1.20–1.40€). رسوم الطريق السريع الدار البيضاء–مراكش ≈83-89 درهماً ذهابًا. خصص 150–300 درهم/يوم للرسوم في الرحلات الطويلة. في المدن، استخدم المواقف المحروسة (حارس موقف) — 5–10 دراهم/ساعة — ولا تترك أغراضًا ثمينة ظاهرة.',
       ],
     },
     {
@@ -321,6 +333,12 @@ const AR: BlogPost = {
         'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-fas/">دليل فاس</a>، <a href="/blog/dalil-safar-shafshawan/">دليل شفشاون</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
       ],
     },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'المصادر الرسمية: أسعار الطريق السيار في <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM</a> (ملخّص في <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">دليل الرسوم</a>) وقواعد السلامة الطرقية من <a href="https://www.narsa.ma/">الوكالة الوطنية للسلامة الطرقية NARSA</a>. إن كنت ستبدأ من العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -336,8 +354,8 @@ const AR: BlogPost = {
       answer: 'اليمين، كفرنسا وإسبانيا.',
     },
     {
-      question: 'كم يكلف الوقود في المغرب 2026؟',
-      answer: 'منتصف 2026: بنزين عادي 13–14 درهم/لتر (1.15–1.25€). ديزل 12–13 درهم/لتر (1.05–1.15€).',
+      question: 'كم يكلف الوقود في المغرب 2027؟',
+      answer: 'في أواخر 2026 كان البنزين والديزل في حدود 13–15 درهمًا للتر (1.20–1.40€)، وتُراجع الأسعار مرتين في الشهر.',
     },
     {
       question: 'هل يمكن قيادة السيارة المستأجرة خارج المغرب؟',

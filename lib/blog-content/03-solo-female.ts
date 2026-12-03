@@ -9,21 +9,21 @@ const COVER = pex(9422948);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Is Morocco Safe for Solo Female Travelers? 2026 Honest Guide',
+  metaTitle: 'Is Morocco Safe for Solo Female Travelers? 2027 Honest Guide',
   metaDescription:
-    'Is Morocco safe for solo female travelers in 2026? An honest answer from women guides on the ground — street harassment, dress, accommodation, transport, where to go.',
-  title: 'Is Morocco Safe for Solo Female Travelers? The 2026 Honest Answer',
+    'Is Morocco safe for solo female travelers in 2027? An honest answer from women guides: street harassment, what to wear, riads, transport and where to go.',
+  title: 'Is Morocco Safe for Solo Female Travelers? The 2027 Honest Answer',
   description:
-    'Solo female travelers ask us this every week. Here is the honest 2026 answer, written with input from women guides in Morocco — what to expect on the street, in riads, in taxis, and the cities that work best.',
+    'Solo female travelers ask us this every week. Here is the honest 2027 answer, written with input from women guides in Morocco — what to expect on the street, in riads, in taxis, and the cities that work best.',
   keyword: 'is morocco safe for solo female travelers',
   coverImage: COVER,
   coverAlt: 'Chefchaouen blue medina alley — is Morocco safe for solo female travelers',
   publishedISO: '2026-05-15',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
   intro:
-    'Yes, Morocco is broadly safe for solo female travelers, and tens of thousands of women visit alone every year without incident. But "safe" is not the same as "hassle-free": street harassment in Marrakech and Fes medinas exists, and the rhythm of solo travel as a woman here requires a few specific habits — choosing the right riad, knowing how to dress, picking taxis carefully, and walking with the kind of confident body language locals immediately read as "she knows the city". This guide is written with input from our women drivers and licensed guides who live in Morocco. It is not "watch out, you’re in danger". It is "here is what to expect and how to enjoy yourself".',
+    'Quick answer: Yes, Morocco is broadly safe for solo female travelers, and tens of thousands of women visit alone every year without incident. But "safe" is not the same as "hassle-free": street harassment in Marrakech and Fes medinas exists, and the rhythm of solo travel as a woman here requires a few specific habits — choosing the right riad, knowing how to dress, picking taxis carefully, and walking with the kind of confident body language locals immediately read as "she knows the city". This guide is written with input from our women drivers and licensed guides who live in Morocco. It is not "watch out, you’re in danger". It is "here is what to expect and how to enjoy yourself".',
   sections: [
     {
       heading: 'The short answer — and the honest caveats',
@@ -97,10 +97,17 @@ const EN: BlogPost = {
         'For yoga retreats, women-focused tours, and women-led desert camps, ask us on WhatsApp — there is a small but growing scene of women-led travel businesses in Morocco, especially around Essaouira, Imlil and Chefchaouen.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Save the emergency numbers before you land: police 19 (in cities), Royal Gendarmerie 177 (outside cities) and ambulance/fire 15. Read the latest <a href="https://www.gov.uk/foreign-travel-advice/morocco/safety-and-security">UK Foreign Office safety advice</a>, which has a section for women travellers.',
+        'Many women start in Rabat, the calmest big city in Morocco: see our <a href="/blog/rabat-travel-guide/">Rabat travel guide</a> and <a href="/blog/where-to-stay-rabat-best-hotels/">where to stay in Rabat</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'Is Morocco safe for solo female travelers in 2026?',
+      question: 'Is Morocco safe for solo female travelers in 2027?',
       answer:
         'Yes — Morocco is broadly safe for solo female travelers, with low rates of violent crime against tourists. The main issue is verbal street attention in Marrakech and Fes medinas, which is annoying but rarely threatening. Most solo women report excellent overall trips.',
     },
@@ -138,21 +145,21 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Maroc femme seule — Sécurité et conseils 2026',
+  metaTitle: 'Maroc femme seule — Sécurité et conseils 2027',
   metaDescription:
-    'Le Maroc est-il sûr pour une femme seule en 2026 ? Réponse honnête d’une équipe locale : harcèlement de rue, tenue, riads, taxis, villes où aller.',
-  title: 'Maroc en solo femme : sécurité, tenue, riads et conseils 2026',
+    'Le Maroc est-il sûr pour une femme seule en 2027 ? Réponse honnête d’une équipe locale : harcèlement de rue, tenue, riads, taxis, villes où aller.',
+  title: 'Maroc en solo femme : sécurité, tenue, riads et conseils 2027',
   description:
-    'Voyager seule au Maroc en 2026 : la réponse franche d’une équipe basée à Casablanca — ce qui se passe vraiment dans la médina, comment s’habiller, quels riads choisir, quels taxis prendre, et les villes qui marchent le mieux.',
+    'Voyager seule au Maroc en 2027 : la réponse franche d’une équipe basée à Casablanca — ce qui se passe vraiment dans la médina, comment s’habiller, quels riads choisir, quels taxis prendre, et les villes qui marchent le mieux.',
   keyword: 'maroc femme seule sécurité',
   coverImage: COVER,
   coverAlt: 'Ruelle bleue de Chefchaouen — Maroc en solo femme sécurité',
   publishedISO: '2026-05-15',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
   intro:
-    'Oui, le Maroc est globalement sûr pour une femme voyageant seule, et des dizaines de milliers de Françaises, Belges et Suisses le visitent chaque année sans incident. Mais "sûr" ne veut pas dire "tranquille" : le harcèlement de rue dans les médinas de Marrakech et de Fès existe, et voyager en solo demande quelques réflexes — choisir le bon riad, savoir comment s’habiller, prendre les taxis avec compteur, et marcher avec l’assurance que les locaux reconnaissent immédiatement comme "elle connaît la ville". Ce guide est rédigé avec l’aide de nos chauffeuses et guides femmes basées au Maroc. Ce n’est pas "attention, danger", c’est "voici à quoi t’attendre et comment en profiter".',
+    'Réponse rapide : Oui, le Maroc est globalement sûr pour une femme voyageant seule, et des dizaines de milliers de Françaises, Belges et Suisses le visitent chaque année sans incident. Mais "sûr" ne veut pas dire "tranquille" : le harcèlement de rue dans les médinas de Marrakech et de Fès existe, et voyager en solo demande quelques réflexes — choisir le bon riad, savoir comment s’habiller, prendre les taxis avec compteur, et marcher avec l’assurance que les locaux reconnaissent immédiatement comme "elle connaît la ville". Ce guide est rédigé avec l’aide de nos chauffeuses et guides femmes basées au Maroc. Ce n’est pas "attention, danger", c’est "voici à quoi t’attendre et comment en profiter".',
   sections: [
     {
       heading: 'La réponse courte — et les nuances honnêtes',
@@ -226,10 +233,17 @@ const FR: BlogPost = {
         'Pour les retraites yoga, les circuits "féminins" et les camps désert dirigés par des femmes, demandez-nous sur WhatsApp — il existe un petit mais réel écosystème de travel businesses au féminin au Maroc, surtout autour d’Essaouira, Imlil et Chefchaouen.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'Enregistrez les numéros d’urgence avant d’arriver : police 19 (en ville), Gendarmerie royale 177 (hors des villes), ambulance et pompiers 15. Lisez aussi les <a href="https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/maroc/">conseils aux voyageurs de France Diplomatie</a>.',
+        'Beaucoup de voyageuses commencent par Rabat, la grande ville la plus calme du pays : voyez notre <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a> et <a href="/fr/blog/ou-dormir-rabat-meilleurs-hotels/">où dormir à Rabat</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'Le Maroc est-il sûr pour une femme seule en 2026 ?',
+      question: 'Le Maroc est-il sûr pour une femme seule en 2027 ?',
       answer:
         'Oui — globalement sûr, avec une criminalité violente très faible envers les touristes. Le principal désagrément est l’attention verbale de rue dans les médinas de Marrakech et Fès, pénible mais rarement menaçante. La plupart des voyageuses solo en gardent un excellent souvenir.',
     },
@@ -267,17 +281,17 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'هل المغرب آمن للمسافرات بمفردهن؟ دليل 2026',
+  metaTitle: 'هل المغرب آمن للمسافرات بمفردهن؟ دليل 2027',
   metaDescription:
-    'هل المغرب آمن للمسافرات بمفردهن في 2026؟ إجابة صريحة من فريق نسائي محلي حول اللباس والتنقل والأمن والمدن الأنسب. خطّطي رحلتك عبر واتساب.',
-  title: 'هل المغرب آمن للمسافرات بمفردهن؟ الإجابة الصريحة لعام 2026',
+    'هل المغرب آمن للمسافرات بمفردهن في 2027؟ إجابة صريحة من فريق نسائي محلي حول اللباس والتنقل والأمن والمدن الأنسب. خطّطي رحلتك عبر واتساب.',
+  title: 'هل المغرب آمن للمسافرات بمفردهن؟ الإجابة الصريحة لعام 2027',
   description:
-    'هل المغرب آمن لرحلة منفردة للمرأة في 2026؟ نصائح من مرشدات وسائقات يعشن في المغرب: ماذا تتوقعين فعلًا في الأزقة، اللباس المناسب، الرياضات، التاكسي، والمدن الأسهل.',
+    'هل المغرب آمن لرحلة منفردة للمرأة في 2027؟ نصائح من مرشدات وسائقات يعشن في المغرب: ماذا تتوقعين فعلًا في الأزقة، اللباس المناسب، الرياضات، التاكسي، والمدن الأسهل.',
   keyword: 'هل المغرب آمن للمسافرات بمفردهن',
   coverImage: COVER,
   coverAlt: 'زقاق أزرق في شفشاون — هل المغرب آمن للمسافرات بمفردهن',
   publishedISO: '2026-05-15',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 11,
   intro:
@@ -355,10 +369,17 @@ const AR: BlogPost = {
         'لِملاذات اليوغا والجولات الموجهة للنساء والمخيمات التي تديرها سيدات، اسأليينا عبر واتساب — هناك نظام بيئي صغير لكنه نامٍ من شركات السياحة بقيادة نساء، خاصة حول الصويرة وإمليل وشفشاون.',
       ],
     },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'احفظي أرقام الطوارئ قبل الوصول: الشرطة 19 (داخل المدن)، الدرك الملكي 177 (خارج المدن)، الإسعاف والوقاية المدنية 15.',
+        'كثير من المسافرات يبدأن بالرباط، أهدأ المدن الكبرى في المغرب: اطّلعي على <a href="/ar/blog/dalil-safar-ribat/">دليل السفر إلى الرباط</a> و<a href="/ar/blog/ayna-tuqim-al-ribat/">أين تقيمين في الرباط</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'هل المغرب آمن للمسافرات بمفردهن في 2026؟',
+      question: 'هل المغرب آمن للمسافرات بمفردهن في 2027؟',
       answer:
         'نعم — آمن عمومًا، بمعدل جرائم عنيفة منخفض جدًا ضد السياح. الإزعاج الأبرز هو التحرش اللفظي في أزقة مراكش وفاس، مزعج لكن نادرًا ما يكون مخيفًا. معظم الزائرات منفردات يصفن الرحلة بأنها ممتازة.',
     },

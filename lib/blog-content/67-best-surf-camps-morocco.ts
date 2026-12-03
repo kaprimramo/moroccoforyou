@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-08-23',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 14,
-  intro: 'Quick answer: Taghazout and Tamraght host the densest concentration of surf camps in Africa outside South Africa, spanning every budget from €309/week hostel-style packages to €800+/week boutique retreats. Surf Maroc\'s flagship Amouage property in Taghazout stands out for genuine luxury — a 4-star build with the town\'s first alcohol license and views over Anchor Point. Blue Waves Surf House (with locations in Tamraght and Anza) is a consistent favourite for its boho-Berber design and cactus-garden rooftop. For our full breakdown of the surf spots themselves — Anchor Point, Imsouane\'s Bay, and everywhere in between — see our companion <a href="/blog/surf-morocco-complete-guide">Surfing in Morocco Complete Guide</a>. This guide focuses specifically on where to stay.',
+  intro: 'Quick answer: Taghazout and Tamraght host the densest concentration of surf camps in Africa outside South Africa, spanning every budget from €309/week hostel-style packages to €800+/week boutique retreats. Surf Maroc\'s flagship Amouage property in Taghazout stands out for genuine luxury — a 4-star build with the town\'s first alcohol license and views over Anchor Point. Blue Waves Surf House (with locations in Tamraght and Anza) is a consistent favourite for its boho-Berber design and cactus-garden rooftop. If you would rather learn in a small group with individual feedback, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a> in Anza, Tamraght and Imsouane caps its coaching at four surfers per coach. For our full breakdown of the surf spots themselves — Anchor Point, Imsouane\'s Bay, and everywhere in between — see our companion <a href="/blog/surf-morocco-complete-guide">Surfing in Morocco Complete Guide</a>. This guide focuses specifically on where to stay.',
   sections: [
     {
       heading: 'Best Surf Camps in Morocco — Compared',
@@ -40,11 +40,12 @@ const EN: BlogPost = {
           ['Olo Surf & Nature', 'Imsouane', 'Positioned directly for The Bay, quieter alternative to Taghazout camps', 'Mid-range'],
           ['Sea View Surf Camp', 'Aourir', '180° ocean view, relaxed vibe', 'From €389/week'],
           ['Yuba Surf Morocco', 'Tamraght', 'Highly rated specifically for complete beginners', 'Budget-mid range'],
+          ['<a href="https://moroccosurfclub.com/">Morocco Surf Club</a>', 'Anza, Tamraght & Imsouane', 'Small-group coaching for beginners and intermediates, maximum 4 surfers per coach; guiding-only and stay-only options too', 'Surf & Stay from €52/night in Anza, €70/night in Tamraght and Imsouane; Surf Guiding from €430/week'],
         ],
       },
       callout: {
         label: '💡 Which Camp Should You Book?',
-        body: 'For genuine luxury and the best views of Anchor Point: Surf Maroc\'s Amouage. For boho design and a quieter Tamraght base: Blue Waves Surf House. For complete beginners wanting a calm, structured introduction: Yuba Surf Morocco. For the best budget value: Pure Surf Camp Morocco from €309/week. For Imsouane\'s famously long, mellow wave away from Taghazout\'s crowds: Olo Surf & Nature.',
+        body: 'For genuine luxury and the best views of Anchor Point: Surf Maroc\'s Amouage. For boho design and a quieter Tamraght base: Blue Waves Surf House. For complete beginners wanting a calm, structured introduction: Yuba Surf Morocco. For the best budget value: Pure Surf Camp Morocco from €309/week. For Imsouane\'s famously long, mellow wave away from Taghazout\'s crowds: Olo Surf & Nature. For beginners and intermediate surfers who prefer small groups and individual feedback, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a> offers coached stays in Anza, Tamraght and Imsouane with a maximum of four surfers per coach. Its Surf & Stay package (three nights minimum) includes a shared room, a two-hour coached session each day, daily breakfast, four dinners a week, board, wetsuit and transport to spots chosen for the conditions, from €52 per night in Anza and €70 in Tamraght and Imsouane. Independent surfers can book a seven-night Surf Guiding week from €430, and a stay-only option starts at about €43 per night. Prices are per person in a shared room; flights and insurance are not included. <a href="https://bookings.moroccosurfclub.com/?utm_source=website&utm_medium=referral&utm_campaign=authority-2026&utm_content=package_availability&utm_term=%2F&pack=surf-and-stay">Check availability</a> — no payment up front, and the camp replies within 24 hours.',
       },
     },
     {
@@ -86,8 +87,8 @@ const EN: BlogPost = {
         caption: 'Best surf camps by skill level 2026',
         headers: ['Level', 'Recommended camps', 'Why'],
         rows: [
-          ['Complete beginner', 'Yuba Surf Morocco, Wave Gypsy Surf & Yoga', 'Structured, patient teaching approach; Wave Gypsy\'s yoga-forward 8-day format suits nervous first-timers'],
-          ['Improving/intermediate', 'Solid Surf House, Original Surf Morocco', 'Video analysis and coaching progression, daily guiding to the right-level breaks'],
+          ['Complete beginner', 'Yuba Surf Morocco, Wave Gypsy Surf & Yoga, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a>', 'Structured, patient teaching approach; Wave Gypsy\'s yoga-forward 8-day format suits nervous first-timers; Morocco Surf Club keeps groups to four per coach'],
+          ['Improving/intermediate', 'Solid Surf House, Original Surf Morocco, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a>', 'Video analysis and coaching progression, daily guiding to the right-level breaks; small-group coaching with daily two-hour sessions at Morocco Surf Club'],
           ['Advanced/experienced', 'Surf Maroc (Amouage), Dfrost Almugar', 'Direct access and knowledge of Anchor Point, Killer Point and the serious breaks'],
           ['Wanting quieter/less crowded waves', 'Olo Surf & Nature (Imsouane)', 'Based directly at The Bay, away from Taghazout\'s more social, crowded scene'],
         ],
@@ -125,6 +126,14 @@ const EN: BlogPost = {
       question: 'Is Imsouane a good alternative to Taghazout for a surf camp?',
       answer: 'Yes — Imsouane offers a genuinely quieter, more low-key experience centered on The Bay, one of the longest rideable waves in Africa. Camps like Olo Surf & Nature are positioned directly for this wave, making Imsouane a strong choice for travelers wanting to avoid Taghazout\'s busier, more social scene.',
     },
+    {
+      question: 'Which Morocco surf camp is best for small groups?',
+      answer: 'Look for a stated maximum number of surfers per coach rather than a vague promise of small groups. <a href="https://moroccosurfclub.com/">Morocco Surf Club</a> in Anza, Tamraght and Imsouane limits coached sessions to four surfers per coach, with a two-hour session each day on its Surf & Stay package, from €52 per night in Anza and €70 in Tamraght and Imsouane. Always confirm group size with the camp before booking, as it can change in peak season.',
+    },
+    {
+      question: 'How many surfers per coach should a beginner look for?',
+      answer: 'Five or fewer per coach is a good benchmark for beginners and intermediates, because the coach can give feedback after each wave. Ask the camp how many surfers share one coach, how long each coached session lasts, and whether the sessions are adapted to the conditions on the day.',
+    },
   ],
   peopleAlsoAsk: [
     { question: 'Is Surf Maroc a good surf camp?', answer: 'Yes — Surf Maroc, particularly its Amouage property in Taghazout, is one of the most established and highly regarded operators in Morocco, offering everything from dorm rooms to palatial suites with views over Anchor Point, plus the town\'s first alcohol license.' },
@@ -150,7 +159,7 @@ const FR: BlogPost = {
   updatedISO: '2026-08-19',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 14,
-  intro: 'Réponse rapide : Taghazout et Tamraght hébergent la concentration la plus dense de camps de surf d\'Afrique hors Afrique du Sud, couvrant tous les budgets de 309€/semaine style auberge à 800€+/semaine retraites boutique. La propriété phare Amouage de Surf Maroc à Taghazout se démarque par un luxe véritable — construction 4 étoiles avec la première licence alcool de la ville et vues sur Anchor Point. Pour notre analyse complète des spots de surf eux-mêmes, voir notre guide compagnon <a href="/blog/guide-complet-surf-maroc">Surf au Maroc Guide Complet</a>. Ce guide se concentre spécifiquement sur où loger.',
+  intro: 'Réponse rapide : Taghazout et Tamraght hébergent la concentration la plus dense de camps de surf d\'Afrique hors Afrique du Sud, couvrant tous les budgets de 309€/semaine style auberge à 800€+/semaine retraites boutique. La propriété phare Amouage de Surf Maroc à Taghazout se démarque par un luxe véritable — construction 4 étoiles avec la première licence alcool de la ville et vues sur Anchor Point. Si vous préférez apprendre en petit groupe avec un retour individuel, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a> à Anza, Tamraght et Imsouane limite ses cours à quatre surfeurs par coach. Pour notre analyse complète des spots de surf eux-mêmes, voir notre guide compagnon <a href="/blog/guide-complet-surf-maroc">Surf au Maroc Guide Complet</a>. Ce guide se concentre spécifiquement sur où loger.',
   sections: [
     {
       heading: 'Meilleurs Camps de Surf au Maroc — Comparés',
@@ -166,11 +175,12 @@ const FR: BlogPost = {
           ['Pure Surf Camp Morocco', 'Aourir, près Taghazout', 'Focus terrasse, ambiance chill', 'Dès 309€/semaine'],
           ['Solid Surf House', 'Tamraght', 'Yoga quotidien, analyse vidéo', 'Dès 479€/semaine'],
           ['Olo Surf & Nature', 'Imsouane', 'Positionné directement pour The Bay', 'Milieu de gamme'],
+          ['<a href="https://moroccosurfclub.com/">Morocco Surf Club</a>', 'Anza, Tamraght et Imsouane', 'Coaching en petit groupe pour débutants et intermédiaires, 4 surfeurs maximum par coach ; formules guiding seul et hébergement seul aussi', 'Surf & Stay dès 52€/nuit à Anza, 70€/nuit à Tamraght et Imsouane ; Surf Guiding dès 430€/semaine'],
         ],
       },
       callout: {
         label: '💡 Quel Camp Réserver ?',
-        body: 'Pour luxe véritable et meilleures vues d\'Anchor Point : Amouage de Surf Maroc. Pour design boho et base Tamraght plus calme : Blue Waves Surf House. Pour meilleure valeur économique : Pure Surf Camp Morocco dès 309€/semaine.',
+        body: 'Pour luxe véritable et meilleures vues d\'Anchor Point : Amouage de Surf Maroc. Pour design boho et base Tamraght plus calme : Blue Waves Surf House. Pour meilleure valeur économique : Pure Surf Camp Morocco dès 309€/semaine. Pour les débutants et surfeurs intermédiaires qui préfèrent les petits groupes et un retour individuel, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a> propose des séjours coachés à Anza, Tamraght et Imsouane, avec quatre surfeurs maximum par coach. Son forfait Surf & Stay (trois nuits minimum) comprend une chambre partagée, une séance coachée de deux heures par jour, le petit-déjeuner quotidien, quatre dîners par semaine, la planche, la combinaison et le transport vers des spots choisis selon les conditions, dès 52€ la nuit à Anza et 70€ à Tamraght et Imsouane. Les surfeurs autonomes peuvent choisir une semaine Surf Guiding de sept nuits dès 430€, et la formule hébergement seul démarre à environ 43€ la nuit. Les prix s\'entendent par personne en chambre partagée ; vols et assurance non inclus. <a href="https://bookings.moroccosurfclub.com/?utm_source=website&utm_medium=referral&utm_campaign=authority-2026&utm_content=package_availability&utm_term=%2F&pack=surf-and-stay">Vérifier la disponibilité</a> — aucun paiement à l\'avance, réponse sous 24 h.',
       },
     },
     {
@@ -206,8 +216,8 @@ const FR: BlogPost = {
         caption: 'Meilleurs camps de surf par niveau 2026',
         headers: ['Niveau', 'Camps recommandés', 'Pourquoi'],
         rows: [
-          ['Débutant complet', 'Yuba Surf Morocco, Wave Gypsy', 'Approche pédagogique structurée et patiente'],
-          ['Intermédiaire', 'Solid Surf House, Original Surf Morocco', 'Analyse vidéo et progression coaching'],
+          ['Débutant complet', 'Yuba Surf Morocco, Wave Gypsy, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a>', 'Approche pédagogique structurée et patiente ; groupes de quatre surfeurs maximum par coach chez Morocco Surf Club'],
+          ['Intermédiaire', 'Solid Surf House, Original Surf Morocco, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a>', 'Analyse vidéo et progression coaching ; coaching en petit groupe avec séances de deux heures chez Morocco Surf Club'],
           ['Avancé', 'Surf Maroc (Amouage), Dfrost Almugar', 'Accès direct à Anchor Point et Killer Point'],
         ],
       },
@@ -227,6 +237,8 @@ const FR: BlogPost = {
     { question: 'Dois-je loger à Taghazout ou Tamraght ?', answer: 'Taghazout est plus animé avec accès direct à Anchor Point. Tamraght, quelques kilomètres au sud, est plus calme et résidentiel.' },
     { question: 'Qu\'est-ce qu\'un package camp de surf inclut ?', answer: 'Hébergement, guidage surf quotidien, location matériel, petit-déjeuner, et transfert aéroport inclus ou en option.' },
     { question: 'Imsouane est-elle une bonne alternative à Taghazout ?', answer: 'Oui — Imsouane offre une expérience plus calme centrée sur The Bay, l\'une des vagues les plus longues d\'Afrique.' },
+    { question: 'Quel camp de surf au Maroc est le meilleur pour les petits groupes ?', answer: 'Cherchez un nombre maximum de surfeurs par coach clairement annoncé plutôt qu\'une vague promesse de petits groupes. <a href="https://moroccosurfclub.com/">Morocco Surf Club</a> à Anza, Tamraght et Imsouane limite les séances coachées à quatre surfeurs par coach, avec une séance de deux heures chaque jour dans son forfait Surf & Stay, dès 52€ la nuit à Anza et 70€ à Tamraght et Imsouane. Confirmez toujours la taille du groupe avec le camp avant de réserver, car elle peut changer en haute saison.' },
+    { question: 'Combien de surfeurs par coach un débutant doit-il chercher ?', answer: 'Cinq ou moins par coach est un bon repère pour les débutants et intermédiaires, car le coach peut donner un retour après chaque vague. Demandez au camp combien de surfeurs partagent un coach, la durée de chaque séance coachée et si les séances sont adaptées aux conditions du jour.' },
   ],
   peopleAlsoAsk: [
     { question: 'Surf Maroc est-il un bon camp de surf ?', answer: 'Oui — l\'un des opérateurs les plus établis et réputés au Maroc.' },
@@ -252,7 +264,7 @@ const AR: BlogPost = {
   updatedISO: '2026-08-19',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 14,
-  intro: 'إجابة سريعة: تستضيف تاغازوت وتامراغت أكثف تركيز معسكرات ركوب أمواج بأفريقيا خارج جنوب أفريقيا. عقار أموواج الرائد لسيرف ماروك بتاغازوت يبرز بفخامة حقيقية. راجع دليلنا المصاحب لمواقع ركوب الأمواج. يركز هذا الدليل تحديداً على أين تقيم.',
+  intro: 'إجابة سريعة: تستضيف تاغازوت وتامراغت أكثف تركيز معسكرات ركوب أمواج بأفريقيا خارج جنوب أفريقيا. عقار أموواج الرائد لسيرف ماروك بتاغازوت يبرز بفخامة حقيقية. لمن يفضل التعلم ضمن مجموعة صغيرة مع ملاحظات فردية، يحدّ <a href="https://moroccosurfclub.com/">مروكو سيرف كلوب</a> في أنزا وتامراغت وإمسوان حصصه بأربعة متزلجين كحد أقصى لكل مدرب. راجع دليلنا المصاحب لمواقع ركوب الأمواج. يركز هذا الدليل تحديداً على أين تقيم.',
   sections: [
     {
       heading: 'أفضل معسكرات ركوب الأمواج بالمغرب — مقارنة',
@@ -266,11 +278,12 @@ const AR: BlogPost = {
           ['دفروست ألموغار', 'تاغازوت', 'فيلا أنيقة', 'متوسط-راقٍ'],
           ['أوريجينال سيرف مروكو', 'تاغازوت', 'فريق صغير ودود', 'اقتصادي-متوسط'],
           ['بيور سيرف كامب', 'أوريير، قرب تاغازوت', 'أجواء استرخاء', 'من 309€/أسبوع'],
+          ['<a href="https://moroccosurfclub.com/">مروكو سيرف كلوب</a>', 'أنزا وتامراغت وإمسوان', 'تدريب بمجموعات صغيرة للمبتدئين والمتوسطين، بحد أقصى 4 متزلجين لكل مدرب، مع خيارات إرشاد فقط وإقامة فقط', 'Surf & Stay من 52€ لليلة في أنزا و70€ في تامراغت وإمسوان؛ Surf Guiding من 430€ للأسبوع'],
         ],
       },
       callout: {
         label: '💡 أي معسكر تحجز؟',
-        body: 'للفخامة الحقيقية: أموواج لسيرف ماروك. لأفضل قيمة اقتصادية: بيور سيرف كامب من 309€/أسبوع.',
+        body: 'للفخامة الحقيقية: أموواج لسيرف ماروك. لأفضل قيمة اقتصادية: بيور سيرف كامب من 309€/أسبوع. للمبتدئين والمتوسطين الذين يفضلون المجموعات الصغيرة والملاحظات الفردية، يقدم <a href="https://moroccosurfclub.com/">مروكو سيرف كلوب</a> إقامات مع تدريب في أنزا وتامراغت وإمسوان، بحد أقصى أربعة متزلجين لكل مدرب. تشمل باقة Surf & Stay (حد أدنى ثلاث ليالٍ) غرفة مشتركة، وحصة تدريب مدتها ساعتان يومياً، وفطوراً يومياً، وأربع وجبات عشاء أسبوعياً، واللوح وبدلة الغوص، والنقل إلى مواقع تُختار حسب الظروف، من 52€ لليلة في أنزا و70€ في تامراغت وإمسوان. ويمكن للمتزلجين المستقلين حجز أسبوع Surf Guiding من سبع ليالٍ بسعر يبدأ من 430€، وخيار الإقامة فقط يبدأ من نحو 43€ لليلة. الأسعار للشخص في غرفة مشتركة، والرحلات الجوية والتأمين غير مشمولين. <a href="https://bookings.moroccosurfclub.com/?utm_source=website&utm_medium=referral&utm_campaign=authority-2026&utm_content=package_availability&utm_term=%2F&pack=surf-and-stay">تحقق من التوفر</a> — دون دفع مسبق.',
       },
     },
     {
@@ -310,6 +323,8 @@ const AR: BlogPost = {
     { question: 'ما أفضل معسكر ركوب أمواج بالمغرب؟', answer: 'يعتمد على أولوياتك. أموواج لسيرف ماروك يقود بالفخامة الحقيقية. بيور سيرف كامب يقدم قيمة اقتصادية قوية من 309€/أسبوع.' },
     { question: 'كم تكلفة معسكر ركوب أمواج بالمغرب؟', answer: 'معسكرات اقتصادية من 309-390€/أسبوع، متوسطة 479-620€/أسبوع، راقية 709€+/أسبوع.' },
     { question: 'هل أقيم بتاغازوت أم تامراغت؟', answer: 'تاغازوت أكثر حيوية بوصول مباشر لأنكور بوينت. تامراغت أهدأ وسكنية أكثر.' },
+    { question: 'ما أفضل معسكر ركوب أمواج بالمغرب للمجموعات الصغيرة؟', answer: 'ابحث عن حد أقصى معلن لعدد المتزلجين لكل مدرب بدل وعد غامض بمجموعات صغيرة. يحدّ <a href="https://moroccosurfclub.com/">مروكو سيرف كلوب</a> في أنزا وتامراغت وإمسوان الحصص التدريبية بأربعة متزلجين لكل مدرب، مع حصة مدتها ساعتان يومياً في باقة Surf & Stay، بأسعار من 52€ لليلة في أنزا و70€ في تامراغت وإمسوان. تأكد دائماً من حجم المجموعة مع المعسكر قبل الحجز، فقد يتغير في الموسم المرتفع.' },
+    { question: 'كم متزلجاً لكل مدرب يجب أن يبحث عنه المبتدئ؟', answer: 'خمسة أو أقل لكل مدرب معيار جيد للمبتدئين والمتوسطين، لأن المدرب يستطيع إعطاء ملاحظات بعد كل موجة. اسأل المعسكر كم متزلجاً يتشاركون مدرباً واحداً، وكم تستغرق كل حصة تدريب، وهل تتكيف الحصص مع ظروف اليوم.' },
   ],
   peopleAlsoAsk: [
     { question: 'هل سيرف ماروك معسكر جيد؟', answer: 'نعم — من أرسخ وأكثر المشغلين تقديراً بالمغرب.' },

@@ -144,10 +144,10 @@ export type Dictionary = {
 const en: Dictionary = {
   nav: { destinations: 'Destinations', rentACar: 'Rent a car', planMyTrip: 'Plan my trip', blog: 'Blog', aiPlanner: 'AI Planner', rentRabat: 'Rabat-Salé Airport (RBA)', rentCasablanca: 'Casablanca Airport (CMN)', planWithAi: 'Plan my trip with Moroccan AI', planWithAiShort: 'Plan with Moroccan AI', openMenu: 'Open menu', closeMenu: 'Close menu' },
   hero: {
-    eyebrow: 'Car rental at Rabat-Salé Airport (RBA)',
-    title: 'Land in Rabat, drive away. Your Morocco trip, run by locals.',
+    eyebrow: 'Morocco, designed for you',
+    title: 'Your Morocco trip — planned by AI, run by locals.',
     subtitle:
-      'Rent a car at Rabat-Salé Airport from MAD 250 / day, handed over at arrivals. Then plan Fes, Chefchaouen, Tangier or the Sahara with our AI planner — all bookable on WhatsApp.',
+      'Tell our AI planner where you’re going. Get a personalized itinerary, private driver, and car rental — all bookable on WhatsApp in under an hour.',
     ctaPlan: 'Plan my trip with AI',
     ctaRent: 'Rent a car at Rabat airport',
     ctaWhatsapp: 'WhatsApp us',
@@ -291,10 +291,10 @@ const en: Dictionary = {
 const fr: Dictionary = {
   nav: { destinations: 'Destinations', rentACar: 'Location de voiture', planMyTrip: 'Planifier mon voyage', blog: 'Blog', aiPlanner: 'Planificateur IA', rentRabat: 'Aéroport Rabat-Salé (RBA)', rentCasablanca: 'Aéroport de Casablanca (CMN)', planWithAi: 'Planifier mon voyage avec l’IA marocaine', planWithAiShort: 'Planifier avec l’IA', openMenu: 'Ouvrir le menu', closeMenu: 'Fermer le menu' },
   hero: {
-    eyebrow: 'Location voiture aéroport Rabat-Salé (RBA)',
-    title: 'Atterrissez à Rabat, prenez la route. Votre Maroc, organisé par des locaux.',
+    eyebrow: 'Le Maroc, conçu pour vous',
+    title: 'Votre voyage au Maroc — planifié par l’IA, organisé par des locaux.',
     subtitle:
-      'Louez une voiture à l’aéroport Rabat-Salé dès 250 MAD / jour, remise aux arrivées. Puis planifiez Fès, Chefchaouen, Tanger ou le Sahara avec notre planificateur IA — tout réservable sur WhatsApp.',
+      'Dites à notre planificateur IA où vous allez. Recevez un itinéraire personnalisé, un chauffeur privé et une voiture de location — tout réservable sur WhatsApp en moins d’une heure.',
     ctaPlan: 'Planifier mon voyage avec l’IA',
     ctaRent: 'Louer à l’aéroport de Rabat',
     ctaWhatsapp: 'Nous contacter sur WhatsApp',
@@ -438,10 +438,10 @@ const fr: Dictionary = {
 const ar: Dictionary = {
   nav: { destinations: 'الوجهات', rentACar: 'تأجير السيارات', planMyTrip: 'خطط لرحلتي', blog: 'مدونة', aiPlanner: 'مخطط ذكي', rentRabat: 'مطار الرباط-سلا (RBA)', rentCasablanca: 'مطار الدار البيضاء (CMN)', planWithAi: 'خطط لرحلتي مع الذكاء الاصطناعي المغربي', planWithAiShort: 'خطط مع الذكاء الاصطناعي', openMenu: 'فتح القائمة', closeMenu: 'إغلاق القائمة' },
   hero: {
-    eyebrow: 'تأجير السيارات في مطار الرباط-سلا (RBA)',
-    title: 'انزل في الرباط وانطلق بسيارتك. رحلتك في المغرب ينظمها أهل البلد.',
+    eyebrow: 'المغرب، مصمم من أجلك',
+    title: 'رحلتك في المغرب — يخطط لها الذكاء الاصطناعي، وينظمها سكان المغرب.',
     subtitle:
-      'استأجر سيارة في مطار الرباط-سلا ابتداءً من 250 درهم في اليوم، تُسلَّم لك عند الوصول. ثم خطط لفاس أو شفشاون أو طنجة أو الصحراء مع مخططنا الذكي — وكل شيء قابل للحجز عبر واتساب.',
+      'أخبر مخططنا الذكي بوجهتك. احصل على برنامج مخصص، سائق خاص، وسيارة للإيجار — وكل ذلك قابل للحجز عبر واتساب في أقل من ساعة.',
     ctaPlan: 'خطط لرحلتي بالذكاء الاصطناعي',
     ctaRent: 'استأجر سيارة في مطار الرباط',
     ctaWhatsapp: 'تواصل عبر واتساب',

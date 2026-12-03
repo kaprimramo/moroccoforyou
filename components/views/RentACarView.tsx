@@ -1,11 +1,8 @@
 import Link from 'next/link';
-import { CARS } from '@/lib/cars';
 import { dict } from '@/lib/dictionaries';
 import { localizedUrl, SITE_URL, type Locale } from '@/lib/i18n';
 import { destinationPath, homePath, rentACarPath } from '@/lib/paths';
-import { CarCard } from '@/components/CarCard';
-import { DatePicker } from '@/components/DatePicker';
-import { TrustSignals } from '@/components/TrustSignals';
+import { RentalBooking } from '@/components/RentalBooking';
 import { FAQ } from '@/components/FAQ';
 import { JsonLd } from '@/components/JsonLd';
 import { WhatsAppCTA } from '@/components/WhatsAppCTA';
@@ -286,7 +283,7 @@ export function RentACarView({ locale }: { locale: Locale }) {
         ])}
       />
 
-      <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-4 pt-6 text-sm text-brand-night/60">
+      <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-4 pb-4 pt-6 text-sm text-brand-night/60">
         <ol className="flex flex-wrap items-center gap-2">
           <li>
             <Link href={homePath(locale)} className="hover:underline">
@@ -300,64 +297,7 @@ export function RentACarView({ locale }: { locale: Locale }) {
         </ol>
       </nav>
 
-      <section className="mx-auto max-w-6xl px-4 py-10">
-        <div className="grid gap-8 md:grid-cols-2">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-widest text-brand-terracotta">
-              {t.eyebrow}
-            </p>
-            <h1 className="mt-2 font-display text-4xl font-bold leading-tight text-brand-night md:text-5xl">
-              {t.title}
-            </h1>
-            <p className="mt-4 text-lg text-brand-night/80">{t.subtitle}</p>
-            <ul className="mt-5 grid gap-2 text-sm text-brand-night/90 sm:grid-cols-2">
-              {t.features.map((f) => (
-                <li key={f}>✓ {f}</li>
-              ))}
-            </ul>
-          </div>
-          <div className="self-start">
-            <DatePicker locale={locale} />
-            <p className="mt-3 text-xs text-brand-night/60">{t.note}</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-4 py-10">
-        <TrustSignals
-          locale={locale}
-          signals={[
-            { icon: '🚗', label: c.fromPrice, sub: `≈ €23 ${t.perDay}` },
-            { icon: '🛬', label: t.features[0], sub: 'CMN 24/7' },
-            { icon: '∞', label: t.features[1], sub: '' },
-            { icon: '↩️', label: t.features[2], sub: '' },
-          ]}
-        />
-      </section>
-
-      <section className="mx-auto max-w-6xl px-4 py-10">
-        <div className="mb-6 flex items-end justify-between gap-4">
-          <div>
-            <h2 className="font-display text-3xl font-bold text-brand-night">{t.fleetTitle}</h2>
-            <p className="mt-1 text-brand-night/70">{t.fleetSubtitle}</p>
-          </div>
-        </div>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {CARS.map((car) => (
-            <CarCard key={car.id} car={car} locale={locale} location="Casablanca Airport (CMN)" />
-          ))}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-4xl px-4 py-8">
-        <div className="rounded-2xl bg-brand-terracotta/10 border border-brand-terracotta/20 p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div>
-            <p className="font-bold text-brand-night text-lg">{c.bookTitle}</p>
-            <p className="text-brand-night/70 text-sm mt-1">{c.bookSub}</p>
-          </div>
-          <WhatsAppCTA message={c.bookMessage} label={c.bookCta} />
-        </div>
-      </section>
+      <RentalBooking locale={locale} title={t.title} airport="CMN" />
 
       <section className="mx-auto max-w-4xl px-4 py-10">
         <h2 className="font-display text-2xl font-bold text-brand-night mb-6">{c.infoTitle}</h2>
@@ -466,6 +406,8 @@ export function RentACarView({ locale }: { locale: Locale }) {
           </Link>
         </div>
       </section>
+      {/* Room for the sticky booking bar on phones */}
+      <div aria-hidden className="h-20 md:hidden" />
     </LocaleShell>
   );
 }

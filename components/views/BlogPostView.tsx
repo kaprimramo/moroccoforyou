@@ -25,6 +25,8 @@ import { localizedUrl, type Locale } from '@/lib/i18n';
 import { notFound } from 'next/navigation';
 import { LocaleShell } from '../LocaleShell'; // 👈 Zدنا l-import dyal l-Shell dyalk hna (9add l-path ila b3id)
 import { pexelsSrcSet } from '@/lib/img';
+import { GygActivities } from '@/components/GygActivities';
+import { gygQuery } from '@/lib/gyg';
 
 type Params = { slug: string };
 
@@ -308,6 +310,14 @@ export function BlogPostView({
           </div>
         </div>
       </article>
+
+      <GygActivities
+        locale={locale}
+        query={gygQuery({
+          text: `${post.title} ${post.keyword}`,
+          destinations: post.relatedDestinations,
+        })}
+      />
 
       {relatedDestinations.length > 0 && (
         <section className="mx-auto max-w-6xl px-4 py-10">

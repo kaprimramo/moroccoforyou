@@ -13,6 +13,7 @@ import { faqJsonLd, websiteJsonLd } from '@/lib/seo';
 import { HERO_HOMEPAGE } from '@/lib/destination-media';
 import { LocaleShell } from '@/components/LocaleShell';
 import { pexelsSrcSet } from '@/lib/img';
+import { GygActivities } from '@/components/GygActivities';
 
 const HOME_FAQS: Record<Locale, { question: string; answer: string }[]> = {
   en: [
@@ -286,6 +287,8 @@ export function HomeView({ locale }: { locale: Locale }) {
       <section className="mx-auto max-w-6xl px-4 py-16">
         <FAQ faqs={faqs} locale={locale} />
       </section>
+
+      <GygActivities locale={locale} query="Morocco" />
 
       <section className="mx-auto mb-16 max-w-4xl rounded-3xl bg-brand-night px-6 py-12 text-center text-brand-cream md:px-12">
         <h2 className="font-display text-3xl font-bold">{t.bottomCta.title}</h2>

@@ -21,6 +21,8 @@ import { LocaleShell } from '@/components/LocaleShell';
 import { breadcrumbJsonLd, faqJsonLd, touristDestinationJsonLd } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import { pexelsSrcSet } from '@/lib/img';
+import { GygActivities } from '@/components/GygActivities';
+import { gygQuery } from '@/lib/gyg';
 
 export function DestinationView({ slug, locale }: { slug: string; locale: Locale }) {
   const d = getDestination(slug);
@@ -147,6 +149,8 @@ export function DestinationView({ slug, locale }: { slug: string; locale: Locale
           ))}
         </ul>
       </section>
+
+      <GygActivities locale={locale} query={gygQuery({ destinations: [d.slug] })} />
 
       <section className="mx-auto max-w-6xl px-4 py-10">
         <h2 className="font-display text-3xl font-bold text-brand-night">

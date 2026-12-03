@@ -17,9 +17,13 @@ function pathForLocale(locale: Locale, basePath: string): string {
 export function LocaleSwitcher({ 
   currentLocale,
   alternates: propsAlternates,
+  variant = 'dropdown',
 }: { 
   currentLocale: Locale;
   alternates?: Partial<Record<Locale, string>>;
+  /** `inline` shows the three languages side by side (mobile menu), so the
+   * choice is never hidden inside a scrolling panel. */
+  variant?: 'dropdown' | 'inline';
 }) {
   const pathname = usePathname() || '/';
   const naked = stripLocale(pathname);
@@ -48,6 +52,29 @@ export function LocaleSwitcher({
 
     // 3. Pour les pages l-3adin (Home, Cars...)
     return pathForLocale(l, naked);
+  }
+
+  if (variant === 'inline') {
+    return (
+      <ul className="flex w-full items-center justify-center gap-2" aria-label="Language">
+        {LOCALES.map((l) => (
+          <li key={l} className="flex-1">
+            <a
+              hrefLang={l}
+              href={getHref(l)}
+              aria-current={l === currentLocale ? 'true' : undefined}
+              className={`block rounded-full border px-3 py-2 text-center text-sm font-semibold ${
+                l === currentLocale
+                  ? 'border-brand-terracotta bg-brand-terracotta text-white'
+                  : 'border-brand-night/20 text-brand-night hover:border-brand-terracotta'
+              }`}
+            >
+              {LOCALE_LABELS[l]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    );
   }
 
   return (

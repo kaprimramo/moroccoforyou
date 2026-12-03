@@ -197,9 +197,9 @@ export function Header({
               </li>
               <li
                 data-no-close
-                className="mt-2 flex items-center justify-end border-t border-brand-night/10 px-1 pt-3"
+                className="mt-2 flex items-center border-t border-brand-night/10 px-1 pt-3"
               >
-                <LocaleSwitcher currentLocale={locale} alternates={alternates} />
+                <LocaleSwitcher currentLocale={locale} alternates={alternates} variant="inline" />
               </li>
             </ul>
           </nav>

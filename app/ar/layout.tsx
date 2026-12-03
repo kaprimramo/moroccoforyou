@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
+import type { Viewport } from 'next';
 import { SITE_URL } from '@/lib/i18n';
+import { RootHtml } from '@/components/RootHtml';
 
-// Locale-specific metadata defaults that descend to every /ar/* page.
-// Layout itself is a transparent pass-through — chrome (Header/Footer/etc)
-// is rendered inside each view via <LocaleShell>, and Google Analytics is
-// declared once in the root layout. See lib/seo.ts for shared schemas.
+// Root layout for every /ar/* page: sets <html lang="ar"> in the HTML.
+// Chrome (Header/Footer/etc) is rendered inside each view via <LocaleShell>.
+// See lib/seo.ts for shared schemas.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
@@ -22,6 +23,12 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  themeColor: '#0F1B2D',
+  width: 'device-width',
+  initialScale: 1,
+};
+
 export default function ArLayout({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return <RootHtml locale="ar">{children}</RootHtml>;
 }

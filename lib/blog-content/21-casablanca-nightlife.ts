@@ -9,17 +9,18 @@ const COVER = pex(3889843);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Casablanca Nightlife Guide for Tourists 2026 — Best Bars & Restaurants',
-  metaDescription: 'Best bars, restaurants with live music and nightlife in Casablanca 2026: Sky 28, Rick\'s Café, La Bodega, Le Cabestan, Dar Dada — prices, hours and insider tips.',
-  title: 'Casablanca Nightlife Guide: Best Bars, Live Music & Restaurants (2026)',
-  description: 'The complete guide to Casablanca nightlife for tourists in 2026: the best rooftop bars, live music restaurants, tapas bars and authentic Moroccan dining — with real prices and opening hours.',
+  metaTitle: 'Casablanca Nightlife 2027: Best Bars and Live Music',
+  metaDescription: 'Casablanca nightlife in 2027: Sky 28, Rick’s Café, La Bodega, Le Cabestan and more, with prices, hours and local tips.',
+  title: 'Casablanca Nightlife Guide: Best Bars, Live Music & Restaurants (2027)',
+  description: 'The complete guide to Casablanca nightlife for tourists in 2027: the best rooftop bars, live music restaurants, tapas bars and authentic Moroccan dining — with real prices and opening hours.',
   keyword: 'casablanca nightlife guide tourists',
   coverImage: COVER,
   coverAlt: 'Casablanca skyline at night — nightlife bars and restaurants',
   publishedISO: '2026-06-11',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
-  intro: 'Casablanca has Morocco\'s most sophisticated nightlife scene — and most tourists never find it. While Marrakech gets the rooftop riad attention, Casa runs later, dresses better, and has a local crowd of young professionals who actually know how to have a good time. From the highest rooftop bar in Morocco to a Spanish tapas bar with live salsa, this guide covers the best places to eat, drink, and hear live music in Casablanca in 2026.',
+  intro: 'Quick answer: Casablanca has Morocco\'s most sophisticated nightlife scene — and most tourists never find it. While Marrakech gets the rooftop riad attention, Casa runs later, dresses better, and has a local crowd of young professionals who actually know how to have a good time. From the highest rooftop bar in Morocco to a Spanish tapas bar with live salsa, this guide covers the best places to eat, drink, and hear live music in Casablanca in 2027.',
   sections: [
     {
       heading: 'Casablanca Nightlife — What to Expect',
@@ -159,6 +160,12 @@ const EN: BlogPost = {
         body: 'Rent a car at Casablanca Airport CMN from 320 MAD/day and explore the Corniche freely. MoroccoForYou Cars delivers to CMN 24/7 — book on WhatsApp for instant confirmation and a free recommendation on the best evening spots near your hotel.',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -195,17 +202,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Vie Nocturne Casablanca Touristes 2026 — Bars & Restaurants',
-  metaDescription: 'Meilleurs bars, restaurants avec animation et vie nocturne à Casablanca 2026 : Sky 28, Rick\'s Café, La Bodega, Le Cabestan, Dar Dada — prix, horaires et conseils locaux.',
-  title: 'Guide Vie Nocturne Casablanca : Meilleurs Bars, Live Music & Restaurants (2026)',
-  description: 'Le guide complet de la vie nocturne à Casablanca pour touristes en 2026 : les meilleurs rooftops, restaurants avec animation live, bars à tapas et cuisine marocaine authentique.',
+  metaTitle: 'Sorties à Casablanca 2027 : meilleurs bars et restos',
+  metaDescription: 'Sortir à Casablanca en 2027 : Sky 28, Rick’s Café, La Bodega, Le Cabestan et plus, avec prix, horaires et conseils locaux.',
+  title: 'Guide Vie Nocturne Casablanca : Meilleurs Bars, Live Music & Restaurants (2027)',
+  description: 'Le guide complet de la vie nocturne à Casablanca pour touristes en 2027 : les meilleurs rooftops, restaurants avec animation live, bars à tapas et cuisine marocaine authentique.',
   keyword: 'vie nocturne casablanca touristes',
   coverImage: COVER,
   coverAlt: 'Casablanca by night — bars et restaurants avec animation',
   publishedISO: '2026-06-11',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
-  intro: 'Casablanca a la scène nocturne la plus sophistiquée du Maroc — et la plupart des touristes ne la trouvent jamais. Pendant que Marrakech attire l\'attention avec ses riads en terrasse, Casa commence plus tard, s\'habille mieux, et dispose d\'une clientèle locale de jeunes professionnels qui savent vraiment s\'amuser. Du rooftop bar le plus haut du Maroc à un bar à tapas espagnol avec salsa live, ce guide couvre les meilleurs endroits pour manger, boire et écouter de la musique live à Casablanca en 2026.',
+  intro: 'Réponse rapide : Casablanca a la scène nocturne la plus sophistiquée du Maroc — et la plupart des touristes ne la trouvent jamais. Pendant que Marrakech attire l\'attention avec ses riads en terrasse, Casa commence plus tard, s\'habille mieux, et dispose d\'une clientèle locale de jeunes professionnels qui savent vraiment s\'amuser. Du rooftop bar le plus haut du Maroc à un bar à tapas espagnol avec salsa live, ce guide couvre les meilleurs endroits pour manger, boire et écouter de la musique live à Casablanca en 2027.',
   sections: [
     {
       heading: 'Vie nocturne à Casablanca — à quoi s\'attendre',
@@ -345,6 +353,12 @@ const FR: BlogPost = {
         body: 'Louez une voiture à l\'aéroport CMN dès 320 MAD/jour et explorez la Corniche librement. MoroccoForYou Cars livre à CMN 24h/24 — réservez sur WhatsApp pour une confirmation immédiate et une recommandation gratuite sur les meilleurs spots nocturnes près de votre hôtel.',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>, <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -381,17 +395,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل الحياة الليلية في الدار البيضاء للسياح 2026',
-  metaDescription: 'أفضل البارات والمطاعم مع الموسيقى الحية في الدار البيضاء 2026: Sky 28 وريك كافيه ولا بوديغا ولو كابيستان ودار دادا — أسعار وأوقات عمل ونصائح.',
-  title: 'دليل الحياة الليلية في الدار البيضاء: أفضل البارات والموسيقى والمطاعم (2026)',
-  description: 'الدليل الشامل للحياة الليلية في الدار البيضاء للسياح 2026: أفضل البارات على الأسطح والمطاعم مع موسيقى حية وبارات التاباس والمطبخ المغربي الأصيل.',
+  metaTitle: 'دليل الحياة الليلية في الدار البيضاء للسياح 2027',
+  metaDescription: 'أفضل البارات والمطاعم مع الموسيقى الحية في الدار البيضاء 2027: Sky 28 وريك كافيه ولا بوديغا ولو كابيستان ودار دادا — أسعار وأوقات عمل ونصائح.',
+  title: 'دليل الحياة الليلية في الدار البيضاء: أفضل البارات والموسيقى والمطاعم (2027)',
+  description: 'الدليل الشامل للحياة الليلية في الدار البيضاء للسياح 2027: أفضل البارات على الأسطح والمطاعم مع موسيقى حية وبارات التاباس والمطبخ المغربي الأصيل.',
   keyword: 'دليل الحياة الليلية الدار البيضاء سياح',
   coverImage: COVER,
   coverAlt: 'الدار البيضاء ليلاً — البارات والمطاعم مع الترفيه',
   publishedISO: '2026-06-11',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 10,
-  intro: 'الدار البيضاء تملك أكثر مشاهد الحياة الليلية تطوراً في المغرب — ومعظم السياح لا يجدونها أبداً. بينما تحظى مراكش بالاهتمام بفضل رياضاتها المطلة، تبدأ الدار البيضاء متأخراً، وتتلبس بشكل أفضل، وتضم جمهوراً محلياً من الشباب المحترف الذي يعرف حقاً كيف يقضي وقتاً ممتعاً. من أعلى بار على السطح في المغرب إلى بار تاباس إسباني مع السالسا الحية، يغطي هذا الدليل أفضل الأماكن لتناول الطعام والشرب وسماع الموسيقى الحية في الدار البيضاء 2026.',
+  intro: 'الإجابة المختصرة: الدار البيضاء تملك أكثر مشاهد الحياة الليلية تطوراً في المغرب — ومعظم السياح لا يجدونها أبداً. بينما تحظى مراكش بالاهتمام بفضل رياضاتها المطلة، تبدأ الدار البيضاء متأخراً، وتتلبس بشكل أفضل، وتضم جمهوراً محلياً من الشباب المحترف الذي يعرف حقاً كيف يقضي وقتاً ممتعاً. من أعلى بار على السطح في المغرب إلى بار تاباس إسباني مع السالسا الحية، يغطي هذا الدليل أفضل الأماكن لتناول الطعام والشرب وسماع الموسيقى الحية في الدار البيضاء 2027.',
   sections: [
     {
       heading: 'الحياة الليلية في الدار البيضاء — ماذا تتوقع',
@@ -530,6 +545,12 @@ const AR: BlogPost = {
         label: '💡 نصيحة MoroccoForYou',
         body: 'استأجر سيارة من مطار CMN من 320 درهم/يوم واستكشف الكورنيش بحرية. MoroccoForYou Cars يوصل إلى CMN 24/7 — احجز عبر واتساب للتأكيد الفوري وتوصية مجانية بأفضل الأماكن الليلية بالقرب من فندقك.',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>, <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

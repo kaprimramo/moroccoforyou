@@ -9,10 +9,10 @@ const COVER = pex(5472532);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rent a Car Fes Airport Morocco 2026 — Prices & Tips',
-  metaDescription: 'Complete guide to renting a car at Fes Saïss Airport (FEZ) in 2026: real prices, best companies, documents needed, and how to drive from Fes to Chefchaouen, Merzouga and Marrakech.',
-  title: 'Rent a Car at Fes Airport Morocco: Complete 2026 Guide',
-  description: 'Everything you need to rent a car at Fes Saïss Airport (FEZ) in 2026: real prices in MAD and EUR, rental companies, documents, driving tips and the best road trip routes from Fes.',
+  metaTitle: 'Rent a Car Fes Airport Morocco 2027 — Prices & Tips',
+  metaDescription: 'Renting a car at Fes Saïss Airport (FEZ) in 2027: real prices, companies, documents and the drives to Chefchaouen, Merzouga and Marrakech.',
+  title: 'Rent a Car at Fes Airport Morocco: Complete 2027 Guide',
+  description: 'Everything you need to rent a car at Fes Saïss Airport (FEZ) in 2027: real prices in MAD and EUR, rental companies, documents, driving tips and the best road trip routes from Fes.',
   keyword: 'rent a car fes airport morocco',
   coverImage: COVER,
   coverAlt: 'Fes medina aerial view — rent a car at Fes Saïss Airport Morocco',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
-  intro: 'Fes Saïss Airport (FEZ) is the gateway to northern Morocco — and renting a car here gives you access to some of the most spectacular road trip routes in the country: west to Meknes and Volubilis, north to Chefchaouen and Tangier, or south into the Atlas and all the way to the Sahara. This guide gives you the real 2026 prices, the companies operating at FEZ, the documents you need, and exactly how to drive out of the airport and into the medieval medina.',
+  intro: 'Quick answer: Fes Saïss Airport (FEZ) is the gateway to northern Morocco — and renting a car here gives you access to some of the most spectacular road trip routes in the country: west to Meknes and Volubilis, north to Chefchaouen and Tangier, or south into the Atlas and all the way to the Sahara. This guide gives you the real 2027 prices, the companies operating at FEZ, the documents you need, and exactly how to drive out of the airport and into the medieval medina.',
   sections: [
     {
       heading: 'Fes Saïss Airport (FEZ) — What to Know',
@@ -34,7 +34,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Car Rental Prices at Fes Airport 2026',
+      heading: 'Car Rental Prices at Fes Airport 2027',
       paragraphs: [
         'Fes airport prices are generally 10–15% higher than Casablanca CMN for the same car category, reflecting the smaller fleet and lower competition. All prices include unlimited mileage and basic third-party insurance. A deposit of 5,000–15,000 MAD is held on a credit card.',
       ],
@@ -99,7 +99,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Best Road Trip Routes from Fes 2026',
+      heading: 'Best Road Trip Routes from Fes 2027',
       paragraphs: [
         'Fes is one of the best starting points for road trips in Morocco — well-positioned for both northern and southern routes.',
       ],
@@ -131,10 +131,16 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/fes-travel-guide/">Fes travel guide</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>, <a href="/blog/fes-travel-guide/">Fes travel guide</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>, <a href="https://www.onda.ma/">ONDA, the airports authority</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'How much does it cost to rent a car at Fes airport in 2026?',
+      question: 'How much does it cost to rent a car at Fes airport in 2027?',
       answer: 'Economy cars start at 280–380 MAD/day (€26–35) in low season and 380–520 MAD/day (€35–48) in high season. A compact SUV (Dacia Duster) runs 450–780 MAD/day (€41–71). All prices include unlimited mileage and basic insurance.',
     },
     {
@@ -167,10 +173,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Fès Maroc 2026 — Prix & Conseils',
-  metaDescription: 'Guide complet pour louer une voiture à l\'aéroport de Fès Saïss (FEZ) en 2026 : vrais prix, meilleures agences, documents requis et meilleures routes depuis Fès.',
-  title: 'Location Voiture Aéroport Fès Maroc : Guide Complet 2026',
-  description: 'Tout ce qu\'il faut savoir pour louer une voiture à l\'aéroport de Fès Saïss (FEZ) en 2026 : vrais prix en MAD et EUR, agences, documents, conseils de conduite et meilleures routes.',
+  metaTitle: 'Location Voiture Aéroport Fès Maroc 2027 — Prix & Conseils',
+  metaDescription: 'Guide complet pour louer une voiture à l\'aéroport de Fès Saïss (FEZ) en 2027 : vrais prix, meilleures agences, documents requis et meilleures routes depuis Fès.',
+  title: 'Location Voiture Aéroport Fès Maroc : Guide Complet 2027',
+  description: 'Tout ce qu\'il faut savoir pour louer une voiture à l\'aéroport de Fès Saïss (FEZ) en 2027 : vrais prix en MAD et EUR, agences, documents, conseils de conduite et meilleures routes.',
   keyword: 'location voiture aéroport fès maroc',
   coverImage: COVER,
   coverAlt: 'Vue aérienne de la médina de Fès — location de voiture à l\'aéroport de Fès Saïss',
@@ -178,7 +184,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
-  intro: 'L\'aéroport de Fès Saïss (FEZ) est la porte d\'entrée du nord du Maroc — et louer une voiture ici vous donne accès à certains des plus beaux itinéraires du pays : à l\'ouest vers Meknès et Volubilis, au nord vers Chefchaouen et Tanger, ou au sud dans l\'Atlas jusqu\'au Sahara. Ce guide vous donne les vrais prix 2026, les agences présentes à FEZ, les documents nécessaires et comment sortir de l\'aéroport pour rejoindre la médina médiévale.',
+  intro: 'Réponse rapide : L\'aéroport de Fès Saïss (FEZ) est la porte d\'entrée du nord du Maroc — et louer une voiture ici vous donne accès à certains des plus beaux itinéraires du pays : à l\'ouest vers Meknès et Volubilis, au nord vers Chefchaouen et Tanger, ou au sud dans l\'Atlas jusqu\'au Sahara. Ce guide vous donne les vrais prix 2027, les agences présentes à FEZ, les documents nécessaires et comment sortir de l\'aéroport pour rejoindre la médina médiévale.',
   sections: [
     {
       heading: 'L\'aéroport de Fès Saïss (FEZ) — ce qu\'il faut savoir',
@@ -192,7 +198,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Prix des locations à l\'aéroport de Fès en 2026',
+      heading: 'Prix des locations à l\'aéroport de Fès en 2027',
       paragraphs: [
         'Les prix à l\'aéroport de Fès sont généralement 10–15% plus élevés qu\'à Casablanca CMN pour la même catégorie, reflet d\'un parc plus limité et d\'une concurrence moindre. Tous les prix incluent le kilométrage illimité et l\'assurance de base. Un dépôt de 5 000–15 000 MAD est bloqué sur carte de crédit.',
       ],
@@ -238,7 +244,7 @@ const FR: BlogPost = {
         headers: ['Document', 'Requis ?', 'Notes'],
         rows: [
           ['Passeport en cours de validité', '✅ Obligatoire', 'Original — pas une copie'],
-          ['Permis de conduire', '✅ Obligatoire', 'Détenu depuis au moins 1 an. EU, UK, US, Golfe acceptés sans IDP'],
+          ['Permis de conduire', '✅ Obligatoire', 'Détenu depuis au moins 1 an. UE, US, Golfe en général acceptés ; IDP conseillé, exigé pour les Britanniques'],
           ['Carte de crédit (nom du conducteur)', '✅ Obligatoire', 'Pour dépôt de 5 000–15 000 MAD'],
           ['Permis de conduire international', '⚠️ Recommandé', 'Exigé par la loi mais rarement demandé en pratique'],
           ['Confirmation de réservation', '✅ Recommandé', 'Email ou appli — accélère la prise en charge'],
@@ -257,7 +263,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Meilleures routes de road trip depuis Fès en 2026',
+      heading: 'Meilleures routes de road trip depuis Fès en 2027',
       paragraphs: [
         'Fès est l\'un des meilleurs points de départ pour les road trips au Maroc — bien positionné pour les routes nord et sud.',
       ],
@@ -288,10 +294,16 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/guide-voyage-fes/">guide de Fès</a>, <a href="/blog/rabat-fes-en-voiture/">Rabat Fès en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/rabat-fes-en-voiture/">Rabat–Fès en voiture</a>, <a href="/fr/blog/guide-voyage-fes/">guide de Fès</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>, <a href="https://www.onda.ma/">ONDA, l’office des aéroports</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'Combien coûte la location d\'une voiture à l\'aéroport de Fès en 2026 ?',
+      question: 'Combien coûte la location d\'une voiture à l\'aéroport de Fès en 2027 ?',
       answer: 'Les voitures économiques démarrent à 280–380 MAD/jour (26–35€) en basse saison et 380–520 MAD/jour (35–48€) en haute saison. Un SUV compact (Dacia Duster) coûte 450–780 MAD/jour (41–71€). Kilométrage illimité et assurance de base inclus.',
     },
     {
@@ -324,10 +336,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'استئجار سيارة من مطار فاس المغرب 2026 — أسعار ونصائح',
-  metaDescription: 'دليل شامل لاستئجار سيارة من مطار فاس سايس (FEZ) في 2026: أسعار حقيقية وأفضل الشركات والوثائق المطلوبة وأفضل الطرق السياحية من فاس.',
-  title: 'استئجار سيارة من مطار فاس المغرب: الدليل الشامل 2026',
-  description: 'كل ما تحتاجه لاستئجار سيارة من مطار فاس سايس (FEZ) في 2026: أسعار حقيقية بالدرهم واليورو وشركات التأجير والوثائق ونصائح القيادة وأفضل مسارات الرحلات من فاس.',
+  metaTitle: 'استئجار سيارة من مطار فاس المغرب 2027 — أسعار ونصائح',
+  metaDescription: 'دليل شامل لاستئجار سيارة من مطار فاس سايس (FEZ) في 2027: أسعار حقيقية وأفضل الشركات والوثائق المطلوبة وأفضل الطرق السياحية من فاس.',
+  title: 'استئجار سيارة من مطار فاس المغرب: الدليل الشامل 2027',
+  description: 'كل ما تحتاجه لاستئجار سيارة من مطار فاس سايس (FEZ) في 2027: أسعار حقيقية بالدرهم واليورو وشركات التأجير والوثائق ونصائح القيادة وأفضل مسارات الرحلات من فاس.',
   keyword: 'استئجار سيارة مطار فاس المغرب',
   coverImage: COVER,
   coverAlt: 'منظر جوي لمدينة فاس العتيقة — استئجار سيارة من مطار فاس سايس',
@@ -335,7 +347,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 10,
-  intro: 'مطار فاس سايس (FEZ) هو بوابة شمال المغرب — واستئجار سيارة منه يمنحك الوصول إلى بعض أجمل مسارات الرحلات البرية في البلاد: غرباً نحو مكناس ووليلي، وشمالاً نحو شفشاون وطنجة، أو جنوباً عبر جبال الأطلس حتى الصحراء. هذا الدليل يعطيك الأسعار الحقيقية لعام 2026 والشركات العاملة في FEZ والوثائق المطلوبة وكيفية الخروج من المطار للوصول إلى المدينة العتيقة الوسطية.',
+  intro: 'الإجابة المختصرة: مطار فاس سايس (FEZ) هو بوابة شمال المغرب — واستئجار سيارة منه يمنحك الوصول إلى بعض أجمل مسارات الرحلات البرية في البلاد: غرباً نحو مكناس ووليلي، وشمالاً نحو شفشاون وطنجة، أو جنوباً عبر جبال الأطلس حتى الصحراء. هذا الدليل يعطيك الأسعار الحقيقية لعام 2027 والشركات العاملة في FEZ والوثائق المطلوبة وكيفية الخروج من المطار للوصول إلى المدينة العتيقة الوسطية.',
   sections: [
     {
       heading: 'مطار فاس سايس (FEZ) — ما يجب معرفته',
@@ -349,7 +361,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار استئجار السيارات في مطار فاس 2026',
+      heading: 'أسعار استئجار السيارات في مطار فاس 2027',
       paragraphs: [
         'أسعار مطار فاس أعلى بـ10–15% عموماً من الدار البيضاء CMN لنفس الفئة، بسبب الأسطول الأصغر والمنافسة الأقل. جميع الأسعار تشمل كيلومترات غير محدودة وتأمين أساسي. وديعة 5,000–15,000 درهم مجمّدة على بطاقة ائتمان.',
       ],
@@ -414,7 +426,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أفضل مسارات الرحلات البرية من فاس 2026',
+      heading: 'أفضل مسارات الرحلات البرية من فاس 2027',
       paragraphs: [
         'فاس من أفضل نقاط الانطلاق للرحلات البرية في المغرب — موقعها ممتاز للمسارات الشمالية والجنوبية.',
       ],
@@ -445,10 +457,16 @@ const AR: BlogPost = {
         'اقرأ أيضاً: <a href="/blog/dalil-safar-fas/">دليل فاس</a>، <a href="/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
       ],
     },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>, <a href="/ar/blog/dalil-safar-fas/">دليل فاس</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>, <a href="https://www.onda.ma/">المكتب الوطني للمطارات ONDA</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'كم يكلف استئجار سيارة من مطار فاس في 2026؟',
+      question: 'كم يكلف استئجار سيارة من مطار فاس في 2027؟',
       answer: 'السيارات الاقتصادية تبدأ من 280–380 درهم/يوم (26–35€) في الموسم المنخفض و380–520 درهم/يوم (35–48€) في الموسم العالي. SUV مدمج (داشيا دوستر) يكلف 450–780 درهم/يوم (41–71€). الكيلومترات غير محدودة والتأمين الأساسي مشمولان.',
     },
     {

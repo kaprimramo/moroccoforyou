@@ -9,17 +9,18 @@ const COVER = pex(3771120);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Morocco Hammam Guide for Tourists 2026 — Prices, Tips & Etiquette',
-  metaDescription: 'Everything tourists need to know about the Moroccan hammam: real 2026 prices, what to expect, etiquette, best hammams in Marrakech and Fes, and how to book.',
-  title: 'Morocco Hammam Guide for Tourists: Prices, Etiquette & Best Spots (2026)',
-  description: 'The complete tourist guide to Moroccan hammams in 2026: what happens inside, real prices, dress code, etiquette, and the best hammams in Marrakech, Fes and Chefchaouen.',
+  metaTitle: 'Morocco Hammam Guide 2027: Prices, Tips and Etiquette',
+  metaDescription: 'Everything tourists need to know about the Moroccan hammam: real 2027 prices, what to expect, etiquette, best hammams in Marrakech and Fes, and how to book.',
+  title: 'Morocco Hammam Guide for Tourists: Prices, Etiquette & Best Spots (2027)',
+  description: 'The complete tourist guide to Moroccan hammams in 2027: what happens inside, real prices, dress code, etiquette, and the best hammams in Marrakech, Fes and Chefchaouen.',
   keyword: 'morocco hammam guide tourists',
   coverImage: COVER,
   coverAlt: 'Traditional Moroccan hammam interior with steam and tiled walls',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
-  intro: 'A Moroccan hammam is not a spa — it is a 1,000-year-old social ritual, a weekly cleansing tradition, and one of the most memorable experiences available to any visitor in Morocco. Done right, an hour in a traditional hammam leaves you feeling cleaner than any shower has ever managed, with skin that genuinely glows. Done wrong — wrong hammam, wrong timing, no idea what is happening — it can feel confusing and uncomfortable. This guide tells you exactly what to expect, what it costs, and which hammams are worth your time in 2026.',
+  intro: 'Quick answer: A Moroccan hammam is not a spa — it is a 1,000-year-old social ritual, a weekly cleansing tradition, and one of the most memorable experiences available to any visitor in Morocco. Done right, an hour in a traditional hammam leaves you feeling cleaner than any shower has ever managed, with skin that genuinely glows. Done wrong — wrong hammam, wrong timing, no idea what is happening — it can feel confusing and uncomfortable. This guide tells you exactly what to expect, what it costs, and which hammams are worth your time in 2027.',
   sections: [
     {
       heading: 'What Is a Moroccan Hammam?',
@@ -75,7 +76,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Hammam Prices in Morocco 2026',
+      heading: 'Hammam Prices in Morocco 2027',
       paragraphs: [
         'Prices vary enormously between public neighbourhood hammams and tourist-oriented spa hammams. Here are the real 2026 prices across the main cities.',
       ],
@@ -120,7 +121,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Best Tourist Hammams in Marrakech 2026',
+      heading: 'Best Tourist Hammams in Marrakech 2027',
       paragraphs: [
         'For first-time visitors who want a comfortable introduction to the hammam experience, these tourist-oriented hammams in Marrakech are consistently recommended by travelers and our local team.',
         'Hammam de la Rose — located inside the medina, private rooms available, full package from 200 MAD including kessa and ghassoul. English-speaking staff. Book 24 hours ahead. Address: 130 Arset El Maach, Medina.',
@@ -129,7 +130,7 @@ const EN: BlogPost = {
       ],
     },
     {
-      heading: 'Best Public Hammams in Fes 2026',
+      heading: 'Best Public Hammams in Fes 2027',
       paragraphs: [
         'Fes has dozens of neighbourhood hammams inside the medina. The most accessible for tourists:',
         'Hammam Sidi Azzouz — one of the oldest working hammams in Fes el-Bali, near Bab Boujloud. Entry 12 MAD, kessa 20 MAD. Ask your riad for exact hours (women typically 6am–noon, men noon–10pm).',
@@ -156,10 +157,16 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/marrakech-hammam-massage-what-to-expect/">hammam and massage in Marrakech</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'How much does a hammam cost in Morocco in 2026?',
+      question: 'How much does a hammam cost in Morocco in 2027?',
       answer: 'A public neighbourhood hammam costs 15–40 MAD (€1.40–3.70) for entry plus 20–30 MAD for a kessa scrub — total around 40–65 MAD (€3.70–6). Tourist and riad hammams cost 150–600 MAD (€14–55) for a full package including scrub and ghassoul.',
     },
     {
@@ -192,17 +199,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Hammam Maroc pour Touristes 2026 — Prix, Conseils & Étiquette',
-  metaDescription: 'Tout ce que les touristes doivent savoir sur le hammam marocain : prix 2026, déroulement, étiquette, meilleurs hammams à Marrakech et Fès, et comment réserver.',
-  title: 'Guide Hammam Maroc pour Touristes : Prix, Étiquette & Meilleurs Endroits (2026)',
-  description: 'Le guide complet du hammam marocain pour touristes en 2026 : ce qui se passe à l\'intérieur, vrais prix, code vestimentaire, étiquette et meilleurs hammams à Marrakech, Fès et Chefchaouen.',
+  metaTitle: 'Hammam au Maroc 2027 : prix, déroulement et étiquette',
+  metaDescription: 'Tout ce que les touristes doivent savoir sur le hammam marocain : prix 2027, déroulement, étiquette, meilleurs hammams à Marrakech et Fès, et comment réserver.',
+  title: 'Guide Hammam Maroc pour Touristes : Prix, Étiquette & Meilleurs Endroits (2027)',
+  description: 'Le guide complet du hammam marocain pour touristes en 2027 : ce qui se passe à l\'intérieur, vrais prix, code vestimentaire, étiquette et meilleurs hammams à Marrakech, Fès et Chefchaouen.',
   keyword: 'guide hammam maroc touristes',
   coverImage: COVER,
   coverAlt: 'Intérieur d\'un hammam marocain traditionnel avec vapeur et murs carrelés',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
-  intro: 'Un hammam marocain n\'est pas un spa — c\'est un rituel social millénaire, une tradition de purification hebdomadaire, et l\'une des expériences les plus mémorables offertes à tout visiteur au Maroc. Bien fait, une heure dans un hammam traditionnel vous laisse plus propre qu\'aucune douche ne l\'a jamais fait, avec une peau qui rayonne vraiment. Mal fait — mauvais hammam, mauvais moment, sans savoir ce qui se passe — cela peut sembler déroutant. Ce guide vous dit exactement ce qui vous attend, ce que ça coûte, et quels hammams valent votre temps en 2026.',
+  intro: 'Réponse rapide : Un hammam marocain n\'est pas un spa — c\'est un rituel social millénaire, une tradition de purification hebdomadaire, et l\'une des expériences les plus mémorables offertes à tout visiteur au Maroc. Bien fait, une heure dans un hammam traditionnel vous laisse plus propre qu\'aucune douche ne l\'a jamais fait, avec une peau qui rayonne vraiment. Mal fait — mauvais hammam, mauvais moment, sans savoir ce qui se passe — cela peut sembler déroutant. Ce guide vous dit exactement ce qui vous attend, ce que ça coûte, et quels hammams valent votre temps en 2027.',
   sections: [
     {
       heading: 'Qu\'est-ce qu\'un hammam marocain ?',
@@ -258,7 +266,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Prix des hammams au Maroc en 2026',
+      heading: 'Prix des hammams au Maroc en 2027',
       paragraphs: [
         'Les prix varient énormément entre les hammams publics de quartier et les hammams spa orientés touristes. Voici les vrais prix 2026 dans les principales villes.',
       ],
@@ -302,7 +310,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Meilleurs hammams touristiques à Marrakech 2026',
+      heading: 'Meilleurs hammams touristiques à Marrakech 2027',
       paragraphs: [
         'Pour les premiers visiteurs qui souhaitent une introduction confortable à l\'expérience hammam, ces hammams orientés touristes à Marrakech sont régulièrement recommandés.',
         'Hammam de la Rose — situé dans la médina, salles privées disponibles, forfait complet à partir de 200 MAD kessa et ghassoul inclus. Personnel anglophone. Réservez 24h à l\'avance. Adresse : 130 Arset El Maach, Médina.',
@@ -311,7 +319,7 @@ const FR: BlogPost = {
       ],
     },
     {
-      heading: 'Meilleurs hammams publics à Fès 2026',
+      heading: 'Meilleurs hammams publics à Fès 2027',
       paragraphs: [
         'Fès possède des dizaines de hammams de quartier dans la médina. Les plus accessibles aux touristes :',
         'Hammam Sidi Azzouz — l\'un des plus anciens hammams en activité de Fès el-Bali, près de Bab Boujloud. Entrée 12 MAD, kessa 20 MAD. Demandez à votre riad les horaires exacts (femmes généralement 6h–12h, hommes 12h–22h).',
@@ -338,10 +346,16 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/hammam-massage-marrakech-a-quoi-sattendre/">hammam et massage à Marrakech</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'Combien coûte un hammam au Maroc en 2026 ?',
+      question: 'Combien coûte un hammam au Maroc en 2027 ?',
       answer: 'Un hammam de quartier coûte 15–40 MAD (1,40–3,70€) l\'entrée plus 20–30 MAD pour un gommage kessa — total environ 40–65 MAD (3,70–6€). Les hammams touristiques et de riad coûtent 150–600 MAD (14–55€) pour un forfait complet.',
     },
     {
@@ -374,17 +388,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل الحمّام المغربي للسياح 2026 — أسعار ونصائح وآداب',
-  metaDescription: 'كل ما يحتاج السياح معرفته عن الحمّام المغربي: أسعار 2026 الحقيقية، ما الذي تتوقعه، الآداب، أفضل الحمّامات في مراكش وفاس، وكيفية الحجز.',
-  title: 'دليل الحمّام المغربي للسياح: أسعار وآداب وأفضل الأماكن (2026)',
-  description: 'الدليل الشامل للحمّام المغربي للسياح 2026: ما يحدث بالداخل وأسعار حقيقية وقواعد اللباس والآداب وأفضل الحمّامات في مراكش وفاس وشفشاون.',
+  metaTitle: 'دليل الحمّام المغربي للسياح 2027 — أسعار ونصائح وآداب',
+  metaDescription: 'كل ما يحتاج السياح معرفته عن الحمّام المغربي: أسعار 2027 الحقيقية، ما الذي تتوقعه، الآداب، أفضل الحمّامات في مراكش وفاس، وكيفية الحجز.',
+  title: 'دليل الحمّام المغربي للسياح: أسعار وآداب وأفضل الأماكن (2027)',
+  description: 'الدليل الشامل للحمّام المغربي للسياح 2027: ما يحدث بالداخل وأسعار حقيقية وقواعد اللباس والآداب وأفضل الحمّامات في مراكش وفاس وشفشاون.',
   keyword: 'دليل الحمّام المغربي للسياح',
   coverImage: COVER,
   coverAlt: 'داخل حمّام مغربي تقليدي مع البخار والجدران المبلطة',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 11,
-  intro: 'الحمّام المغربي ليس منتجع صحي — إنه طقس اجتماعي عمره ألف عام، وتقليد أسبوعي للتطهير، وواحدة من أكثر التجارب لا تُنسى لأي زائر في المغرب. عند تجربته بالشكل الصحيح، تُغادر الحمّام بعد ساعة تشعر بنظافة لم تمنحك إياها أي دشّة من قبل، وبشرة تتوهج حقاً. هذا الدليل يخبرك بالضبط بما تتوقعه، وما يكلفه، وأي الحمّامات تستحق وقتك في 2026.',
+  intro: 'الإجابة المختصرة: الحمّام المغربي ليس منتجع صحي — إنه طقس اجتماعي عمره ألف عام، وتقليد أسبوعي للتطهير، وواحدة من أكثر التجارب لا تُنسى لأي زائر في المغرب. عند تجربته بالشكل الصحيح، تُغادر الحمّام بعد ساعة تشعر بنظافة لم تمنحك إياها أي دشّة من قبل، وبشرة تتوهج حقاً. هذا الدليل يخبرك بالضبط بما تتوقعه، وما يكلفه، وأي الحمّامات تستحق وقتك في 2027.',
   sections: [
     {
       heading: 'ما هو الحمّام المغربي؟',
@@ -440,7 +455,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار الحمّامات في المغرب 2026',
+      heading: 'أسعار الحمّامات في المغرب 2027',
       paragraphs: [
         'تتباين الأسعار بشكل كبير بين الحمّامات العامة في الأحياء والحمّامات السياحية المتخصصة. إليك الأسعار الحقيقية لعام 2026 في المدن الرئيسية.',
       ],
@@ -484,7 +499,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أفضل الحمّامات السياحية في مراكش 2026',
+      heading: 'أفضل الحمّامات السياحية في مراكش 2027',
       paragraphs: [
         'للزوار لأول مرة الراغبين في مقدمة مريحة لتجربة الحمّام، هذه الحمّامات الموجهة للسياح في مراكش موصى بها باستمرار.',
         'حمّام دو لا روز — داخل المدينة العتيقة، غرف خاصة متاحة، باقة كاملة من 200 درهم تشمل الكيسة والغاسول. طاقم يتحدث الإنجليزية. احجز قبل 24 ساعة. العنوان: 130 أرصت الماش، المدينة العتيقة.',
@@ -493,7 +508,7 @@ const AR: BlogPost = {
       ],
     },
     {
-      heading: 'أفضل الحمّامات العامة في فاس 2026',
+      heading: 'أفضل الحمّامات العامة في فاس 2027',
       paragraphs: [
         'فاس تملك عشرات الحمّامات في الأحياء داخل المدينة العتيقة. الأكثر سهولة للسياح:',
         'حمّام سيدي عزوز — من أقدم الحمّامات العاملة في فاس البالي، قرب باب بوجلود. دخول 12 درهم، كيسة 20 درهم. اسأل رياضك عن المواعيد الدقيقة (النساء عادةً 6 صباحاً–12 ظهراً، الرجال 12 ظهراً–10 مساءً).',
@@ -520,10 +535,16 @@ const AR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/hammam-tadlik-marakish-madha-tatawaqqa/">الحمام والتدليك في مراكش</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>, <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'كم يكلف الحمّام في المغرب في 2026؟',
+      question: 'كم يكلف الحمّام في المغرب في 2027؟',
       answer: 'الحمّام العام في الحي يكلف 15–40 درهم (1.40–3.70€) للدخول زائد 20–30 درهم لتقشير الكيسة — المجموع حوالي 40–65 درهم (3.70–6€). الحمّامات السياحية وحمّامات الرياض تكلف 150–600 درهم (14–55€) للباقة الكاملة.',
     },
     {

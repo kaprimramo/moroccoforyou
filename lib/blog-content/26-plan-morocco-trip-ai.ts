@@ -9,9 +9,9 @@ const COVER = pex(30124130);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'How to Plan a Morocco Trip with AI — Complete 2026 Guide',
-  metaDescription: 'Plan your perfect Morocco trip with AI in 2026: best prompts for ChatGPT & Claude, itinerary templates, budget calculators, and what AI gets wrong about Morocco.',
-  title: 'How to Plan a Morocco Trip with AI: The Complete 2026 Guide',
+  metaTitle: 'How to Plan a Morocco Trip with AI — Complete 2027 Guide',
+  metaDescription: 'Plan your perfect Morocco trip with AI in 2027: best prompts for ChatGPT & Claude, itinerary templates, budget calculators, and what AI gets wrong about Morocco.',
+  title: 'How to Plan a Morocco Trip with AI: The Complete 2027 Guide',
   description: 'AI trip planning has changed Morocco travel forever — but only if you know how to use it correctly. This guide gives you the exact prompts, templates, and local knowledge to get a Morocco itinerary that actually works.',
   keyword: 'how to plan a morocco trip with ai',
   coverImage: COVER,
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 14,
-  intro: 'AI has made Morocco trip planning dramatically faster — what used to take hours of research across dozens of tabs now takes 10 minutes with the right prompts. But AI also makes specific, predictable mistakes about Morocco: it over-recommends Marrakech, underestimates driving times, ignores ramadan schedules, and gives outdated prices. This guide shows you exactly how to use ChatGPT, Claude and Gemini to plan a Morocco trip correctly — with copy-paste prompts, a full comparison of AI tools, and the 7 things you must verify with a local before you book.',
+  intro: 'Quick answer: AI has made Morocco trip planning dramatically faster — what used to take hours of research across dozens of tabs now takes 10 minutes with the right prompts. But AI also makes specific, predictable mistakes about Morocco: it over-recommends Marrakech, underestimates driving times, ignores ramadan schedules, and gives outdated prices. This guide shows you exactly how to use ChatGPT, Claude and Gemini to plan a Morocco trip correctly — with copy-paste prompts, a full comparison of AI tools, and the 7 things you must verify with a local before you book.',
   sections: [
     {
       heading: 'Why AI Trip Planning Works Well for Morocco',
@@ -112,7 +112,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'AI Morocco Budget Calculator — What to Expect in 2026',
+      heading: 'AI Morocco Budget Calculator — What to Expect in 2027',
       paragraphs: [
         'AI budget estimates for Morocco are usually 20–30% too low. Here are the real 2026 budget ranges, verified by MoroccoForYou based on what our clients actually spend.',
       ],
@@ -145,6 +145,12 @@ const EN: BlogPost = {
         'Most travelers do not think to use AI for the logistics side of Morocco travel — but it is actually where AI adds the most value. Here is the car rental planning prompt that gets the most useful results:',
         '"I am renting a car at Casablanca Mohammed V Airport (CMN) for [X] days and planning to drive: [list your cities]. Tell me: (1) which car category I need for this route (economy / SUV), (2) approximate fuel cost in MAD for the full route at 6L/100km, (3) which sections require a 4x4 vs economy car, (4) total toll costs on the A7 motorway, (5) which cities have difficult parking and I should park outside the medina."',
         'This prompt produces a practical logistics checklist that saves hours of research — and gives you exactly what to ask your car rental agency before you pick up the car.',
+      ],
+    },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/how-many-days-in-morocco-is-enough/">how many days in Morocco</a>, <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>. Official sources: <a href="https://www.visitmorocco.com/en">Visit Morocco, the national tourist board</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
       ],
     },
   ],
@@ -183,9 +189,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Comment Planifier un Voyage au Maroc avec l\'IA — Guide 2026',
-  metaDescription: 'Planifiez votre voyage au Maroc avec l\'IA en 2026 : meilleurs prompts ChatGPT & Claude, templates d\'itinéraires, calculateur budget et ce que l\'IA se trompe sur le Maroc.',
-  title: 'Comment Planifier un Voyage au Maroc avec l\'IA : Le Guide Complet 2026',
+  metaTitle: 'Planifier un voyage au Maroc avec l’IA : guide 2027',
+  metaDescription: 'Planifier un voyage au Maroc avec l’IA en 2027 : prompts ChatGPT et Claude, modèles d’itinéraires, budget et erreurs fréquentes de l’IA.',
+  title: 'Comment Planifier un Voyage au Maroc avec l\'IA : Le Guide Complet 2027',
   description: 'L\'IA a révolutionné la planification de voyages au Maroc — mais seulement si vous savez l\'utiliser correctement. Ce guide vous donne les prompts exacts, templates et connaissances locales pour un itinéraire Maroc qui fonctionne vraiment.',
   keyword: 'comment planifier voyage maroc avec ia',
   coverImage: COVER,
@@ -194,7 +200,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 14,
-  intro: 'L\'IA a rendu la planification de voyages au Maroc considérablement plus rapide — ce qui prenait des heures de recherche sur des dizaines d\'onglets prend maintenant 10 minutes avec les bons prompts. Mais l\'IA fait aussi des erreurs prévisibles sur le Maroc : elle sur-recommande Marrakech, sous-estime les temps de conduite, ignore les calendriers du Ramadan et donne des prix obsolètes. Ce guide vous montre exactement comment utiliser ChatGPT, Claude et Gemini pour planifier correctement un voyage au Maroc — avec des prompts prêts à copier-coller, une comparaison complète des outils IA, et les 7 choses à toujours vérifier avec un local avant de réserver.',
+  intro: 'Réponse rapide : L\'IA a rendu la planification de voyages au Maroc considérablement plus rapide — ce qui prenait des heures de recherche sur des dizaines d\'onglets prend maintenant 10 minutes avec les bons prompts. Mais l\'IA fait aussi des erreurs prévisibles sur le Maroc : elle sur-recommande Marrakech, sous-estime les temps de conduite, ignore les calendriers du Ramadan et donne des prix obsolètes. Ce guide vous montre exactement comment utiliser ChatGPT, Claude et Gemini pour planifier correctement un voyage au Maroc — avec des prompts prêts à copier-coller, une comparaison complète des outils IA, et les 7 choses à toujours vérifier avec un local avant de réserver.',
   sections: [
     {
       heading: 'Pourquoi la planification IA fonctionne bien pour le Maroc',
@@ -286,7 +292,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Calculateur budget Maroc IA — Ce qu\'il faut prévoir en 2026',
+      heading: 'Calculateur budget Maroc IA — Ce qu\'il faut prévoir en 2027',
       paragraphs: [
         'Les estimations budgétaires IA pour le Maroc sont généralement 20–30% trop basses. Voici les vraies fourchettes budgétaires 2026, vérifiées par MoroccoForYou sur la base de ce que nos clients dépensent réellement.',
       ],
@@ -312,6 +318,12 @@ const FR: BlogPost = {
         label: '💡 Conseil MoroccoForYou',
         body: 'Envoyez-nous votre itinéraire road trip IA sur WhatsApp avant de réserver. Nous vérifions les temps de conduite, signalons les problèmes de route (fermetures saisonnières, sections piste), et suggérons de meilleurs arrêts. Service gratuit — nous demandons juste que vous nous considériez pour votre location de voiture à CMN.',
       },
+    },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/combien-de-jours-prevoir-au-maroc/">combien de jours au Maroc</a>, <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>. Sources officielles : <a href="https://www.visitmorocco.com/fr">Visit Morocco, l’office national du tourisme</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -349,9 +361,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'كيف تخطط لرحلة المغرب بالذكاء الاصطناعي — الدليل الشامل 2026',
-  metaDescription: 'خطط لرحلتك المثالية للمغرب بالذكاء الاصطناعي 2026: أفضل البرومبتات لـChatGPT وClaude، قوالب جاهزة، حاسبة ميزانية وما يخطئ فيه الذكاء الاصطناعي عن المغرب.',
-  title: 'كيف تخطط لرحلة المغرب بالذكاء الاصطناعي: الدليل الشامل 2026',
+  metaTitle: 'كيف تخطط لرحلة المغرب بالذكاء الاصطناعي — الدليل الشامل 2027',
+  metaDescription: 'خطط لرحلتك المثالية للمغرب بالذكاء الاصطناعي 2027: أفضل البرومبتات لـChatGPT وClaude، قوالب جاهزة، حاسبة ميزانية وما يخطئ فيه الذكاء الاصطناعي عن المغرب.',
+  title: 'كيف تخطط لرحلة المغرب بالذكاء الاصطناعي: الدليل الشامل 2027',
   description: 'الذكاء الاصطناعي غيّر تخطيط السفر للمغرب جذرياً — لكن فقط إذا عرفت كيف تستخدمه بشكل صحيح. هذا الدليل يعطيك البرومبتات الدقيقة والقوالب والمعرفة المحلية للحصول على برنامج مغربي يعمل فعلاً.',
   keyword: 'كيف تخطط لرحلة المغرب بالذكاء الاصطناعي',
   coverImage: COVER,
@@ -360,7 +372,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 14,
-  intro: 'جعل الذكاء الاصطناعي تخطيط رحلات المغرب أسرع بكثير — ما كان يستغرق ساعات من البحث عبر عشرات النوافذ بات يستغرق الآن 10 دقائق مع البرومبتات الصحيحة. لكن الذكاء الاصطناعي يرتكب أيضاً أخطاء متوقعة عن المغرب: يوصي بمراكش بشكل مفرط، يقلل من أوقات القيادة، يتجاهل جداول رمضان، ويعطي أسعاراً قديمة. يوضح هذا الدليل بالضبط كيف تستخدم ChatGPT وClaude وGemini لتخطيط رحلة مغربية صحيحة — مع برومبتات جاهزة للنسخ، ومقارنة كاملة بين أدوات الذكاء الاصطناعي، و7 أشياء يجب التحقق منها دائماً مع شخص محلي قبل الحجز.',
+  intro: 'الإجابة المختصرة: جعل الذكاء الاصطناعي تخطيط رحلات المغرب أسرع بكثير — ما كان يستغرق ساعات من البحث عبر عشرات النوافذ بات يستغرق الآن 10 دقائق مع البرومبتات الصحيحة. لكن الذكاء الاصطناعي يرتكب أيضاً أخطاء متوقعة عن المغرب: يوصي بمراكش بشكل مفرط، يقلل من أوقات القيادة، يتجاهل جداول رمضان، ويعطي أسعاراً قديمة. يوضح هذا الدليل بالضبط كيف تستخدم ChatGPT وClaude وGemini لتخطيط رحلة مغربية صحيحة — مع برومبتات جاهزة للنسخ، ومقارنة كاملة بين أدوات الذكاء الاصطناعي، و7 أشياء يجب التحقق منها دائماً مع شخص محلي قبل الحجز.',
   sections: [
     {
       heading: 'لماذا يعمل تخطيط الذكاء الاصطناعي جيداً للمغرب',
@@ -452,7 +464,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'حاسبة ميزانية المغرب بالذكاء الاصطناعي — ما تتوقعه في 2026',
+      heading: 'حاسبة ميزانية المغرب بالذكاء الاصطناعي — ما تتوقعه في 2027',
       paragraphs: [
         'تقديرات ميزانية الذكاء الاصطناعي للمغرب عادةً أقل بـ20–30% من الواقع. إليك نطاقات الميزانية الحقيقية لعام 2026، مُتحقق منها من قِبَل MoroccoForYou بناءً على ما ينفقه عملاؤنا فعلاً.',
       ],
@@ -478,6 +490,12 @@ const AR: BlogPost = {
         label: '💡 نصيحة MoroccoForYou',
         body: 'أرسل لنا برنامج رحلتك البرية من الذكاء الاصطناعي عبر واتساب قبل الحجز. نتحقق من أوقات القيادة، نشير إلى أي مشاكل في الطرق (إغلاقات موسمية، أقسام مسالك)، ونقترح محطات أفضل ربما فاتتك. خدمة مجانية — نطلب فقط أن تأخذنا بالحسبان لاستئجار سيارتك في CMN.',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/kam-yawman-tahtaj-fi-al-maghrib/">كم يومًا تحتاج في المغرب</a>, <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>. مصادر رسمية: <a href="https://www.visitmorocco.com/ar">بوابة المغرب السياحية الرسمية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

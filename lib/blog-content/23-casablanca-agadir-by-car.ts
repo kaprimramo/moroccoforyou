@@ -9,10 +9,10 @@ const COVER = pex(3889928);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Casablanca to Agadir by Car: Complete 2026 Guide — Route, Time, Cost',
-  metaDescription: 'Driving from Casablanca to Agadir in 2026: distance, motorway route via Marrakech, tolls, driving time, best stops (Essaouira, El Jadida) and car rental tips.',
-  title: 'Casablanca to Agadir by Car: Complete 2026 Guide',
-  description: 'Everything you need to drive from Casablanca to Agadir in 2026 — distance, motorway route, toll costs, driving time, scenic stops, and car rental recommendations.',
+  metaTitle: 'Casablanca to Agadir by Car 2027: Route, Time and Tolls',
+  metaDescription: 'Driving from Casablanca to Agadir in 2027: distance, motorway route via Marrakech, tolls, driving time, best stops (Essaouira, El Jadida) and car rental tips.',
+  title: 'Casablanca to Agadir by Car: Complete 2027 Guide',
+  description: 'Everything you need to drive from Casablanca to Agadir in 2027 — distance, motorway route, toll costs, driving time, scenic stops, and car rental recommendations.',
   keyword: 'casablanca to agadir by car',
   coverImage: COVER,
   coverAlt: 'Highway from Casablanca to Agadir through the Atlas foothills, Morocco',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'Casablanca to Agadir is one of Morocco\'s great road trips — a 460–500 km journey south along the A7 motorway, passing through (or near) Marrakech and skirting the foothills of the High Atlas before reaching Morocco\'s premier beach resort city. Drive it in one push (under 5 hours) or turn it into a 2–3 day coastal adventure via Essaouira. This guide covers the route, tolls, driving time, and the best stops along the way.',
+  intro: 'Quick answer: Casablanca to Agadir is one of Morocco\'s great road trips — a 460–500 km journey south along the A7 motorway, passing through (or near) Marrakech and skirting the foothills of the High Atlas before reaching Morocco\'s premier beach resort city. Drive it in one push (under 5 hours) or turn it into a 2–3 day coastal adventure via Essaouira. This guide covers the route, tolls, driving time, and the best stops along the way.',
   sections: [
     {
       heading: 'Casablanca to Agadir — Quick Facts',
@@ -138,6 +138,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/agadir-travel-guide/">Agadir travel guide</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>, <a href="/blog/agadir-travel-guide/">Agadir travel guide</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -174,10 +180,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Casablanca Agadir en Voiture 2026 : Distance, Prix Péage & Temps Réel',
-  title: 'Casablanca Agadir en Voiture 2026 : Distance, Prix Péage & Temps Réel',
-  metaDescription: 'Casablanca à Agadir en voiture : 460 km, 4h45-5h de route, péage environ 172 MAD. Itinéraire complet A7, arrêts recommandés, prix carburant et location de voiture depuis Casablanca.',
-  description: 'Tout pour conduire de Casablanca à Agadir en 2026 — distance, itinéraire autoroute, coût des péages, durée du trajet, arrêts pittoresques et conseils de location de voiture.',
+  metaTitle: 'Casablanca–Agadir en voiture 2027 : péage et temps',
+  title: 'Casablanca–Agadir en voiture 2027 : péage et temps',
+  metaDescription: 'Casablanca–Agadir en voiture : 460 km, 4h45 à 5h, péage d’environ 172 MAD. Itinéraire par l’A7, arrêts conseillés, carburant et location.',
+  description: 'Tout pour conduire de Casablanca à Agadir en 2027 — distance, itinéraire autoroute, coût des péages, durée du trajet, arrêts pittoresques et conseils de location de voiture.',
   keyword: 'casablanca agadir en voiture',
   coverImage: COVER,
   coverAlt: 'Autoroute de Casablanca à Agadir à travers les contreforts de l\'Atlas, Maroc',
@@ -185,7 +191,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'Casablanca à Agadir est l\'un des grands road trips du Maroc — un trajet de 460–500 km vers le sud via l\'autoroute A7, passant par (ou près de) Marrakech et longeant les contreforts du Haut Atlas avant d\'atteindre la première ville balnéaire du Maroc. Faites-le en une traite (moins de 5 heures) ou transformez-le en une aventure côtière de 2–3 jours via Essaouira. Ce guide couvre l\'itinéraire, les péages, la durée du trajet et les meilleurs arrêts en route.',
+  intro: 'Réponse rapide : Casablanca à Agadir est l\'un des grands road trips du Maroc — un trajet de 460–500 km vers le sud via l\'autoroute A7, passant par (ou près de) Marrakech et longeant les contreforts du Haut Atlas avant d\'atteindre la première ville balnéaire du Maroc. Faites-le en une traite (moins de 5 heures) ou transformez-le en une aventure côtière de 2–3 jours via Essaouira. Ce guide couvre l\'itinéraire, les péages, la durée du trajet et les meilleurs arrêts en route.',
   sections: [
     {
       heading: 'Casablanca à Agadir — Infos rapides',
@@ -303,6 +309,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-agadir/">guide d\'Agadir</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>, <a href="/fr/blog/guide-voyage-agadir/">guide d’Agadir</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -339,10 +351,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'من الدار البيضاء إلى أكادير بالسيارة: الدليل الشامل 2026',
-  metaDescription: 'القيادة من الدار البيضاء إلى أكادير 2026: المسافة، طريق الطريق السريع عبر مراكش، الرسوم، مدة القيادة، أفضل المحطات (الصويرة، الجديدة) ونصائح استئجار السيارات.',
-  title: 'من الدار البيضاء إلى أكادير بالسيارة: الدليل الشامل 2026',
-  description: 'كل ما تحتاجه للقيادة من الدار البيضاء إلى أكادير 2026 — المسافة، طريق الطريق السريع، تكلفة الرسوم، مدة القيادة، محطات جميلة وتوصيات استئجار السيارات.',
+  metaTitle: 'من الدار البيضاء إلى أكادير بالسيارة: الدليل الشامل 2027',
+  metaDescription: 'القيادة من الدار البيضاء إلى أكادير 2027: المسافة، طريق الطريق السريع عبر مراكش، الرسوم، مدة القيادة، أفضل المحطات (الصويرة، الجديدة) ونصائح استئجار السيارات.',
+  title: 'من الدار البيضاء إلى أكادير بالسيارة: الدليل الشامل 2027',
+  description: 'كل ما تحتاجه للقيادة من الدار البيضاء إلى أكادير 2027 — المسافة، طريق الطريق السريع، تكلفة الرسوم، مدة القيادة، محطات جميلة وتوصيات استئجار السيارات.',
   keyword: 'من الدار البيضاء إلى أكادير بالسيارة',
   coverImage: COVER,
   coverAlt: 'الطريق السريع من الدار البيضاء إلى أكادير عبر سفوح الأطلس، المغرب',
@@ -350,7 +362,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 9,
-  intro: 'الدار البيضاء إلى أكادير هي إحدى أعظم الرحلات البرية في المغرب — مسافة 460–500 كم جنوباً عبر الطريق السريع A7، تمر عبر (أو قرب) مراكش وتحاذي سفوح جبال الأطلس الكبير قبل الوصول إلى أهم مدينة شاطئية في المغرب. اقطعها دفعة واحدة (أقل من 5 ساعات) أو حوّلها لمغامرة ساحلية من 2–3 أيام عبر الصويرة. يغطي هذا الدليل المسار والرسوم ومدة القيادة وأفضل المحطات في الطريق.',
+  intro: 'الإجابة المختصرة: الدار البيضاء إلى أكادير هي إحدى أعظم الرحلات البرية في المغرب — مسافة 460–500 كم جنوباً عبر الطريق السريع A7، تمر عبر (أو قرب) مراكش وتحاذي سفوح جبال الأطلس الكبير قبل الوصول إلى أهم مدينة شاطئية في المغرب. اقطعها دفعة واحدة (أقل من 5 ساعات) أو حوّلها لمغامرة ساحلية من 2–3 أيام عبر الصويرة. يغطي هذا الدليل المسار والرسوم ومدة القيادة وأفضل المحطات في الطريق.',
   sections: [
     {
       heading: 'الدار البيضاء إلى أكادير — معلومات سريعة',
@@ -466,6 +478,12 @@ const AR: BlogPost = {
       heading: 'للتخطيط لبقية الرحلة',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-agadir/">دليل أكادير</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>, <a href="/ar/blog/dalil-safar-agadir/">دليل أكادير</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

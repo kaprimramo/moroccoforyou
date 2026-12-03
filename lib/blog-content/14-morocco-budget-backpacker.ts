@@ -9,17 +9,18 @@ const COVER = pex(2387793);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Morocco on a Budget 2026: Real Backpacker Costs (Daily Breakdown)',
-  title: 'Morocco on a Budget 2026: Real Backpacker Costs (Daily Breakdown)',
-  metaDescription: 'How much does Morocco really cost for backpackers in 2026? Real daily budget breakdown: hostels, food, transport, and how to travel Morocco for under $30/day.',
-  description: 'The honest backpacker budget guide for Morocco 2026: daily costs, cheapest accommodation, free activities, budget food, and how to travel Morocco for under €35/day.',
+  metaTitle: 'Morocco on a Budget 2027: Real Backpacker Daily Costs',
+  title: 'Morocco on a Budget 2027: Real Backpacker Daily Costs',
+  metaDescription: 'How much does Morocco really cost for backpackers in 2027? Real daily budget breakdown: hostels, food, transport, and how to travel Morocco for under $30/day.',
+  description: 'The honest backpacker budget guide for Morocco 2027: daily costs, cheapest accommodation, free activities, budget food, and how to travel Morocco for under €35/day.',
   keyword: 'morocco travel budget backpacker',
   coverImage: COVER,
   coverAlt: 'Backpacker traveler in Marrakech medina alley with budget travel tips Morocco',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
-  intro: 'Morocco is one of the best value destinations in the world for backpackers — and one of the most misunderstood. Yes, you can sleep in a medina hostel for €8/night and eat a full tagine for €3. But Morocco also has tourist traps that drain budgets faster than anywhere in Europe: overpriced mint tea "invitations", unofficial guides who demand payment, and taxi drivers who invent special rates. This guide gives you the real 2026 numbers — what things actually cost, where to sleep, what to eat, and how to travel between cities without getting ripped off.',
+  intro: 'Quick answer: Morocco is one of the best value destinations in the world for backpackers — and one of the most misunderstood. Yes, you can sleep in a medina hostel for €8/night and eat a full tagine for €3. But Morocco also has tourist traps that drain budgets faster than anywhere in Europe: overpriced mint tea "invitations", unofficial guides who demand payment, and taxi drivers who invent special rates. This guide gives you the real 2027 numbers — what things actually cost, where to sleep, what to eat, and how to travel between cities without getting ripped off.',
   sections: [
     {
       heading: 'How Much Does Morocco Cost Per Day for Backpackers?',
@@ -128,6 +129,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/morocco-itinerary-10-days-with-budget/">10-day itinerary with budget</a>, <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>. Official sources: <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -164,17 +171,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Maroc Voyage Budget Routard 2026 — Vrais Coûts',
-  metaDescription: 'Combien coûte le Maroc pour un routard en 2026 ? Budgets journaliers réels, auberges les moins chères, activités gratuites, nourriture et transport pas cher.',
-  title: 'Maroc en voyage budget : le guide routard avec vrais coûts 2026',
-  description: 'Le guide honnête du voyage budget au Maroc 2026 : coûts journaliers, hébergements pas chers, activités gratuites, nourriture et transport économique.',
+  metaTitle: 'Maroc Voyage Budget Routard 2027 — Vrais Coûts',
+  metaDescription: 'Combien coûte le Maroc pour un routard en 2027 ? Budgets journaliers réels, auberges les moins chères, activités gratuites, nourriture et transport pas cher.',
+  title: 'Maroc en voyage budget : le guide routard avec vrais coûts 2027',
+  description: 'Le guide honnête du voyage budget au Maroc 2027 : coûts journaliers, hébergements pas chers, activités gratuites, nourriture et transport économique.',
   keyword: 'maroc voyage budget routard',
   coverImage: COVER,
   coverAlt: 'Routard dans une ruelle de la médina de Marrakech — voyage budget Maroc',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
-  intro: 'Le Maroc est l\'une des meilleures destinations au monde pour les voyageurs à petit budget — et l\'une des plus mal comprises. Oui, vous pouvez dormir dans une auberge de jeunesse de la médina pour 8€/nuit et manger un tajine complet pour 3€. Mais le Maroc a aussi des pièges à touristes qui ruinent les budgets plus vite qu\'en Europe. Ce guide vous donne les vrais chiffres 2026 : ce que les choses coûtent vraiment, où dormir, quoi manger, et comment voyager entre les villes sans se faire arnaquer.',
+  intro: 'Réponse rapide : Le Maroc est l\'une des meilleures destinations au monde pour les voyageurs à petit budget — et l\'une des plus mal comprises. Oui, vous pouvez dormir dans une auberge de jeunesse de la médina pour 8€/nuit et manger un tajine complet pour 3€. Mais le Maroc a aussi des pièges à touristes qui ruinent les budgets plus vite qu\'en Europe. Ce guide vous donne les vrais chiffres 2027 : ce que les choses coûtent vraiment, où dormir, quoi manger, et comment voyager entre les villes sans se faire arnaquer.',
   sections: [
     {
       heading: 'Combien coûte le Maroc par jour pour un routard ?',
@@ -261,6 +269,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/itineraire-maroc-10-jours-avec-budget/">itinéraire 10 jours avec budget</a>, <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>. Sources officielles : <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -297,17 +311,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'السفر إلى المغرب بميزانية محدودة — دليل 2026 بأسعار حقيقية',
-  metaDescription: 'كم تكلف رحلة المغرب بميزانية محدودة في 2026؟ الأسعار اليومية الحقيقية، أرخص الإقامات، الأنشطة المجانية، والطعام والنقل الاقتصادي.',
-  title: 'السفر إلى المغرب بميزانية محدودة: الدليل الشامل بأسعار حقيقية 2026',
-  description: 'الدليل الصادق للسفر إلى المغرب بميزانية محدودة 2026: التكاليف اليومية والإقامة الرخيصة والأنشطة المجانية والطعام والنقل الاقتصادي.',
+  metaTitle: 'السفر إلى المغرب بميزانية محدودة — دليل 2027 بأسعار حقيقية',
+  metaDescription: 'كم تكلف رحلة المغرب بميزانية محدودة في 2027؟ الأسعار اليومية الحقيقية، أرخص الإقامات، الأنشطة المجانية، والطعام والنقل الاقتصادي.',
+  title: 'السفر إلى المغرب بميزانية محدودة: الدليل الشامل بأسعار حقيقية 2027',
+  description: 'الدليل الصادق للسفر إلى المغرب بميزانية محدودة 2027: التكاليف اليومية والإقامة الرخيصة والأنشطة المجانية والطعام والنقل الاقتصادي.',
   keyword: 'السفر إلى المغرب بميزانية محدودة',
   coverImage: COVER,
   coverAlt: 'مسافر بميزانية محدودة في أزقة مدينة مراكش العتيقة',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 12,
-  intro: 'المغرب من أفضل وجهات العالم للمسافرين بميزانية محدودة — ومن أكثرها سوء فهم. نعم، يمكنك النوم في نُزُل المدينة العتيقة بـ8€ الليلة وأكل طاجين كامل بـ3€. لكن في المغرب أيضاً فخاخ سياحية تستنزف الميزانية أسرع من أوروبا. هذا الدليل يعطيك الأرقام الحقيقية لعام 2026: ما تكلف الأشياء فعلاً، أين تنام، ماذا تأكل، وكيف تتنقل بين المدن دون أن تُستغل.',
+  intro: 'الإجابة المختصرة: المغرب من أفضل وجهات العالم للمسافرين بميزانية محدودة — ومن أكثرها سوء فهم. نعم، يمكنك النوم في نُزُل المدينة العتيقة بـ8€ الليلة وأكل طاجين كامل بـ3€. لكن في المغرب أيضاً فخاخ سياحية تستنزف الميزانية أسرع من أوروبا. هذا الدليل يعطيك الأرقام الحقيقية لعام 2027: ما تكلف الأشياء فعلاً، أين تنام، ماذا تأكل، وكيف تتنقل بين المدن دون أن تُستغل.',
   sections: [
     {
       heading: 'كم تكلف رحلة المغرب يومياً بميزانية محدودة؟',
@@ -393,6 +408,12 @@ const AR: BlogPost = {
           ['قائمة طعام سياحية', 'قائمة بدون أسعار', 'اسأل عن السعر قبل الطلب'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/barnamej-al-maghrib-10-ayyam-mae-mizania/">برنامج 10 أيام بميزانية</a>, <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>. مصادر رسمية: <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

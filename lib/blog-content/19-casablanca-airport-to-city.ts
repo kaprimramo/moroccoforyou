@@ -9,10 +9,10 @@ const COVER = pex(36467138);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Casablanca Airport to City Centre 2026: Train, Taxi & Car Prices Compared',
-  title: 'Casablanca Airport to City Centre 2026: Train, Taxi & Car Prices Compared',
-  metaDescription: 'CMN to Casablanca city centre: ONCF train MAD 50 (35 min), taxi MAD 250-300, or rent a car with free meet & greet. Real 2026 prices and honest advice for every option.',
-  description: 'Complete guide to getting from Casablanca Mohammed V Airport (CMN) to the city centre in 2026: train, taxi, car rental, and bus — real prices, real times, and which option is right for you.',
+  metaTitle: 'Casablanca Airport to City Centre 2027: Train vs Taxi',
+  title: 'Casablanca Airport to City Centre 2027: Train vs Taxi',
+  metaDescription: 'CMN to Casablanca centre in 2027: ONCF train 50 MAD (about 30 min), grand taxi 250–350 MAD, or a rental car with meet & greet.',
+  description: 'Complete guide to getting from Casablanca Mohammed V Airport (CMN) to the city centre in 2027: train, taxi, car rental, and bus — real prices, real times, and which option is right for you.',
   keyword: 'how to get from casablanca airport to city centre',
   coverImage: COVER,
   coverAlt: 'Casablanca Mohammed V Airport CMN arrivals hall — transport to city centre',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'You have just landed at Casablanca Mohammed V Airport (CMN) — Morocco\'s largest and busiest international gateway. Now you need to get to your hotel in the city centre, or perhaps straight onto the motorway toward Marrakech, Fes or Rabat. The good news: CMN has four reliable transport options and none of them are complicated. The bad news: taxi drivers at CMN are among the most persistent in Morocco. This guide gives you the real 2026 prices, exact journey times, and tells you which option to take for your specific situation.',
+  intro: 'Quick answer: You have just landed at Casablanca Mohammed V Airport (CMN) — Morocco\'s largest and busiest international gateway. Now you need to get to your hotel in the city centre, or perhaps straight onto the motorway toward Marrakech, Fes or Rabat. The good news: CMN has four reliable transport options and none of them are complicated. The bad news: taxi drivers at CMN are among the most persistent in Morocco. This guide gives you the real 2027 prices, exact journey times, and tells you which option to take for your specific situation.',
   sections: [
     {
       heading: 'Casablanca Airport to City Centre — Quick Comparison',
@@ -31,8 +31,8 @@ const EN: BlogPost = {
         caption: 'CMN airport to Casablanca city centre — all options compared 2026',
         headers: ['Option', 'Price (MAD)', 'Price (€)', 'Journey time', 'Best for'],
         rows: [
-          ['ONCF Train', '43 MAD', '€4', '35 min', 'Budget travellers, no luggage hassle'],
-          ['Petit taxi (metered)', '250–350 MAD', '€23–32', '35–50 min', 'Small groups, door to door'],
+          ['ONCF Train', '50 MAD', '€5', '35 min', 'Budget travellers, no luggage hassle'],
+          ['Grand taxi (fixed fare)', '250–350 MAD', '€23–32', '35–50 min', 'Small groups, door to door'],
           ['Grand taxi (shared)', '60–80 MAD/seat', '€5.50–7.50', '45–60 min', 'Solo budget travellers'],
           ['Car rental (MoroccoForYou)', 'From 320 MAD/day', 'From €29/day', 'Self-drive', 'Road trip, flexibility'],
           ['Private transfer (pre-booked)', '300–450 MAD', '€27–41', '35–50 min', 'Families, heavy luggage'],
@@ -40,13 +40,13 @@ const EN: BlogPost = {
       },
       callout: {
         label: '🇲🇦 Local Insider Tip',
-        body: 'The ONCF train is the single best option for 95% of travelers arriving at CMN. It costs 43 MAD (€4), takes exactly 35 minutes to Casa-Voyageurs station, runs every 30 minutes from 6am to 11pm, and has air-conditioning and luggage racks. Skip the taxi queue entirely — follow the "Train" signs from arrivals.',
+        body: 'The ONCF train is the single best option for 95% of travelers arriving at CMN. It costs 50 MAD (about €5), takes exactly 35 minutes to Casa-Voyageurs station, runs every 30 minutes from 6am to 11pm, and has air-conditioning and luggage racks. Skip the taxi queue entirely — follow the "Train" signs from arrivals.',
       },
     },
     {
       heading: 'Option 1: ONCF Train — The Best Way',
       paragraphs: [
-        'The ONCF airport train (Al Bidaoui) is Morocco\'s best-kept transport secret. A dedicated rail link connects CMN arrivals directly to Casa-Voyageurs station in the city centre, running every 30 minutes throughout the day. The journey takes exactly 35 minutes and costs 43 MAD (€4) in second class or ~84 MAD (7 + 25 + 52) in first class.',
+        'The ONCF airport train (Al Bidaoui) is Morocco\'s best-kept transport secret. A dedicated rail link connects CMN arrivals directly to Casa-Voyageurs station in the city centre, running every 30 minutes throughout the day. The journey takes exactly 35 minutes and costs 50 MAD (about €5) in second class or ~84 MAD (7 + 25 + 52) in first class.',
         'The station entrance is a 3-minute walk from the arrivals hall — follow the "Train / Gare" signs. Trains run from approximately 6:00am to 11:00pm. Buy your ticket at the station booth or from the vending machine (accepts cards). No reservation needed — just turn up and board.',
       ],
       table: {
@@ -57,7 +57,7 @@ const EN: BlogPost = {
           ['Arrival station', 'Casa-Voyageurs (city centre)'],
           ['Journey time', '35 minutes'],
           ['Frequency', 'Every 30 minutes, 6am–11pm'],
-          ['2nd class price', '43 MAD (€4)'],
+          ['2nd class price', '50 MAD (about €5)'],
           ['1st class price', '~84 MAD (7 + 25 + 52)'],
           ['Onward connections', 'Rabat (1h20), Fes (3h30), Marrakech (2h30)'],
           ['Luggage policy', 'Free — large racks available'],
@@ -70,13 +70,13 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Option 2: Petit Taxi — Door to Door',
+      heading: 'Option 2: Grand Taxi — Door to Door',
       paragraphs: [
-        'Casablanca petit taxis are red and metered. The official fixed fare from CMN to city centre is 250–350 MAD (€23–32) depending on your exact destination and whether it is day or night. Night rates (after 8pm) are 50% higher — this is legal and displayed on the meter.',
-        'The taxi rank is outside the arrivals hall, to the left. Always insist on the meter — "compteur s\'il vous plaît". If a driver refuses the meter, walk to the next taxi. Fixed-price "official" taxi services at CMN charge 300–400 MAD and are legitimate but overpriced compared to a metered taxi.',
+        'From CMN you ride in a white grand taxi from the official rank, not a red city petit taxi: red petit taxis are not allowed to pick up at the airport. The fixed fare to the city centre is about 250–350 MAD (€23–32) depending on your exact destination, and it is higher at night (after 8pm).',
+        'The taxi rank is outside the arrivals hall, to the left. Agree the fare with the dispatcher or driver before you get in, and ignore men in the hall who offer a ride. Once in the city, red petit taxis use the meter — ask for "compteur s\'il vous plaît".',
       ],
       table: {
-        caption: 'Petit taxi fares CMN to Casablanca destinations — 2026',
+        caption: 'Grand taxi fares from CMN to Casablanca destinations',
         headers: ['Destination', 'Day fare (MAD)', 'Night fare (MAD)', 'Journey time'],
         rows: [
           ['Casa-Voyageurs (train station)', '200–250', '300–375', '30–40 min'],
@@ -159,19 +159,25 @@ const EN: BlogPost = {
         body: 'Never exchange currency with individuals in the arrivals hall — it is illegal and the rate will be terrible. Use the ATMs (Attijariwafa, CIH, BMCE) in the terminal. Withdraw 1,000 MAD minimum on arrival — you will need small bills for taxis and tips.',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca airport (CMN) guide</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>. Official sources: <a href="https://www.onda.ma/">ONDA, the airports authority</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
       question: 'How do I get from Casablanca airport to the city centre?',
-      answer: 'The best option is the ONCF train: 43 MAD (€4), 35 minutes, every 30 minutes from 6am to 11pm. Alternatively, metered petit taxi costs 250–350 MAD (€23–32) and takes 35–50 minutes door to door.',
+      answer: 'The best option is the ONCF train: 50 MAD (about €5), 35 minutes, every 30 minutes from 6am to 11pm. Alternatively, a grand taxi costs about 250–350 MAD (€23–32) and takes 35–50 minutes door to door.',
     },
     {
       question: 'How much is a taxi from Casablanca airport to city centre?',
-      answer: 'A metered petit taxi costs 250–350 MAD (€23–32) during the day and 375–500 MAD at night (50% night surcharge). Always insist on the meter — "compteur s\'il vous plaît".',
+      answer: 'A grand taxi from the airport rank costs about 250–350 MAD (€23–32) during the day and more at night, on a fixed fare. Agree the price before you get in.',
     },
     {
       question: 'Is there a train from Casablanca airport to the city?',
-      answer: 'Yes — the ONCF Al Bidaoui train runs every 30 minutes from CMN to Casa-Voyageurs station. Journey time 35 minutes, price 43 MAD (€4) second class. The station is a 3-minute walk from arrivals.',
+      answer: 'Yes — the ONCF Al Bidaoui train runs every 30 minutes from CMN to Casa-Voyageurs station. Journey time 35 minutes, price 50 MAD (about €5) second class. The station is a 3-minute walk from arrivals.',
     },
     {
       question: 'How far is Casablanca airport from the city centre?',
@@ -195,10 +201,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Comment aller de l\'aéroport de Casablanca au centre-ville 2026',
-  metaDescription: 'Aéroport de Casablanca (CMN) au centre-ville : train, taxi, location voiture et bus comparés avec vrais prix 2026, durées et conseils locaux.',
-  title: 'Comment aller de l\'aéroport de Casablanca au centre-ville : toutes les options (2026)',
-  description: 'Guide complet pour rejoindre le centre de Casablanca depuis l\'aéroport Mohammed V (CMN) en 2026 : train, taxi, location voiture — vrais prix, durées réelles et quelle option choisir.',
+  metaTitle: 'Comment aller de l\'aéroport de Casablanca au centre-ville 2027',
+  metaDescription: 'Aéroport de Casablanca (CMN) au centre-ville : train, taxi, location voiture et bus comparés avec vrais prix 2027, durées et conseils locaux.',
+  title: 'Comment aller de l\'aéroport de Casablanca au centre-ville : toutes les options (2027)',
+  description: 'Guide complet pour rejoindre le centre de Casablanca depuis l\'aéroport Mohammed V (CMN) en 2027 : train, taxi, location voiture — vrais prix, durées réelles et quelle option choisir.',
   keyword: 'comment aller aéroport casablanca centre ville',
   coverImage: COVER,
   coverAlt: 'Aéroport Mohammed V de Casablanca CMN — transport vers le centre-ville',
@@ -206,7 +212,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'Vous venez d\'atterrir à l\'aéroport Mohammed V de Casablanca (CMN) — la plus grande et la plus fréquentée des portes d\'entrée internationales du Maroc. Il vous faut maintenant rejoindre votre hôtel en centre-ville, ou peut-être directement l\'autoroute vers Marrakech, Fès ou Rabat. La bonne nouvelle : CMN dispose de quatre options de transport fiables et aucune n\'est compliquée. La mauvaise nouvelle : les chauffeurs de taxi à CMN sont parmi les plus insistants du Maroc. Ce guide vous donne les vrais prix 2026, les durées exactes et vous dit quelle option prendre selon votre situation.',
+  intro: 'Réponse rapide : Vous venez d\'atterrir à l\'aéroport Mohammed V de Casablanca (CMN) — la plus grande et la plus fréquentée des portes d\'entrée internationales du Maroc. Il vous faut maintenant rejoindre votre hôtel en centre-ville, ou peut-être directement l\'autoroute vers Marrakech, Fès ou Rabat. La bonne nouvelle : CMN dispose de quatre options de transport fiables et aucune n\'est compliquée. La mauvaise nouvelle : les chauffeurs de taxi à CMN sont parmi les plus insistants du Maroc. Ce guide vous donne les vrais prix 2027, les durées exactes et vous dit quelle option prendre selon votre situation.',
   sections: [
     {
       heading: 'Aéroport de Casablanca au centre-ville — comparaison rapide',
@@ -217,8 +223,8 @@ const FR: BlogPost = {
         caption: 'CMN aéroport au centre de Casablanca — toutes options comparées 2026',
         headers: ['Option', 'Prix (MAD)', 'Prix (€)', 'Durée', 'Idéal pour'],
         rows: [
-          ['Train ONCF', '43 MAD', '4€', '35 min', 'Voyageurs budget, pas de galère bagages'],
-          ['Petit taxi (compteur)', '250–350 MAD', '23–32€', '35–50 min', 'Petits groupes, porte-à-porte'],
+          ['Train ONCF', '50 MAD', '5€', '35 min', 'Voyageurs budget, pas de galère bagages'],
+          ['Grand taxi (tarif fixe)', '250–350 MAD', '23–32€', '35–50 min', 'Petits groupes, porte-à-porte'],
           ['Grand taxi (partagé)', '60–80 MAD/place', '5,50–7,50€', '45–60 min', 'Voyageurs solo budget'],
           ['Location voiture (MoroccoForYou)', 'Dès 320 MAD/jour', 'Dès 29€/jour', 'Conduite perso', 'Road trip, flexibilité'],
           ['Transfert privé (pré-réservé)', '300–450 MAD', '27–41€', '35–50 min', 'Familles, gros bagages'],
@@ -226,13 +232,13 @@ const FR: BlogPost = {
       },
       callout: {
         label: '🇲🇦 Astuce locale',
-        body: 'Le train ONCF est la meilleure option pour 95% des voyageurs arrivant à CMN. Il coûte 43 MAD (4€), met exactement 35 minutes jusqu\'à la gare Casa-Voyageurs, passe toutes les 30 minutes de 6h à 23h, et dispose de la climatisation et de porte-bagages. Évitez complètement la file de taxis — suivez les panneaux "Train" depuis les arrivées.',
+        body: 'Le train ONCF est la meilleure option pour 95% des voyageurs arrivant à CMN. Il coûte 50 MAD (environ 5 €), met exactement 35 minutes jusqu\'à la gare Casa-Voyageurs, passe toutes les 30 minutes de 6h à 23h, et dispose de la climatisation et de porte-bagages. Évitez complètement la file de taxis — suivez les panneaux "Train" depuis les arrivées.',
       },
     },
     {
       heading: 'Option 1 : Train ONCF — Le meilleur choix',
       paragraphs: [
-        'Le train aéroport ONCF (Al Bidaoui) est le meilleur secret transport du Maroc. Une liaison ferroviaire dédiée relie directement les arrivées de CMN à la gare Casa-Voyageurs en centre-ville, toutes les 30 minutes. Le trajet dure exactement 35 minutes et coûte 43 MAD (4€) en 2e classe ou ~84 MAD (7 + 25 + 52) en 1re classe.',
+        'Le train aéroport ONCF (Al Bidaoui) est le meilleur secret transport du Maroc. Une liaison ferroviaire dédiée relie directement les arrivées de CMN à la gare Casa-Voyageurs en centre-ville, toutes les 30 minutes. Le trajet dure exactement 35 minutes et coûte 50 MAD (environ 5 €) en 2e classe ou ~84 MAD (7 + 25 + 52) en 1re classe.',
         'L\'entrée de la gare est à 3 minutes à pied du hall des arrivées — suivez les panneaux "Train / Gare". Les trains circulent d\'environ 6h à 23h. Achetez votre billet au guichet ou au distributeur automatique (accepte les cartes). Pas de réservation nécessaire — présentez-vous et montez.',
       ],
       table: {
@@ -243,7 +249,7 @@ const FR: BlogPost = {
           ['Gare d\'arrivée', 'Casa-Voyageurs (centre-ville)'],
           ['Durée du trajet', '35 minutes'],
           ['Fréquence', 'Toutes les 30 min, 6h–23h'],
-          ['Tarif 2e classe', '43 MAD (4€)'],
+          ['Tarif 2e classe', '50 MAD (environ 5 €)'],
           ['Tarif 1re classe', '~84 MAD (7 + 25 + 52)'],
           ['Correspondances', 'Rabat (1h20), Fès (3h30), Marrakech (2h30)'],
           ['Politique bagages', 'Gratuit — grands porte-bagages'],
@@ -256,13 +262,13 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Option 2 : Petit taxi — Porte à porte',
+      heading: 'Option 2 : Grand taxi — Porte à porte',
       paragraphs: [
-        'Les petits taxis de Casablanca sont rouges et équipés d\'un compteur. Le tarif officiel de CMN au centre-ville est de 250–350 MAD (23–32€) selon votre destination exacte et l\'heure. Les tarifs de nuit (après 20h) sont 50% plus élevés — c\'est légal et affiché sur le compteur.',
-        'La station de taxis est à l\'extérieur du hall des arrivées, à gauche. Insistez toujours sur le compteur — "compteur s\'il vous plaît". Si un chauffeur refuse le compteur, passez au taxi suivant.',
+        'Depuis CMN, on prend un grand taxi blanc à la station officielle, pas un petit taxi rouge de ville : les petits taxis ne chargent pas à l\'aéroport. Le tarif fixe vers le centre-ville est d\'environ 250–350 MAD (23–32 €) selon votre destination, plus élevé la nuit (après 20h).',
+        'La station de taxis est à l\'extérieur du hall des arrivées, à gauche. Mettez-vous d\'accord sur le prix avant de monter et ignorez les rabatteurs dans le hall. En ville, les petits taxis rouges roulent au compteur.',
       ],
       table: {
-        caption: 'Tarifs petit taxi CMN vers destinations Casablanca — 2026',
+        caption: 'Tarifs grand taxi CMN vers les quartiers de Casablanca',
         headers: ['Destination', 'Tarif jour (MAD)', 'Tarif nuit (MAD)', 'Durée'],
         rows: [
           ['Casa-Voyageurs (gare)', '200–250', '300–375', '30–40 min'],
@@ -337,7 +343,7 @@ const FR: BlogPost = {
     {
       heading: 'Éviter les arnaques taxi à CMN',
       paragraphs: [
-        'CMN a un problème bien documenté de rabatteurs taxi non officiels — des hommes dans le hall des arrivées (pas en uniforme) qui vous approchent avant que vous n\'atteigniez la station officielle. Ils citent 600–1 000 MAD pour une course en centre-ville. Le prix correct est 250–350 MAD au compteur. Ignorez-les simplement, passez votre chemin et allez à la station officielle ou à la gare.',
+        'CMN a un problème bien documenté de rabatteurs taxi non officiels — des hommes dans le hall des arrivées (pas en uniforme) qui vous approchent avant que vous n\'atteigniez la station officielle. Ils citent 600–1 000 MAD pour une course en centre-ville. Le prix correct est d\'environ 250–350 MAD en grand taxi. Ignorez-les simplement, passez votre chemin et allez à la station officielle ou à la gare.',
         'L\'autre arnaque courante : un service de "transfert hôtel" qui prétend que votre chauffeur pré-réservé a annulé et propose une alternative au double du prix. Si vous avez pré-réservé un transfert, cherchez votre nom sur un panneau — ne parlez pas à quelqu\'un qui vous approche en premier.',
       ],
       callout: {
@@ -345,19 +351,25 @@ const FR: BlogPost = {
         body: 'Ne changez jamais de devises avec des particuliers dans le hall des arrivées — c\'est illégal et le taux sera désastreux. Utilisez les DAB (Attijariwafa, CIH, BMCE) dans le terminal. Retirez 1 000 MAD minimum à l\'arrivée — vous aurez besoin de petites coupures pour les taxis et les pourboires.',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-aeroport-casablanca-cmn/">guide de l’aéroport de Casablanca</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>, <a href="/fr/blog/guide-voyage-casablanca/">guide de Casablanca</a>. Sources officielles : <a href="https://www.onda.ma/">ONDA, l’office des aéroports</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
       question: 'Comment aller de l\'aéroport de Casablanca au centre-ville ?',
-      answer: 'La meilleure option est le train ONCF : 43 MAD (4€), 35 minutes, toutes les 30 minutes de 6h à 23h. Alternativement, le petit taxi à compteur coûte 250–350 MAD (23–32€) et prend 35–50 minutes porte à porte.',
+      answer: 'La meilleure option est le train ONCF : 50 MAD (environ 5 €), 35 minutes, toutes les 30 minutes de 6h à 23h. Alternativement, le grand taxi coûte environ 250–350 MAD (23–32 €) et prend 35–50 minutes porte à porte.',
     },
     {
       question: 'Combien coûte un taxi de l\'aéroport de Casablanca au centre-ville ?',
-      answer: 'Un petit taxi à compteur coûte 250–350 MAD (23–32€) de jour et 375–500 MAD de nuit (majoration de nuit 50%). Insistez toujours sur le compteur — "compteur s\'il vous plaît".',
+      answer: 'Un grand taxi depuis la station de l\'aéroport coûte environ 250–350 MAD (23–32 €) de jour, davantage la nuit, à tarif fixe. Fixez le prix avant de monter.',
     },
     {
       question: 'Y a-t-il un train de l\'aéroport de Casablanca vers la ville ?',
-      answer: 'Oui — le train ONCF Al Bidaoui passe toutes les 30 minutes de CMN à la gare Casa-Voyageurs. Durée 35 minutes, prix 43 MAD (4€) en 2e classe. La gare est à 3 minutes à pied des arrivées.',
+      answer: 'Oui — le train ONCF Al Bidaoui passe toutes les 30 minutes de CMN à la gare Casa-Voyageurs. Durée 35 minutes, prix 50 MAD (environ 5 €) en 2e classe. La gare est à 3 minutes à pied des arrivées.',
     },
     {
       question: 'À quelle distance l\'aéroport de Casablanca est-il du centre-ville ?',
@@ -371,7 +383,7 @@ const FR: BlogPost = {
   peopleAlsoAsk: [
     { question: 'Peut-on prendre le train de l\'aéroport de Casablanca à Marrakech ?', answer: 'Oui — avec changement à Casa-Voyageurs. Durée totale environ 3h15, prix autour de 138 MAD (12,50€) en 2e classe. Plus rapide en voiture : 2h30 sur l\'autoroute.' },
     { question: 'Combien de temps met-on de CMN au centre de Casablanca ?', answer: '35 minutes en train ONCF. 35–50 minutes en taxi en conditions normales. Jusqu\'à 70 minutes aux heures de pointe.' },
-    { question: 'Uber est-il disponible à l\'aéroport de Casablanca ?', answer: 'Non — Uber ne fonctionne pas au Maroc. Utilisez le train ONCF, les taxis officiels à compteur, ou pré-réservez un transfert via votre hôtel ou MoroccoForYou.' },
+    { question: 'Uber est-il disponible à l\'aéroport de Casablanca ?', answer: 'Non — Uber ne fonctionne pas au Maroc. Utilisez le train ONCF, les grands taxis officiels, ou pré-réservez un transfert via votre hôtel ou MoroccoForYou.' },
   ],
   relatedDestinations: ['casablanca', 'marrakech', 'rabat'],
   relatedPosts: ['conduire-au-maroc-conseils-touristes', 'location-voiture-aeroport-fes-maroc', 'conseils-premier-voyage-au-maroc'],
@@ -381,10 +393,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'كيف تصل من مطار الدار البيضاء إلى وسط المدينة 2026',
-  metaDescription: 'مطار الدار البيضاء (CMN) إلى وسط المدينة: القطار والتاكسي وتأجير السيارات مقارنة بأسعار حقيقية 2026 وأوقات الرحلة ونصائح محلية.',
-  title: 'كيف تصل من مطار الدار البيضاء إلى وسط المدينة: كل الخيارات (2026)',
-  description: 'دليل شامل للانتقال من مطار محمد الخامس (CMN) إلى وسط الدار البيضاء في 2026: قطار وتاكسي وتأجير سيارة — أسعار حقيقية وأوقات فعلية وأي خيار يناسبك.',
+  metaTitle: 'كيف تصل من مطار الدار البيضاء إلى وسط المدينة 2027',
+  metaDescription: 'مطار الدار البيضاء (CMN) إلى وسط المدينة: القطار والتاكسي وتأجير السيارات مقارنة بأسعار حقيقية 2027 وأوقات الرحلة ونصائح محلية.',
+  title: 'كيف تصل من مطار الدار البيضاء إلى وسط المدينة: كل الخيارات (2027)',
+  description: 'دليل شامل للانتقال من مطار محمد الخامس (CMN) إلى وسط الدار البيضاء في 2027: قطار وتاكسي وتأجير سيارة — أسعار حقيقية وأوقات فعلية وأي خيار يناسبك.',
   keyword: 'كيف تصل من مطار الدار البيضاء إلى وسط المدينة',
   coverImage: COVER,
   coverAlt: 'صالة وصول مطار محمد الخامس CMN — النقل إلى وسط المدينة',
@@ -392,7 +404,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 9,
-  intro: 'لقد هبطت للتو في مطار محمد الخامس بالدار البيضاء (CMN) — أكبر وأكثر بوابات المغرب الدولية ازدحاماً. تحتاج الآن للوصول إلى فندقك في وسط المدينة، أو ربما مباشرةً إلى الطريق السريع نحو مراكش أو فاس أو الرباط. البشرى السارة: CMN يملك أربعة خيارات نقل موثوقة ولا شيء منها معقد. البشرى السيئة: سائقو سيارات الأجرة في CMN من بين الأكثر إلحاحاً في المغرب. هذا الدليل يعطيك الأسعار الحقيقية لعام 2026 وأوقات الرحلة الدقيقة ويخبرك بالخيار الأنسب لوضعك.',
+  intro: 'الإجابة المختصرة: لقد هبطت للتو في مطار محمد الخامس بالدار البيضاء (CMN) — أكبر وأكثر بوابات المغرب الدولية ازدحاماً. تحتاج الآن للوصول إلى فندقك في وسط المدينة، أو ربما مباشرةً إلى الطريق السريع نحو مراكش أو فاس أو الرباط. البشرى السارة: CMN يملك أربعة خيارات نقل موثوقة ولا شيء منها معقد. البشرى السيئة: سائقو سيارات الأجرة في CMN من بين الأكثر إلحاحاً في المغرب. هذا الدليل يعطيك الأسعار الحقيقية لعام 2027 وأوقات الرحلة الدقيقة ويخبرك بالخيار الأنسب لوضعك.',
   sections: [
     {
       heading: 'من مطار الدار البيضاء إلى وسط المدينة — مقارنة سريعة',
@@ -403,7 +415,7 @@ const AR: BlogPost = {
         caption: 'مطار CMN إلى وسط الدار البيضاء — جميع الخيارات مقارنة 2026',
         headers: ['الخيار', 'السعر (درهم)', 'السعر (€)', 'وقت الرحلة', 'الأنسب لـ'],
         rows: [
-          ['قطار ONCF', '43 درهم', '4€', '35 دقيقة', 'المسافرون الاقتصاديون، بدون ضغط الأمتعة'],
+          ['قطار ONCF', '50 درهمًا', '5€', '35 دقيقة', 'المسافرون الاقتصاديون، بدون ضغط الأمتعة'],
           ['سيارة أجرة صغيرة (عداد)', '250–350 درهم', '23–32€', '35–50 دقيقة', 'مجموعات صغيرة، من الباب للباب'],
           ['سيارة أجرة كبيرة (مشتركة)', '60–80 درهم/مقعد', '5.50–7.50€', '45–60 دقيقة', 'المسافرون المنفردون ذوو الميزانية'],
           ['تأجير سيارة (MoroccoForYou)', 'من 320 درهم/يوم', 'من 29€/يوم', 'قيادة ذاتية', 'الرحلات البرية، المرونة'],
@@ -412,13 +424,13 @@ const AR: BlogPost = {
       },
       callout: {
         label: '🇲🇦 نصيحة محلية',
-        body: 'قطار ONCF هو أفضل خيار لـ95% من المسافرين القادمين إلى CMN. يكلف 43 درهم (4€)، يستغرق 35 دقيقة بالضبط إلى محطة كازا-فواياجور، يمر كل 30 دقيقة من 6 صباحاً إلى 11 مساءً، ومكيّف الهواء وبه أرفف للأمتعة. تجنّب طابور التاكسي كلياً — اتبع لافتات "Train" من صالة الوصول.',
+        body: 'قطار ONCF هو أفضل خيار لـ95% من المسافرين القادمين إلى CMN. يكلف 50 درهمًا (نحو 5€)، يستغرق 35 دقيقة بالضبط إلى محطة كازا-فواياجور، يمر كل 30 دقيقة من 6 صباحاً إلى 11 مساءً، ومكيّف الهواء وبه أرفف للأمتعة. تجنّب طابور التاكسي كلياً — اتبع لافتات "Train" من صالة الوصول.',
       },
     },
     {
       heading: 'الخيار 1: قطار ONCF — الأفضل على الإطلاق',
       paragraphs: [
-        'قطار مطار ONCF (البيضاوي) أفضل سر نقل في المغرب. خط سكة حديد مخصص يربط مباشرةً بين صالة وصول CMN ومحطة كازا-فواياجور في وسط المدينة، كل 30 دقيقة. مدة الرحلة 35 دقيقة بالضبط، السعر 43 درهم (4€) في الدرجة الثانية أو ~84 درهماً (7 + 25 + 52) في الأولى.',
+        'قطار مطار ONCF (البيضاوي) أفضل سر نقل في المغرب. خط سكة حديد مخصص يربط مباشرةً بين صالة وصول CMN ومحطة كازا-فواياجور في وسط المدينة، كل 30 دقيقة. مدة الرحلة 35 دقيقة بالضبط، السعر 50 درهمًا (نحو 5€) في الدرجة الثانية أو ~84 درهماً (7 + 25 + 52) في الأولى.',
         'مدخل المحطة على بُعد 3 دقائق سيراً من صالة الوصول — اتبع لافتات "Train / Gare". القطارات تعمل من حوالي 6 صباحاً إلى 11 مساءً. اشترِ تذكرتك من الشباك أو من آلة التذاكر (تقبل البطاقات). لا حجز مسبق — اظهر فحسب وركب.',
       ],
       table: {
@@ -429,7 +441,7 @@ const AR: BlogPost = {
           ['محطة الوصول', 'كازا-فواياجور (وسط المدينة)'],
           ['مدة الرحلة', '35 دقيقة'],
           ['التكرار', 'كل 30 دقيقة، 6 صباحاً–11 مساءً'],
-          ['سعر الدرجة الثانية', '43 درهم (4€)'],
+          ['سعر الدرجة الثانية', '50 درهمًا (نحو 5€)'],
           ['سعر الدرجة الأولى', '~84 درهماً (7 + 25 + 52)'],
           ['اتصالات أخرى', 'الرباط (1س20د)، فاس (3س30د)، مراكش (2س30د)'],
           ['سياسة الأمتعة', 'مجاني — أرفف كبيرة متاحة'],
@@ -442,13 +454,13 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'الخيار 2: سيارة الأجرة الصغيرة — من الباب للباب',
+      heading: 'الخيار 2: سيارة الأجرة الكبيرة — من الباب للباب',
       paragraphs: [
-        'سيارات الأجرة الصغيرة في الدار البيضاء حمراء ومزودة بعداد. الأجرة الرسمية من CMN إلى وسط المدينة 250–350 درهم (23–32€) حسب وجهتك الدقيقة وتوقيت الرحلة. أسعار الليل (بعد الساعة 8 مساءً) أعلى بـ50% — هذا قانوني ويظهر على العداد.',
-        'موقف التاكسي خارج صالة الوصول، على اليسار. أصِرّ دائماً على العداد. إن رفض السائق، انتقل للتاكسي التالي.',
+        'من مطار CMN تركب سيارة أجرة كبيرة بيضاء من الموقف الرسمي، لا سيارة أجرة صغيرة حمراء، إذ لا يُسمح لها بنقل الركاب من المطار. السعر الثابت إلى وسط المدينة نحو 250–350 درهمًا (23–32€) حسب وجهتك، ويرتفع ليلًا (بعد الثامنة مساءً).',
+        'موقف التاكسي خارج صالة الوصول، على اليسار. اتفق على السعر قبل الركوب وتجاهل الوسطاء في صالة الوصول. داخل المدينة تعمل سيارات الأجرة الصغيرة الحمراء بالعداد.',
       ],
       table: {
-        caption: 'أجرة سيارة الأجرة الصغيرة من CMN إلى وجهات الدار البيضاء — 2026',
+        caption: 'أجرة سيارة الأجرة الكبيرة من CMN إلى أحياء الدار البيضاء',
         headers: ['الوجهة', 'أجرة النهار (درهم)', 'أجرة الليل (درهم)', 'المدة'],
         rows: [
           ['كازا-فواياجور (المحطة)', '200–250', '300–375', '30–40 دقيقة'],
@@ -523,7 +535,7 @@ const AR: BlogPost = {
     {
       heading: 'تجنّب عمليات نصب التاكسي في CMN',
       paragraphs: [
-        'CMN يعاني من مشكلة موثّقة مع سماسرة التاكسي غير الرسميين — رجال في صالة الوصول (ليسوا بزيّ رسمي) يقتربون منك قبل وصولك للموقف الرسمي. يطلبون 600–1000 درهم للذهاب لوسط المدينة. السعر الصحيح 250–350 درهم بالعداد. تجاهلهم ببساطة وتوجّه للموقف الرسمي أو محطة القطار.',
+        'CMN يعاني من مشكلة موثّقة مع سماسرة التاكسي غير الرسميين — رجال في صالة الوصول (ليسوا بزيّ رسمي) يقتربون منك قبل وصولك للموقف الرسمي. يطلبون 600–1000 درهم للذهاب لوسط المدينة. السعر الصحيح نحو 250–350 درهمًا بسيارة الأجرة الكبيرة. تجاهلهم ببساطة وتوجّه للموقف الرسمي أو محطة القطار.',
         'النصب الآخر الشائع: خدمة "نقل فندقي" تدّعي أن سائقك المحجوز مسبقاً ألغى وتعرض بديلاً بضعف السعر. إذا حجزت نقلاً مسبقاً، ابحث عن اسمك على لافتة — لا تتكلم مع من يقترب منك أولاً.',
       ],
       callout: {
@@ -531,19 +543,25 @@ const AR: BlogPost = {
         body: 'لا تصرف العملة أبداً مع أفراد في صالة الوصول — هذا غير قانوني والسعر سيكون كارثياً. استخدم أجهزة ATM (التجاري وفا بنك، CIH، BMCE) في المحطة. اسحب 1000 درهم على الأقل عند الوصول — ستحتاج أوراقاً صغيرة للتاكسيات والبقشيش.',
       },
     },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>, <a href="/ar/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>. مصادر رسمية: <a href="https://www.onda.ma/">المكتب الوطني للمطارات ONDA</a>, <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
       question: 'كيف أصل من مطار الدار البيضاء إلى وسط المدينة؟',
-      answer: 'أفضل خيار هو قطار ONCF: 43 درهم (4€)، 35 دقيقة، كل 30 دقيقة من 6 صباحاً إلى 11 مساءً. بديلاً، سيارة الأجرة الصغيرة بالعداد تكلف 250–350 درهم (23–32€) وتستغرق 35–50 دقيقة من الباب للباب.',
+      answer: 'أفضل خيار هو قطار ONCF: 50 درهمًا (نحو 5€)، 35 دقيقة، كل 30 دقيقة من 6 صباحاً إلى 11 مساءً. بديلاً، سيارة الأجرة الكبيرة تكلف نحو 250–350 درهمًا (23–32€) وتستغرق 35–50 دقيقة من الباب للباب.',
     },
     {
       question: 'كم تكلف سيارة الأجرة من مطار الدار البيضاء إلى وسط المدينة؟',
-      answer: 'سيارة أجرة صغيرة بعداد تكلف 250–350 درهم (23–32€) نهاراً و375–500 درهم ليلاً (زيادة ليلية 50%). أصِرّ دائماً على العداد.',
+      answer: 'سيارة الأجرة الكبيرة من موقف المطار تكلف نحو 250–350 درهمًا (23–32€) نهارًا وأكثر ليلًا، بسعر ثابت. اتفق على السعر قبل الركوب.',
     },
     {
       question: 'هل يوجد قطار من مطار الدار البيضاء إلى المدينة؟',
-      answer: 'نعم — قطار ONCF البيضاوي يمر كل 30 دقيقة من CMN إلى محطة كازا-فواياجور. مدة الرحلة 35 دقيقة، سعر 43 درهم (4€) في الدرجة الثانية. المحطة على بُعد 3 دقائق سيراً من الوصول.',
+      answer: 'نعم — قطار ONCF البيضاوي يمر كل 30 دقيقة من CMN إلى محطة كازا-فواياجور. مدة الرحلة 35 دقيقة، سعر 50 درهمًا (نحو 5€) في الدرجة الثانية. المحطة على بُعد 3 دقائق سيراً من الوصول.',
     },
     {
       question: 'كم المسافة بين مطار الدار البيضاء ووسط المدينة؟',

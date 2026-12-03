@@ -9,9 +9,9 @@ const COVER = pex(36467138);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Car Rental Casablanca Airport for German Tourists — 2026 Guide',
-  metaDescription: 'Complete guide for German tourists renting a car at Casablanca Mohammed V Airport (CMN) in 2026. Prices in MAD and EUR, documents, routes and tips — also in Deutsch.',
-  title: 'Car Rental at Casablanca Airport (CMN) for German Tourists: Complete 2026 Guide',
+  metaTitle: 'Car Rental Casablanca Airport for German Tourists — 2027 Guide',
+  metaDescription: 'Complete guide for German tourists renting a car at Casablanca Mohammed V Airport (CMN) in 2027. Prices in MAD and EUR, documents, routes and tips — also in Deutsch.',
+  title: 'Car Rental at Casablanca Airport (CMN) for German Tourists: Complete 2027 Guide',
   description: 'Everything German tourists need to know about renting a car at Casablanca Mohammed V Airport (CMN) — documents accepted from Germany, prices in EUR, best routes for German travelers, and answers to the most common German tourist questions about driving in Morocco.',
   keyword: 'car rental casablanca airport german tourists',
   coverImage: COVER,
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Morocco Car Rental Specialist, Casablanca',
   readingMinutes: 11,
-  intro: 'Germany is consistently one of Morocco\'s top 5 source markets for tourists — and German travelers are among the most likely to rent a car and explore independently. Known in German travel circles as "Mietwagen Casablanca Flughafen," car rental at Casablanca Mohammed V Airport (CMN) is the most practical starting point for a Morocco road trip from Europe. This guide covers everything German tourists specifically need to know: which documents are accepted from Germany, whether your German driving licence is valid, prices in EUR, the best Morocco routes for German travelers, and answers to the 12 most common questions we receive from German-speaking clients — answered in both English and Deutsch.',
+  intro: 'Quick answer: Germany is consistently one of Morocco\'s top 5 source markets for tourists — and German travelers are among the most likely to rent a car and explore independently. Known in German travel circles as "Mietwagen Casablanca Flughafen," car rental at Casablanca Mohammed V Airport (CMN) is the most practical starting point for a Morocco road trip from Europe. This guide covers everything German tourists specifically need to know: which documents are accepted from Germany, whether your German driving licence is valid, prices in EUR, the best Morocco routes for German travelers, and answers to the 12 most common questions we receive from German-speaking clients — answered in both English and Deutsch.',
   sections: [
     {
       heading: 'Is a German Driving Licence Valid in Morocco? (Deutsches Führerschein)',
@@ -183,6 +183,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-airport-car-rental/">Casablanca airport car rental</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -219,9 +225,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Casablanca Aéroport pour Touristes Allemands — 2026',
-  metaDescription: 'Guide complet pour touristes allemands louant une voiture à l\'aéroport de Casablanca Mohammed V (CMN) 2026. Prix en EUR, documents, routes et FAQ en Deutsch.',
-  title: 'Location Voiture Aéroport Casablanca pour Touristes Allemands : Guide Complet 2026',
+  metaTitle: 'Location voiture Casablanca pour Allemands 2027',
+  metaDescription: 'Guide complet pour touristes allemands louant une voiture à l\'aéroport de Casablanca Mohammed V (CMN) 2027. Prix en EUR, documents, routes et FAQ en Deutsch.',
+  title: 'Location Voiture Aéroport Casablanca pour Touristes Allemands : Guide Complet 2027',
   description: 'Tout ce que les touristes allemands doivent savoir pour louer une voiture à l\'aéroport Mohammed V de Casablanca (CMN) — permis allemand valide, prix en EUR, meilleures routes et FAQ en allemand et français.',
   keyword: 'location voiture casablanca aeroport touristes allemands',
   coverImage: COVER,
@@ -230,7 +236,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Spécialiste Location Voiture Maroc, Casablanca',
   readingMinutes: 11,
-  intro: 'L\'Allemagne est régulièrement l\'un des 5 premiers marchés source de touristes pour le Maroc — et les voyageurs allemands comptent parmi les plus susceptibles de louer une voiture et d\'explorer de manière indépendante. Connu dans les cercles de voyage allemands sous le nom de "Mietwagen Casablanca Flughafen", la location de voiture à l\'aéroport Mohammed V de Casablanca (CMN) est le point de départ le plus pratique pour un road trip au Maroc depuis l\'Europe. Ce guide couvre tout ce que les touristes allemands doivent spécifiquement savoir : quels documents sont acceptés d\'Allemagne, si votre permis de conduire allemand est valide, les prix en EUR, et les réponses aux questions les plus fréquentes de nos clients germanophones.',
+  intro: 'Réponse rapide : L\'Allemagne est régulièrement l\'un des 5 premiers marchés source de touristes pour le Maroc — et les voyageurs allemands comptent parmi les plus susceptibles de louer une voiture et d\'explorer de manière indépendante. Connu dans les cercles de voyage allemands sous le nom de "Mietwagen Casablanca Flughafen", la location de voiture à l\'aéroport Mohammed V de Casablanca (CMN) est le point de départ le plus pratique pour un road trip au Maroc depuis l\'Europe. Ce guide couvre tout ce que les touristes allemands doivent spécifiquement savoir : quels documents sont acceptés d\'Allemagne, si votre permis de conduire allemand est valide, les prix en EUR, et les réponses aux questions les plus fréquentes de nos clients germanophones.',
   sections: [
     {
       heading: 'Le permis de conduire allemand (Führerschein) est-il valide au Maroc ?',
@@ -358,6 +364,12 @@ const FR: BlogPost = {
         body: 'Schreiben Sie uns einfach auf WhatsApp mit Ihrem Ankunftsdatum, Ihrer Flugnummer und Ihrem Fahrzeugwunsch. Wir antworten auf Englisch oder Französisch innerhalb einer Stunde. Wirtschaftswagen ab MAD 250/Tag (€23), Dacia Duster 4x4 ab MAD 350/Tag (€32), kostenloser Empfang am Flughafen CMN rund um die Uhr.',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/location-voiture-aeroport-casablanca-cmn/">location voiture aéroport de Casablanca</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -394,9 +406,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'استئجار سيارة مطار الدار البيضاء للسياح الألمان — 2026',
-  metaDescription: 'دليل شامل للسياح الألمان لاستئجار سيارة في مطار الدار البيضاء محمد الخامس (CMN) 2026. أسعار باليورو، الوثائق، المسارات وأسئلة شائعة بالألمانية.',
-  title: 'استئجار سيارة في مطار الدار البيضاء (CMN) للسياح الألمان: الدليل الشامل 2026',
+  metaTitle: 'استئجار سيارة مطار الدار البيضاء للسياح الألمان — 2027',
+  metaDescription: 'دليل شامل للسياح الألمان لاستئجار سيارة في مطار الدار البيضاء محمد الخامس (CMN) 2027. أسعار باليورو، الوثائق، المسارات وأسئلة شائعة بالألمانية.',
+  title: 'استئجار سيارة في مطار الدار البيضاء (CMN) للسياح الألمان: الدليل الشامل 2027',
   description: 'كل ما يحتاجه السياح الألمان لاستئجار سيارة في مطار محمد الخامس بالدار البيضاء (CMN) — رخصة القيادة الألمانية، أسعار باليورو، أفضل المسارات وأسئلة شائعة بالألمانية والعربية.',
   keyword: 'استئجار سيارة مطار الدار البيضاء للسياح الألمان',
   coverImage: COVER,
@@ -405,7 +417,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — متخصص تأجير السيارات بالمغرب، الدار البيضاء',
   readingMinutes: 11,
-  intro: 'ألمانيا من أكبر 5 أسواق مصدر للسياحة في المغرب باستمرار — والمسافرون الألمان من أكثر من يستأجرون سيارات للاستكشاف المستقل. المعروف في دوائر السفر الألمانية بـ"Mietwagen Casablanca Flughafen"، يُعد استئجار السيارة في مطار محمد الخامس بالدار البيضاء (CMN) نقطة الانطلاق الأنسب لرحلة برية في المغرب من أوروبا. يغطي هذا الدليل كل ما يحتاجه السياح الألمان تحديداً: الوثائق المقبولة من ألمانيا، صحة رخصة القيادة الألمانية، الأسعار باليورو، وإجابات على الأسئلة الأكثر شيوعاً من عملائنا الناطقين بالألمانية.',
+  intro: 'الإجابة المختصرة: ألمانيا من أكبر 5 أسواق مصدر للسياحة في المغرب باستمرار — والمسافرون الألمان من أكثر من يستأجرون سيارات للاستكشاف المستقل. المعروف في دوائر السفر الألمانية بـ"Mietwagen Casablanca Flughafen"، يُعد استئجار السيارة في مطار محمد الخامس بالدار البيضاء (CMN) نقطة الانطلاق الأنسب لرحلة برية في المغرب من أوروبا. يغطي هذا الدليل كل ما يحتاجه السياح الألمان تحديداً: الوثائق المقبولة من ألمانيا، صحة رخصة القيادة الألمانية، الأسعار باليورو، وإجابات على الأسئلة الأكثر شيوعاً من عملائنا الناطقين بالألمانية.',
   sections: [
     {
       heading: 'هل رخصة القيادة الألمانية (Führerschein) صالحة في المغرب؟',
@@ -532,6 +544,12 @@ const AR: BlogPost = {
         label: '🇩🇪 Buchung auf Deutsch — So geht\'s / كيفية الحجز',
         body: 'Schreiben Sie uns einfach auf WhatsApp mit Ihrem Ankunftsdatum, Ihrer Flugnummer und Ihrem Fahrzeugwunsch. Wir antworten auf Englisch oder Französisch innerhalb einer Stunde. سيارات اقتصادية من MAD 250/يوم (23 يورو)، داشيا دوستر 4x4 من MAD 350/يوم (32 يورو)، استقبال مجاني في مطار CMN 24/7.',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/istajar-sayyara-matar-dar-al-bayda-cmn/">تأجير سيارة في مطار الدار البيضاء</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

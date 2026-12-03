@@ -9,17 +9,18 @@ const COVER = pex(3886422);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Morocco World Cup 2030 Travel Guide — Host Cities, Stadiums & Tips',
-  metaDescription: 'Everything to know about the 2030 FIFA World Cup in Morocco: 6 host cities (Casablanca, Rabat, Marrakech, Fes, Tangier, Agadir), stadiums, dates, transport and travel tips.',
+  metaTitle: 'Morocco World Cup 2030: Host Cities and Travel Tips',
+  metaDescription: 'The 2030 World Cup in Morocco: 6 host cities (Casablanca, Rabat, Marrakech, Fes, Tangier, Agadir), stadiums, transport and travel tips.',
   title: 'Morocco World Cup 2030 Travel Guide: Host Cities, Stadiums & How to Plan',
   description: 'Morocco co-hosts the 2030 FIFA World Cup with Spain and Portugal. This guide covers the 6 Moroccan host cities, stadiums, transport links, and how to start planning your trip now.',
   keyword: 'morocco world cup 2030 travel guide',
   coverImage: COVER,
   coverAlt: 'Football stadium in Morocco prepared for the 2030 FIFA World Cup',
   publishedISO: '2026-06-12',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'In December 2024, FIFA confirmed that Morocco will co-host the 2030 FIFA World Cup alongside Spain and Portugal — the first World Cup spanning two continents and three countries, and the first ever hosted in North Africa. For Morocco, this caps a journey that began with a failed 1994 bid and includes the unforgettable run to the 2022 semifinal in Qatar. For travelers, it is a once-in-a-generation opportunity to combine world-class football with one of the most exciting travel destinations on earth — and the infrastructure being built now will make getting around Morocco easier than ever.',
+  intro: 'Quick answer: In December 2024, FIFA confirmed that Morocco will co-host the 2030 FIFA World Cup alongside Spain and Portugal — with three centenary opening matches in Uruguay, Argentina and Paraguay, making it the first World Cup played on three continents, and the first ever hosted in North Africa. For Morocco, this caps a journey that began with a failed 1994 bid and includes the unforgettable run to the 2022 semifinal in Qatar. For travelers, it is a once-in-a-generation opportunity to combine world-class football with one of the most exciting travel destinations on earth — and the infrastructure being built now will make getting around Morocco easier than ever.',
   sections: [
     {
       heading: 'Morocco World Cup 2030 — The Basics',
@@ -119,6 +120,12 @@ const EN: BlogPost = {
         body: 'Casablanca Airport (CMN) is the natural base for a multi-city Morocco trip — it has the best international flight connections and sits within driving distance of Rabat, Marrakech and (via the A7) Agadir. Pick up your car at CMN from 250 MAD/day and plan your route to as many host cities as your schedule allows.',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>. Official sources: <a href="https://www.fifa.com/">FIFA</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -131,7 +138,7 @@ const EN: BlogPost = {
     },
     {
       question: 'Will the World Cup final be played in Morocco?',
-      answer: 'It has not been officially confirmed, but the new Grand Stade Hassan II near Casablanca — planned as the world\'s largest stadium at 115,000 seats — is considered a strong candidate to host the final or a semifinal.',
+      answer: 'It has not been officially confirmed, but the new Grand Stade Hassan II near Casablanca — planned as the world\'s largest stadium at 115,000 seats — is considered a strong candidate to host the final or a semifinal. In September 2026 FIFA said the venue of the final had not yet been decided; the stadium is scheduled for completion by the end of 2027.',
     },
     {
       question: 'Is it a good time to visit Morocco before the 2030 World Cup?',
@@ -155,17 +162,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Coupe du Monde 2030 Maroc — Villes Hôtes & Stades',
-  metaDescription: 'Tout savoir sur la Coupe du Monde FIFA 2030 au Maroc : 6 villes hôtes (Casablanca, Rabat, Marrakech, Fès, Tanger, Agadir), stades, dates, transport et conseils voyage.',
+  metaTitle: 'Coupe du Monde 2030 au Maroc : villes hôtes et stades',
+  metaDescription: 'La Coupe du Monde 2030 au Maroc : 6 villes hôtes (Casablanca, Rabat, Marrakech, Fès, Tanger, Agadir), stades, transport et conseils.',
   title: 'Guide Voyage Coupe du Monde 2030 Maroc : Villes Hôtes, Stades & Comment Planifier',
   description: 'Le Maroc co-organise la Coupe du Monde FIFA 2030 avec l\'Espagne et le Portugal. Ce guide couvre les 6 villes hôtes marocaines, les stades, les liaisons transport et comment commencer à planifier votre voyage dès maintenant.',
   keyword: 'guide voyage coupe du monde 2030 maroc',
   coverImage: COVER,
   coverAlt: 'Stade de football au Maroc préparé pour la Coupe du Monde FIFA 2030',
   publishedISO: '2026-06-12',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'En décembre 2024, la FIFA a confirmé que le Maroc co-organiserait la Coupe du Monde 2030 avec l\'Espagne et le Portugal — la première Coupe du Monde répartie sur deux continents et trois pays, et la première jamais organisée en Afrique du Nord. Pour le Maroc, cela couronne un parcours qui a débuté avec une candidature ratée en 1994 et inclut la mémorable demi-finale de 2022 au Qatar. Pour les voyageurs, c\'est une opportunité unique de combiner football de classe mondiale avec l\'une des destinations les plus passionnantes au monde — et les infrastructures construites aujourd\'hui rendront les déplacements au Maroc plus faciles que jamais.',
+  intro: 'Réponse rapide : En décembre 2024, la FIFA a confirmé que le Maroc co-organiserait la Coupe du Monde 2030 avec l\'Espagne et le Portugal — avec trois matchs d\'ouverture du centenaire en Uruguay, en Argentine et au Paraguay, ce qui en fait la première Coupe du Monde jouée sur trois continents, et la première jamais organisée en Afrique du Nord. Pour le Maroc, cela couronne un parcours qui a débuté avec une candidature ratée en 1994 et inclut la mémorable demi-finale de 2022 au Qatar. Pour les voyageurs, c\'est une opportunité unique de combiner football de classe mondiale avec l\'une des destinations les plus passionnantes au monde — et les infrastructures construites aujourd\'hui rendront les déplacements au Maroc plus faciles que jamais.',
   sections: [
     {
       heading: 'Coupe du Monde Maroc 2030 — Les bases',
@@ -265,6 +273,12 @@ const FR: BlogPost = {
         body: 'L\'aéroport de Casablanca (CMN) est la base naturelle pour un voyage multi-villes au Maroc — il a les meilleures connexions de vols internationaux et se trouve à distance de route de Rabat, Marrakech et (via l\'A7) Agadir. Récupérez votre voiture à CMN dès 250 MAD/jour et planifiez votre itinéraire vers autant de villes hôtes que votre emploi du temps le permet.',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/fr/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>. Sources officielles : <a href="https://www.fifa.com/">FIFA</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -277,7 +291,7 @@ const FR: BlogPost = {
     },
     {
       question: 'La finale de la Coupe du Monde se jouera-t-elle au Maroc ?',
-      answer: 'Ce n\'est pas officiellement confirmé, mais le nouveau Grand Stade Hassan II près de Casablanca — prévu comme le plus grand stade du monde avec 115 000 places — est considéré comme un candidat sérieux pour accueillir la finale ou une demi-finale.',
+      answer: 'Ce n\'est pas officiellement confirmé, mais le nouveau Grand Stade Hassan II près de Casablanca — prévu comme le plus grand stade du monde avec 115 000 places — est considéré comme un candidat sérieux pour accueillir la finale ou une demi-finale. En septembre 2026, la FIFA a indiqué que le lieu de la finale n\'était pas encore décidé ; le stade doit être achevé fin 2027.',
     },
     {
       question: 'Est-ce un bon moment pour visiter le Maroc avant la Coupe du Monde 2030 ?',
@@ -309,9 +323,10 @@ const AR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'ملعب كرة قدم في المغرب يُجهَّز لكأس العالم FIFA 2030',
   publishedISO: '2026-06-12',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 9,
-  intro: 'في ديسمبر 2024، أكدت الفيفا أن المغرب سيستضيف كأس العالم 2030 مشاركة مع إسبانيا والبرتغال — أول كأس عالم يمتد عبر قارتين وثلاث دول، وأول استضافة في شمال أفريقيا. بالنسبة للمغرب، هذا يتوّج مساراً بدأ بترشح فاشل عام 1994 ويشمل وصولاً تاريخياً لنصف نهائي 2022 في قطر. بالنسبة للمسافرين، إنها فرصة لمرة واحدة في الجيل لدمج كرة القدم العالمية مع واحدة من أكثر الوجهات إثارة في العالم — والبنية التحتية التي يتم بناؤها الآن ستجعل التنقل في المغرب أسهل من أي وقت.',
+  intro: 'الإجابة المختصرة: في ديسمبر 2024، أكدت الفيفا أن المغرب سيستضيف كأس العالم 2030 مشاركة مع إسبانيا والبرتغال — مع ثلاث مباريات افتتاحية احتفالًا بالمئوية في الأوروغواي والأرجنتين والباراغواي، ما يجعلها أول كأس عالم تُلعب في ثلاث قارات، وأول استضافة في شمال أفريقيا. بالنسبة للمغرب، هذا يتوّج مساراً بدأ بترشح فاشل عام 1994 ويشمل وصولاً تاريخياً لنصف نهائي 2022 في قطر. بالنسبة للمسافرين، إنها فرصة لمرة واحدة في الجيل لدمج كرة القدم العالمية مع واحدة من أكثر الوجهات إثارة في العالم — والبنية التحتية التي يتم بناؤها الآن ستجعل التنقل في المغرب أسهل من أي وقت.',
   sections: [
     {
       heading: 'كأس العالم المغرب 2030 — الأساسيات',
@@ -411,6 +426,12 @@ const AR: BlogPost = {
         body: 'مطار الدار البيضاء (CMN) هو القاعدة الطبيعية لرحلة متعددة المدن في المغرب — لديه أفضل اتصالات الطيران الدولية ويقع على مسافة قيادة من الرباط ومراكش و(عبر A7) أكادير. استلم سيارتك من CMN من 250 درهم/يوم وخطط مسارك لأكبر عدد ممكن من المدن المستضيفة وفق جدولك.',
       },
     },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>, <a href="/ar/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>. مصادر رسمية: <a href="https://www.fifa.com/">الفيفا</a>, <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -423,7 +444,7 @@ const AR: BlogPost = {
     },
     {
       question: 'هل ستُلعب نهائي كأس العالم في المغرب؟',
-      answer: 'لم يُؤكَّد رسمياً، لكن الملعب الكبير الحسن الثاني الجديد قرب الدار البيضاء — المخطط ليكون أكبر ملعب في العالم بسعة 115,000 — يُعتبر مرشحاً قوياً لاستضافة النهائي أو نصف النهائي.',
+      answer: 'لم يُؤكَّد رسمياً، لكن الملعب الكبير الحسن الثاني الجديد قرب الدار البيضاء — المخطط ليكون أكبر ملعب في العالم بسعة 115,000 — يُعتبر مرشحاً قوياً لاستضافة النهائي أو نصف النهائي. وفي سبتمبر 2026 أعلنت الفيفا أن مكان النهائي لم يُحسم بعد، ومن المقرر أن يكتمل الملعب بنهاية 2027.',
     },
     {
       question: 'هل هذا وقت جيد لزيارة المغرب قبل كأس العالم 2030؟',

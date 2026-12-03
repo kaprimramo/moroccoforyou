@@ -9,17 +9,18 @@ const COVER = pex(3889677);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Things to Do in Casablanca in One Day — Perfect 2026 Itinerary',
-  metaDescription: 'The perfect one-day Casablanca itinerary 2026: Hassan II Mosque, the Corniche, Old Medina, Habous Quarter and Rick\'s Café — timing, tips, and how to get around.',
-  title: 'Things to Do in Casablanca in One Day: The Perfect Itinerary (2026)',
+  metaTitle: 'Things to Do in Casablanca in One Day — Perfect 2027 Itinerary',
+  metaDescription: 'The perfect one-day Casablanca itinerary 2027: Hassan II Mosque, the Corniche, Old Medina, Habous Quarter and Rick\'s Café — timing, tips, and how to get around.',
+  title: 'Things to Do in Casablanca in One Day: The Perfect Itinerary (2027)',
   description: 'One day in Casablanca is enough to get a real feel for the city if you plan smart. This itinerary covers the Hassan II Mosque, the Corniche, the Old Medina, the Habous Quarter and Rick\'s Café — with timing and transport tips.',
   keyword: 'things to do in casablanca one day',
   coverImage: COVER,
   coverAlt: 'Hassan II Mosque Casablanca on the Atlantic coast',
   publishedISO: '2026-06-12',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'Casablanca is often treated as a one-night stopover between the airport and "real" Morocco — but a single well-planned day here reveals a side of the country most itineraries skip entirely: French colonial Art Deco boulevards, the world\'s third-largest mosque sitting directly on the Atlantic, and a relaxed Corniche promenade that feels more like the Riviera than the Sahara. Here is exactly how to spend one day in Casablanca, hour by hour.',
+  intro: 'Quick answer: Casablanca is often treated as a one-night stopover between the airport and "real" Morocco — but a single well-planned day here reveals a side of the country most itineraries skip entirely: French colonial Art Deco boulevards, the world\'s third-largest mosque sitting directly on the Atlantic, and a relaxed Corniche promenade that feels more like the Riviera than the Sahara. Here is exactly how to spend one day in Casablanca, hour by hour.',
   sections: [
     {
       heading: 'The 3 Rules for a Good One Day in Casablanca',
@@ -37,14 +38,14 @@ const EN: BlogPost = {
     {
       heading: 'Morning: Hassan II Mosque (9:00–11:00)',
       paragraphs: [
-        'Start your day at the Hassan II Mosque — the third-largest mosque in the world and the only one in Morocco that non-Muslims can enter. Built directly over the Atlantic Ocean, with a 210-metre minaret (the tallest in the world), its mosaic-tiled courtyards, carved stone, and ocean views are genuinely awe-inspiring, especially in the morning light.',
+        'Start your day at the Hassan II Mosque — one of the largest mosques in the world and one of the very few in Morocco that non-Muslims can enter. Built directly over the Atlantic Ocean, with a 210-metre minaret (the tallest in the world), its mosaic-tiled courtyards, carved stone, and ocean views are genuinely awe-inspiring, especially in the morning light.',
         'Guided tours run several times a day and are the only way to see the interior — check the schedule in advance since times can shift. Dress modestly (covered shoulders and knees for both men and women; headscarves available for women if needed). Allow about an hour for the tour plus time to walk the surrounding esplanade.',
       ],
       table: {
         caption: 'Hassan II Mosque — visitor information',
         headers: ['Detail', 'Information'],
         rows: [
-          ['Status', 'Only mosque in Morocco open to non-Muslims'],
+          ['Status', 'One of the very few mosques in Morocco open to non-Muslims (guided tours)'],
           ['Size', '3rd largest mosque in the world'],
           ['Minaret height', '210 metres — tallest minaret in the world'],
           ['Visit method', 'Guided tour only — fixed times, check schedule'],
@@ -95,19 +96,25 @@ const EN: BlogPost = {
     {
       heading: 'Getting to Casablanca City Centre from the Airport',
       paragraphs: [
-        'If your one day in Casablanca starts (or ends) at the airport, the train is the cheapest and most reliable option. Trains run roughly hourly from Casablanca Mohammed V Airport (CMN) to Casa Voyageurs station, taking about 30–35 minutes, with one-way tickets around 43 MAD (€4). From Casa Voyageurs, a taxi to the Hassan II Mosque or city centre takes 15–20 minutes and costs around 20–30 MAD — agree the price or confirm the meter is on before departing.',
+        'If your one day in Casablanca starts (or ends) at the airport, the train is the cheapest and most reliable option. Trains run roughly hourly from Casablanca Mohammed V Airport (CMN) to Casa Voyageurs station, taking about 30–35 minutes, with one-way tickets at 50 MAD (about €5) in 2nd class. From Casa Voyageurs, a taxi to the Hassan II Mosque or city centre takes 15–20 minutes and costs around 20–30 MAD — agree the price or confirm the meter is on before departing.',
         'If you would rather not deal with trains and taxis, a rental car picked up directly at the airport lets you set your own pace for the day — MoroccoForYou Cars offers free meet-and-greet at CMN 24/7, with economy cars from 250 MAD/day.',
       ],
       table: {
         caption: 'Airport to city centre — options',
         headers: ['Option', 'Time', 'Cost'],
         rows: [
-          ['Train (CMN → Casa Voyageurs)', '~30–35 min', '~43 MAD (€4) one-way'],
+          ['Train (CMN → Casa Voyageurs)', '~30–35 min', '50 MAD (about €5) one-way, 2nd class'],
           ['Taxi (Casa Voyageurs → Mosque/centre)', '~15–20 min', '~20–30 MAD (€2–3)'],
           ['Direct taxi (airport → city centre)', '~45 min (traffic dependent)', '~250–300 MAD fixed rate'],
           ['Rental car (self-drive)', 'Flexible', 'From 250 MAD/day, unlimited mileage'],
         ],
       },
+    },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/blog/casablanca-airport-guide-cmn/">Casablanca airport (CMN) guide</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>. Official sources: <a href="https://fmh2.ma/en/mosque/visits/paid-visits">Hassan II Mosque visits</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -117,7 +124,7 @@ const EN: BlogPost = {
     },
     {
       question: 'What is the most important thing to see in Casablanca?',
-      answer: 'The Hassan II Mosque — the third-largest mosque in the world, built over the Atlantic Ocean, and the only mosque in Morocco open to non-Muslim visitors. If you only have time for one stop, make it this one, ideally in the morning.',
+      answer: 'The Hassan II Mosque — one of the largest mosques in the world, built over the Atlantic Ocean, and one of the very few mosques in Morocco open to non-Muslim visitors. If you only have time for one stop, make it this one, ideally in the morning.',
     },
     {
       question: 'How do I get around Casablanca in one day?',
@@ -145,17 +152,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Que Faire à Casablanca en Une Journée — Itinéraire Parfait 2026',
-  metaDescription: 'L\'itinéraire parfait pour une journée à Casablanca en 2026 : Mosquée Hassan II, la Corniche, l\'Ancienne Médina, le Quartier Habous et Rick\'s Café — horaires, conseils et transport.',
-  title: 'Que Faire à Casablanca en Une Journée : L\'Itinéraire Parfait (2026)',
+  metaTitle: 'Casablanca en une journée : itinéraire 2027',
+  metaDescription: 'Une journée à Casablanca en 2027 : mosquée Hassan II, Corniche, ancienne médina, quartier Habous et Rick’s Café, avec horaires et transport.',
+  title: 'Que Faire à Casablanca en Une Journée : L\'Itinéraire Parfait (2027)',
   description: 'Une journée à Casablanca suffit pour ressentir la vraie atmosphère de la ville si vous planifiez intelligemment. Cet itinéraire couvre la Mosquée Hassan II, la Corniche, l\'Ancienne Médina, le Quartier Habous et Rick\'s Café.',
   keyword: 'que faire a casablanca en une journee',
   coverImage: COVER,
   coverAlt: 'Mosquée Hassan II Casablanca sur la côte atlantique',
   publishedISO: '2026-06-12',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'Casablanca est souvent vue comme une simple escale d\'une nuit entre l\'aéroport et le "vrai" Maroc — mais une seule journée bien planifiée révèle une facette du pays que la plupart des itinéraires ignorent complètement : des boulevards Art Déco coloniaux français, la troisième plus grande mosquée du monde posée directement sur l\'Atlantique, et une promenade de la Corniche qui ressemble plus à la Riviera qu\'au Sahara. Voici exactement comment passer une journée à Casablanca, heure par heure.',
+  intro: 'Réponse rapide : Casablanca est souvent vue comme une simple escale d\'une nuit entre l\'aéroport et le "vrai" Maroc — mais une seule journée bien planifiée révèle une facette du pays que la plupart des itinéraires ignorent complètement : des boulevards Art Déco coloniaux français, l\'une des plus grandes mosquées du monde posée directement sur l\'Atlantique, et une promenade de la Corniche qui ressemble plus à la Riviera qu\'au Sahara. Voici exactement comment passer une journée à Casablanca, heure par heure.',
   sections: [
     {
       heading: 'Les 3 règles pour une bonne journée à Casablanca',
@@ -173,14 +181,14 @@ const FR: BlogPost = {
     {
       heading: 'Matin : Mosquée Hassan II (9h00–11h00)',
       paragraphs: [
-        'Commencez votre journée à la Mosquée Hassan II — la troisième plus grande mosquée du monde et la seule du Maroc ouverte aux non-musulmans. Construite directement au-dessus de l\'océan Atlantique, avec un minaret de 210 mètres (le plus haut du monde), ses cours en mosaïque, sa pierre sculptée et ses vues sur l\'océan sont vraiment impressionnantes, surtout à la lumière du matin.',
+        'Commencez votre journée à la Mosquée Hassan II — l\'une des plus grandes mosquées du monde et l\'une des rares du Maroc ouvertes aux non-musulmans. Construite directement au-dessus de l\'océan Atlantique, avec un minaret de 210 mètres (le plus haut du monde), ses cours en mosaïque, sa pierre sculptée et ses vues sur l\'océan sont vraiment impressionnantes, surtout à la lumière du matin.',
         'Des visites guidées ont lieu plusieurs fois par jour et c\'est le seul moyen de voir l\'intérieur — vérifiez le planning à l\'avance car les horaires peuvent changer. Tenue modeste requise (épaules et genoux couverts pour hommes et femmes ; foulards disponibles pour les femmes si besoin). Comptez environ une heure pour la visite plus le temps de marcher sur l\'esplanade environnante.',
       ],
       table: {
         caption: 'Mosquée Hassan II — informations visiteurs',
         headers: ['Détail', 'Information'],
         rows: [
-          ['Statut', 'Seule mosquée du Maroc ouverte aux non-musulmans'],
+          ['Statut', 'L\'une des rares mosquées du Maroc ouvertes aux non-musulmans (visites guidées)'],
           ['Taille', '3e plus grande mosquée du monde'],
           ['Hauteur minaret', '210 mètres — minaret le plus haut du monde'],
           ['Méthode de visite', 'Visite guidée uniquement — horaires fixes, vérifiez le planning'],
@@ -231,19 +239,25 @@ const FR: BlogPost = {
     {
       heading: 'Rejoindre le centre-ville de Casablanca depuis l\'aéroport',
       paragraphs: [
-        'Si votre journée à Casablanca commence (ou se termine) à l\'aéroport, le train est l\'option la moins chère et la plus fiable. Les trains partent environ chaque heure de l\'aéroport Mohammed V (CMN) vers la gare Casa Voyageurs, environ 30–35 minutes, billets aller simple autour de 43 MAD (4€). Depuis Casa Voyageurs, un taxi vers la Mosquée Hassan II ou le centre-ville prend 15–20 minutes et coûte environ 20–30 MAD.',
+        'Si votre journée à Casablanca commence (ou se termine) à l\'aéroport, le train est l\'option la moins chère et la plus fiable. Les trains partent environ chaque heure de l\'aéroport Mohammed V (CMN) vers la gare Casa Voyageurs, environ 30–35 minutes, billets aller simple à 50 MAD (environ 5 €) en 2e classe. Depuis Casa Voyageurs, un taxi vers la Mosquée Hassan II ou le centre-ville prend 15–20 minutes et coûte environ 20–30 MAD.',
         'Si vous préférez éviter trains et taxis, une voiture de location récupérée directement à l\'aéroport vous laisse fixer votre propre rythme — MoroccoForYou Cars offre un accueil gratuit à CMN 24h/24, voitures économiques dès 250 MAD/jour.',
       ],
       table: {
         caption: 'Aéroport vers centre-ville — options',
         headers: ['Option', 'Durée', 'Coût'],
         rows: [
-          ['Train (CMN → Casa Voyageurs)', '~30–35 min', '~43 MAD (4€) aller simple'],
+          ['Train (CMN → Casa Voyageurs)', '~30–35 min', '50 MAD (environ 5 €) aller simple, 2e classe'],
           ['Taxi (Casa Voyageurs → Mosquée/centre)', '~15–20 min', '~20–30 MAD (2–3€)'],
           ['Taxi direct (aéroport → centre-ville)', '~45 min (selon trafic)', '~250–300 MAD forfait'],
           ['Voiture de location (autonome)', 'Flexible', 'Dès 250 MAD/jour, km illimité'],
         ],
       },
+    },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/blog/guide-aeroport-casablanca-cmn/">guide de l’aéroport de Casablanca</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>. Sources officielles : <a href="https://fmh2.ma/en/mosque/visits/paid-visits">visites de la mosquée Hassan II</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -253,7 +267,7 @@ const FR: BlogPost = {
     },
     {
       question: 'Quelle est la chose la plus importante à voir à Casablanca ?',
-      answer: 'La Mosquée Hassan II — la troisième plus grande mosquée du monde, construite au-dessus de l\'océan Atlantique, et la seule mosquée du Maroc ouverte aux visiteurs non-musulmans. Si vous n\'avez le temps que pour un arrêt, faites celui-ci, idéalement le matin.',
+      answer: 'La Mosquée Hassan II — l\'une des plus grandes mosquées du monde, construite au-dessus de l\'océan Atlantique, et l\'une des rares mosquées du Maroc ouvertes aux visiteurs non-musulmans. Si vous n\'avez le temps que pour un arrêt, faites celui-ci, idéalement le matin.',
     },
     {
       question: 'Comment se déplacer à Casablanca en une journée ?',
@@ -281,17 +295,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'ماذا تفعل في الدار البيضاء في يوم واحد — برنامج مثالي 2026',
-  metaDescription: 'برنامج يوم واحد مثالي في الدار البيضاء 2026: مسجد الحسن الثاني والكورنيش والمدينة القديمة وحي الحبوس وريك كافيه — التوقيت والنصائح والتنقل.',
-  title: 'ماذا تفعل في الدار البيضاء في يوم واحد: البرنامج المثالي (2026)',
+  metaTitle: 'ماذا تفعل في الدار البيضاء في يوم واحد — برنامج مثالي 2027',
+  metaDescription: 'برنامج يوم واحد مثالي في الدار البيضاء 2027: مسجد الحسن الثاني والكورنيش والمدينة القديمة وحي الحبوس وريك كافيه — التوقيت والنصائح والتنقل.',
+  title: 'ماذا تفعل في الدار البيضاء في يوم واحد: البرنامج المثالي (2027)',
   description: 'يوم واحد في الدار البيضاء كافٍ للحصول على شعور حقيقي بالمدينة إذا خططت بذكاء. يغطي هذا البرنامج مسجد الحسن الثاني والكورنيش والمدينة القديمة وحي الحبوس وريك كافيه.',
   keyword: 'ماذا تفعل في الدار البيضاء في يوم واحد',
   coverImage: COVER,
   coverAlt: 'مسجد الحسن الثاني الدار البيضاء على الساحل الأطلسي',
   publishedISO: '2026-06-12',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 9,
-  intro: 'كثيراً ما تُعامَل الدار البيضاء كمحطة توقف ليلة واحدة بين المطار و"المغرب الحقيقي" — لكن يوماً واحداً مخططاً جيداً هنا يكشف جانباً من البلاد تتجاهله معظم البرامج تماماً: شوارع آرت ديكو الاستعمارية الفرنسية، وثالث أكبر مسجد في العالم يقع مباشرة على الأطلسي، وممشى كورنيش هادئ يشبه ريفييرا أكثر من الصحراء. إليك بالضبط كيف تقضي يوماً في الدار البيضاء، ساعة بساعة.',
+  intro: 'الإجابة المختصرة: كثيراً ما تُعامَل الدار البيضاء كمحطة توقف ليلة واحدة بين المطار و"المغرب الحقيقي" — لكن يوماً واحداً مخططاً جيداً هنا يكشف جانباً من البلاد تتجاهله معظم البرامج تماماً: شوارع آرت ديكو الاستعمارية الفرنسية، ومن أكبر المساجد في العالم يقع مباشرة على الأطلسي، وممشى كورنيش هادئ يشبه ريفييرا أكثر من الصحراء. إليك بالضبط كيف تقضي يوماً في الدار البيضاء، ساعة بساعة.',
   sections: [
     {
       heading: 'القواعد الثلاث ليوم جيد في الدار البيضاء',
@@ -309,15 +324,15 @@ const AR: BlogPost = {
     {
       heading: 'الصباح: مسجد الحسن الثاني (9:00–11:00)',
       paragraphs: [
-        'ابدأ يومك بمسجد الحسن الثاني — ثالث أكبر مسجد في العالم والمسجد الوحيد في المغرب المفتوح لغير المسلمين. مبني مباشرة فوق المحيط الأطلسي، بمنارة ارتفاعها 210 متر (الأعلى في العالم)، وساحاته المرصعة بالفسيفساء وحجره المنحوت وإطلالاته على المحيط مذهلة حقاً، خاصة في ضوء الصباح.',
+        'ابدأ يومك بمسجد الحسن الثاني — من أكبر المساجد في العالم ومن المساجد القليلة في المغرب المفتوحة لغير المسلمين (بزيارات مصحوبة بمرشد). مبني مباشرة فوق المحيط الأطلسي، بمنارة ارتفاعها 210 متر (الأعلى في العالم)، وساحاته المرصعة بالفسيفساء وحجره المنحوت وإطلالاته على المحيط مذهلة حقاً، خاصة في ضوء الصباح.',
         'تُقام الزيارات المرشدة عدة مرات يومياً وهي الطريقة الوحيدة لرؤية الداخل — تحقق من الجدول مسبقاً لأن المواعيد قد تتغير. اللباس المتواضع مطلوب (أكتاف وركبتين مغطاة للرجال والنساء؛ أوشحة متاحة للنساء عند الحاجة). خصص حوالي ساعة للزيارة بالإضافة لوقت المشي حول الساحة المحيطة.',
       ],
       table: {
         caption: 'مسجد الحسن الثاني — معلومات للزوار',
         headers: ['التفصيل', 'المعلومة'],
         rows: [
-          ['الوضع', 'المسجد الوحيد في المغرب المفتوح لغير المسلمين'],
-          ['الحجم', 'ثالث أكبر مسجد في العالم'],
+          ['الوضع', 'من المساجد القليلة في المغرب المفتوحة لغير المسلمين (بزيارات مصحوبة بمرشد)'],
+          ['الحجم', 'من أكبر المساجد في العالم'],
           ['ارتفاع المنارة', '210 متر — أعلى منارة في العالم'],
           ['طريقة الزيارة', 'زيارة مرشدة فقط — مواعيد ثابتة، تحقق من الجدول'],
           ['كود اللباس', 'أكتاف وركبتين مغطاة؛ أوشحة متاحة'],
@@ -367,19 +382,25 @@ const AR: BlogPost = {
     {
       heading: 'الوصول إلى وسط الدار البيضاء من المطار',
       paragraphs: [
-        'إذا كان يومك في الدار البيضاء يبدأ (أو ينتهي) في المطار، القطار هو الخيار الأرخص والأكثر موثوقية. تنطلق القطارات تقريباً كل ساعة من مطار محمد الخامس (CMN) إلى محطة كاسا فوياجور، حوالي 30–35 دقيقة، تذاكر الاتجاه الواحد حوالي 43 درهم (4€). من كاسا فوياجور، سيارة أجرة إلى مسجد الحسن الثاني أو وسط المدينة تستغرق 15–20 دقيقة وتكلف حوالي 20–30 درهم.',
+        'إذا كان يومك في الدار البيضاء يبدأ (أو ينتهي) في المطار، القطار هو الخيار الأرخص والأكثر موثوقية. تنطلق القطارات تقريباً كل ساعة من مطار محمد الخامس (CMN) إلى محطة كاسا فوياجور، حوالي 30–35 دقيقة، تذاكر الاتجاه الواحد بـ50 درهمًا (نحو 5€) في الدرجة الثانية. من كاسا فوياجور، سيارة أجرة إلى مسجد الحسن الثاني أو وسط المدينة تستغرق 15–20 دقيقة وتكلف حوالي 20–30 درهم.',
         'إذا فضّلت عدم التعامل مع القطارات وسيارات الأجرة، سيارة إيجار تستلمها مباشرة من المطار تتيح لك تحديد سرعتك الخاصة لليوم — MoroccoForYou Cars تقدم استقبالاً مجانياً في CMN على مدار الساعة، سيارات اقتصادية من 250 درهم/يوم.',
       ],
       table: {
         caption: 'المطار إلى وسط المدينة — الخيارات',
         headers: ['الخيار', 'الوقت', 'التكلفة'],
         rows: [
-          ['قطار (CMN → كاسا فوياجور)', '~30–35 دقيقة', '~43 درهم (4€) اتجاه واحد'],
+          ['قطار (CMN → كاسا فوياجور)', '~30–35 دقيقة', '50 درهمًا (نحو 5€) ذهابًا، الدرجة الثانية'],
           ['سيارة أجرة (كاسا فوياجور → المسجد/الوسط)', '~15–20 دقيقة', '~20–30 درهم (2–3€)'],
           ['سيارة أجرة مباشرة (مطار → وسط المدينة)', '~45 دقيقة (حسب الزحمة)', '~250–300 درهم سعر ثابت'],
           ['سيارة إيجار (قيادة ذاتية)', 'مرن', 'من 250 درهم/يوم، كيلومترات غير محدودة'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>, <a href="/ar/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>. مصادر رسمية: <a href="https://fmh2.ma/en/mosque/visits/paid-visits">زيارات مسجد الحسن الثاني</a>, <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -389,7 +410,7 @@ const AR: BlogPost = {
     },
     {
       question: 'ما أهم شيء يجب رؤيته في الدار البيضاء؟',
-      answer: 'مسجد الحسن الثاني — ثالث أكبر مسجد في العالم، مبني فوق المحيط الأطلسي، والمسجد الوحيد في المغرب المفتوح للزوار غير المسلمين. إن كان لديك وقت لمحطة واحدة فقط، اجعلها هذه، ويفضل في الصباح.',
+      answer: 'مسجد الحسن الثاني — من أكبر المساجد في العالم، مبني فوق المحيط الأطلسي، ومن المساجد القليلة في المغرب المفتوحة للزوار غير المسلمين. إن كان لديك وقت لمحطة واحدة فقط، اجعلها هذه، ويفضل في الصباح.',
     },
     {
       question: 'كيف أتنقل في الدار البيضاء في يوم واحد؟',

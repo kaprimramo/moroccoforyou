@@ -9,17 +9,18 @@ const COVER = pex(1592384);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Car to Rent for Your Morocco AI Itinerary — 2026 Guide',
+  metaTitle: 'Best Car to Rent for Your Morocco AI Itinerary — 2027 Guide',
   metaDescription: 'Which car should you rent for your AI-generated Morocco itinerary? Local experts match every route type — Sahara, Atlas, city, coastal — to the right car category.',
-  title: 'Best Car to Rent for Your Morocco AI Itinerary: Local Expert Guide (2026)',
-  description: 'Your AI itinerary is ready — now which car do you need? This guide matches every Morocco route type to the right rental car, with real 2026 prices and local expert corrections to common AI car rental mistakes.',
+  title: 'Best Car to Rent for Your Morocco AI Itinerary: Local Expert Guide (2027)',
+  description: 'Your AI itinerary is ready — now which car do you need? This guide matches every Morocco route type to the right rental car, with real 2027 prices and local expert corrections to common AI car rental mistakes.',
   keyword: 'best car to rent for morocco ai itinerary',
   coverImage: COVER,
   coverAlt: 'Morocco AI travel itinerary on laptop next to car keys — choosing the best rental car for Morocco road trip',
   publishedISO: '2026-06-13',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Morocco Car Rental Specialist, Casablanca',
   readingMinutes: 10,
-  intro: 'You have used ChatGPT or Claude to build your Morocco itinerary — great start. Now comes the question that AI consistently gets wrong: which car do you actually need for the specific routes in your plan? AI says "a standard car is fine" for routes that require higher clearance. It recommends economy cars for mountain passes that will stress a small engine. It does not know the difference between a tarmac motorway and a piste track. This guide — written by our Casablanca-based car rental team — tells you exactly which car matches which Morocco route type, so your AI itinerary becomes a real, driveable trip.',
+  intro: 'Quick answer: You have used ChatGPT or Claude to build your Morocco itinerary — great start. Now comes the question that AI consistently gets wrong: which car do you actually need for the specific routes in your plan? AI says "a standard car is fine" for routes that require higher clearance. It recommends economy cars for mountain passes that will stress a small engine. It does not know the difference between a tarmac motorway and a piste track. This guide — written by our Casablanca-based car rental team — tells you exactly which car matches which Morocco route type, so your AI itinerary becomes a real, driveable trip.',
   sections: [
     {
       heading: 'Step 1 — Identify Your Route Type from Your AI Itinerary',
@@ -141,7 +142,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Fuel Costs for Your Morocco AI Itinerary — Realistic 2026 Budget',
+      heading: 'Fuel Costs for Your Morocco AI Itinerary — Realistic 2027 Budget',
       paragraphs: [
         'AI budget estimates for Morocco fuel are usually accurate for the motorway sections but miss the higher consumption on mountain routes. Here are the realistic fuel costs for the most common AI-generated Morocco itineraries.',
       ],
@@ -156,6 +157,12 @@ const EN: BlogPost = {
           ['Adventure: Atlas + Gorges + Sahara', '~2,200 km', 'MAD 1,848 (€169)', 'MAD 2,288 (€209)'],
         ],
       },
+    },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rent-a-car-morocco-tips-and-advice/">rent a car in Morocco: tips</a>, <a href="/blog/how-to-plan-a-morocco-trip-with-ai/">plan a Morocco trip with AI</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -193,17 +200,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleure Voiture pour Votre Itinéraire Maroc IA — Guide 2026',
-  metaDescription: 'Quelle voiture louer pour votre itinéraire Maroc généré par IA ? Les experts locaux associent chaque type de route — Sahara, Atlas, ville, côtier — à la bonne catégorie.',
-  title: 'Meilleure Voiture pour Votre Itinéraire Maroc IA : Guide Expert Local (2026)',
-  description: 'Votre itinéraire IA est prêt — mais quelle voiture faut-il ? Ce guide associe chaque type de route Maroc à la bonne voiture de location, avec les vrais prix 2026 et les corrections locales aux erreurs IA courantes.',
+  metaTitle: 'Meilleure Voiture pour Votre Itinéraire Maroc IA — Guide 2027',
+  metaDescription: 'Quelle voiture louer pour votre itinéraire Maroc fait par IA ? Sahara, Atlas, ville ou côte : la bonne catégorie pour chaque route.',
+  title: 'Meilleure Voiture pour Votre Itinéraire Maroc IA : Guide Expert Local (2027)',
+  description: 'Votre itinéraire IA est prêt — mais quelle voiture faut-il ? Ce guide associe chaque type de route Maroc à la bonne voiture de location, avec les vrais prix 2027 et les corrections locales aux erreurs IA courantes.',
   keyword: 'meilleure voiture louer itineraire maroc ia',
   coverImage: COVER,
   coverAlt: 'Itinéraire Maroc IA sur laptop à côté de clés de voiture — choisir la meilleure voiture de location pour road trip Maroc',
   publishedISO: '2026-06-13',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Spécialiste Location Voiture Maroc, Casablanca',
   readingMinutes: 10,
-  intro: 'Vous avez utilisé ChatGPT ou Claude pour construire votre itinéraire Maroc — excellent début. Vient maintenant la question que l\'IA se trompe systématiquement : quelle voiture faut-il réellement pour les routes spécifiques de votre plan ? L\'IA dit "une voiture standard convient" pour des routes qui nécessitent une plus haute garde au sol. Elle recommande des économiques pour des cols de montagne qui solliciteront un petit moteur. Elle ne fait pas la différence entre une autoroute goudronnée et une piste désertique. Ce guide — rédigé par notre équipe de location de voiture basée à Casablanca — vous dit exactement quelle voiture correspond à quel type de route Maroc.',
+  intro: 'Réponse rapide : Vous avez utilisé ChatGPT ou Claude pour construire votre itinéraire Maroc — excellent début. Vient maintenant la question que l\'IA se trompe systématiquement : quelle voiture faut-il réellement pour les routes spécifiques de votre plan ? L\'IA dit "une voiture standard convient" pour des routes qui nécessitent une plus haute garde au sol. Elle recommande des économiques pour des cols de montagne qui solliciteront un petit moteur. Elle ne fait pas la différence entre une autoroute goudronnée et une piste désertique. Ce guide — rédigé par notre équipe de location de voiture basée à Casablanca — vous dit exactement quelle voiture correspond à quel type de route Maroc.',
   sections: [
     {
       heading: 'Étape 1 — Identifiez le type de route de votre itinéraire IA',
@@ -325,7 +333,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Coûts carburant pour votre itinéraire Maroc IA — budget réaliste 2026',
+      heading: 'Coûts carburant pour votre itinéraire Maroc IA — budget réaliste 2027',
       paragraphs: [
         'Les estimations IA pour le carburant Maroc sont généralement précises pour les sections autoroutières mais ratent la consommation plus élevée sur les routes de montagne.',
       ],
@@ -340,6 +348,12 @@ const FR: BlogPost = {
           ['Aventure : Atlas + Gorges + Sahara', '~2 200 km', 'MAD 1 848 (169€)', 'MAD 2 288 (209€)'],
         ],
       },
+    },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-pour-louer-une-voiture-au-maroc-pour-la-premiere-fois/">conseils location de voiture</a>, <a href="/fr/blog/comment-planifier-voyage-maroc-avec-ia/">planifier un voyage au Maroc avec l’IA</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -377,17 +391,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل سيارة لاستئجارها لبرنامج المغرب بالذكاء الاصطناعي — 2026',
+  metaTitle: 'أفضل سيارة لاستئجارها لبرنامج المغرب بالذكاء الاصطناعي — 2027',
   metaDescription: 'أي سيارة تستأجر لبرنامجك المغربي المولّد بالذكاء الاصطناعي؟ خبراء محليون يطابقون كل نوع مسار — الصحراء والأطلس والمدينة والساحل — مع الفئة المناسبة.',
-  title: 'أفضل سيارة لاستئجارها لبرنامج المغرب بالذكاء الاصطناعي: دليل الخبير المحلي (2026)',
-  description: 'برنامجك من الذكاء الاصطناعي جاهز — فأي سيارة تحتاج؟ يطابق هذا الدليل كل نوع مسار مغربي مع سيارة الإيجار المناسبة، بأسعار 2026 الحقيقية وتصحيحات الخبراء المحليين لأخطاء الذكاء الاصطناعي الشائعة.',
+  title: 'أفضل سيارة لاستئجارها لبرنامج المغرب بالذكاء الاصطناعي: دليل الخبير المحلي (2027)',
+  description: 'برنامجك من الذكاء الاصطناعي جاهز — فأي سيارة تحتاج؟ يطابق هذا الدليل كل نوع مسار مغربي مع سيارة الإيجار المناسبة، بأسعار 2027 الحقيقية وتصحيحات الخبراء المحليين لأخطاء الذكاء الاصطناعي الشائعة.',
   keyword: 'أفضل سيارة لاستئجارها لبرنامج المغرب بالذكاء الاصطناعي',
   coverImage: COVER,
   coverAlt: 'برنامج سفر المغرب بالذكاء الاصطناعي على الحاسوب بجانب مفاتيح السيارة — اختيار أفضل سيارة إيجار للرحلة البرية بالمغرب',
   publishedISO: '2026-06-13',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — متخصص تأجير السيارات بالمغرب، الدار البيضاء',
   readingMinutes: 10,
-  intro: 'استخدمت ChatGPT أو Claude لبناء برنامجك المغربي — بداية رائعة. الآن تأتي السؤال الذي يخطئ فيه الذكاء الاصطناعي باستمرار: أي سيارة تحتاج فعلاً للمسارات المحددة في خطتك؟ الذكاء الاصطناعي يقول "سيارة عادية مناسبة" لمسارات تتطلب ارتفاعاً أكبر. يوصي بالسيارات الاقتصادية لممرات جبلية ستُجهد محركاً صغيراً. لا يعرف الفرق بين طريق سريع معبّد ومسار رملي صحراوي. هذا الدليل — المكتوب من قِبَل فريق تأجير سياراتنا المقيم في الدار البيضاء — يخبرك بالضبط أي سيارة تناسب أي نوع مسار مغربي.',
+  intro: 'الإجابة المختصرة: استخدمت ChatGPT أو Claude لبناء برنامجك المغربي — بداية رائعة. الآن تأتي السؤال الذي يخطئ فيه الذكاء الاصطناعي باستمرار: أي سيارة تحتاج فعلاً للمسارات المحددة في خطتك؟ الذكاء الاصطناعي يقول "سيارة عادية مناسبة" لمسارات تتطلب ارتفاعاً أكبر. يوصي بالسيارات الاقتصادية لممرات جبلية ستُجهد محركاً صغيراً. لا يعرف الفرق بين طريق سريع معبّد ومسار رملي صحراوي. هذا الدليل — المكتوب من قِبَل فريق تأجير سياراتنا المقيم في الدار البيضاء — يخبرك بالضبط أي سيارة تناسب أي نوع مسار مغربي.',
   sections: [
     {
       heading: 'الخطوة 1 — حدد نوع مسار برنامجك من الذكاء الاصطناعي',
@@ -509,7 +524,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'تكاليف الوقود لبرنامجك المغربي من الذكاء الاصطناعي — ميزانية واقعية 2026',
+      heading: 'تكاليف الوقود لبرنامجك المغربي من الذكاء الاصطناعي — ميزانية واقعية 2027',
       paragraphs: [
         'تقديرات الذكاء الاصطناعي لوقود المغرب دقيقة عادةً لأقسام الطرق السريعة لكنها تفوّت الاستهلاك الأعلى على طرق الجبال.',
       ],
@@ -524,6 +539,12 @@ const AR: BlogPost = {
           ['مغامرة: أطلس + محاجر + صحراء', '~2,200 كم', 'MAD 1,848 (169€)', 'MAD 2,288 (209€)'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/nasaeh-istajar-sayyara-fi-al-maghrib/">نصائح استئجار سيارة</a>, <a href="/ar/blog/kayfa-tukhatit-rihlat-al-maghrib-bi-dhaka-al-isnadi/">خطط لرحلتك إلى المغرب بالذكاء الاصطناعي</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

@@ -9,10 +9,10 @@ const COVER = pex(6587429);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Casablanca Airport to Marrakech by Car 2026 — Complete Guide',
-  metaDescription: 'Drive from Casablanca Airport (CMN) to Marrakech in 2026: real driving time, toll costs, motorway tips, and how to rent a car at CMN from 320 MAD/day.',
-  title: 'Casablanca Airport to Marrakech by Car: Complete 2026 Guide',
-  description: 'Everything you need to drive from Casablanca Mohammed V Airport (CMN) to Marrakech in 2026 — driving time, route, tolls, fuel costs, and car rental options.',
+  metaTitle: 'Casablanca Airport to Marrakech by Car 2027 — Complete Guide',
+  metaDescription: 'Drive from Casablanca Airport (CMN) to Marrakech in 2027: real driving time, toll costs, motorway tips, and how to rent a car at CMN from 320 MAD/day.',
+  title: 'Casablanca Airport to Marrakech by Car: Complete 2027 Guide',
+  description: 'Everything you need to drive from Casablanca Mohammed V Airport (CMN) to Marrakech in 2027 — driving time, route, tolls, fuel costs, and car rental options.',
   keyword: 'casablanca airport to marrakech by car',
   coverImage: COVER,
   coverAlt: 'Casablanca Mohammed V Airport CMN — drive to Marrakech by car',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'Driving from Casablanca Mohammed V Airport (CMN) to Marrakech is the single most popular self-drive route in Morocco — 240 km of motorway, 2h30 in normal traffic, and one of the smoothest drives in the country. Whether you are picking up a rental car at arrivals or have your own vehicle, this guide gives you the exact route, real 2026 toll costs, fuel prices, and everything to watch out for on the A7 motorway.',
+  intro: 'Quick answer: Driving from Casablanca Mohammed V Airport (CMN) to Marrakech is the single most popular self-drive route in Morocco — 240 km of motorway, 2h30 in normal traffic, and one of the smoothest drives in the country. Whether you are picking up a rental car at arrivals or have your own vehicle, this guide gives you the exact route, real 2027 toll costs, fuel prices, and everything to watch out for on the A7 motorway.',
   sections: [
     {
       heading: 'How Long Does It Take to Drive from Casablanca Airport to Marrakech?',
@@ -55,7 +55,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Fuel and Toll Costs — CMN to Marrakech 2026',
+      heading: 'Fuel and Toll Costs — CMN to Marrakech 2027',
       paragraphs: [
         'The total cost of driving from CMN to Marrakech for an economy car in 2026 is around 200–220 MAD (€18–20) including tolls and fuel. Here is the full breakdown.',
       ],
@@ -129,6 +129,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -165,10 +171,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Aéroport Casablanca à Marrakech en voiture 2026 — Guide complet',
-  metaDescription: 'Conduire de l\'aéroport CMN à Marrakech en 2026 : durée réelle, péages, conseils autoroute et location voiture à CMN dès 320 MAD/jour.',
-  title: 'Aéroport de Casablanca à Marrakech en voiture : guide complet 2026',
-  description: 'Tout pour conduire de l\'aéroport Mohammed V (CMN) à Marrakech en 2026 — durée, itinéraire, péages, carburant et location voiture.',
+  metaTitle: 'Aéroport Casablanca à Marrakech en voiture 2027 — Guide complet',
+  metaDescription: 'Conduire de l\'aéroport CMN à Marrakech en 2027 : durée réelle, péages, conseils autoroute et location voiture à CMN dès 320 MAD/jour.',
+  title: 'Aéroport de Casablanca à Marrakech en voiture : guide complet 2027',
+  description: 'Tout pour conduire de l\'aéroport Mohammed V (CMN) à Marrakech en 2027 — durée, itinéraire, péages, carburant et location voiture.',
   keyword: 'aéroport casablanca marrakech en voiture',
   coverImage: COVER,
   coverAlt: 'Aéroport Mohammed V CMN — conduire jusqu\'à Marrakech en voiture',
@@ -176,7 +182,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'Conduire de l\'aéroport Mohammed V de Casablanca (CMN) à Marrakech est l\'itinéraire self-drive le plus emprunté du Maroc — 240 km d\'autoroute, 2h30 en conditions normales, et l\'une des routes les plus fluides du pays. Que vous récupériez une voiture de location aux arrivées ou que vous ayez votre propre véhicule, ce guide vous donne l\'itinéraire exact, les vrais coûts de péage 2026, les prix du carburant, et tout ce qu\'il faut surveiller sur l\'autoroute A7.',
+  intro: 'Réponse rapide : Conduire de l\'aéroport Mohammed V de Casablanca (CMN) à Marrakech est l\'itinéraire self-drive le plus emprunté du Maroc — 240 km d\'autoroute, 2h30 en conditions normales, et l\'une des routes les plus fluides du pays. Que vous récupériez une voiture de location aux arrivées ou que vous ayez votre propre véhicule, ce guide vous donne l\'itinéraire exact, les vrais coûts de péage 2027, les prix du carburant, et tout ce qu\'il faut surveiller sur l\'autoroute A7.',
   sections: [
     {
       heading: 'Combien de temps dure le trajet de l\'aéroport de Casablanca à Marrakech ?',
@@ -211,7 +217,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Carburant et péages — CMN à Marrakech 2026',
+      heading: 'Carburant et péages — CMN à Marrakech 2027',
       paragraphs: [
         'Le coût total du trajet CMN–Marrakech pour une voiture économique en 2026 est d\'environ 200–220 MAD (18–20€) péages et carburant inclus. Voici le détail complet.',
       ],
@@ -285,6 +291,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -321,10 +333,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'من مطار الدار البيضاء إلى مراكش بالسيارة 2026 — دليل شامل',
-  metaDescription: 'القيادة من مطار محمد الخامس (CMN) إلى مراكش 2026: وقت القيادة الحقيقي وتكاليف الطريق السريع ونصائح وتأجير سيارة من 320 درهم/يوم.',
-  title: 'من مطار الدار البيضاء إلى مراكش بالسيارة: الدليل الشامل 2026',
-  description: 'كل ما تحتاجه للقيادة من مطار محمد الخامس (CMN) إلى مراكش 2026 — وقت القيادة والمسار والرسوم وتكاليف الوقود وتأجير السيارة.',
+  metaTitle: 'من مطار الدار البيضاء إلى مراكش بالسيارة 2027 — دليل شامل',
+  metaDescription: 'القيادة من مطار محمد الخامس (CMN) إلى مراكش 2027: وقت القيادة الحقيقي وتكاليف الطريق السريع ونصائح وتأجير سيارة من 320 درهم/يوم.',
+  title: 'من مطار الدار البيضاء إلى مراكش بالسيارة: الدليل الشامل 2027',
+  description: 'كل ما تحتاجه للقيادة من مطار محمد الخامس (CMN) إلى مراكش 2027 — وقت القيادة والمسار والرسوم وتكاليف الوقود وتأجير السيارة.',
   keyword: 'من مطار الدار البيضاء إلى مراكش بالسيارة',
   coverImage: COVER,
   coverAlt: 'مطار محمد الخامس CMN — القيادة إلى مراكش بالسيارة',
@@ -332,7 +344,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 9,
-  intro: 'القيادة من مطار محمد الخامس بالدار البيضاء (CMN) إلى مراكش هي أكثر مسارات القيادة الذاتية شعبية في المغرب — 240 كم على الطريق السريع، 2.5 ساعة في ظروف عادية، وواحدة من أسلس الطرق في البلاد. سواء كنت تستلم سيارة مستأجرة عند الوصول أو تملك سيارتك، هذا الدليل يعطيك المسار الدقيق وتكاليف الرسوم الحقيقية لعام 2026 وأسعار الوقود وكل ما يجب مراقبته على الطريق السريع A7.',
+  intro: 'الإجابة المختصرة: القيادة من مطار محمد الخامس بالدار البيضاء (CMN) إلى مراكش هي أكثر مسارات القيادة الذاتية شعبية في المغرب — 240 كم على الطريق السريع، 2.5 ساعة في ظروف عادية، وواحدة من أسلس الطرق في البلاد. سواء كنت تستلم سيارة مستأجرة عند الوصول أو تملك سيارتك، هذا الدليل يعطيك المسار الدقيق وتكاليف الرسوم الحقيقية لعام 2027 وأسعار الوقود وكل ما يجب مراقبته على الطريق السريع A7.',
   sections: [
     {
       heading: 'كم يستغرق القيادة من مطار الدار البيضاء إلى مراكش؟',
@@ -367,7 +379,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'تكاليف الوقود والرسوم — CMN إلى مراكش 2026',
+      heading: 'تكاليف الوقود والرسوم — CMN إلى مراكش 2027',
       paragraphs: [
         'التكلفة الإجمالية للقيادة من CMN إلى مراكش لسيارة اقتصادية في 2026 حوالي 200–220 درهم (18–20€) شاملة الرسوم والوقود. إليك التفصيل الكامل.',
       ],
@@ -439,6 +451,12 @@ const AR: BlogPost = {
       heading: 'للتخطيط لبقية الرحلة',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

@@ -9,17 +9,18 @@ const COVER = pex(1001435);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Time to Visit the Sahara Desert in Morocco 2026',
+  metaTitle: 'Best Time to Visit the Sahara Desert in Morocco 2027',
   metaDescription: 'When is the best time to visit the Sahara desert in Morocco? Month-by-month guide to Merzouga weather, temperatures, crowds and what to expect each season.',
-  title: 'Best Time to Visit the Sahara Desert in Morocco (2026 Guide)',
+  title: 'Best Time to Visit the Sahara Desert in Morocco (2027 Guide)',
   description: 'Month-by-month guide to the best time to visit the Sahara desert in Morocco: temperatures, crowds, what to wear, and when to avoid the Merzouga dunes.',
   keyword: 'best time to visit sahara morocco',
   coverImage: COVER,
   coverAlt: 'Sahara desert Morocco golden dunes at sunset near Merzouga Erg Chebbi',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
-  intro: 'The Sahara desert near Merzouga is Morocco\'s most dramatic destination — but the experience changes dramatically depending on when you go. October to April is the sweet spot: comfortable days, cold nights, and the dunes glowing in perfect light. July and August are brutal — 45°C at midday, scorching sand, and camps half-empty because most experienced travellers know to avoid it. This guide tells you exactly what to expect every month of the year.',
+  intro: 'Quick answer: The Sahara desert near Merzouga is Morocco\'s most dramatic destination — but the experience changes dramatically depending on when you go. October to April is the sweet spot: comfortable days, cold nights, and the dunes glowing in perfect light. July and August are brutal — 45°C at midday, scorching sand, and camps half-empty because most experienced travellers know to avoid it. This guide tells you exactly what to expect every month of the year.',
   sections: [
     {
       heading: 'The Best Months to Visit the Sahara in Morocco',
@@ -82,6 +83,12 @@ const EN: BlogPost = {
         'Options: rent a car from Casablanca Airport CMN or Marrakech and drive yourself (most flexible), book a 2–3 day guided tour from Marrakech (includes driver, desert camp, and sometimes Fes drop-off), or take a CTM bus to Errachidia then grand taxi to Merzouga (cheapest, slowest).',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/merzouga-desert-camps-compared/">Merzouga desert camps compared</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>, <a href="/blog/how-many-days-in-morocco-is-enough/">how many days in Morocco</a>. Official sources: <a href="https://www.visitmorocco.com/en">Visit Morocco, the national tourist board</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -118,17 +125,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleure période pour visiter le Sahara au Maroc 2026',
+  metaTitle: 'Meilleure période pour visiter le Sahara au Maroc 2027',
   metaDescription: 'Quelle est la meilleure période pour visiter le désert du Sahara au Maroc ? Guide mois par mois de la météo à Merzouga, températures, foules et conseils saison.',
-  title: 'Meilleure période pour visiter le Sahara au Maroc (Guide 2026)',
+  title: 'Meilleure période pour visiter le Sahara au Maroc (Guide 2027)',
   description: 'Guide mois par mois de la meilleure période pour visiter le Sahara marocain : températures, affluence, quoi emporter et quand éviter les dunes de Merzouga.',
   keyword: 'meilleure période visiter sahara maroc',
   coverImage: COVER,
   coverAlt: 'Dunes dorées du Sahara marocain au coucher du soleil près de Merzouga Erg Chebbi',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
-  intro: 'Le désert du Sahara près de Merzouga est la destination la plus spectaculaire du Maroc — mais l\'expérience change radicalement selon la saison. D\'octobre à avril, c\'est la période idéale : journées agréables, nuits fraîches, dunes magnifiques. Juillet et août sont brutaux — 45°C à midi, sable brûlant, et les voyageurs expérimentés l\'évitent. Ce guide vous dit exactement ce qui vous attend chaque mois de l\'année.',
+  intro: 'Réponse rapide : Le désert du Sahara près de Merzouga est la destination la plus spectaculaire du Maroc — mais l\'expérience change radicalement selon la saison. D\'octobre à avril, c\'est la période idéale : journées agréables, nuits fraîches, dunes magnifiques. Juillet et août sont brutaux — 45°C à midi, sable brûlant, et les voyageurs expérimentés l\'évitent. Ce guide vous dit exactement ce qui vous attend chaque mois de l\'année.',
   sections: [
     {
       heading: 'Les meilleurs mois pour visiter le Sahara au Maroc',
@@ -191,6 +199,12 @@ const FR: BlogPost = {
         'Options : louer une voiture à l\'aéroport de Casablanca CMN ou à Marrakech et conduire soi-même (plus flexible), réserver un circuit guidé 2–3 jours depuis Marrakech (comprend chauffeur, camp désert et parfois dépôt à Fès), ou prendre un bus CTM jusqu\'à Errachidia puis grand taxi jusqu\'à Merzouga (moins cher, plus lent).',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/camps-desert-merzouga-compares/">camps du désert de Merzouga comparés</a>, <a href="/fr/blog/rabat-fes-en-voiture/">Rabat–Fès en voiture</a>, <a href="/fr/blog/combien-de-jours-prevoir-au-maroc/">combien de jours au Maroc</a>. Sources officielles : <a href="https://www.visitmorocco.com/fr">Visit Morocco, l’office national du tourisme</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -227,17 +241,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل وقت لزيارة صحراء المغرب 2026 — دليل شهري',
+  metaTitle: 'أفضل وقت لزيارة صحراء المغرب 2027 — دليل شهري',
   metaDescription: 'ما أفضل وقت لزيارة صحراء المغرب؟ دليل شهري لطقس مرزوقة ودرجات الحرارة والازدحام وما تتوقعه في كل موسم.',
-  title: 'أفضل وقت لزيارة صحراء المغرب: الدليل الشامل 2026',
+  title: 'أفضل وقت لزيارة صحراء المغرب: الدليل الشامل 2027',
   description: 'دليل شهري لأفضل وقت لزيارة صحراء المغرب: درجات الحرارة والازدحام وما ترتديه ومتى تتجنب كثبان مرزوقة.',
   keyword: 'أفضل وقت لزيارة صحراء المغرب',
   coverImage: COVER,
   coverAlt: 'كثبان صحراء المغرب الذهبية عند الغروب قرب مرزوقة وإرق الشبي',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 10,
-  intro: 'صحراء مرزوقة هي أكثر وجهات المغرب إثارةً للإعجاب — لكن التجربة تتغير تغيراً جذرياً حسب التوقيت. من أكتوبر إلى أبريل هو الموسم المثالي: أيام مريحة وليالٍ باردة وكثبان تتلألأ بضوء مثالي. يوليو وأغسطس قاسيان — 45 درجة ظهراً ورمال حارقة والمخيمات نصف فارغة لأن المسافرين ذوي الخبرة يتجنبون الصيف. هذا الدليل يخبرك بالضبط بما تتوقعه كل شهر من السنة.',
+  intro: 'الإجابة المختصرة: صحراء مرزوقة هي أكثر وجهات المغرب إثارةً للإعجاب — لكن التجربة تتغير تغيراً جذرياً حسب التوقيت. من أكتوبر إلى أبريل هو الموسم المثالي: أيام مريحة وليالٍ باردة وكثبان تتلألأ بضوء مثالي. يوليو وأغسطس قاسيان — 45 درجة ظهراً ورمال حارقة والمخيمات نصف فارغة لأن المسافرين ذوي الخبرة يتجنبون الصيف. هذا الدليل يخبرك بالضبط بما تتوقعه كل شهر من السنة.',
   sections: [
     {
       heading: 'أفضل أشهر لزيارة الصحراء في المغرب',
@@ -298,6 +313,12 @@ const AR: BlogPost = {
       paragraphs: [
         'مرزوقة على بُعد 560 كم من مراكش و490 كم من فاس — رحلات طويلة لكن بديعة. مسار مراكش يعبر ممر تيزي نتيشكا (2260م) ويمر بورزازات ومحاجر الدادس. مسار فاس يعبر أطلس الأوسط ومدلت.',
         'الخيارات: استئجار سيارة من مطار الدار البيضاء CMN أو مراكش والقيادة بنفسك (الأكثر مرونة)، حجز جولة موجّهة 2–3 أيام من مراكش (تشمل السائق ومخيم الصحراء وأحياناً إيصالاً لفاس)، أو أخذ حافلة CTM إلى الراشيدية ثم سيارة أجرة كبيرة إلى مرزوقة (الأرخص، الأبطأ).',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/mukhayamat-sahra-mirzuqa-fakhira/">مقارنة مخيمات مرزوكة</a>, <a href="/ar/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>, <a href="/ar/blog/kam-yawman-tahtaj-fi-al-maghrib/">كم يومًا تحتاج في المغرب</a>. مصادر رسمية: <a href="https://www.visitmorocco.com/ar">بوابة المغرب السياحية الرسمية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

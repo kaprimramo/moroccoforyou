@@ -9,17 +9,18 @@ const COVER = pex(34329675);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Things to Do in Morocco in 7 Days — Perfect 2026 Itinerary',
-  metaDescription: 'Best things to do in Morocco in 7 days: Marrakech souks, Sahara desert, Fes medina, Chefchaouen blue streets. Day-by-day itinerary with real 2026 tips.',
-  title: 'Things to Do in Morocco in 7 Days: The Perfect One-Week Itinerary (2026)',
+  metaTitle: 'Things to Do in Morocco in 7 Days — Perfect 2027 Itinerary',
+  metaDescription: 'Best things to do in Morocco in 7 days: Marrakech souks, Sahara desert, Fes medina, Chefchaouen blue streets. Day-by-day itinerary with real 2027 tips.',
+  title: 'Things to Do in Morocco in 7 Days: The Perfect One-Week Itinerary (2027)',
   description: 'The best things to do in Morocco in 7 days: a day-by-day plan covering Marrakech, the Sahara, Fes and Chefchaouen with real prices and local tips.',
   keyword: 'things to do in morocco in 7 days',
   coverImage: COVER,
   coverAlt: 'Things to do in Morocco — Marrakech medina souks and Sahara dunes',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
-  intro: 'Seven days in Morocco is enough to experience the highlights without feeling rushed — if you plan smart. This itinerary skips the rookie mistakes (spending too long in Casablanca, missing the Sahara because it looks far on the map) and focuses on the experiences that make Morocco unforgettable: the chaos and magic of a medina at night, the silence of the Sahara at dawn, the blue streets of Chefchaouen at golden hour.',
+  intro: 'Quick answer: Seven days in Morocco is enough to experience the highlights without feeling rushed — if you plan smart. This itinerary skips the rookie mistakes (spending too long in Casablanca, missing the Sahara because it looks far on the map) and focuses on the experiences that make Morocco unforgettable: the chaos and magic of a medina at night, the silence of the Sahara at dawn, the blue streets of Chefchaouen at golden hour.',
   sections: [
     {
       heading: 'Can You See Morocco in 7 Days?',
@@ -103,6 +104,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/how-many-days-in-morocco-is-enough/">how many days in Morocco</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>. Official sources: <a href="https://www.visitmorocco.com/en">Visit Morocco, the national tourist board</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -139,17 +146,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Que faire au Maroc en 7 jours — Itinéraire parfait 2026',
-  metaDescription: 'Que faire au Maroc en 7 jours : souks de Marrakech, désert du Sahara, médina de Fès, rues bleues de Chefchaouen. Itinéraire jour par jour avec vrais conseils 2026.',
-  title: 'Que faire au Maroc en 7 jours : l\'itinéraire parfait une semaine (2026)',
+  metaTitle: 'Que faire au Maroc en 7 jours — Itinéraire parfait 2027',
+  metaDescription: 'Que faire au Maroc en 7 jours : souks de Marrakech, désert du Sahara, médina de Fès, rues bleues de Chefchaouen. Itinéraire jour par jour avec vrais conseils 2027.',
+  title: 'Que faire au Maroc en 7 jours : l\'itinéraire parfait une semaine (2027)',
   description: 'Les meilleures choses à faire au Maroc en 7 jours : plan jour par jour couvrant Marrakech, le Sahara, Fès et Chefchaouen avec prix réels et conseils locaux.',
   keyword: 'que faire au maroc en 7 jours',
   coverImage: COVER,
   coverAlt: 'Que faire au Maroc — souks de Marrakech et dunes du Sahara',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 11,
-  intro: 'Sept jours au Maroc suffisent pour vivre les moments inoubliables — si vous planifiez intelligemment. Cet itinéraire évite les erreurs classiques (passer trop de temps à Casablanca, rater le Sahara parce qu\'il paraît loin sur la carte) et se concentre sur les expériences qui font du Maroc un voyage hors du commun : le chaos magnétique d\'une médina de nuit, le silence du Sahara à l\'aube, les ruelles bleues de Chefchaouen à l\'heure dorée.',
+  intro: 'Réponse rapide : Sept jours au Maroc suffisent pour vivre les moments inoubliables — si vous planifiez intelligemment. Cet itinéraire évite les erreurs classiques (passer trop de temps à Casablanca, rater le Sahara parce qu\'il paraît loin sur la carte) et se concentre sur les expériences qui font du Maroc un voyage hors du commun : le chaos magnétique d\'une médina de nuit, le silence du Sahara à l\'aube, les ruelles bleues de Chefchaouen à l\'heure dorée.',
   sections: [
     {
       heading: 'Peut-on voir le Maroc en 7 jours ?',
@@ -233,6 +241,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/combien-de-jours-prevoir-au-maroc/">combien de jours au Maroc</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/fr/blog/rabat-fes-en-voiture/">Rabat–Fès en voiture</a>. Sources officielles : <a href="https://www.visitmorocco.com/fr">Visit Morocco, l’office national du tourisme</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -269,17 +283,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'ماذا تفعل في المغرب في 7 أيام — برنامج مثالي 2026',
-  metaDescription: 'أفضل الأنشطة في المغرب في 7 أيام: أسواق مراكش، صحراء الساحرة، مدينة فاس العتيقة، شوارع شفشاون الزرقاء. برنامج يومي مع نصائح حقيقية 2026.',
-  title: 'ماذا تفعل في المغرب في 7 أيام: البرنامج المثالي لأسبوع كامل (2026)',
+  metaTitle: 'ماذا تفعل في المغرب في 7 أيام — برنامج مثالي 2027',
+  metaDescription: 'أفضل الأنشطة في المغرب في 7 أيام: أسواق مراكش، صحراء الساحرة، مدينة فاس العتيقة، شوارع شفشاون الزرقاء. برنامج يومي مع نصائح حقيقية 2027.',
+  title: 'ماذا تفعل في المغرب في 7 أيام: البرنامج المثالي لأسبوع كامل (2027)',
   description: 'أفضل الأنشطة في المغرب في 7 أيام: برنامج يومي يغطي مراكش والصحراء وفاس وشفشاون مع أسعار حقيقية ونصائح محلية.',
   keyword: 'ماذا تفعل في المغرب 7 أيام',
   coverImage: COVER,
   coverAlt: 'ماذا تفعل في المغرب — أسواق مراكش وكثبان الصحراء',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 11,
-  intro: 'سبعة أيام في المغرب كافية لتعيش أبرز التجارب دون أن تشعر بالضغط — إذا خططت بذكاء. يتجنب هذا البرنامج الأخطاء الشائعة (إضاعة الوقت في الدار البيضاء، وتفويت الصحراء لأنها تبدو بعيدة على الخريطة) ويركز على التجارب التي تجعل المغرب رحلة لا تُنسى: فوضى وسحر المدينة العتيقة ليلاً، وصمت الصحراء عند الفجر، وأزقة شفشاون الزرقاء في الضوء الذهبي.',
+  intro: 'الإجابة المختصرة: سبعة أيام في المغرب كافية لتعيش أبرز التجارب دون أن تشعر بالضغط — إذا خططت بذكاء. يتجنب هذا البرنامج الأخطاء الشائعة (إضاعة الوقت في الدار البيضاء، وتفويت الصحراء لأنها تبدو بعيدة على الخريطة) ويركز على التجارب التي تجعل المغرب رحلة لا تُنسى: فوضى وسحر المدينة العتيقة ليلاً، وصمت الصحراء عند الفجر، وأزقة شفشاون الزرقاء في الضوء الذهبي.',
   sections: [
     {
       heading: 'هل يمكن رؤية المغرب في 7 أيام؟',
@@ -362,6 +377,12 @@ const AR: BlogPost = {
           ['التسوق', 'سوق الجلد + سوق التوابل', 'مراكش', 'متغير'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/kam-yawman-tahtaj-fi-al-maghrib/">كم يومًا تحتاج في المغرب</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>, <a href="/ar/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>. مصادر رسمية: <a href="https://www.visitmorocco.com/ar">بوابة المغرب السياحية الرسمية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

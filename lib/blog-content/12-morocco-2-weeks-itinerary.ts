@@ -9,17 +9,18 @@ const COVER = pex(3889843);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Morocco Itinerary 2 Weeks First Time — Perfect 2026 Guide',
+  metaTitle: 'Morocco Itinerary 2 Weeks First Time — Perfect 2027 Guide',
   metaDescription: 'Planning your first trip to Morocco for 2 weeks? This complete itinerary covers Marrakech, Fes, Chefchaouen, Sahara & more. Day-by-day guide with budget tips.',
-  title: 'Morocco Itinerary 2 Weeks: The Perfect First-Timer\'s Guide (2026)',
+  title: 'Morocco Itinerary 2 Weeks: The Perfect First-Timer\'s Guide (2027)',
   description: 'The ultimate 2-week Morocco itinerary for first-time visitors: day-by-day plan covering Marrakech, the Sahara, Fes, Chefchaouen and the Atlantic coast with real budget tips.',
   keyword: 'morocco itinerary 2 weeks first time',
   coverImage: COVER,
   coverAlt: 'Morocco 2 weeks itinerary — Chefchaouen blue streets and Sahara dunes collage',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 14,
-  intro: 'Two weeks is the sweet spot for a first trip to Morocco. Long enough to experience the imperial cities, the Sahara desert, and the Atlantic coast — short enough to keep the pace comfortable. This day-by-day itinerary has been refined through hundreds of MoroccoForYou trips: it avoids the rookie mistakes (too many cities, not enough desert), includes real 2026 prices, and tells you exactly when to rent a car and when to take a train.',
+  intro: 'Quick answer: Two weeks is the sweet spot for a first trip to Morocco. Long enough to experience the imperial cities, the Sahara desert, and the Atlantic coast — short enough to keep the pace comfortable. This day-by-day itinerary has been refined through hundreds of MoroccoForYou trips: it avoids the rookie mistakes (too many cities, not enough desert), includes real 2027 prices, and tells you exactly when to rent a car and when to take a train.',
   sections: [
     {
       heading: 'Is 2 Weeks Enough for Morocco?',
@@ -111,6 +112,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/how-many-days-in-morocco-is-enough/">how many days in Morocco</a>, <a href="/blog/rabat-to-chefchaouen-by-car/">Rabat to Chefchaouen by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>. Official sources: <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -147,17 +154,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Itinéraire Maroc 2 semaines premier voyage — Guide 2026',
-  metaDescription: 'Planifiez votre premier voyage au Maroc sur 2 semaines : itinéraire jour par jour, Marrakech, Fès, Chefchaouen, Sahara, côte atlantique. Budget et conseils pratiques.',
-  title: 'Itinéraire Maroc 2 semaines : le guide parfait pour un premier voyage (2026)',
+  metaTitle: 'Itinéraire Maroc 2 semaines : premier voyage 2027',
+  metaDescription: 'Premier voyage au Maroc sur 2 semaines : itinéraire jour par jour, Marrakech, Fès, Chefchaouen, Sahara et côte atlantique, avec budget et conseils.',
+  title: 'Itinéraire Maroc 2 semaines : le guide parfait pour un premier voyage (2027)',
   description: 'L\'itinéraire idéal pour 2 semaines au Maroc en première visite : plan jour par jour couvrant Marrakech, le Sahara, Fès, Chefchaouen et la côte atlantique, avec budgets réels.',
   keyword: 'itinéraire maroc 2 semaines premier voyage',
   coverImage: COVER,
   coverAlt: 'Itinéraire Maroc 2 semaines — rues bleues de Chefchaouen et dunes du Sahara',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 14,
-  intro: 'Deux semaines, c\'est la durée idéale pour un premier voyage au Maroc. Assez longtemps pour découvrir les villes impériales, le désert du Sahara et la côte atlantique — assez court pour garder un rythme confortable. Cet itinéraire jour par jour a été affiné à travers des centaines de voyages MoroccoForYou : il évite les erreurs de débutants (trop de villes, pas assez de désert), inclut les vrais prix 2026, et vous dit exactement quand louer une voiture et quand prendre le train.',
+  intro: 'Réponse rapide : Deux semaines, c\'est la durée idéale pour un premier voyage au Maroc. Assez longtemps pour découvrir les villes impériales, le désert du Sahara et la côte atlantique — assez court pour garder un rythme confortable. Cet itinéraire jour par jour a été affiné à travers des centaines de voyages MoroccoForYou : il évite les erreurs de débutants (trop de villes, pas assez de désert), inclut les vrais prix 2027, et vous dit exactement quand louer une voiture et quand prendre le train.',
   sections: [
     {
       heading: 'Deux semaines suffisent-elles pour le Maroc ?',
@@ -242,6 +250,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/combien-de-jours-prevoir-au-maroc/">combien de jours au Maroc</a>, <a href="/fr/blog/rabat-chefchaouen-en-voiture/">Rabat–Chefchaouen en voiture</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>. Sources officielles : <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -278,17 +292,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'خطة رحلة المغرب أسبوعان — دليل المبتدئين 2026',
-  metaDescription: 'خطة رحلة كاملة للمغرب لمدة أسبوعين للمبتدئين: يوم بيوم من مراكش إلى الصحراء وفاس وشفشاون والساحل الأطلسي. ميزانية وأسعار حقيقية 2026.',
-  title: 'خطة رحلة المغرب أسبوعان: الدليل المثالي للزيارة الأولى (2026)',
+  metaTitle: 'خطة رحلة المغرب أسبوعان — دليل المبتدئين 2027',
+  metaDescription: 'خطة رحلة كاملة للمغرب لمدة أسبوعين للمبتدئين: يوم بيوم من مراكش إلى الصحراء وفاس وشفشاون والساحل الأطلسي. ميزانية وأسعار حقيقية 2027.',
+  title: 'خطة رحلة المغرب أسبوعان: الدليل المثالي للزيارة الأولى (2027)',
   description: 'الخطة المثالية لرحلة أسبوعين في المغرب للمبتدئين: برنامج يومي يغطي مراكش والصحراء وفاس وشفشاون والساحل الأطلسي مع ميزانيات وأسعار حقيقية.',
   keyword: 'خطة رحلة المغرب أسبوعان للمبتدئين',
   coverImage: COVER,
   coverAlt: 'خطة رحلة المغرب أسبوعان — شوارع شفشاون الزرقاء ودروب الصحراء',
   publishedISO: '2026-06-03',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 14,
-  intro: 'أسبوعان هما المدة المثالية للزيارة الأولى للمغرب. كافيان لاكتشاف المدن الإمبراطورية وصحراء الساحرة والساحل الأطلسي — وقصيران بما يكفي للحفاظ على وتيرة مريحة. هذا البرنامج اليومي نتاج مئات من رحلات MoroccoForYou: يتجنب أخطاء المبتدئين (كثرة المدن وقلة الصحراء)، ويتضمن أسعاراً حقيقية لعام 2026، ويخبرك بالضبط متى تستأجر سيارة ومتى تركب القطار.',
+  intro: 'الإجابة المختصرة: أسبوعان هما المدة المثالية للزيارة الأولى للمغرب. كافيان لاكتشاف المدن الإمبراطورية وصحراء الساحرة والساحل الأطلسي — وقصيران بما يكفي للحفاظ على وتيرة مريحة. هذا البرنامج اليومي نتاج مئات من رحلات MoroccoForYou: يتجنب أخطاء المبتدئين (كثرة المدن وقلة الصحراء)، ويتضمن أسعاراً حقيقية لعام 2027، ويخبرك بالضبط متى تستأجر سيارة ومتى تركب القطار.',
   sections: [
     {
       heading: 'هل يكفي أسبوعان لزيارة المغرب؟',
@@ -372,6 +387,12 @@ const AR: BlogPost = {
           ['المجموع (أسبوعان)', '980–1370', '1540–2160', '3060–5240'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/kam-yawman-tahtaj-fi-al-maghrib/">كم يومًا تحتاج في المغرب</a>, <a href="/ar/blog/min-al-ribat-ila-shafshawan-bis-sayyara/">من الرباط إلى شفشاون بالسيارة</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>. مصادر رسمية: <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

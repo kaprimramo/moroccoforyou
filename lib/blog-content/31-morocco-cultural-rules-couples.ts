@@ -9,17 +9,18 @@ const COVER = pex(30355061);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Morocco Cultural Rules for Couples & Tourists — Honest 2026 Guide',
-  metaDescription: 'Can unmarried couples share a hotel room in Morocco? Is public affection okay? Honest answers to the cultural and legal questions tourists actually ask before visiting.',
-  title: 'Morocco Cultural Rules for Couples & Tourists: What You Actually Need to Know (2026)',
+  metaTitle: 'Morocco Rules for Couples and Tourists: 2027 Guide',
+  metaDescription: 'Can unmarried couples share a hotel room in Morocco? Is public affection okay? Honest answers to the questions tourists ask before visiting.',
+  title: 'Morocco Cultural Rules for Couples & Tourists: What You Actually Need to Know (2027)',
   description: 'Straight answers to the questions tourists search before visiting Morocco — hotel rooms for unmarried couples, public affection, dress code, LGBTQ travelers, and the law that causes the most confusion online.',
   keyword: 'morocco cultural rules unmarried couples',
   coverImage: COVER,
   coverAlt: 'Couple walking through a Moroccan medina at sunset — cultural rules and etiquette for tourists in Morocco',
   publishedISO: '2026-06-18',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial — Casablanca',
   readingMinutes: 12,
-  intro: 'These are the questions we get asked most often on WhatsApp by couples planning a Morocco trip — and the ones people are too awkward to ask a hotel directly. Morocco is a Muslim-majority country with its own legal and cultural framework, and some of what circulates online is outdated, exaggerated, or simply wrong. This guide gives you honest, current answers: what the law actually says, how it applies to foreign tourists in practice, and what local etiquette actually looks like in 2026. No judgment, no euphemisms — just the facts so you can travel with confidence.',
+  intro: 'Quick answer: These are the questions we get asked most often on WhatsApp by couples planning a Morocco trip — and the ones people are too awkward to ask a hotel directly. Morocco is a Muslim-majority country with its own legal and cultural framework, and some of what circulates online is outdated, exaggerated, or simply wrong. This guide gives you honest, current answers: what the law actually says, how it applies to foreign tourists in practice, and what local etiquette actually looks like in 2027. No judgment, no euphemisms — just the facts so you can travel with confidence.',
   sections: [
     {
       heading: 'Can unmarried couples share a hotel room in Morocco?',
@@ -123,6 +124,12 @@ const EN: BlogPost = {
         body: 'Reserve your rental car on WhatsApp before you land — economy from €23/day, Dacia Duster 4x4 from €32/day. Free pickup at Casablanca Airport (CMN), confirmation within 1 hour, no paperwork surprises. +212 634 276 534',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/morocco-dress-code-what-to-wear/">Morocco dress code</a>, <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>. Official sources: <a href="https://www.gov.uk/foreign-travel-advice/morocco">UK Foreign Office advice for Morocco</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -158,17 +165,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Maroc : Règles Culturelles pour Couples & Touristes — Guide 2026',
-  metaDescription: 'Les couples non mariés peuvent-ils partager une chambre au Maroc ? L\'affection en public est-elle acceptée ? Réponses honnêtes aux questions culturelles que se posent les touristes.',
-  title: 'Règles Culturelles au Maroc pour Couples et Touristes : Ce Qu\'il Faut Vraiment Savoir (2026)',
+  metaTitle: 'Maroc : règles pour couples et touristes, guide 2027',
+  metaDescription: 'Couple non marié, même chambre au Maroc ? Affection en public ? Réponses honnêtes aux questions culturelles que se posent les touristes.',
+  title: 'Règles Culturelles au Maroc pour Couples et Touristes : Ce Qu\'il Faut Vraiment Savoir (2027)',
   description: 'Réponses directes aux questions que les touristes recherchent avant de visiter le Maroc — chambres d\'hôtel pour couples non mariés, affection en public, code vestimentaire, voyageurs LGBTQ, et la loi qui cause le plus de confusion en ligne.',
   keyword: 'maroc règles culturelles couples non mariés',
   coverImage: COVER,
   coverAlt: 'Couple se promenant dans une médina marocaine au coucher du soleil — règles culturelles et étiquette pour touristes au Maroc',
   publishedISO: '2026-06-18',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial — Casablanca',
   readingMinutes: 12,
-  intro: 'Voici les questions qu\'on nous pose le plus souvent sur WhatsApp par des couples planifiant un voyage au Maroc — et celles que les gens sont trop gênés de poser directement à un hôtel. Le Maroc est un pays à majorité musulmane avec son propre cadre légal et culturel, et une partie de ce qui circule en ligne est obsolète, exagérée ou simplement fausse. Ce guide donne des réponses honnêtes et actuelles : ce que dit réellement la loi, comment elle s\'applique en pratique aux touristes étrangers, et à quoi ressemble réellement l\'étiquette locale en 2026. Sans jugement, sans euphémismes — juste les faits pour voyager en toute confiance.',
+  intro: 'Réponse rapide : Voici les questions qu\'on nous pose le plus souvent sur WhatsApp par des couples planifiant un voyage au Maroc — et celles que les gens sont trop gênés de poser directement à un hôtel. Le Maroc est un pays à majorité musulmane avec son propre cadre légal et culturel, et une partie de ce qui circule en ligne est obsolète, exagérée ou simplement fausse. Ce guide donne des réponses honnêtes et actuelles : ce que dit réellement la loi, comment elle s\'applique en pratique aux touristes étrangers, et à quoi ressemble réellement l\'étiquette locale en 2027. Sans jugement, sans euphémismes — juste les faits pour voyager en toute confiance.',
   sections: [
     {
       heading: 'Les couples non mariés peuvent-ils partager une chambre d\'hôtel au Maroc ?',
@@ -272,6 +280,12 @@ const FR: BlogPost = {
         body: 'Réservez votre voiture de location sur WhatsApp avant d\'atterrir — économique dès 23€/jour, Dacia Duster 4x4 dès 32€/jour. Prise en charge gratuite à l\'aéroport de Casablanca (CMN), confirmation sous 1 heure, aucune surprise administrative. +212 634 276 534',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/maroc-comment-s-habiller-code-vestimentaire/">tenue vestimentaire au Maroc</a>, <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>. Sources officielles : <a href="https://www.gov.uk/foreign-travel-advice/morocco">conseils du gouvernement britannique</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -307,17 +321,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'المغرب: قواعد ثقافية للأزواج والسياح — دليل صريح 2026',
+  metaTitle: 'المغرب: قواعد ثقافية للأزواج والسياح — دليل صريح 2027',
   metaDescription: 'هل يمكن للأزواج غير المتزوجين مشاركة غرفة فندق بالمغرب؟ هل المودة العلنية مقبولة؟ إجابات صريحة عن الأسئلة الثقافية التي يطرحها السياح.',
-  title: 'القواعد الثقافية بالمغرب للأزواج والسياح: ما تحتاج معرفته فعلاً (2026)',
+  title: 'القواعد الثقافية بالمغرب للأزواج والسياح: ما تحتاج معرفته فعلاً (2027)',
   description: 'إجابات مباشرة على الأسئلة التي يبحث عنها السياح قبل زيارة المغرب — غرف الفنادق للأزواج غير المتزوجين، المودة العلنية، كود اللباس، المسافرون من مجتمع الميم، والقانون الأكثر إثارة للالتباس على الإنترنت.',
   keyword: 'المغرب قواعد ثقافية للأزواج غير المتزوجين',
   coverImage: COVER,
   coverAlt: 'زوجان يتمشيان في مدينة مغربية عتيقة عند الغروب — القواعد الثقافية وآداب السلوك للسياح بالمغرب',
   publishedISO: '2026-06-18',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou — الدار البيضاء',
   readingMinutes: 12,
-  intro: 'هذه الأسئلة الأكثر شيوعاً التي تصلنا عبر واتساب من أزواج يخططون لرحلة إلى المغرب — وتلك التي يخجل الناس من طرحها مباشرة على فندق. المغرب بلد ذو أغلبية مسلمة وله إطاره القانوني والثقافي الخاص، وبعض ما يتداول على الإنترنت قديم أو مبالغ فيه أو خاطئ ببساطة. يقدم هذا الدليل إجابات صادقة وحديثة: ما يقوله القانون فعلاً، كيف يُطبَّق عملياً على السياح الأجانب، وكيف تبدو الآداب المحلية فعلياً في 2026. بلا أحكام، بلا تلطيف — فقط الحقائق لتسافر بثقة.',
+  intro: 'الإجابة المختصرة: هذه الأسئلة الأكثر شيوعاً التي تصلنا عبر واتساب من أزواج يخططون لرحلة إلى المغرب — وتلك التي يخجل الناس من طرحها مباشرة على فندق. المغرب بلد ذو أغلبية مسلمة وله إطاره القانوني والثقافي الخاص، وبعض ما يتداول على الإنترنت قديم أو مبالغ فيه أو خاطئ ببساطة. يقدم هذا الدليل إجابات صادقة وحديثة: ما يقوله القانون فعلاً، كيف يُطبَّق عملياً على السياح الأجانب، وكيف تبدو الآداب المحلية فعلياً في 2027. بلا أحكام، بلا تلطيف — فقط الحقائق لتسافر بثقة.',
   sections: [
     {
       heading: 'هل يمكن للأزواج غير المتزوجين مشاركة غرفة فندق بالمغرب؟',
@@ -420,6 +435,12 @@ const AR: BlogPost = {
         label: '🚗 احجز سيارتك لرحلة مغربية بلا توتر',
         body: 'احجز سيارة الإيجار على واتساب قبل الهبوط — اقتصادية من 23€/يوم، داشيا دوستر 4x4 من 32€/يوم. استلام مجاني في مطار الدار البيضاء (CMN)، تأكيد خلال ساعة، بلا مفاجآت إدارية. +212 634 276 534',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/libas-al-maghrib-madha-tartadi/">اللباس في المغرب</a>, <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>. مصادر رسمية: <a href="https://www.gov.uk/foreign-travel-advice/morocco">نصائح الحكومة البريطانية للمغرب</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

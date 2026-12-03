@@ -9,10 +9,10 @@ const COVER = pex(3889843);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Driving from Marrakech to Fes Self Drive 2026 — Complete Route Guide',
-  metaDescription: 'Self-drive guide from Marrakech to Fes in 2026: 3 routes compared, real driving times, stops at Ait Ben Haddou and Merzouga, costs and tips from local drivers.',
-  title: 'Driving from Marrakech to Fes: The Complete Self-Drive Guide (2026)',
-  description: 'Complete guide to driving from Marrakech to Fes in 2026: 3 routes compared with real driving times, must-stop destinations, fuel and toll costs, and insider tips.',
+  metaTitle: 'Marrakech to Fes by Car 2027: 3 Routes, Times and Stops',
+  metaDescription: 'Self-drive guide from Marrakech to Fes in 2027: 3 routes compared, real driving times, stops at Ait Ben Haddou and Merzouga, costs and tips from local drivers.',
+  title: 'Driving from Marrakech to Fes: The Complete Self-Drive Guide (2027)',
+  description: 'Complete guide to driving from Marrakech to Fes in 2027: 3 routes compared with real driving times, must-stop destinations, fuel and toll costs, and insider tips.',
   keyword: 'driving from marrakech to fes self drive',
   coverImage: COVER,
   coverAlt: 'Road through Atlas mountains Morocco — driving from Marrakech to Fes self drive',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
-  intro: 'The drive from Marrakech to Fes is one of the great road trips of North Africa. Whether you take the direct motorway (5.5 hours, easy), the scenic Atlas and Sahara loop (3–4 days, spectacular), or the middle route via Midelt and Ifrane (7 hours, beautiful), this journey across the spine of Morocco reveals a country that no bus window can adequately show you. This guide compares all three routes with real 2026 driving times, stops worth making, fuel costs, toll costs, and the decisions you need to make before you leave Marrakech.',
+  intro: 'Quick answer: The drive from Marrakech to Fes is one of the great road trips of North Africa. Whether you take the direct motorway (5.5 hours, easy), the scenic Atlas and Sahara loop (3–4 days, spectacular), or the middle route via Midelt and Ifrane (7 hours, beautiful), this journey across the spine of Morocco reveals a country that no bus window can adequately show you. This guide compares all three routes with real 2027 driving times, stops worth making, fuel costs, toll costs, and the decisions you need to make before you leave Marrakech.',
   sections: [
     {
       heading: 'The 3 Routes from Marrakech to Fes — Which One to Choose?',
@@ -149,6 +149,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/fes-travel-guide/">Fes travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>, <a href="/blog/fes-travel-guide/">Fes travel guide</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -185,10 +191,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Route Marrakech Fès en Voiture 2026 — Guide Complet Self Drive',
-  metaDescription: 'Guide self-drive Marrakech–Fès en 2026 : 3 routes comparées, durées réelles, arrêts à Aït Ben Haddou et Merzouga, coûts et conseils de conducteurs locaux.',
-  title: 'Conduire de Marrakech à Fès : Le Guide Complet Self-Drive (2026)',
-  description: 'Guide complet pour conduire de Marrakech à Fès en 2026 : 3 routes comparées avec durées réelles, étapes incontournables, coûts carburant et péages, et conseils locaux.',
+  metaTitle: 'Route Marrakech Fès en Voiture 2027 — Guide Complet Self Drive',
+  metaDescription: 'Guide self-drive Marrakech–Fès en 2027 : 3 routes comparées, durées réelles, arrêts à Aït Ben Haddou et Merzouga, coûts et conseils de conducteurs locaux.',
+  title: 'Conduire de Marrakech à Fès : Le Guide Complet Self-Drive (2027)',
+  description: 'Guide complet pour conduire de Marrakech à Fès en 2027 : 3 routes comparées avec durées réelles, étapes incontournables, coûts carburant et péages, et conseils locaux.',
   keyword: 'route marrakech fes voiture',
   coverImage: COVER,
   coverAlt: 'Route à travers les montagnes de l\'Atlas au Maroc — conduire de Marrakech à Fès',
@@ -196,7 +202,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 12,
-  intro: 'Le trajet de Marrakech à Fès est l\'un des grands road trips d\'Afrique du Nord. Que vous preniez l\'autoroute directe (5h30, facile), la boucle panoramique via l\'Atlas et le Sahara (3–4 jours, spectaculaire) ou la route du milieu par Midelt et Ifrane (7 heures, magnifique), ce voyage à travers la colonne vertébrale du Maroc révèle un pays qu\'aucune fenêtre de bus ne peut vous montrer correctement. Ce guide compare les trois routes avec les vraies durées 2026, les étapes qui valent le détour, les coûts de carburant et péages, et les décisions à prendre avant de quitter Marrakech.',
+  intro: 'Réponse rapide : Le trajet de Marrakech à Fès est l\'un des grands road trips d\'Afrique du Nord. Que vous preniez l\'autoroute directe (5h30, facile), la boucle panoramique via l\'Atlas et le Sahara (3–4 jours, spectaculaire) ou la route du milieu par Midelt et Ifrane (7 heures, magnifique), ce voyage à travers la colonne vertébrale du Maroc révèle un pays qu\'aucune fenêtre de bus ne peut vous montrer correctement. Ce guide compare les trois routes avec les vraies durées 2027, les étapes qui valent le détour, les coûts de carburant et péages, et les décisions à prendre avant de quitter Marrakech.',
   sections: [
     {
       heading: 'Les 3 routes de Marrakech à Fès — laquelle choisir ?',
@@ -325,6 +331,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-fes/">guide de Fès</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>, <a href="/fr/blog/rabat-fes-en-voiture/">Rabat–Fès en voiture</a>, <a href="/fr/blog/guide-voyage-fes/">guide de Fès</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -361,10 +373,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'رحلة مراكش فاس بالسيارة 2026 — دليل القيادة الذاتية الشامل',
-  metaDescription: 'دليل القيادة الذاتية من مراكش إلى فاس 2026: 3 طرق مقارنة وأوقات قيادة حقيقية وتوقف في أيت بن حدو ومرزوقة والتكاليف ونصائح من سائقين محليين.',
-  title: 'رحلة مراكش إلى فاس بالسيارة: الدليل الشامل للقيادة الذاتية (2026)',
-  description: 'دليل شامل للقيادة من مراكش إلى فاس في 2026: 3 طرق مقارنة بأوقات قيادة حقيقية ووجهات يجب التوقف عندها وتكاليف الوقود والرسوم ونصائح محلية.',
+  metaTitle: 'رحلة مراكش فاس بالسيارة 2027 — دليل القيادة الذاتية الشامل',
+  metaDescription: 'دليل القيادة الذاتية من مراكش إلى فاس 2027: 3 طرق مقارنة وأوقات قيادة حقيقية وتوقف في أيت بن حدو ومرزوقة والتكاليف ونصائح من سائقين محليين.',
+  title: 'رحلة مراكش إلى فاس بالسيارة: الدليل الشامل للقيادة الذاتية (2027)',
+  description: 'دليل شامل للقيادة من مراكش إلى فاس في 2027: 3 طرق مقارنة بأوقات قيادة حقيقية ووجهات يجب التوقف عندها وتكاليف الوقود والرسوم ونصائح محلية.',
   keyword: 'رحلة مراكش فاس بالسيارة قيادة ذاتية',
   coverImage: COVER,
   coverAlt: 'طريق عبر جبال الأطلس المغربية — رحلة مراكش فاس بالسيارة',
@@ -372,7 +384,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 12,
-  intro: 'رحلة القيادة من مراكش إلى فاس واحدة من أعظم الرحلات البرية في شمال أفريقيا. سواء اخترت الطريق السريع المباشر (5.5 ساعات، سهل)، أو الحلقة الخلابة عبر الأطلس والصحراء (3–4 أيام، مذهلة)، أو الطريق الوسطى عبر ميدلت وإفران (7 ساعات، جميلة)، هذه الرحلة عبر عمود المغرب الفقري تكشف بلداً لا تستطيع نافذة حافلة أن تريك إياه بحق. هذا الدليل يقارن الطرق الثلاثة بأوقات القيادة الحقيقية لعام 2026 والتوقفات التي تستحق والتكاليف والقرارات التي تحتاج اتخاذها قبل مغادرة مراكش.',
+  intro: 'الإجابة المختصرة: رحلة القيادة من مراكش إلى فاس واحدة من أعظم الرحلات البرية في شمال أفريقيا. سواء اخترت الطريق السريع المباشر (5.5 ساعات، سهل)، أو الحلقة الخلابة عبر الأطلس والصحراء (3–4 أيام، مذهلة)، أو الطريق الوسطى عبر ميدلت وإفران (7 ساعات، جميلة)، هذه الرحلة عبر عمود المغرب الفقري تكشف بلداً لا تستطيع نافذة حافلة أن تريك إياه بحق. هذا الدليل يقارن الطرق الثلاثة بأوقات القيادة الحقيقية لعام 2027 والتوقفات التي تستحق والتكاليف والقرارات التي تحتاج اتخاذها قبل مغادرة مراكش.',
   sections: [
     {
       heading: 'الطرق الثلاثة من مراكش إلى فاس — أيها تختار؟',
@@ -499,6 +511,12 @@ const AR: BlogPost = {
       heading: 'للتخطيط لبقية الرحلة',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-fas/">دليل فاس</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>, <a href="/ar/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>, <a href="/ar/blog/dalil-safar-fas/">دليل فاس</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

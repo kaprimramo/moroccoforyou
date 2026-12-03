@@ -9,10 +9,10 @@ const COVER = pex(36467138);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Car to Rent in Casablanca 2026: Prices Compared (Economy to 4x4)',
-  title: 'Best Car to Rent in Casablanca 2026: Prices Compared (Economy to 4x4)',
-  metaDescription: 'Which car should you rent in Casablanca? Real 2026 prices: Dacia Sandero from MAD 250/day, Duster 4x4 from MAD 350/day. Honest comparison for city driving vs road trips to Marrakech or the Sahara.',
-  description: 'Not sure which car to rent in Casablanca? This guide compares every category — economy, compact, SUV, automatic — by trip type, real 2026 prices and what is actually worth paying for.',
+  metaTitle: 'Best Car to Rent in Casablanca 2027: Economy to 4x4',
+  title: 'Best Car to Rent in Casablanca 2027: Economy to 4x4',
+  metaDescription: 'Which car should you rent in Casablanca? Real 2027 prices: Dacia Sandero from MAD 250/day, Duster 4x4 from MAD 350/day. Honest comparison for city driving vs road trips to Marrakech or the Sahara.',
+  description: 'Not sure which car to rent in Casablanca? This guide compares every category — economy, compact, SUV, automatic — by trip type, real 2027 prices and what is actually worth paying for.',
   keyword: 'best car to rent in casablanca morocco',
   coverImage: COVER,
   coverAlt: 'Car rental at Casablanca Airport CMN — best cars to rent in Morocco 2026',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'You have just landed at Casablanca Mohammed V Airport (CMN) and you need a car. But which one? An economy Dacia Sandero for 250 MAD/day, a Dacia Duster 4x4 for 350 MAD, or a comfortable automatic for the long drive to Marrakech? The right answer depends entirely on where you are going and how many people are travelling. This guide tells you exactly which car to choose for each type of Morocco trip, with real 2026 prices from MoroccoForYou Cars.',
+  intro: 'Quick answer: You have just landed at Casablanca Mohammed V Airport (CMN) and you need a car. But which one? An economy Dacia Sandero for 250 MAD/day, a Dacia Duster 4x4 for 350 MAD, or a comfortable automatic for the long drive to Marrakech? The right answer depends entirely on where you are going and how many people are travelling. This guide tells you exactly which car to choose for each type of Morocco trip, with real 2027 prices from MoroccoForYou Cars.',
   sections: [
     {
       heading: 'Quick Answer — Which Car for Which Trip?',
@@ -117,7 +117,7 @@ const EN: BlogPost = {
       ],
     },
     {
-      heading: 'Full Price Comparison — MoroccoForYou Cars at Casablanca Airport 2026',
+      heading: 'Full Price Comparison — MoroccoForYou Cars at Casablanca Airport 2027',
       paragraphs: [
         'All prices include unlimited mileage within Morocco, basic third-party insurance, and free airport meet-and-greet at CMN. A deposit of 3,000–5,000 MAD is held on a credit card.',
       ],
@@ -165,6 +165,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca Airport (CMN) guide</a>, <a href="/blog/how-to-get-from-casablanca-airport-to-city-centre/">Casablanca Airport to the city</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-airport-car-rental/">Casablanca airport car rental</a>, <a href="/blog/rent-a-car-morocco-tips-and-advice/">rent a car in Morocco: tips</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -201,10 +207,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleure Voiture à Louer à Casablanca Maroc 2026 — Laquelle Choisir ?',
-  metaDescription: 'Quelle voiture louer à Casablanca en 2026 ? Économique, SUV ou automatique — vrais prix MAD et EUR, comparatif par type de voyage et recommandations MoroccoForYou Cars.',
-  title: 'Meilleure Voiture à Louer à Casablanca Maroc : Guide Complet 2026',
-  description: 'Pas sûr de quelle voiture louer à Casablanca ? Ce guide compare toutes les catégories — économique, compacte, SUV, automatique — par type de voyage, vrais prix 2026 et ce qui vaut vraiment la peine.',
+  metaTitle: 'Quelle voiture louer à Casablanca en 2027 ?',
+  metaDescription: 'Quelle voiture louer à Casablanca en 2027 ? Citadine, SUV ou automatique : vrais prix en MAD et EUR et le bon choix selon votre voyage.',
+  title: 'Meilleure Voiture à Louer à Casablanca Maroc : Guide Complet 2027',
+  description: 'Pas sûr de quelle voiture louer à Casablanca ? Ce guide compare toutes les catégories — économique, compacte, SUV, automatique — par type de voyage, vrais prix 2027 et ce qui vaut vraiment la peine.',
   keyword: 'meilleure voiture louer casablanca maroc',
   coverImage: COVER,
   coverAlt: 'Location voiture aéroport Casablanca CMN — meilleures voitures au Maroc 2026',
@@ -212,7 +218,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
-  intro: 'Vous venez d\'atterrir à l\'aéroport Mohammed V de Casablanca (CMN) et vous avez besoin d\'une voiture. Mais laquelle ? Une économique Dacia Sandero à 250 MAD/jour, une Dacia Duster 4x4 à 350 MAD, ou une confortable automatique pour la longue route vers Marrakech ? La bonne réponse dépend entièrement de votre destination et du nombre de voyageurs. Ce guide vous dit exactement quelle voiture choisir pour chaque type de voyage au Maroc, avec les vrais prix 2026 de MoroccoForYou Cars.',
+  intro: 'Réponse rapide : Vous venez d\'atterrir à l\'aéroport Mohammed V de Casablanca (CMN) et vous avez besoin d\'une voiture. Mais laquelle ? Une économique Dacia Sandero à 250 MAD/jour, une Dacia Duster 4x4 à 350 MAD, ou une confortable automatique pour la longue route vers Marrakech ? La bonne réponse dépend entièrement de votre destination et du nombre de voyageurs. Ce guide vous dit exactement quelle voiture choisir pour chaque type de voyage au Maroc, avec les vrais prix 2027 de MoroccoForYou Cars.',
   sections: [
     {
       heading: 'Réponse rapide — Quelle voiture pour quel voyage ?',
@@ -309,7 +315,7 @@ const FR: BlogPost = {
       ],
     },
     {
-      heading: 'Comparatif complet des prix — MoroccoForYou Cars à l\'aéroport de Casablanca 2026',
+      heading: 'Comparatif complet des prix — MoroccoForYou Cars à l\'aéroport de Casablanca 2027',
       paragraphs: [
         'Tous les prix incluent le kilométrage illimité au Maroc, l\'assurance de base et l\'accueil gratuit à l\'aéroport CMN. Un dépôt de 3 000–5 000 MAD est bloqué sur carte de crédit.',
       ],
@@ -357,6 +363,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/guide-aeroport-casablanca-cmn/">guide de l\'aéroport de Casablanca</a>, <a href="/blog/comment-aller-aeroport-casablanca-centre-ville/">aéroport de Casablanca - centre-ville</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/casablanca-rabat-en-voiture/">Casablanca Rabat en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/location-voiture-aeroport-casablanca-cmn/">location voiture aéroport de Casablanca</a>, <a href="/fr/blog/guide-pour-louer-une-voiture-au-maroc-pour-la-premiere-fois/">conseils location de voiture</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -393,10 +405,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل سيارة للاستئجار في الدار البيضاء المغرب 2026 — أيها تختار؟',
-  metaDescription: 'أي سيارة تستأجر في الدار البيضاء 2026؟ اقتصادية أو SUV أو أوتوماتيك — أسعار حقيقية بالدرهم واليورو ومقارنة حسب نوع الرحلة وتوصيات MoroccoForYou Cars.',
-  title: 'أفضل سيارة للاستئجار في الدار البيضاء المغرب: الدليل الشامل 2026',
-  description: 'لست متأكداً من أي سيارة تستأجر في الدار البيضاء؟ هذا الدليل يقارن كل الفئات — اقتصادية ومدمجة وSUV وأوتوماتيك — حسب نوع الرحلة وأسعار حقيقية 2026.',
+  metaTitle: 'أفضل سيارة للاستئجار في الدار البيضاء 2027',
+  metaDescription: 'أي سيارة تستأجر في الدار البيضاء 2027؟ اقتصادية أو SUV أو أوتوماتيك — أسعار حقيقية بالدرهم واليورو ومقارنة حسب نوع الرحلة وتوصيات MoroccoForYou Cars.',
+  title: 'أفضل سيارة للاستئجار في الدار البيضاء المغرب: الدليل الشامل 2027',
+  description: 'لست متأكداً من أي سيارة تستأجر في الدار البيضاء؟ هذا الدليل يقارن كل الفئات — اقتصادية ومدمجة وSUV وأوتوماتيك — حسب نوع الرحلة وأسعار حقيقية 2027.',
   keyword: 'أفضل سيارة للاستئجار الدار البيضاء المغرب',
   coverImage: COVER,
   coverAlt: 'استئجار سيارة في مطار الدار البيضاء CMN — أفضل السيارات في المغرب 2026',
@@ -404,7 +416,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 9,
-  intro: 'لقد هبطت للتو في مطار محمد الخامس بالدار البيضاء (CMN) وتحتاج سيارة. لكن أيها؟ داشيا ساندرو الاقتصادية بـ250 درهم/يوم، أم داشيا دوستر 4x4 بـ350 درهم، أم سيارة أوتوماتيك مريحة للطريق الطويل إلى مراكش؟ الإجابة الصحيحة تعتمد كلياً على وجهتك وعدد المسافرين. هذا الدليل يخبرك بالضبط بأي سيارة تختار لكل نوع رحلة في المغرب، مع الأسعار الحقيقية لعام 2026 من MoroccoForYou Cars.',
+  intro: 'الإجابة المختصرة: لقد هبطت للتو في مطار محمد الخامس بالدار البيضاء (CMN) وتحتاج سيارة. لكن أيها؟ داشيا ساندرو الاقتصادية بـ250 درهم/يوم، أم داشيا دوستر 4x4 بـ350 درهم، أم سيارة أوتوماتيك مريحة للطريق الطويل إلى مراكش؟ الإجابة الصحيحة تعتمد كلياً على وجهتك وعدد المسافرين. هذا الدليل يخبرك بالضبط بأي سيارة تختار لكل نوع رحلة في المغرب، مع الأسعار الحقيقية لعام 2027 من MoroccoForYou Cars.',
   sections: [
     {
       heading: 'إجابة سريعة — أي سيارة لأي رحلة؟',
@@ -501,7 +513,7 @@ const AR: BlogPost = {
       ],
     },
     {
-      heading: 'مقارنة كاملة للأسعار — MoroccoForYou Cars في مطار الدار البيضاء 2026',
+      heading: 'مقارنة كاملة للأسعار — MoroccoForYou Cars في مطار الدار البيضاء 2027',
       paragraphs: [
         'جميع الأسعار تشمل كيلومترات غير محدودة داخل المغرب والتأمين الأساسي والاستقبال المجاني في مطار CMN. وديعة 3,000–5,000 درهم مجمّدة على بطاقة ائتمان.',
       ],
@@ -547,6 +559,12 @@ const AR: BlogPost = {
       heading: 'مساعدة إضافية لوصولك إلى الدار البيضاء',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>، <a href="/blog/kayfa-tasil-min-matar-al-dar-al-bayda-ila-al-madina/">من مطار الدار البيضاء إلى المدينة</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/qiyadat-al-sayyara-fi-al-maghrib/">القيادة في المغرب</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/istajar-sayyara-matar-dar-al-bayda-cmn/">تأجير سيارة في مطار الدار البيضاء</a>, <a href="/ar/blog/nasaeh-istajar-sayyara-fi-al-maghrib/">نصائح استئجار سيارة</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

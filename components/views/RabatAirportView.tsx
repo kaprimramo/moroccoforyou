@@ -441,8 +441,6 @@ export function RabatAirportView({ locale }: { locale: Locale }) {
           </Link>
         </div>
       </section>
-      {/* Room for the sticky booking bar on phones */}
-      <div aria-hidden className="h-20 md:hidden" />
     </LocaleShell>
   );
 }

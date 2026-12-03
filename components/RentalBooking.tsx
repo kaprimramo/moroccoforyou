@@ -7,9 +7,9 @@ import type { Locale } from '@/lib/i18n';
 
 // Booking block of the airport rental pages, Rabat-Salé (RBA) and
 // Casablanca (CMN) (design "V3"):
-// dark hero, picker (optional car → dates → name), trust badges and a sticky
-// bar on phones. No prices on purpose: they change with the season and are
-// confirmed on WhatsApp for the customer's dates.
+// dark hero, picker (optional car → dates → name) and trust badges. No
+// prices on purpose: they change with the season and are confirmed on
+// WhatsApp for the customer's dates.
 
 type Copy = {
   sub: string;
@@ -31,7 +31,6 @@ type Copy = {
   anyCar: string;
   send: string;
   sendNote: string;
-  selected: string;
   category: Record<string, string>;
   transmission: Record<string, string>;
   badgesTitle: string;
@@ -60,7 +59,6 @@ const COPY: Record<Locale, Copy> = {
     anyCar: 'Any car, please suggest one',
     send: 'Send on WhatsApp',
     sendNote: 'No payment now · reply in under 1 hour',
-    selected: 'Selected',
     category: { economy: 'Economy', compact: 'Compact', suv: 'SUV 4x4', premium: 'Premium', van: 'Van' },
     transmission: { manual: 'manual', automatic: 'automatic' },
     badgesTitle: 'Why travelers book with us',
@@ -102,7 +100,6 @@ const COPY: Record<Locale, Copy> = {
     anyCar: 'Peu importe, conseillez-moi',
     send: 'Envoyer sur WhatsApp',
     sendNote: 'Aucun paiement maintenant · réponse en moins d’1 h',
-    selected: 'Sélection',
     category: { economy: 'Citadine', compact: 'Compacte', suv: 'SUV 4x4', premium: 'Premium', van: 'Van' },
     transmission: { manual: 'manuelle', automatic: 'automatique' },
     badgesTitle: 'Pourquoi les voyageurs réservent chez nous',
@@ -144,7 +141,6 @@ const COPY: Record<Locale, Copy> = {
     anyCar: 'أي سيارة، اقترحوا لي',
     send: 'أرسل عبر واتساب',
     sendNote: 'بدون دفع الآن · رد خلال أقل من ساعة',
-    selected: 'اختيارك',
     category: { economy: 'اقتصادية', compact: 'مدمجة', suv: 'دفع رباعي', premium: 'فاخرة', van: 'فان' },
     transmission: { manual: 'يدوي', automatic: 'أوتوماتيك' },
     badgesTitle: 'لماذا يحجز المسافرون معنا',
@@ -391,15 +387,6 @@ export function RentalBooking({ locale, title, airport = 'RBA' }: { locale: Loca
         </div>
       </section>
 
-      <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-[#E6E9EF] bg-white px-4 py-3 md:hidden">
-        <div className="min-w-0 flex-1">
-          <p className="text-[11px] uppercase tracking-wider text-[#5B6575]">{c.selected}</p>
-          <p className="truncate text-[15px] font-extrabold text-brand-night">{carName}</p>
-        </div>
-        <a href={href} target="_blank" rel="noopener" className="flex h-12 flex-none items-center rounded-xl bg-[#25A162] px-4 font-bold text-white">
-          {c.cta}
-        </a>
-      </div>
     </div>
   );
 }

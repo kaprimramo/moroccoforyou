@@ -82,3 +82,4 @@ import './77-casablanca-car-rental-agencies-compared';
 import './78-marrakech-hammam-massage';
 import './79-long-term-car-rental-casablanca';
 import './80-rabat-airport-to-city-centre';
+import './81-rabat-to-fes-by-car';

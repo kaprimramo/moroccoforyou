@@ -37,7 +37,7 @@ export function Header({
         {/* Desktop navigation */}
         <nav
           aria-label="Primary"
-          className="hidden items-center gap-6 text-sm font-medium md:flex"
+          className="hidden items-center gap-4 text-sm font-medium md:flex lg:gap-6"
         >
           <details className="group relative">
             <summary className="cursor-pointer list-none text-brand-night hover:text-brand-terracotta">
@@ -57,7 +57,7 @@ export function Header({
             </ul>
           </details>
           <details className="group relative">
-            <summary className="cursor-pointer list-none text-brand-night hover:text-brand-terracotta [&::-webkit-details-marker]:hidden">
+            <summary className="cursor-pointer list-none whitespace-nowrap text-brand-night hover:text-brand-terracotta [&::-webkit-details-marker]:hidden">
               {t.nav.rentACar}
             </summary>
             <ul className="absolute end-0 z-10 mt-2 w-64 rounded-md border border-brand-night/10 bg-white p-2 shadow-lg">
@@ -84,16 +84,11 @@ export function Header({
           </Link>
           <Link
             href={plannerPath(locale)}
-            className="inline-flex items-center gap-1.5 rounded-full bg-brand-terracotta px-4 py-2 text-white hover:bg-brand-night"
+            className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-gradient-to-r from-brand-terracotta to-brand-oasis px-4 py-2 font-semibold text-white shadow-sm hover:from-brand-night hover:to-brand-night"
           >
-            <span aria-hidden>✦</span>
-            {t.nav.aiPlanner}
-          </Link>
-          <Link
-            href={plannerPath(locale)}
-            className="rounded-full border border-brand-night/20 px-4 py-2 text-brand-night hover:border-brand-terracotta"
-          >
-            {t.nav.planMyTrip}
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="h-4 w-4 shrink-0"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2zm7 11l.95 2.55L22.5 16.5l-2.55.95L19 20l-.95-2.55-2.55-.95 2.55-.95L19 13zM5 14l.7 1.8 1.8.7-1.8.7L5 19l-.7-1.8-1.8-.7 1.8-.7L5 14z" /></svg>
+            <span className="lg:hidden">{t.nav.planWithAiShort}</span>
+            <span className="hidden lg:inline">{t.nav.planWithAi}</span>
           </Link>
           <LocaleSwitcher currentLocale={locale} alternates={alternates} />
         </nav>
@@ -181,18 +176,10 @@ export function Header({
               <li className="px-1 pt-2">
                 <Link
                   href={plannerPath(locale)}
-                  className="inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-brand-terracotta px-4 py-2.5 font-semibold text-white hover:bg-brand-night"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-terracotta to-brand-oasis px-4 py-3 font-semibold text-white shadow-sm hover:from-brand-night hover:to-brand-night"
                 >
-                  <span aria-hidden>✦</span>
-                  {t.nav.aiPlanner}
-                </Link>
-              </li>
-              <li className="px-1">
-                <Link
-                  href={plannerPath(locale)}
-                  className="inline-flex w-full items-center justify-center rounded-full border border-brand-night/20 px-4 py-2.5 font-semibold text-brand-night hover:border-brand-terracotta"
-                >
-                  {t.nav.planMyTrip}
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="h-4 w-4 shrink-0"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2zm7 11l.95 2.55L22.5 16.5l-2.55.95L19 20l-.95-2.55-2.55-.95 2.55-.95L19 13zM5 14l.7 1.8 1.8.7-1.8.7L5 19l-.7-1.8-1.8-.7 1.8-.7L5 14z" /></svg>
+                  {t.nav.planWithAi}
                 </Link>
               </li>
               <li

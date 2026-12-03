@@ -9,6 +9,8 @@ export type Dictionary = {
     aiPlanner: string;
     rentRabat: string;
     rentCasablanca: string;
+    planWithAi: string;
+    planWithAiShort: string;
     openMenu: string;
     closeMenu: string;
   };
@@ -140,7 +142,7 @@ export type Dictionary = {
 };
 
 const en: Dictionary = {
-  nav: { destinations: 'Destinations', rentACar: 'Rent a car', planMyTrip: 'Plan my trip', blog: 'Blog', aiPlanner: 'AI Planner', rentRabat: 'Rabat-Salé Airport (RBA)', rentCasablanca: 'Casablanca Airport (CMN)', openMenu: 'Open menu', closeMenu: 'Close menu' },
+  nav: { destinations: 'Destinations', rentACar: 'Rent a car', planMyTrip: 'Plan my trip', blog: 'Blog', aiPlanner: 'AI Planner', rentRabat: 'Rabat-Salé Airport (RBA)', rentCasablanca: 'Casablanca Airport (CMN)', planWithAi: 'Plan my trip with Moroccan AI', planWithAiShort: 'Plan with Moroccan AI', openMenu: 'Open menu', closeMenu: 'Close menu' },
   hero: {
     eyebrow: 'Car rental at Rabat-Salé Airport (RBA)',
     title: 'Land in Rabat, drive away. Your Morocco trip, run by locals.',
@@ -287,7 +289,7 @@ const en: Dictionary = {
 };
 
 const fr: Dictionary = {
-  nav: { destinations: 'Destinations', rentACar: 'Location de voiture', planMyTrip: 'Planifier mon voyage', blog: 'Blog', aiPlanner: 'Planificateur IA', rentRabat: 'Aéroport Rabat-Salé (RBA)', rentCasablanca: 'Aéroport de Casablanca (CMN)', openMenu: 'Ouvrir le menu', closeMenu: 'Fermer le menu' },
+  nav: { destinations: 'Destinations', rentACar: 'Location de voiture', planMyTrip: 'Planifier mon voyage', blog: 'Blog', aiPlanner: 'Planificateur IA', rentRabat: 'Aéroport Rabat-Salé (RBA)', rentCasablanca: 'Aéroport de Casablanca (CMN)', planWithAi: 'Planifier mon voyage avec l’IA marocaine', planWithAiShort: 'Planifier avec l’IA', openMenu: 'Ouvrir le menu', closeMenu: 'Fermer le menu' },
   hero: {
     eyebrow: 'Location voiture aéroport Rabat-Salé (RBA)',
     title: 'Atterrissez à Rabat, prenez la route. Votre Maroc, organisé par des locaux.',
@@ -434,7 +436,7 @@ const fr: Dictionary = {
 };
 
 const ar: Dictionary = {
-  nav: { destinations: 'الوجهات', rentACar: 'تأجير السيارات', planMyTrip: 'خطط لرحلتي', blog: 'مدونة', aiPlanner: 'مخطط ذكي', rentRabat: 'مطار الرباط-سلا (RBA)', rentCasablanca: 'مطار الدار البيضاء (CMN)', openMenu: 'فتح القائمة', closeMenu: 'إغلاق القائمة' },
+  nav: { destinations: 'الوجهات', rentACar: 'تأجير السيارات', planMyTrip: 'خطط لرحلتي', blog: 'مدونة', aiPlanner: 'مخطط ذكي', rentRabat: 'مطار الرباط-سلا (RBA)', rentCasablanca: 'مطار الدار البيضاء (CMN)', planWithAi: 'خطط لرحلتي مع الذكاء الاصطناعي المغربي', planWithAiShort: 'خطط مع الذكاء الاصطناعي', openMenu: 'فتح القائمة', closeMenu: 'إغلاق القائمة' },
   hero: {
     eyebrow: 'تأجير السيارات في مطار الرباط-سلا (RBA)',
     title: 'انزل في الرباط وانطلق بسيارتك. رحلتك في المغرب ينظمها أهل البلد.',

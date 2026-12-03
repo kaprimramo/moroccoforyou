@@ -4,9 +4,7 @@ import { dict } from '@/lib/dictionaries';
 import { localizedUrl, SITE_URL, type Locale } from '@/lib/i18n';
 import { casablancaRentACarPath, homePath, plannerPath } from '@/lib/paths';
 import { blogPath } from '@/lib/blog';
-import { CarCard } from '@/components/CarCard';
-import { DatePicker } from '@/components/DatePicker';
-import { TrustSignals } from '@/components/TrustSignals';
+import { RentalBooking } from '@/components/RentalBooking';
 import { FAQ } from '@/components/FAQ';
 import { JsonLd } from '@/components/JsonLd';
 import { WhatsAppCTA } from '@/components/WhatsAppCTA';
@@ -315,7 +313,6 @@ const CAR_RENTAL_JSONLD = {
 export function RabatAirportView({ locale }: { locale: Locale }) {
   const c = COPY[locale];
   const tCommon = dict(locale);
-  const t = tCommon.rentACar;
 
   return (
     <LocaleShell locale={locale}>
@@ -330,7 +327,7 @@ export function RabatAirportView({ locale }: { locale: Locale }) {
         ])}
       />
 
-      <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-4 pt-6 text-sm text-brand-night/60">
+      <nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-4 pb-4 pt-6 text-sm text-brand-night/60">
         <ol className="flex flex-wrap items-center gap-2">
           <li>
             <Link href={homePath(locale)} className="hover:underline">
@@ -344,38 +341,7 @@ export function RabatAirportView({ locale }: { locale: Locale }) {
         </ol>
       </nav>
 
-      <section className="mx-auto max-w-6xl px-4 py-10">
-        <div className="grid gap-8 md:grid-cols-2">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-widest text-brand-terracotta">{c.eyebrow}</p>
-            <h1 className="mt-2 font-display text-4xl font-bold leading-tight text-brand-night md:text-5xl">
-              {c.title}
-            </h1>
-            <p className="mt-4 text-lg text-brand-night/80">{c.subtitle}</p>
-            <ul className="mt-5 grid gap-2 text-sm text-brand-night/90 sm:grid-cols-2">
-              {c.features.map((f) => (
-                <li key={f}>✓ {f}</li>
-              ))}
-            </ul>
-          </div>
-          <div className="self-start">
-            <DatePicker locale={locale} location={c.locationName} />
-            <p className="mt-3 text-xs text-brand-night/60">{c.note}</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-4 py-6">
-        <TrustSignals
-          locale={locale}
-          signals={[
-            { icon: '🚗', label: c.priceSignal, sub: `≈ €${MIN_PRICE_EUR} ${t.perDay}` },
-            { icon: '🛬', label: c.pickupSignal, sub: c.pickupSignalSub },
-            { icon: '∞', label: c.features[1], sub: '' },
-            { icon: '↩️', label: c.features[2], sub: '' },
-          ]}
-        />
-      </section>
+      <RentalBooking locale={locale} title={c.title} />
 
       <section className="mx-auto max-w-4xl px-4 py-10">
         <h2 className="mb-5 font-display text-2xl font-bold text-brand-night md:text-3xl">{c.answerTitle}</h2>
@@ -410,28 +376,6 @@ export function RabatAirportView({ locale }: { locale: Locale }) {
             </tbody>
           </table>
           <p className="px-4 pb-4 pt-2 text-xs text-brand-night/60">{c.tableNote}</p>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-4 py-10">
-        <div className="mb-6">
-          <h2 className="font-display text-3xl font-bold text-brand-night">{c.fleetTitle}</h2>
-          <p className="mt-1 text-brand-night/70">{c.fleetSubtitle}</p>
-        </div>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {CARS.map((car) => (
-            <CarCard key={car.id} car={car} locale={locale} location="Rabat-Salé Airport (RBA)" />
-          ))}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-4xl px-4 py-8">
-        <div className="flex flex-col items-center justify-between gap-4 rounded-2xl border border-brand-terracotta/20 bg-brand-terracotta/10 p-6 sm:flex-row">
-          <div>
-            <p className="text-lg font-bold text-brand-night">{c.bookTitle}</p>
-            <p className="mt-1 text-sm text-brand-night/70">{c.bookSub}</p>
-          </div>
-          <WhatsAppCTA message={c.bookMessage} label={c.bookCta} />
         </div>
       </section>
 
@@ -497,6 +441,8 @@ export function RabatAirportView({ locale }: { locale: Locale }) {
           </Link>
         </div>
       </section>
+      {/* Room for the sticky booking bar on phones */}
+      <div aria-hidden className="h-20 md:hidden" />
     </LocaleShell>
   );
 }

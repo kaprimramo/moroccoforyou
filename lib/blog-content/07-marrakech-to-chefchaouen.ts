@@ -17,7 +17,7 @@ const EN: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Blue medina alley in Chefchaouen — how to get from Marrakech to Chefchaouen',
   publishedISO: '2026-05-19',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
   intro:
@@ -146,7 +146,7 @@ const FR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Ruelle bleue de Chefchaouen — comment aller de Marrakech à Chefchaouen',
   publishedISO: '2026-05-19',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 9,
   intro:
@@ -278,7 +278,7 @@ const AR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'زقاق أزرق في شفشاون — كيف تنتقل من مراكش إلى شفشاون',
   publishedISO: '2026-05-19',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 9,
   intro:

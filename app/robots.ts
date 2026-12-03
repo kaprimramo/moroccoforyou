@@ -16,9 +16,9 @@ export default function robots(): MetadataRoute.Robots {
           '/fr/',
           '/ar/',
         ],
-        // Keep Next.js internals and Vercel preview noise out of the index,
-        // but never block content paths.
-        disallow: ['/_next/', '/api/'],
+        // Only the API is blocked. /_next/ must stay crawlable: it holds the
+        // CSS and JavaScript Google needs to render the pages.
+        disallow: ['/api/'],
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,

@@ -705,7 +705,7 @@ export const BLOG_POSTS: BlogPost[] = [
     keyword: 'morocco road trip guide',
     coverImage: pex(33662300),
     publishedISO: '2026-03-26',
-    updatedISO: '2026-05-22',
+    updatedISO: '2026-12-03',
     author: 'MoroccoForYou Editorial',
     readingMinutes: 11,
     intro:
@@ -1012,7 +1012,7 @@ export const BLOG_POSTS: BlogPost[] = [
     keyword: 'casablanca airport car rental',
     coverImage: pex(36467138),
     publishedISO: '2026-02-12',
-    updatedISO: '2026-05-21',
+    updatedISO: '2026-12-03',
     author: 'MoroccoForYou Editorial',
     readingMinutes: 9,
     intro:
@@ -1124,7 +1124,7 @@ BLOG_POSTS.push({
   keyword: 'louer une voiture au maroc',
   coverImage: pex(30124130),
   publishedISO: '2026-04-22',
-  updatedISO: '2026-05-29',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 10,
   intro:

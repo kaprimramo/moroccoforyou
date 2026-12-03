@@ -4,7 +4,7 @@ const SLUG_EN = 'rabat-to-fes-by-car';
 const SLUG_FR = 'rabat-fes-en-voiture';
 const SLUG_AR = 'min-al-ribat-ila-fas-bis-sayyara';
 const ALTERNATES = { en: SLUG_EN, fr: SLUG_FR, ar: SLUG_AR } as const;
-const COVER = pex(892522);
+const COVER = pex(31027346);
 const WA = `<a href="https://wa.me/212634276534">WhatsApp +212 634 276 534</a>`;
 
 const EN: BlogPost = {

@@ -12,6 +12,7 @@ import { WhatsAppCTA } from '@/components/WhatsAppCTA';
 import { LocaleShell } from '@/components/LocaleShell';
 import { breadcrumbJsonLd, faqJsonLd, localBusinessJsonLd, LOCAL_BUSINESS_ID } from '@/lib/seo';
 import { GygActivities } from '@/components/GygActivities';
+import { gygQuery } from '@/lib/gyg';
 
 const PATH = '/rent-a-car/casablanca-airport/';
 
@@ -447,7 +448,7 @@ export function RentACarView({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <GygActivities locale={locale} query="Casablanca" />
+      <GygActivities locale={locale} query={gygQuery({ destinations: ['casablanca'] })} />
 
       <section className="mx-auto mb-16 max-w-4xl rounded-3xl bg-brand-night px-6 py-12 text-center text-brand-cream md:px-12">
         <h2 className="font-display text-3xl font-bold">{t.needHelpTitle}</h2>

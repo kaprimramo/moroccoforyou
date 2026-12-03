@@ -235,6 +235,15 @@ export function BlogPostView({
           {renderRichText(post.intro)}
         </p>
 
+        <GygActivities
+          variant="compact"
+          locale={locale}
+          query={gygQuery({
+            text: `${post.title} ${post.keyword}`,
+            destinations: post.relatedDestinations,
+          })}
+        />
+
         {post.sections.map((s, si) => (
           <section key={s.heading} className="mt-10">
             <h2 className="font-display text-2xl font-bold text-brand-night">{s.heading}</h2>

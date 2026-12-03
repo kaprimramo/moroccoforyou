@@ -28,16 +28,19 @@ const LANG_DIR_BOOTSTRAP = `(function(){try{var p=location.pathname;var l=(p==='
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" dir="ltr" suppressHydrationWarning>
-      <body>
-        <script dangerouslySetInnerHTML={{ __html: LANG_DIR_BOOTSTRAP }} />
-        {children}
-        <GoogleAnalytics gaId="G-GM2BJLWEF1" />
+      <head>
+        {/* GetYourGuide Analytics */}
         <script
           async
           defer
           src="https://widget.getyourguide.com/dist/pa.umd.production.min.js"
           data-gyg-partner-id="FMSVUZD"
         />
+      </head>
+      <body>
+        <script dangerouslySetInnerHTML={{ __html: LANG_DIR_BOOTSTRAP }} />
+        {children}
+        <GoogleAnalytics gaId="G-GM2BJLWEF1" />
       </body>
     </html>
   );

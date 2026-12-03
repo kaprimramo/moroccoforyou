@@ -9,10 +9,12 @@ const CITY_QUERY: Record<string, string> = {
   fes: 'Fes',
   chefchaouen: 'Chefchaouen',
   'sahara-merzouga': 'Merzouga',
-  casablanca: 'Casablanca',
+  casablanca: 'Casablanca Hassan II Mosque',
   essaouira: 'Essaouira',
   tangier: 'Tangier',
-  rabat: 'Rabat',
+  // Plain "Rabat" / "Casablanca" mostly returns trips leaving those cities
+  // (Chefchaouen, Marrakech...). These terms keep results inside the city.
+  rabat: 'Rabat city tour',
   agadir: 'Agadir',
   'ait-ben-haddou': 'Ait Benhaddou',
   ouarzazate: 'Ouarzazate',
@@ -67,13 +69,17 @@ export function gygQuery(opts: {
     if (m) hits.push({ slug, at: m.index });
   }
   hits.sort((a, b) => a.at - b.at);
-  const arrival = hits.find((h) => /(\bto|\bà|\bvers|إلى)\s+$/i.test(text.slice(Math.max(0, h.at - 8), h.at)));
-  let city: string | undefined = (arrival ?? hits[0])?.slug;
+  const arrival = hits.find((h) => /(\bto\s|(^|\s)à\s|\bvers\s|إلى\s|[–—]\s?|[a-zé]-)$/i.test(text.slice(Math.max(0, h.at - 8), h.at)));
+  // "Rabat Chefchaouen en voiture": a car-route title names the destination second.
+  const isRoute = /by car|en voiture|بالسيارة/i.test(text);
+  let city: string | undefined = (arrival ?? (isRoute && hits[1] ? hits[1] : hits[0]))?.slug;
   if (!city) city = opts.destinations?.find((d) => CITY_QUERY[d]);
   const cityTerm = city ? CITY_QUERY[city] : 'Morocco';
   const topic = TOPIC_PATTERNS.find(([re]) => re.test(text))?.[1];
   if (topic && topic.includes(cityTerm)) return topic;
-  return topic ? `${cityTerm} ${topic}` : cityTerm;
+  if (!topic) return cityTerm;
+  const plain = city === 'rabat' ? 'Rabat' : city === 'casablanca' ? 'Casablanca' : cityTerm;
+  return `${plain} ${topic}`;
 }
 
 export function gygLocale(locale: string): string {

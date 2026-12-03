@@ -13,6 +13,7 @@ import { WhatsAppCTA } from '@/components/WhatsAppCTA';
 import { LocaleShell } from '@/components/LocaleShell';
 import { breadcrumbJsonLd, faqJsonLd, localBusinessJsonLd, LOCAL_BUSINESS_ID } from '@/lib/seo';
 import { GygActivities } from '@/components/GygActivities';
+import { gygQuery } from '@/lib/gyg';
 
 export const RABAT_AIRPORT_PATH = '/rent-a-car/rabat-airport/';
 
@@ -481,7 +482,7 @@ export function RabatAirportView({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <GygActivities locale={locale} query="Rabat" />
+      <GygActivities locale={locale} query={gygQuery({ destinations: ['rabat'] })} />
 
       <section className="mx-auto mb-16 max-w-4xl rounded-3xl bg-brand-night px-6 py-12 text-center text-brand-cream md:px-12">
         <h2 className="font-display text-3xl font-bold">{c.helpTitle}</h2>

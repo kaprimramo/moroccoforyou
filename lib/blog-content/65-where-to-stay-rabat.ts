@@ -9,10 +9,10 @@ const COVER = pex(30532058);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Rabat 2026: Best Hotels (Sofitel, Fairmont, Onomo & More)',
-  metaDescription: 'Complete guide to the best hotels in Rabat 2026: Sofitel Jardin des Roses, Fairmont La Marina, ONOMO Terminus, Conrad Rabat Arzana and more. Real prices from $33-378/night, ratings, and which area to pick.',
-  title: 'Where to Stay in Rabat 2026: Best Hotels Compared',
-  description: 'Quick answer: Rabat has around 1,387 hotels ranging from budget business properties in the Ville Nouvelle to beachfront luxury resorts in Harhoura. This guide compares top-rated options — Sofitel Rabat Jardin des Roses, Fairmont La Marina Rabat Sale, ONOMO Hotel Rabat Terminus, Conrad Rabat Arzana and more — with real 2026 prices and honest notes on each.',
+  metaTitle: 'Where to Stay in Rabat 2027: Best Hotels (Sofitel, Fairmont, Onomo & More)',
+  metaDescription: 'Complete guide to the best hotels in Rabat 2027: Sofitel Jardin des Roses, Fairmont La Marina, ONOMO Terminus, Conrad Rabat Arzana and more. Real prices from $33-378/night, ratings, and which area to pick.',
+  title: 'Where to Stay in Rabat 2027: Best Hotels Compared',
+  description: 'Quick answer: Rabat has around 1,387 hotels ranging from budget business properties in the Ville Nouvelle to beachfront luxury resorts in Harhoura. This guide compares top-rated options — Sofitel Rabat Jardin des Roses, Fairmont La Marina Rabat Sale, ONOMO Hotel Rabat Terminus, Conrad Rabat Arzana and more — with real 2027 prices and honest notes on each.',
   keyword: 'where to stay rabat',
   coverImage: COVER,
   coverAlt: 'Where to stay in Rabat 2026 — modern hotel pool terrace overlooking the Bouregreg river and Kasbah des Oudayas',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
-  intro: 'Quick answer: Rabat has approximately 1,387 hotels, with the Ville Nouvelle (modern city centre) as the go-to area for convenience — close to attractions, restaurants and shops, and offering everything from budget-friendly options to international 4-star chains. For beachfront luxury, Harhoura south of the city hosts standout resort properties like Conrad Rabat Arzana. Fairmont La Marina Rabat Sale consistently posts the strongest guest ratings (8.9-9.4/10), while ONOMO Hotel Rabat Terminus offers reliable 4-star comfort in a historic, century-old building right on Avenue Mohammed V. This guide compares real 2026 prices and ratings so you can book with confidence. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.',
+  intro: 'Quick answer: Rabat has approximately 1,387 hotels, with the Ville Nouvelle (modern city centre) as the go-to area for convenience — close to attractions, restaurants and shops, and offering everything from budget-friendly options to international 4-star chains. For beachfront luxury, Harhoura south of the city hosts standout resort properties like Conrad Rabat Arzana. Fairmont La Marina Rabat Sale consistently posts the strongest guest ratings (8.9-9.4/10), while ONOMO Hotel Rabat Terminus offers reliable 4-star comfort in a historic, century-old building right on Avenue Mohammed V. This guide compares real 2027 prices and ratings so you can book with confidence. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.',
   sections: [
     {
       heading: 'Rabat Accommodation Areas — Quick Overview',
@@ -60,7 +60,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Real 2026 Prices by Budget',
+      heading: 'Real 2027 Prices by Budget',
       paragraphs: ['Rabat offers a genuinely wide price range, from sub-$50 budget options to $350+ luxury resorts.'],
       table: {
         caption: 'Rabat accommodation prices by budget 2026',
@@ -94,6 +94,12 @@ const EN: BlogPost = {
         label: '🚗 Renting a Car for Your Rabat Trip',
         body: 'We arrange rental cars with free meet & greet at Rabat-Sale Airport (RBA) or Casablanca Airport (CMN) — economy from MAD 250/day (€23). See our full <a href="/blog/rabat-travel-guide">Rabat Travel Guide</a> and <a href="/blog/rabat-airport-guide-rba">Rabat Airport Guide</a>, or message us on WhatsApp: <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
+    },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/how-to-get-from-rabat-airport-to-city-centre/">Rabat airport to the city centre</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>. Official sources: <a href="https://whc.unesco.org/en/list/1401/">UNESCO: Rabat, Modern Capital and Historic City</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -131,10 +137,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Rabat 2026 : Meilleurs Hôtels (Sofitel, Fairmont, Onomo et Plus)',
-  metaDescription: 'Guide complet des meilleurs hôtels à Rabat 2026 : Sofitel Jardin des Roses, Fairmont La Marina, ONOMO Terminus, Conrad Rabat Arzana et plus. Vrais prix dès 33-378$/nuit, notes, et quel quartier choisir.',
-  title: 'Où Dormir à Rabat 2026 : Meilleurs Hôtels Comparés',
-  description: 'Réponse rapide : Rabat compte environ 1 387 hôtels allant de propriétés économiques dans la Ville Nouvelle à des resorts de luxe en bord de mer à Harhoura. Ce guide compare les options les mieux notées avec vrais prix 2026.',
+  metaTitle: 'Où Dormir à Rabat 2027 : Meilleurs Hôtels (Sofitel, Fairmont, Onomo et Plus)',
+  metaDescription: 'Guide complet des meilleurs hôtels à Rabat 2027 : Sofitel Jardin des Roses, Fairmont La Marina, ONOMO Terminus, Conrad Rabat Arzana et plus. Vrais prix dès 33-378$/nuit, notes, et quel quartier choisir.',
+  title: 'Où Dormir à Rabat 2027 : Meilleurs Hôtels Comparés',
+  description: 'Réponse rapide : Rabat compte environ 1 387 hôtels allant de propriétés économiques dans la Ville Nouvelle à des resorts de luxe en bord de mer à Harhoura. Ce guide compare les options les mieux notées avec vrais prix 2027.',
   keyword: 'où dormir rabat',
   coverImage: COVER,
   coverAlt: 'Où dormir à Rabat 2026 — terrasse piscine d\'hôtel moderne surplombant le fleuve Bouregreg et la Kasbah des Oudayas',
@@ -179,7 +185,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Vrais Prix 2026 par Budget',
+      heading: 'Vrais Prix 2027 par Budget',
       paragraphs: ['Rabat offre une gamme de prix vraiment large.'],
       table: {
         caption: 'Prix hébergement Rabat par budget 2026',
@@ -214,6 +220,12 @@ const FR: BlogPost = {
         body: 'Nous organisons des locations avec accueil gratuit à l\'aéroport de Rabat-Salé (RBA) ou Casablanca (CMN) — économique dès MAD 250/jour (23€). Voir notre <a href="/blog/guide-voyage-rabat">Guide Voyage Rabat</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/fr/blog/aeroport-rabat-sale-centre-ville-taxi-bus-tram/">aéroport de Rabat vers le centre-ville</a>, <a href="/fr/blog/rabat-fes-en-voiture/">Rabat–Fès en voiture</a>. Sources officielles : <a href="https://whc.unesco.org/fr/list/1401/">UNESCO : Rabat, capitale moderne et ville historique</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quel est le meilleur hôtel où dormir à Rabat ?', answer: 'Fairmont La Marina Rabat Sale et Rabat Marriott Hotel affichent tous deux les notes clients les plus fortes (9+/10). Pour un vrai resort bord de mer, Conrad Rabat Arzana à Harhoura.' },
@@ -235,9 +247,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أين تقيم بالرباط 2026: أفضل الفنادق (سوفيتيل، فيرمونت، أونومو والمزيد)',
-  metaDescription: 'دليل شامل لأفضل الفنادق بالرباط 2026: سوفيتيل جاردان دي روز، فيرمونت لا مارينا، أونومو ترمينوس، كونراد الرباط أرزانة والمزيد. أسعار حقيقية، تقييمات.',
-  title: 'أين تقيم بالرباط 2026: أفضل الفنادق مقارنة',
+  metaTitle: 'أين تقيم بالرباط 2027: أفضل الفنادق (سوفيتيل، فيرمونت، أونومو والمزيد)',
+  metaDescription: 'دليل شامل لأفضل الفنادق بالرباط 2027: سوفيتيل جاردان دي روز، فيرمونت لا مارينا، أونومو ترمينوس، كونراد الرباط أرزانة والمزيد. أسعار حقيقية، تقييمات.',
+  title: 'أين تقيم بالرباط 2027: أفضل الفنادق مقارنة',
   description: 'إجابة سريعة: تضم الرباط حوالي 1,387 فندقاً من عقارات اقتصادية بالمدينة الجديدة لمنتجعات فاخرة بحرية بحرحورة. فيرمونت لا مارينا الرباط سلا يحقق باستمرار أقوى تقييمات الضيوف (8.9-9.4/10).',
   keyword: 'أين تقيم الرباط',
   coverImage: COVER,
@@ -282,7 +294,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار حقيقية 2026 حسب الميزانية',
+      heading: 'أسعار حقيقية 2027 حسب الميزانية',
       paragraphs: ['الرباط تقدم نطاق أسعار واسع فعلاً.'],
       table: {
         caption: 'أسعار إقامة الرباط حسب الميزانية 2026',
@@ -316,6 +328,12 @@ const AR: BlogPost = {
         label: '🚗 استأجر سيارة لرحلتك للرباط',
         body: 'نرتب تأجير سيارات باستقبال مجاني بمطار الرباط-سلا (RBA) أو الدار البيضاء (CMN) — من MAD 250/يوم (23€). راجع <a href="/blog/dalil-safar-ribat">دليل السفر للرباط</a>، أو راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>, <a href="/ar/blog/min-matar-al-ribat-sala-ila-wasat-al-madina/">من مطار الرباط إلى وسط المدينة</a>, <a href="/ar/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>. مصادر رسمية: <a href="https://whc.unesco.org/ar/list/1401/">اليونسكو: الرباط، العاصمة الحديثة والمدينة التاريخية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

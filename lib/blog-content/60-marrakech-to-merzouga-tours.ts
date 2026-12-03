@@ -9,18 +9,18 @@ const COVER = pex(5614643);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Marrakech to Merzouga Tours 2026: 3, 4 & 5 Days Compared, Real Prices',
-  metaDescription: 'Compare Marrakech to Merzouga desert tours 2026: 3-day, 4-day and 5-day itineraries, real prices, what each includes, and how to choose between shared group and private options.',
-  title: 'Marrakech to Merzouga Tours 2026: 3, 4 & 5 Days Compared',
-  description: 'Quick answer: Marrakech to Merzouga tours typically run 3, 4, or 5 days, following the same core route through Ait Ben Haddou and the Dades or Todra Gorges before reaching the Erg Chebbi dunes — the difference between durations is pace, not destinations. This guide compares real 2026 pricing and itineraries so you can pick the right length for your trip.',
+  metaTitle: 'Marrakech to Merzouga Tours 2027: 3, 4 & 5 Days Compared, Real Prices',
+  metaDescription: 'Compare Marrakech to Merzouga desert tours 2027: 3-day, 4-day and 5-day itineraries, real prices, what each includes, and how to choose between shared group and private options.',
+  title: 'Marrakech to Merzouga Tours 2027: 3, 4 & 5 Days Compared',
+  description: 'Quick answer: Marrakech to Merzouga tours typically run 3, 4, or 5 days, following the same core route through Ait Ben Haddou and the Dades or Todra Gorges before reaching the Erg Chebbi dunes — the difference between durations is pace, not destinations. This guide compares real 2027 pricing and itineraries so you can pick the right length for your trip.',
   keyword: 'marrakech to merzouga',
   coverImage: COVER,
   coverAlt: 'Marrakech to Merzouga tour 2026 — 4x4 vehicle driving through the Atlas Mountains toward the Sahara desert',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 12,
-  intro: 'Quick answer: every Marrakech to Merzouga tour follows essentially the same route — Ait Ben Haddou, the Tizi n\'Tichka pass, Dades or Todra Gorges, and the Erg Chebbi dunes for a desert camp night — the real difference between a 3, 4 or 5-day version is how rushed or relaxed the pace feels. This guide compares real 2026 pricing and what each duration actually includes, so you can choose based on your available time rather than guesswork.',
+  intro: 'Quick answer: every Marrakech to Merzouga tour follows essentially the same route — Ait Ben Haddou, the Tizi n\'Tichka pass, Dades or Todra Gorges, and the Erg Chebbi dunes for a desert camp night — the real difference between a 3, 4 or 5-day version is how rushed or relaxed the pace feels. This guide compares real 2027 pricing and what each duration actually includes, so you can choose based on your available time rather than guesswork.',
   sections: [
     {
       heading: 'Marrakech to Merzouga — Duration Comparison',
@@ -76,6 +76,12 @@ const EN: BlogPost = {
         body: 'A Dacia Duster 4x4 handles the mountain passes and desert approaches well — MAD 350/day (€32). Pick up in Marrakech or at Casablanca Airport. See our full <a href="/blog/sahara-desert-morocco-travel-guide">Sahara Desert Travel Guide</a> for self-drive logistics, or message us: <a href="https://wa.me/212634276534">WhatsApp +212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/merzouga-desert-camps-compared/">Merzouga desert camps compared</a>, <a href="/blog/best-time-to-visit-sahara-morocco/">best time to visit the Sahara</a>, <a href="/blog/sahara-desert-morocco-travel-guide/">Sahara desert travel guide</a>. Official sources: <a href="https://whc.unesco.org/en/list/444/">UNESCO: Ksar of Ait-Ben-Haddou</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'How many days do I need for Marrakech to Merzouga?', answer: '3 days is the minimum for a genuine Sahara experience, 4 days offers the best balance of pace and content, and 5 days suits travelers wanting a relaxed trip with extra stops.' },
@@ -93,15 +99,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Excursion Marrakech Merzouga 2026 : 3, 4 & 5 Jours Comparés, Vrais Prix',
-  metaDescription: 'Comparez les circuits désert Marrakech Merzouga 2026 : itinéraires 3, 4 et 5 jours, vrais prix, ce qui est inclus, et comment choisir entre groupe partagé et option privée.',
-  title: 'Excursion Marrakech Merzouga 2026 : 3, 4 & 5 Jours Comparés',
+  metaTitle: 'Excursion Marrakech Merzouga 2027 : 3, 4 & 5 Jours Comparés, Vrais Prix',
+  metaDescription: 'Comparez les circuits désert Marrakech Merzouga 2027 : itinéraires 3, 4 et 5 jours, vrais prix, ce qui est inclus, et comment choisir entre groupe partagé et option privée.',
+  title: 'Excursion Marrakech Merzouga 2027 : 3, 4 & 5 Jours Comparés',
   description: 'Réponse rapide : les circuits Marrakech-Merzouga durent généralement 3, 4 ou 5 jours, suivant le même itinéraire via Ait Ben Haddou et les gorges du Dadès ou Todra avant d\'atteindre les dunes de l\'Erg Chebbi.',
   keyword: 'excursion marrakech merzouga',
   coverImage: COVER,
   coverAlt: 'Excursion Marrakech Merzouga 2026 — véhicule 4x4 traversant l\'Atlas vers le désert du Sahara',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 12,
   intro: 'Réponse rapide : chaque excursion Marrakech-Merzouga suit essentiellement le même itinéraire — Ait Ben Haddou, le col du Tizi n\'Tichka, les gorges du Dadès ou Todra, et les dunes de l\'Erg Chebbi pour une nuit en camp désert.',
@@ -151,6 +157,12 @@ const FR: BlogPost = {
         body: 'Un Dacia Duster 4x4 dès MAD 350/jour (32€). Voir notre <a href="/blog/guide-voyage-sahara-maroc">Guide Voyage Sahara</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/camps-desert-merzouga-compares/">camps du désert de Merzouga comparés</a>, <a href="/fr/blog/meilleure-periode-visiter-sahara-maroc/">meilleure période pour le Sahara</a>, <a href="/fr/blog/guide-voyage-sahara-maroc/">guide du désert du Sahara</a>. Sources officielles : <a href="https://whc.unesco.org/fr/list/444/">UNESCO : ksar d’Aït-Ben-Haddou</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien de jours faut-il de Marrakech à Merzouga ?', answer: '3 jours minimum, 4 jours offre le meilleur équilibre, 5 jours pour un rythme détendu.' },
@@ -167,18 +179,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'رحلة فاخرة من مراكش إلى مرزوقة 2026: جولات خاصة للصحراء، أسعار وتفاصيل',
-  metaDescription: 'أفضل رحلات صحراوية فاخرة من مراكش إلى مرزوقة 2026 للمسافرين من الرياض وجدة ودبي والدوحة والكويت: سائق خاص، سيارة فاخرة، مخيم صحراوي راقٍ، 3-5 أيام، حجز مباشر عبر واتساب.',
-  title: 'رحلة فاخرة من مراكش إلى مرزوقة 2026: جولات خاصة للصحراء مع سائق',
+  metaTitle: 'رحلة فاخرة من مراكش إلى مرزوقة 2027: جولات خاصة للصحراء، أسعار وتفاصيل',
+  metaDescription: 'أفضل رحلات صحراوية فاخرة من مراكش إلى مرزوقة 2027 للمسافرين من الرياض وجدة ودبي والدوحة والكويت: سائق خاص، سيارة فاخرة، مخيم صحراوي راقٍ، 3-5 أيام، حجز مباشر عبر واتساب.',
+  title: 'رحلة فاخرة من مراكش إلى مرزوقة 2027: جولات خاصة للصحراء مع سائق',
   description: 'إجابة سريعة: تستغرق الرحلة الفاخرة من مراكش إلى مرزوقة عادةً 3-5 أيام، عبر آيت بن حدو وممر تيزي نتيشكا ومحاجر دادس أو تودرا وصولاً لكثبان عرق الشبي. للمسافرين القادمين من مطارات الرياض (RUH) وجدة (JED) ودبي (DXB) والدوحة (DOH) والكويت (KWI) عبر مطار الدار البيضاء أو مراكش، هذا الدليل يقارن الخيارات الفاخرة الحقيقية بأسعارها ومحتواها الكامل.',
   keyword: 'رحلة فاخرة مراكش مرزوقة',
   coverImage: COVER,
   coverAlt: 'رحلة فاخرة من مراكش إلى مرزوقة 2026 — سيارة دفع رباعي فاخرة تعبر جبال الأطلس نحو الصحراء الكبرى',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 12,
-  intro: 'إجابة سريعة: تتبع كل رحلة من مراكش إلى مرزوقة نفس المسار الأساسي فعلياً — آيت بن حدو، ممر تيزي نتيشكا، محاجر دادس أو تودرا، وكثبان عرق الشبي لليلة في مخيم صحراوي — والفرق الحقيقي بين نسخة 3 أو 4 أو 5 أيام هو مدى الاسترخاء في الوتيرة. للمسافرين المقيمين بالخليج والقادمين عبر مطارات الرياض أو جدة أو دبي أو أبوظبي أو الدوحة أو الكويت، نقدم هنا مقارنة صادقة بالأسعار الحقيقية لعام 2026 وما تشمله كل رحلة، مع خيارات السيارات الفاخرة والسائق الخاص التي يفضلها معظم زوارنا من دول الخليج.',
+  intro: 'إجابة سريعة: تتبع كل رحلة من مراكش إلى مرزوقة نفس المسار الأساسي فعلياً — آيت بن حدو، ممر تيزي نتيشكا، محاجر دادس أو تودرا، وكثبان عرق الشبي لليلة في مخيم صحراوي — والفرق الحقيقي بين نسخة 3 أو 4 أو 5 أيام هو مدى الاسترخاء في الوتيرة. للمسافرين المقيمين بالخليج والقادمين عبر مطارات الرياض أو جدة أو دبي أو أبوظبي أو الدوحة أو الكويت، نقدم هنا مقارنة صادقة بالأسعار الحقيقية لعام 2027 وما تشمله كل رحلة، مع خيارات السيارات الفاخرة والسائق الخاص التي يفضلها معظم زوارنا من دول الخليج.',
   sections: [
     {
       heading: 'من مراكش إلى مرزوقة — مقارنة المدد',
@@ -233,6 +245,12 @@ const AR: BlogPost = {
         label: '🚗 احجز سيارتك الفاخرة لهذه الرحلة',
         body: 'سيارة دفع رباعي فاخرة (رنج روفر أو مرسيدس GLE) مع سائق محترف تناسب ممرات الجبال ومداخل الصحراء. استلام من مطار مراكش أو الدار البيضاء (CMN) — نستقبل الوافدين من الرياض وجدة والدمام ودبي وأبوظبي والدوحة والكويت. راجع <a href="/blog/dalil-safar-sahara-maghrib">دليل السفر للصحراء الشامل</a>، أو راسلنا مباشرة: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/mukhayamat-sahra-mirzuqa-fakhira/">مقارنة مخيمات مرزوكة</a>, <a href="/ar/blog/afdal-wa9t-lziyarat-sahara-al-maghrib/">أفضل وقت لزيارة الصحراء</a>, <a href="/ar/blog/dalil-safar-sahara-maghrib/">دليل الصحراء</a>. مصادر رسمية: <a href="https://whc.unesco.org/ar/list/444/">اليونسكو: قصر آيت بن حدو</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

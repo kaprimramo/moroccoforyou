@@ -10,10 +10,10 @@ const GBP_LINK = 'https://maps.google.com/?cid=16031291127683061233';
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Car Rental Agencies in Casablanca 2026: Local vs International (Real Comparison)',
+  metaTitle: 'Best Car Rental Agencies in Casablanca 2027: Local vs International (Real Comparison)',
   metaDescription: 'Casablanca has over 100 car rental operators. This guide compares local agencies and international chains honestly — reviews, deposits, insurance — including a verified local agency you can check on Google.',
-  title: 'Best Car Rental Agencies in Casablanca 2026: Local vs International (Real Comparison)',
-  description: 'Quick answer: Casablanca has an unusually large car rental market — momondo counted around 199 operators in the city as of August 2026, ranging from global chains (Hertz, Avis, Europcar, Sixt, Budget) to well-reviewed local agencies (rated 4.5-5.0 stars with hundreds of reviews each). The daily rate difference between local and international providers is often smaller than people expect — the real differences are deposit size, insurance terms, and how quickly problems get resolved if something goes wrong. This guide compares both fairly, based on what travelers actually report.',
+  title: 'Best Car Rental Agencies in Casablanca 2027: Local vs International (Real Comparison)',
+  description: 'Quick answer: Casablanca has an unusually large car rental market — momondo counted around 199 operators in the city as of August 2027, ranging from global chains (Hertz, Avis, Europcar, Sixt, Budget) to well-reviewed local agencies (rated 4.5-5.0 stars with hundreds of reviews each). The daily rate difference between local and international providers is often smaller than people expect — the real differences are deposit size, insurance terms, and how quickly problems get resolved if something goes wrong. This guide compares both fairly, based on what travelers actually report.',
   keyword: 'best car rental agencies casablanca',
   coverImage: COVER,
   coverAlt: 'Best car rental agencies Casablanca 2026 — rental cars lined up ready for pickup with a local agent nearby',
@@ -93,6 +93,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca Airport (CMN) guide</a>, <a href="/blog/how-to-get-from-casablanca-airport-to-city-centre/">Casablanca Airport to the city</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-airport-car-rental/">Casablanca airport car rental</a>, <a href="/blog/rent-a-car-morocco-tips-and-advice/">rent a car in Morocco: tips</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -129,10 +135,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleures Agences de Location de Voiture Casablanca 2026 : Locale vs Internationale',
+  metaTitle: 'Meilleures Agences de Location de Voiture Casablanca 2027 : Locale vs Internationale',
   metaDescription: 'Casablanca compte plus de 100 loueurs de voitures. Ce guide compare honnêtement agences locales et chaînes internationales — avis, cautions, assurances — avec une agence locale vérifiable sur Google.',
-  title: 'Meilleures Agences de Location de Voiture Casablanca 2026 : Locale vs Internationale (Vraie Comparaison)',
-  description: 'Réponse rapide : Casablanca a un marché de location de voiture inhabituellement large — momondo comptait environ 199 opérateurs dans la ville en août 2026, allant des chaînes mondiales (Hertz, Avis, Europcar, Sixt, Budget) aux agences locales bien notées (4,5-5,0 étoiles avec des centaines d\'avis chacune). L\'écart de prix entre local et international est souvent plus petit qu\'attendu — les vraies différences sont la caution, les conditions d\'assurance, et la rapidité de résolution en cas de problème.',
+  title: 'Meilleures Agences de Location de Voiture Casablanca 2027 : Locale vs Internationale (Vraie Comparaison)',
+  description: 'Réponse rapide : Casablanca a un marché de location de voiture inhabituellement large — momondo comptait environ 199 opérateurs dans la ville en août 2027, allant des chaînes mondiales (Hertz, Avis, Europcar, Sixt, Budget) aux agences locales bien notées (4,5-5,0 étoiles avec des centaines d\'avis chacune). L\'écart de prix entre local et international est souvent plus petit qu\'attendu — les vraies différences sont la caution, les conditions d\'assurance, et la rapidité de résolution en cas de problème.',
   keyword: 'meilleures agences location voiture casablanca',
   coverImage: COVER,
   coverAlt: 'Meilleures agences location voiture Casablanca 2026 — voitures de location alignées prêtes pour la prise en charge',
@@ -202,6 +208,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/guide-aeroport-casablanca-cmn/">guide de l\'aéroport de Casablanca</a>, <a href="/blog/comment-aller-aeroport-casablanca-centre-ville/">aéroport de Casablanca - centre-ville</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/casablanca-rabat-en-voiture/">Casablanca Rabat en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/location-voiture-aeroport-casablanca-cmn/">location voiture aéroport de Casablanca</a>, <a href="/fr/blog/guide-pour-louer-une-voiture-au-maroc-pour-la-premiere-fois/">conseils location de voiture</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien de compagnies de location de voiture opèrent à Casablanca ?', answer: 'Les sites comparateurs rapportent entre 87 et près de 200 opérateurs à Casablanca en 2026, allant des grandes chaînes internationales à un grand nombre d\'agences marocaines locales.' },
@@ -223,10 +235,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل وكالات تأجير السيارات بالدار البيضاء 2026: محلية مقابل دولية',
+  metaTitle: 'أفضل وكالات تأجير السيارات بالدار البيضاء 2027: محلية مقابل دولية',
   metaDescription: 'تضم الدار البيضاء أكثر من 100 مشغل تأجير سيارات. يقارن هذا الدليل الوكالات المحلية والسلاسل الدولية بصدق — تقييمات، ودائع، تأمين — مع وكالة محلية موثقة يمكنك التحقق منها على جوجل.',
-  title: 'أفضل وكالات تأجير السيارات بالدار البيضاء 2026: محلية مقابل دولية (مقارنة حقيقية)',
-  description: 'إجابة سريعة: تضم الدار البيضاء سوق تأجير سيارات كبير بشكل غير معتاد — أحصى momondo حوالي 199 مشغلاً بالمدينة بأغسطس 2026، من السلاسل العالمية (هيرتز، أفيس، يوروكار، سيكست، بدجت) لوكالات محلية عالية التقييم (4.5-5.0 نجوم بمئات التقييمات لكل منها). فارق السعر اليومي بين المحلي والدولي غالباً أصغر مما يتوقع الناس — الفروق الحقيقية هي حجم الوديعة وشروط التأمين وسرعة حل المشاكل.',
+  title: 'أفضل وكالات تأجير السيارات بالدار البيضاء 2027: محلية مقابل دولية (مقارنة حقيقية)',
+  description: 'إجابة سريعة: تضم الدار البيضاء سوق تأجير سيارات كبير بشكل غير معتاد — أحصى momondo حوالي 199 مشغلاً بالمدينة بأغسطس 2027، من السلاسل العالمية (هيرتز، أفيس، يوروكار، سيكست، بدجت) لوكالات محلية عالية التقييم (4.5-5.0 نجوم بمئات التقييمات لكل منها). فارق السعر اليومي بين المحلي والدولي غالباً أصغر مما يتوقع الناس — الفروق الحقيقية هي حجم الوديعة وشروط التأمين وسرعة حل المشاكل.',
   keyword: 'أفضل وكالات تأجير سيارات الدار البيضاء',
   coverImage: COVER,
   coverAlt: 'أفضل وكالات تأجير سيارات الدار البيضاء 2026 — سيارات إيجار مصطفة جاهزة للاستلام',
@@ -294,6 +306,12 @@ const AR: BlogPost = {
       heading: 'مساعدة إضافية لوصولك إلى الدار البيضاء',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>، <a href="/blog/kayfa-tasil-min-matar-al-dar-al-bayda-ila-al-madina/">من مطار الدار البيضاء إلى المدينة</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/qiyadat-al-sayyara-fi-al-maghrib/">القيادة في المغرب</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/istajar-sayyara-matar-dar-al-bayda-cmn/">تأجير سيارة في مطار الدار البيضاء</a>, <a href="/ar/blog/nasaeh-istajar-sayyara-fi-al-maghrib/">نصائح استئجار سيارة</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

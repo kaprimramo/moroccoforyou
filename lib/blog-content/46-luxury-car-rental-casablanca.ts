@@ -9,10 +9,10 @@ const COVER = pex(12997736);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Luxury Car Rental Casablanca 2026 — Mercedes, BMW & Range Rover from €89/day',
-  metaDescription: 'Rent a luxury car in Casablanca: Mercedes E-Class, BMW 5 Series, Range Rover and Audi from €89/day. Free airport delivery at CMN, transparent pricing, no hidden fees. Compare real 2026 prices before you book.',
-  title: 'Luxury Car Rental Casablanca 2026: Mercedes, BMW & Range Rover — Real Prices & Honest Guide',
-  description: 'Everything you need to know about renting a luxury or prestige car at Casablanca Airport or in the city: real 2026 prices for Mercedes, BMW, Audi and Range Rover, what "luxury" actually means at Moroccan rental agencies, requirements, insurance, and how to avoid the markup that catches most first-time renters.',
+  metaTitle: 'Luxury Car Rental Casablanca 2027 — Mercedes, BMW & Range Rover from €89/day',
+  metaDescription: 'Rent a luxury car in Casablanca: Mercedes E-Class, BMW 5 Series, Range Rover and Audi from €89/day. Free airport delivery at CMN, transparent pricing, no hidden fees. Compare real 2027 prices before you book.',
+  title: 'Luxury Car Rental Casablanca 2027: Mercedes, BMW & Range Rover — Real Prices & Honest Guide',
+  description: 'Everything you need to know about renting a luxury or prestige car at Casablanca Airport or in the city: real 2027 prices for Mercedes, BMW, Audi and Range Rover, what "luxury" actually means at Moroccan rental agencies, requirements, insurance, and how to avoid the markup that catches most first-time renters.',
   keyword: 'luxury car rental casablanca',
   coverImage: COVER,
   coverAlt: 'Luxury car rental Casablanca 2026 — Mercedes-Benz E-Class sedan parked at Casablanca Mohammed V Airport arrivals',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Car Rental Specialist',
   readingMinutes: 12,
-  intro: 'Casablanca is Morocco\'s business capital, and a growing number of travelers arrive needing a car that matches the occasion — a client meeting, a wedding, a milestone trip, or simply a more comfortable way to handle Morocco\'s motorways. Our Casablanca-based team now partners with a dedicated luxury fleet agency to offer prestige vehicles alongside our standard economy and 4x4 rentals. This guide covers exactly what "luxury car rental" means in Casablanca in 2026, what it actually costs, and the details most listings leave out.',
+  intro: 'Quick answer: Casablanca is Morocco\'s business capital, and a growing number of travelers arrive needing a car that matches the occasion — a client meeting, a wedding, a milestone trip, or simply a more comfortable way to handle Morocco\'s motorways. Our Casablanca-based team now partners with a dedicated luxury fleet agency to offer prestige vehicles alongside our standard economy and 4x4 rentals. This guide covers exactly what "luxury car rental" means in Casablanca in 2027, what it actually costs, and the details most listings leave out.',
   sections: [
     {
       heading: 'What Counts as a Luxury Car Rental in Casablanca?',
@@ -30,7 +30,7 @@ const EN: BlogPost = {
       ],
     },
     {
-      heading: 'Real Luxury Car Rental Prices in Casablanca 2026',
+      heading: 'Real Luxury Car Rental Prices in Casablanca 2027',
       paragraphs: [
         'Prices vary significantly by agency, model and season. Here is an honest range based on current Casablanca market rates across multiple providers.',
       ],
@@ -140,6 +140,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca Airport (CMN) guide</a>, <a href="/blog/how-to-get-from-casablanca-airport-to-city-centre/">Casablanca Airport to the city</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-airport-car-rental/">Casablanca airport car rental</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -176,10 +182,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture de Luxe Casablanca 2026 — Mercedes, BMW & Range Rover des 89€/jour',
+  metaTitle: 'Location Voiture de Luxe Casablanca 2027 — Mercedes, BMW & Range Rover des 89€/jour',
   metaDescription: 'Louez une voiture de luxe a Casablanca : Mercedes Classe E, BMW Serie 5, Range Rover et Audi des 89 EUR/jour. Livraison gratuite a l\'aeroport CMN, tarifs transparents, sans frais caches.',
-  title: 'Location Voiture de Luxe Casablanca 2026 : Mercedes, BMW & Range Rover — Vrais Prix et Guide Honnete',
-  description: 'Tout savoir sur la location de voiture de luxe ou prestige a l\'aeroport de Casablanca ou en ville : vrais prix 2026 pour Mercedes, BMW, Audi et Range Rover, ce que "luxe" signifie vraiment chez les agences marocaines, conditions requises, assurance, et comment eviter les majorations qui piegent la plupart des premiers locataires.',
+  title: 'Location Voiture de Luxe Casablanca 2027 : Mercedes, BMW & Range Rover — Vrais Prix et Guide Honnete',
+  description: 'Tout savoir sur la location de voiture de luxe ou prestige a l\'aeroport de Casablanca ou en ville : vrais prix 2027 pour Mercedes, BMW, Audi et Range Rover, ce que "luxe" signifie vraiment chez les agences marocaines, conditions requises, assurance, et comment eviter les majorations qui piegent la plupart des premiers locataires.',
   keyword: 'location voiture de luxe casablanca',
   coverImage: COVER,
   coverAlt: 'Location voiture de luxe Casablanca 2026 — berline Mercedes-Benz Classe E garee aux arrivees de l\'aeroport Mohammed V',
@@ -187,7 +193,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Specialiste Location Voiture Casablanca',
   readingMinutes: 12,
-  intro: 'Casablanca est la capitale economique du Maroc, et un nombre croissant de voyageurs arrivent en ayant besoin d\'une voiture a la hauteur de l\'occasion — un rendez-vous client, un mariage, un voyage marquant, ou simplement un moyen plus confortable de parcourir les autoroutes marocaines. Notre equipe casablancaise s\'associe desormais avec une agence de flotte de luxe dediee pour proposer des vehicules prestige aux cotes de nos locations economiques et 4x4 standards. Ce guide couvre exactement ce que signifie "location de voiture de luxe" a Casablanca en 2026.',
+  intro: 'Réponse rapide : Casablanca est la capitale economique du Maroc, et un nombre croissant de voyageurs arrivent en ayant besoin d\'une voiture a la hauteur de l\'occasion — un rendez-vous client, un mariage, un voyage marquant, ou simplement un moyen plus confortable de parcourir les autoroutes marocaines. Notre equipe casablancaise s\'associe desormais avec une agence de flotte de luxe dediee pour proposer des vehicules prestige aux cotes de nos locations economiques et 4x4 standards. Ce guide couvre exactement ce que signifie "location de voiture de luxe" a Casablanca en 2027.',
   sections: [
     {
       heading: 'Qu\'est-ce qui Compte Comme Location de Luxe a Casablanca ?',
@@ -197,7 +203,7 @@ const FR: BlogPost = {
       ],
     },
     {
-      heading: 'Vrais Prix de Location Voiture de Luxe a Casablanca 2026',
+      heading: 'Vrais Prix de Location Voiture de Luxe a Casablanca 2027',
       paragraphs: ['Les prix varient significativement selon l\'agence, le modele et la saison. Voici une fourchette honnete basee sur les tarifs actuels du marche casablancais.'],
       table: {
         caption: 'Prix location voiture de luxe Casablanca 2026',
@@ -294,6 +300,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/guide-aeroport-casablanca-cmn/">guide de l\'aéroport de Casablanca</a>, <a href="/blog/comment-aller-aeroport-casablanca-centre-ville/">aéroport de Casablanca - centre-ville</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/casablanca-rabat-en-voiture/">Casablanca Rabat en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/location-voiture-aeroport-casablanca-cmn/">location voiture aéroport de Casablanca</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coute la location d\'une voiture de luxe a Casablanca ?', answer: 'Les berlines premium (Mercedes Classe C, Audi A4) demarrent vers 89-150€/jour. Les berlines executive (Classe E, Serie 5) coutent 148-220€/jour. Les SUV de luxe (Range Rover, GLE) coutent 196-320€/jour. Les modeles ultra-luxe (Porsche, Bentley) demarrent a 400€/jour.' },
@@ -315,10 +327,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'استئجار سيارة فاخرة الدار البيضاء 2026 — مرسيدس، BMW ورنج روفر من 89€/يوم',
+  metaTitle: 'استئجار سيارة فاخرة الدار البيضاء 2027 — مرسيدس، BMW ورنج روفر من 89€/يوم',
   metaDescription: 'استأجر سيارة فاخرة في الدار البيضاء: مرسيدس الفئة E، BMW الفئة 5، رنج روفر وأودي من 89€/يوم. توصيل مجاني لمطار CMN، أسعار شفافة، بلا رسوم خفية.',
-  title: 'استئجار سيارة فاخرة الدار البيضاء 2026: مرسيدس، BMW ورنج روفر — أسعار حقيقية ودليل صادق',
-  description: 'كل ما تحتاج معرفته عن استئجار سيارة فاخرة في مطار الدار البيضاء أو المدينة: أسعار 2026 الحقيقية لمرسيدس وBMW وأودي ورنج روفر، ماذا يعني "الفخامة" فعلاً عند الوكالات المغربية، المتطلبات، التأمين، وكيف تتجنب الرسوم الإضافية.',
+  title: 'استئجار سيارة فاخرة الدار البيضاء 2027: مرسيدس، BMW ورنج روفر — أسعار حقيقية ودليل صادق',
+  description: 'كل ما تحتاج معرفته عن استئجار سيارة فاخرة في مطار الدار البيضاء أو المدينة: أسعار 2027 الحقيقية لمرسيدس وBMW وأودي ورنج روفر، ماذا يعني "الفخامة" فعلاً عند الوكالات المغربية، المتطلبات، التأمين، وكيف تتجنب الرسوم الإضافية.',
   keyword: 'استئجار سيارة فاخرة الدار البيضاء',
   coverImage: COVER,
   coverAlt: 'استئجار سيارة فاخرة الدار البيضاء 2026 — سيارة مرسيدس-بنز الفئة E في صالة وصول مطار محمد الخامس',
@@ -326,7 +338,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — متخصص تأجير السيارات بالدار البيضاء',
   readingMinutes: 12,
-  intro: 'الدار البيضاء هي العاصمة الاقتصادية للمغرب، وعدد متزايد من المسافرين يصلون بحاجة لسيارة تناسب المناسبة — اجتماع عمل، حفل زفاف، رحلة مميزة، أو ببساطة طريقة أكثر راحة لقطع الطرق السريعة المغربية. فريقنا المقيم في الدار البيضاء يتشارك الآن مع وكالة أسطول فاخر مخصصة لتقديم سيارات مرموقة إلى جانب تأجيراتنا الاقتصادية والدفع الرباعي القياسية. يغطي هذا الدليل بالضبط ما يعنيه "استئجار سيارة فاخرة" في الدار البيضاء 2026.',
+  intro: 'الإجابة المختصرة: الدار البيضاء هي العاصمة الاقتصادية للمغرب، وعدد متزايد من المسافرين يصلون بحاجة لسيارة تناسب المناسبة — اجتماع عمل، حفل زفاف، رحلة مميزة، أو ببساطة طريقة أكثر راحة لقطع الطرق السريعة المغربية. فريقنا المقيم في الدار البيضاء يتشارك الآن مع وكالة أسطول فاخر مخصصة لتقديم سيارات مرموقة إلى جانب تأجيراتنا الاقتصادية والدفع الرباعي القياسية. يغطي هذا الدليل بالضبط ما يعنيه "استئجار سيارة فاخرة" في الدار البيضاء 2027.',
   sections: [
     {
       heading: 'ما الذي يُحسب كاستئجار سيارة فاخرة في الدار البيضاء؟',
@@ -336,7 +348,7 @@ const AR: BlogPost = {
       ],
     },
     {
-      heading: 'أسعار استئجار السيارات الفاخرة الحقيقية بالدار البيضاء 2026',
+      heading: 'أسعار استئجار السيارات الفاخرة الحقيقية بالدار البيضاء 2027',
       paragraphs: ['الأسعار تتفاوت بشكل كبير حسب الوكالة والموديل والموسم. إليك نطاقاً صادقاً بناءً على أسعار السوق الحالية.'],
       table: {
         caption: 'أسعار استئجار السيارات الفاخرة بالدار البيضاء 2026',
@@ -431,6 +443,12 @@ const AR: BlogPost = {
       heading: 'مساعدة إضافية لوصولك إلى الدار البيضاء',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>، <a href="/blog/kayfa-tasil-min-matar-al-dar-al-bayda-ila-al-madina/">من مطار الدار البيضاء إلى المدينة</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/qiyadat-al-sayyara-fi-al-maghrib/">القيادة في المغرب</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/istajar-sayyara-matar-dar-al-bayda-cmn/">تأجير سيارة في مطار الدار البيضاء</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

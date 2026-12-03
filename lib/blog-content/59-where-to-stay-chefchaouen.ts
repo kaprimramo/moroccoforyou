@@ -9,18 +9,18 @@ const COVER = pex(18487344);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Chefchaouen 2026: Best Riads & Hotels (Dar Jasmine, Casa Hassan & More)',
-  metaDescription: 'Complete guide to the best riads and hotels in Chefchaouen 2026: Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen and more. Real prices from $56-223/night, ratings, and which area of the Blue City to pick.',
-  title: 'Where to Stay in Chefchaouen 2026: Best Riads & Hotels Compared',
-  description: 'Quick answer: Chefchaouen\'s best riads cluster around three spots — Ras El Ma (near the waterfall, hilltop views, a short walk from the centre), the Old Medina (steps from Plaza Uta el-Hammam), and the quieter Andalusian Quarter. This guide compares the top-rated options — Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen and more — with real 2026 prices, ratings, and honest notes on what each is actually like to stay at, written for travelers planning their Blue City trip.',
+  metaTitle: 'Where to Stay in Chefchaouen 2027: Best Riads & Hotels (Dar Jasmine, Casa Hassan & More)',
+  metaDescription: 'Complete guide to the best riads and hotels in Chefchaouen 2027: Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen and more. Real prices from $56-223/night, ratings, and which area of the Blue City to pick.',
+  title: 'Where to Stay in Chefchaouen 2027: Best Riads & Hotels Compared',
+  description: 'Quick answer: Chefchaouen\'s best riads cluster around three spots — Ras El Ma (near the waterfall, hilltop views, a short walk from the centre), the Old Medina (steps from Plaza Uta el-Hammam), and the quieter Andalusian Quarter. This guide compares the top-rated options — Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen and more — with real 2027 prices, ratings, and honest notes on what each is actually like to stay at, written for travelers planning their Blue City trip.',
   keyword: 'where to stay chefchaouen',
   coverImage: COVER,
   coverAlt: 'Where to stay in Chefchaouen 2026 — traditional blue riad courtyard with terracotta tiles and blue-painted walls',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 14,
-  intro: 'Quick answer: Chefchaouen has around 55+ hotels and riads packed into a compact blue-washed medina, and where you stay genuinely shapes the trip — a hillside riad near Ras El Ma delivers panoramic views and a short climb, while a medina-centre guesthouse puts you steps from Plaza Uta el-Hammam and the best photo streets. This guide covers the top-rated, most-searched properties in Chefchaouen — real 2026 prices, what guests consistently say, and which type of traveler each suits — so you can book with confidence rather than scrolling endless listings.',
+  intro: 'Quick answer: Chefchaouen has around 55+ hotels and riads packed into a compact blue-washed medina, and where you stay genuinely shapes the trip — a hillside riad near Ras El Ma delivers panoramic views and a short climb, while a medina-centre guesthouse puts you steps from Plaza Uta el-Hammam and the best photo streets. This guide covers the top-rated, most-searched properties in Chefchaouen — real 2027 prices, what guests consistently say, and which type of traveler each suits — so you can book with confidence rather than scrolling endless listings.',
   sections: [
     {
       heading: 'Chefchaouen Accommodation Areas — Quick Overview',
@@ -61,7 +61,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Real 2026 Prices by Budget',
+      heading: 'Real 2027 Prices by Budget',
       paragraphs: [
         'Chefchaouen remains one of Morocco\'s better-value destinations for accommodation compared to Marrakech or Fes.',
       ],
@@ -108,6 +108,12 @@ const EN: BlogPost = {
         body: 'If you\'re combining Chefchaouen with a wider Morocco road trip, we arrange rental cars with free meet & greet at Casablanca or Tangier Airport — economy from MAD 250/day (€23). See our <a href="/blog/chefchaouen-travel-guide">Chefchaouen Travel Guide</a> for what to see, or message us on WhatsApp to arrange pickup: <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/blog/rabat-to-chefchaouen-by-car/">Rabat to Chefchaouen by car</a>, <a href="/blog/tangier-travel-guide/">Tangier travel guide</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -144,18 +150,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Chefchaouen 2026 : Meilleurs Riads & Hôtels (Dar Jasmine, Casa Hassan)',
-  metaDescription: 'Guide complet des meilleurs riads et hôtels à Chefchaouen 2026 : Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen et plus. Vrais prix dès 46-223$/nuit, notes, et quel quartier de la Ville Bleue choisir.',
-  title: 'Où Dormir à Chefchaouen 2026 : Meilleurs Riads & Hôtels Comparés',
-  description: 'Réponse rapide : les meilleurs riads de Chefchaouen se regroupent autour de trois zones — Ras El Ma (près de la cascade, vues en hauteur), la Médina Ancienne (à quelques pas de la Place Uta el-Hammam), et le quartier andalou plus calme. Ce guide compare les options les mieux notées — Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen et plus — avec vrais prix 2026, notes, et avis honnêtes sur chacune.',
+  metaTitle: 'Où Dormir à Chefchaouen 2027 : Meilleurs Riads & Hôtels (Dar Jasmine, Casa Hassan)',
+  metaDescription: 'Guide complet des meilleurs riads et hôtels à Chefchaouen 2027 : Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen et plus. Vrais prix dès 46-223$/nuit, notes, et quel quartier de la Ville Bleue choisir.',
+  title: 'Où Dormir à Chefchaouen 2027 : Meilleurs Riads & Hôtels Comparés',
+  description: 'Réponse rapide : les meilleurs riads de Chefchaouen se regroupent autour de trois zones — Ras El Ma (près de la cascade, vues en hauteur), la Médina Ancienne (à quelques pas de la Place Uta el-Hammam), et le quartier andalou plus calme. Ce guide compare les options les mieux notées — Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen et plus — avec vrais prix 2027, notes, et avis honnêtes sur chacune.',
   keyword: 'où dormir chefchaouen',
   coverImage: COVER,
   coverAlt: 'Où dormir à Chefchaouen 2026 — cour de riad traditionnel bleu avec carreaux terracotta et murs peints en bleu',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 14,
-  intro: 'Réponse rapide : Chefchaouen compte environ 55+ hôtels et riads dans une médina bleue compacte, et l\'endroit où vous dormez façonne vraiment le voyage — un riad de colline près de Ras El Ma offre des vues panoramiques et une montée, tandis qu\'une maison d\'hôtes centre-médina vous place à quelques pas de la Place Uta el-Hammam et des meilleures rues photo. Ce guide couvre les propriétés les mieux notées et les plus recherchées à Chefchaouen — vrais prix 2026, ce que disent constamment les voyageurs, et quel type de voyageur convient à chacune.',
+  intro: 'Réponse rapide : Chefchaouen compte environ 55+ hôtels et riads dans une médina bleue compacte, et l\'endroit où vous dormez façonne vraiment le voyage — un riad de colline près de Ras El Ma offre des vues panoramiques et une montée, tandis qu\'une maison d\'hôtes centre-médina vous place à quelques pas de la Place Uta el-Hammam et des meilleures rues photo. Ce guide couvre les propriétés les mieux notées et les plus recherchées à Chefchaouen — vrais prix 2027, ce que disent constamment les voyageurs, et quel type de voyageur convient à chacune.',
   sections: [
     {
       heading: 'Zones d\'Hébergement à Chefchaouen — Aperçu Rapide',
@@ -192,7 +198,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Vrais Prix 2026 par Budget',
+      heading: 'Vrais Prix 2027 par Budget',
       paragraphs: ['Chefchaouen reste l\'une des destinations les plus abordables du Maroc pour l\'hébergement comparé à Marrakech ou Fès.'],
       table: {
         caption: 'Prix hébergement Chefchaouen par budget 2026',
@@ -231,6 +237,12 @@ const FR: BlogPost = {
         body: 'Si vous combinez Chefchaouen avec un road trip plus large au Maroc, nous organisons des locations avec accueil gratuit à l\'aéroport de Casablanca ou Tanger — économique dès MAD 250/jour (23€). Voir notre <a href="/blog/guide-voyage-chefchaouen">Guide Voyage Chefchaouen</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/fr/blog/rabat-chefchaouen-en-voiture/">Rabat–Chefchaouen en voiture</a>, <a href="/fr/blog/guide-voyage-tanger/">guide de Tanger</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quel est le meilleur riad où dormir à Chefchaouen ?', answer: 'Casa Sabila est la propriété la plus haute et constamment notée de Chefchaouen (4,8/5 sur 320+ avis), louée pour son hospitalité authentique, dès environ 46-67$/nuit.' },
@@ -252,18 +264,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أين تقيم بشفشاون 2026: أفضل الرياضات والفنادق',
-  metaDescription: 'دليل شامل لأفضل الرياضات والفنادق بشفشاون 2026: دار جاسمين، كازا سابيلا، كازا حسن، دار الشاون والمزيد. أسعار حقيقية، تقييمات، وأي حي من المدينة الزرقاء تختار.',
-  title: 'أين تقيم بشفشاون 2026: أفضل الرياضات والفنادق مقارنة',
-  description: 'إجابة سريعة: أفضل رياضات شفشاون تتجمع حول ثلاثة مواقع — رأس الماء (قرب الشلال، إطلالات مرتفعة)، المدينة العتيقة القديمة (خطوات من ساحة أوطة الحمام)، والحي الأندلسي الأهدأ. يقارن هذا الدليل أفضل الخيارات تقييماً — دار جاسمين وكازا سابيلا وكازا حسن ودار الشاون والمزيد — بأسعار حقيقية 2026 وتقييمات وملاحظات صادقة.',
+  metaTitle: 'أين تقيم بشفشاون 2027: أفضل الرياضات والفنادق',
+  metaDescription: 'دليل شامل لأفضل الرياضات والفنادق بشفشاون 2027: دار جاسمين، كازا سابيلا، كازا حسن، دار الشاون والمزيد. أسعار حقيقية، تقييمات، وأي حي من المدينة الزرقاء تختار.',
+  title: 'أين تقيم بشفشاون 2027: أفضل الرياضات والفنادق مقارنة',
+  description: 'إجابة سريعة: أفضل رياضات شفشاون تتجمع حول ثلاثة مواقع — رأس الماء (قرب الشلال، إطلالات مرتفعة)، المدينة العتيقة القديمة (خطوات من ساحة أوطة الحمام)، والحي الأندلسي الأهدأ. يقارن هذا الدليل أفضل الخيارات تقييماً — دار جاسمين وكازا سابيلا وكازا حسن ودار الشاون والمزيد — بأسعار حقيقية 2027 وتقييمات وملاحظات صادقة.',
   keyword: 'أين تقيم شفشاون',
   coverImage: COVER,
   coverAlt: 'أين تقيم بشفشاون 2026 — فناء رياض أزرق تقليدي ببلاط تراكوتا وجدران مطلية بالأزرق',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 14,
-  intro: 'إجابة سريعة: تضم شفشاون حوالي 55+ فندقاً ورياضاً بمدينة عتيقة زرقاء مدمجة، ومكان إقامتك يشكل الرحلة فعلاً — رياض على تل قرب رأس الماء يقدم إطلالات بانورامية وصعوداً، بينما دار ضيافة بوسط المدينة العتيقة يضعك خطوات من ساحة أوطة الحمام. يغطي هذا الدليل أعلى العقارات تقييماً وبحثاً بشفشاون — أسعار حقيقية 2026 وما يقوله الضيوف باستمرار.',
+  intro: 'إجابة سريعة: تضم شفشاون حوالي 55+ فندقاً ورياضاً بمدينة عتيقة زرقاء مدمجة، ومكان إقامتك يشكل الرحلة فعلاً — رياض على تل قرب رأس الماء يقدم إطلالات بانورامية وصعوداً، بينما دار ضيافة بوسط المدينة العتيقة يضعك خطوات من ساحة أوطة الحمام. يغطي هذا الدليل أعلى العقارات تقييماً وبحثاً بشفشاون — أسعار حقيقية 2027 وما يقوله الضيوف باستمرار.',
   sections: [
     {
       heading: 'مناطق الإقامة بشفشاون — نظرة سريعة',
@@ -299,7 +311,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار حقيقية 2026 حسب الميزانية',
+      heading: 'أسعار حقيقية 2027 حسب الميزانية',
       paragraphs: ['تبقى شفشاون من أكثر وجهات المغرب قيمةً للإقامة مقارنة بمراكش أو فاس.'],
       table: {
         caption: 'أسعار إقامة شفشاون حسب الميزانية 2026',
@@ -337,6 +349,12 @@ const AR: BlogPost = {
         label: '🚗 استأجر سيارة لرحلتك لشفشاون',
         body: 'إذا كنت تجمع شفشاون مع رحلة برية أوسع بالمغرب، نرتب تأجير سيارات باستقبال مجاني بمطار الدار البيضاء أو طنجة — اقتصادية من MAD 250/يوم (23€). راجع <a href="/blog/dalil-safar-shafshawan">دليل السفر لشفشاون</a>، أو واتساب: <a href="https://wa.me/212634276534">212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-shafshawan/">دليل شفشاون</a>, <a href="/ar/blog/min-al-ribat-ila-shafshawan-bis-sayyara/">من الرباط إلى شفشاون بالسيارة</a>, <a href="/ar/blog/dalil-safar-tanja/">دليل طنجة</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

@@ -16,9 +16,9 @@ const COVER = pex(3586911);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'How to Get from Casablanca to Chefchaouen (2026 Ultimate Guide)',
+  metaTitle: 'How to Get from Casablanca to Chefchaouen (2027 Ultimate Guide)',
   metaDescription: 'Planning a trip from Casablanca to Chefchaouen? Discover the 4 best travel options, drive distance, travel times, costs, and why renting a car is the ultimate freedom.',
-  title: 'How to Get from Casablanca to Chefchaouen: The Ultimate 2026 Road Guide (Trains, Buses, Taxis & Car Rentals)',
+  title: 'How to Get from Casablanca to Chefchaouen: The Ultimate 2027 Road Guide (Trains, Buses, Taxis & Car Rentals)',
   description: 'The most comprehensive, data-driven guide on traveling from Casablanca to the Blue City. Learn about hidden road hazards, driving times, costs, and stress-free transport solutions.',
   keyword: 'how to get from casablanca to chefchaouen',
   coverImage: COVER,
@@ -27,7 +27,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Logistics Team',
   readingMinutes: 18,
-  intro: 'So, you just landed at Casablanca Mohammed V International Airport (CMN), and your number one dream is to see the magical, blue-washed streets of Chefchaouen hidden deep in the Rif Mountains. But here is the immediate logistical reality check: Chefchaouen does not have an airport, nor does it have a train station. Traveling from Casablanca to Chefchaouen requires crossing roughly 340 kilometers of changing terrain—moving from high-speed coastal highways to winding, narrow mountain passes. For international tourists, navigating this route can quickly turn into a headache if you rely on rigid public transport schedules. In this definitive 2026 guide, we break down all 4 transportation methods, compare real costs, outline exact drive distances, and show you how moroccoforyou.com can deliver a zero-deposit rental car right to your arrival terminal so you can take control of your Moroccan road trip.',
+  intro: 'Quick answer: So, you just landed at Casablanca Mohammed V International Airport (CMN), and your number one dream is to see the magical, blue-washed streets of Chefchaouen hidden deep in the Rif Mountains. But here is the immediate logistical reality check: Chefchaouen does not have an airport, nor does it have a train station. Traveling from Casablanca to Chefchaouen requires crossing roughly 340 kilometers of changing terrain—moving from high-speed coastal highways to winding, narrow mountain passes. For international tourists, navigating this route can quickly turn into a headache if you rely on rigid public transport schedules. In this definitive 2027 guide, we break down all 4 transportation methods, compare real costs, outline exact drive distances, and show you how moroccoforyou.com can deliver a zero-deposit rental car right to your arrival terminal so you can take control of your Moroccan road trip.',
   sections: [
     {
       heading: 'The Geographical Breakdown: Distance, Time & Route Map',
@@ -51,7 +51,7 @@ const EN: BlogPost = {
       ],
     },
     {
-      heading: '2026 Cost & Logistics Comparison Matrix',
+      heading: '2027 Cost & Logistics Comparison Matrix',
       paragraphs: [
         'To help you make an analytical decision, our logistics team has compiled the baseline pricing, transit duration, and convenience scores for a standard group of two travelers.',
       ],
@@ -112,6 +112,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-to-chefchaouen-by-car/">Rabat to Chefchaouen by car</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/blog/where-to-stay-chefchaouen-best-riads/">where to stay in Chefchaouen</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -147,9 +153,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Comment aller de Casablanca à Chefchaouen (Guide Routier 2026)',
+  metaTitle: 'Comment aller de Casablanca à Chefchaouen (Guide Routier 2027)',
   metaDescription: 'Vous planifiez un trajet entre Casablanca et Chefchaouen ? Découvrez les 4 options de transport, la distance réelle, le temps de route et pourquoi louer une voiture offre la liberté totale.',
-  title: 'Comment aller de Casablanca à Chefchaouen : Le Guide Complet 2026 (Train, Bus, Grand Taxi et Voiture de Location)',
+  title: 'Comment aller de Casablanca à Chefchaouen : Le Guide Complet 2027 (Train, Bus, Grand Taxi et Voiture de Location)',
   description: 'Une analyse logistique complète pour relier Casablanca à la Ville Bleue. Temps de conduite, pièges de la route du Rif, tarifs et solutions idéales pour les voyageurs.',
   keyword: 'how to get from casablanca to chefchaouen',
   coverImage: COVER,
@@ -158,7 +164,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'L’Équipe Logistique MoroccoForYou',
   readingMinutes: 19,
-  intro: 'Vous venez de débarquer à l’aéroport international Mohammed V de Casablanca (CMN) et votre seul objectif est de rejoindre le paradis bleu de Chefchaouen, niché au cœur des montagnes du Rif. Mais attention à la réalité du terrain : Chefchaouen ne dispose ni d’un aéroport ni d’une gare ferroviaire. Relier Casablanca à Chefchaouen impose un trajet d’environ 340 kilomètres, passant d’autoroutes côtières ultra-modernes à des routes de montagne sinueuses. Pour les touristes francophones, ce périple peut s’avérer complexe en transports en commun. Dans ce guide complet 2026, nous analysons les 4 options de transport, les coûts réels, et comment moroccoforyou.com met à votre disposition un véhicule sans caution dès votre terminal pour un road trip en toute liberté.',
+  intro: 'Réponse rapide : Vous venez de débarquer à l’aéroport international Mohammed V de Casablanca (CMN) et votre seul objectif est de rejoindre le paradis bleu de Chefchaouen, niché au cœur des montagnes du Rif. Mais attention à la réalité du terrain : Chefchaouen ne dispose ni d’un aéroport ni d’une gare ferroviaire. Relier Casablanca à Chefchaouen impose un trajet d’environ 340 kilomètres, passant d’autoroutes côtières ultra-modernes à des routes de montagne sinueuses. Pour les touristes francophones, ce périple peut s’avérer complexe en transports en commun. Dans ce guide complet 2027, nous analysons les 4 options de transport, les coûts réels, et comment moroccoforyou.com met à votre disposition un véhicule sans caution dès votre terminal pour un road trip en toute liberté.',
   sections: [
     {
       heading: 'Analyse Géographique : Distance, Itinéraire et Temps de Trajet',
@@ -223,6 +229,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/rabat-chefchaouen-en-voiture/">Rabat–Chefchaouen en voiture</a>, <a href="/fr/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/fr/blog/ou-dormir-chefchaouen-meilleurs-riads/">où dormir à Chefchaouen</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -253,9 +265,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'كيفية الانتقال من الدار البيضاء إلى شيفشاون (دليل الطرق 2026)',
+  metaTitle: 'كيفية الانتقال من الدار البيضاء إلى شيفشاون (دليل الطرق 2027)',
   metaDescription: 'هل تخطط لرحلة من الدار البيضاء إلى شيفشاون؟ اكتشف أفضل 4 خيارات للتنقل، المسافة الفاصلة، وقت القيادة، وتكلفة استئجار سيارة بدون تأمين.',
-  title: 'كيفية التنقل من الدار البيضاء إلى شيفشاون: دليل السفر الشامل لعام 2026 (القطارات، الحافلات، والسيارات)',
+  title: 'كيفية التنقل من الدار البيضاء إلى شيفشاون: دليل السفر الشامل لعام 2027 (القطارات، الحافلات، والسيارات)',
   description: 'الدليل اللوجستي الأقوى للربط بين كازابلانكا والمدينة الزرقاء. تعرف على مسارات القيادة، أوقات الرحلات، وتجنب تعقيدات المواصلات العامة.',
   keyword: 'how to get from casablanca to chefchaouen',
   coverImage: COVER,
@@ -264,7 +276,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'فريق اللوجستيك — MoroccoForYou',
   readingMinutes: 20,
-  intro: 'بمجرد هبوط طائرتك في مطار محمد الخامس الدولي بالدار البيضاء (CMN)، يكون الشاغل الأول لك هو كيفية الوصول إلى شيفشاون، "الجوهرة الزرقاء" المستقرة بين جبال الريف. لكن من الناحية اللوجستية، يجب أن تعلم أن شيفشاون لا تحتوي على مطار ولا محطة قطار. يتطلب السفر من الدار البيضاء إلى شيفشاون قطع مسافة 340 كيلومتراً عبر تضاريس متباينة، تنتقل فيها من الطرق السيارة السريعة إلى المنعرجات الجبلية الضيقة. الاعتماد على المواصلات العامة بجداولها الصارمة قد يفسد متعة الرحلة. في هذا الدليل المحدث لعام 2026، نستعرض الخيارات الأربعة المتاحة، مقارنة التكاليف، ونبين لك كيف تمنحك منصة moroccoforyou.com حرية الانطلاق بسيارة إيجار بدون وديعة مالية تستلمها فور وصولك المطار.',
+  intro: 'الإجابة المختصرة: بمجرد هبوط طائرتك في مطار محمد الخامس الدولي بالدار البيضاء (CMN)، يكون الشاغل الأول لك هو كيفية الوصول إلى شيفشاون، "الجوهرة الزرقاء" المستقرة بين جبال الريف. لكن من الناحية اللوجستية، يجب أن تعلم أن شيفشاون لا تحتوي على مطار ولا محطة قطار. يتطلب السفر من الدار البيضاء إلى شيفشاون قطع مسافة 340 كيلومتراً عبر تضاريس متباينة، تنتقل فيها من الطرق السيارة السريعة إلى المنعرجات الجبلية الضيقة. الاعتماد على المواصلات العامة بجداولها الصارمة قد يفسد متعة الرحلة. في هذا الدليل المحدث لعام 2027، نستعرض الخيارات الأربعة المتاحة، مقارنة التكاليف، ونبين لك كيف تمنحك منصة moroccoforyou.com حرية الانطلاق بسيارة إيجار بدون وديعة مالية تستلمها فور وصولك المطار.',
   sections: [
     {
       heading: 'التحليل الجغرافي: المسافة، الوقت، ومسار الطريق السريع',
@@ -327,6 +339,12 @@ const AR: BlogPost = {
       heading: 'للتخطيط لبقية الرحلة',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-shafshawan/">دليل شفشاون</a>، <a href="/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/min-al-ribat-ila-shafshawan-bis-sayyara/">من الرباط إلى شفشاون بالسيارة</a>, <a href="/ar/blog/dalil-safar-shafshawan/">دليل شفشاون</a>, <a href="/ar/blog/ayna-tuqim-shafshawan/">أين تقيم في شفشاون</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>, <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

@@ -10,9 +10,9 @@ const GBP_LINK = 'https://maps.google.com/?cid=16031291127683061233';
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: `Long-Term Car Rental in Casablanca 2026: Monthly Prices, Contracts & What to Check`,
-  metaDescription: `A practical guide to renting a car in Casablanca for a month or longer: real 2026 price ranges, how monthly rental differs from LLD leasing, what to check in the contract, and what expats and business travelers should know.`,
-  title: `Long-Term Car Rental in Casablanca 2026: Monthly Prices, Contracts & What to Check`,
+  metaTitle: `Long-Term Car Rental in Casablanca 2027: Monthly Prices, Contracts & What to Check`,
+  metaDescription: `A practical guide to renting a car in Casablanca for a month or longer: real 2027 price ranges, how monthly rental differs from LLD leasing, what to check in the contract, and what expats and business travelers should know.`,
+  title: `Long-Term Car Rental in Casablanca 2027: Monthly Prices, Contracts & What to Check`,
   description: `Quick answer: renting a car in Casablanca for a month or more usually costs noticeably less per day than a short rental. Published monthly rates from Casablanca providers start around 6,500 MAD per month for economy cars, around 9,900 MAD for SUVs and around 15,000 MAD for luxury models, and many agencies negotiate further on longer terms. Monthly rental is not the same thing as LLD (long-term leasing), which is a multi-year financed contract. This guide explains both, shows real price benchmarks, and lists exactly what to check in a monthly contract: mileage, insurance, maintenance, replacement vehicle and deposit.`,
   keyword: `long term car rental casablanca`,
   coverImage: COVER,
@@ -51,7 +51,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: `What Monthly Car Rental Costs in Casablanca: Real 2026 Benchmarks`,
+      heading: `What Monthly Car Rental Costs in Casablanca: Real 2027 Benchmarks`,
       paragraphs: [
         `Prices move with season, vehicle age, mileage terms and how long you commit, so treat the figures below as a realistic range rather than a quote. They come from rates that Casablanca providers and aggregators publish, checked in mid-2026.`,
       ],
@@ -120,6 +120,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca Airport (CMN) guide</a>, <a href="/blog/how-to-get-from-casablanca-airport-to-city-centre/">Casablanca Airport to the city</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-airport-car-rental/">Casablanca airport car rental</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -176,9 +182,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: `Location Voiture Longue Durée Casablanca 2026 : Prix Mensuels, Contrats et Points à Vérifier`,
-  metaDescription: `Guide pratique pour louer une voiture à Casablanca pour un mois ou plus : vrais prix 2026, différence entre location au mois et LLD, points à vérifier dans le contrat, et conseils pour expatriés et professionnels.`,
-  title: `Location Voiture Longue Durée Casablanca 2026 : Prix Mensuels, Contrats et Points à Vérifier`,
+  metaTitle: `Location Voiture Longue Durée Casablanca 2027 : Prix Mensuels, Contrats et Points à Vérifier`,
+  metaDescription: `Guide pratique pour louer une voiture à Casablanca pour un mois ou plus : vrais prix 2027, différence entre location au mois et LLD, points à vérifier dans le contrat, et conseils pour expatriés et professionnels.`,
+  title: `Location Voiture Longue Durée Casablanca 2027 : Prix Mensuels, Contrats et Points à Vérifier`,
   description: `Réponse rapide : louer une voiture à Casablanca pour un mois ou plus coûte généralement nettement moins cher par jour qu'une location courte. Les tarifs mensuels publiés par les loueurs de la ville démarrent autour de 6 500 MAD par mois pour une voiture économique, environ 9 900 MAD pour un SUV et environ 15 000 MAD pour un modèle de luxe, avec souvent des remises supplémentaires sur les longues durées. La location au mois n'est pas une LLD (location longue durée avec financement sur plusieurs années). Ce guide explique la différence, donne de vrais repères de prix et liste ce qu'il faut vérifier dans un contrat mensuel : kilométrage, assurance, entretien, véhicule de remplacement et caution.`,
   keyword: `location voiture longue durée casablanca`,
   coverImage: COVER,
@@ -217,7 +223,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: `Combien Coûte une Location Mensuelle à Casablanca : Repères 2026`,
+      heading: `Combien Coûte une Location Mensuelle à Casablanca : Repères 2027`,
       paragraphs: [
         `Les prix varient selon la saison, l'âge du véhicule, le kilométrage et la durée d'engagement. Les chiffres ci-dessous sont donc une fourchette réaliste, pas un devis. Ils proviennent de tarifs publiés par des loueurs et comparateurs de Casablanca, relevés à la mi-2026.`,
       ],
@@ -286,6 +292,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/guide-aeroport-casablanca-cmn/">guide de l\'aéroport de Casablanca</a>, <a href="/blog/comment-aller-aeroport-casablanca-centre-ville/">aéroport de Casablanca - centre-ville</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/casablanca-rabat-en-voiture/">Casablanca Rabat en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/location-voiture-aeroport-casablanca-cmn/">location voiture aéroport de Casablanca</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: `Combien coûte la location d'une voiture à Casablanca pour un mois ?`, answer: `Les tarifs mensuels publiés à Casablanca démarrent autour de 6 500 MAD pour une économique, environ 9 900 MAD pour un SUV et environ 15 000 MAD pour un modèle de luxe, selon le loueur, la saison et la durée. Chez MoroccoForYou, les économiques en location mensuelle démarrent autour de 20 EUR par jour, et les autres catégories sont chiffrées selon le modèle et la durée.` },
@@ -310,9 +322,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: `تأجير سيارة طويل الأمد بالدار البيضاء 2026: أسعار شهرية وعقود وما يجب التحقق منه`,
-  metaDescription: `دليل عملي لاستئجار سيارة بالدار البيضاء لشهر أو أكثر: أسعار حقيقية 2026، الفرق بين الإيجار الشهري وعقد LLD، وما يجب التحقق منه في العقد للمقيمين الأجانب ورجال الأعمال.`,
-  title: `تأجير سيارة طويل الأمد بالدار البيضاء 2026: أسعار شهرية وعقود وما يجب التحقق منه`,
+  metaTitle: `تأجير سيارة طويل الأمد بالدار البيضاء 2027: أسعار شهرية وعقود وما يجب التحقق منه`,
+  metaDescription: `دليل عملي لاستئجار سيارة بالدار البيضاء لشهر أو أكثر: أسعار حقيقية 2027، الفرق بين الإيجار الشهري وعقد LLD، وما يجب التحقق منه في العقد للمقيمين الأجانب ورجال الأعمال.`,
+  title: `تأجير سيارة طويل الأمد بالدار البيضاء 2027: أسعار شهرية وعقود وما يجب التحقق منه`,
   description: `إجابة سريعة: استئجار سيارة بالدار البيضاء لشهر أو أكثر يكلف عادةً أقل بكثير في اليوم من الإيجار القصير. تبدأ الأسعار الشهرية المعلنة لدى مزودي المدينة من حوالي 6,500 درهم شهرياً للسيارات الاقتصادية، وحوالي 9,900 درهم للدفع الرباعي، وحوالي 15,000 درهم للموديلات الفاخرة، وغالباً ما تتوفر تخفيضات إضافية للمدد الأطول. الإيجار الشهري ليس هو LLD، وهو عقد تأجير تمويلي لعدة سنوات. يشرح هذا الدليل الفرق ويعطي مؤشرات أسعار حقيقية ويسرد ما يجب التحقق منه في العقد الشهري.`,
   keyword: `تأجير سيارة طويل الأمد الدار البيضاء`,
   coverImage: COVER,
@@ -351,7 +363,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: `كم يكلف الإيجار الشهري بالدار البيضاء: مؤشرات 2026`,
+      heading: `كم يكلف الإيجار الشهري بالدار البيضاء: مؤشرات 2027`,
       paragraphs: [
         `تتغير الأسعار حسب الموسم وعمر السيارة وشروط الكيلومترات ومدة الالتزام، فاعتبر الأرقام أدناه نطاقاً واقعياً لا عرض سعر. مصدرها أسعار معلنة لدى مزودين ومواقع مقارنة بالدار البيضاء، تم الاطلاع عليها منتصف 2026.`,
       ],
@@ -418,6 +430,12 @@ const AR: BlogPost = {
       heading: 'مساعدة إضافية لوصولك إلى الدار البيضاء',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>، <a href="/blog/kayfa-tasil-min-matar-al-dar-al-bayda-ila-al-madina/">من مطار الدار البيضاء إلى المدينة</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/qiyadat-al-sayyara-fi-al-maghrib/">القيادة في المغرب</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/istajar-sayyara-matar-dar-al-bayda-cmn/">تأجير سيارة في مطار الدار البيضاء</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

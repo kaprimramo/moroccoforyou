@@ -9,9 +9,9 @@ const COVER = pex(8425047);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Car Rental Casablanca Airport 2026: Every Model & Price vs Hertz, Sixt, Europcar',
-  metaDescription: 'Complete guide to car rental at Casablanca Airport (CMN): every model from Dacia to Mercedes with real 2026 prices, plus how local agencies compare to Hertz, Sixt, Europcar and Avis on deposit and insurance.',
-  title: 'Car Rental Casablanca Airport 2026: Every Model, Real Prices & How Local Agencies Compare to Hertz, Sixt, Europcar',
+  metaTitle: 'Car Rental Casablanca Airport 2027: Every Model & Price vs Hertz, Sixt, Europcar',
+  metaDescription: 'Complete guide to car rental at Casablanca Airport (CMN): every model from Dacia to Mercedes with real 2027 prices, plus how local agencies compare to Hertz, Sixt, Europcar and Avis on deposit and insurance.',
+  title: 'Car Rental Casablanca Airport 2027: Every Model, Real Prices & How Local Agencies Compare to Hertz, Sixt, Europcar',
   description: 'Quick answer: Casablanca Mohammed V Airport (CMN) has over a dozen car rental companies at or near the arrivals hall — international chains like Hertz, Avis, Europcar, Sixt and Budget, alongside local agencies like ours. Economy cars (Dacia Sandero, Kia Picanto) start from around 28€/day, SUVs from 32€/day, and luxury models from 39€/day. The real difference between local agencies and international chains usually comes down to deposit size and what\'s included — this guide breaks down every model, real pricing, and an honest comparison.',
   keyword: 'car rental casablanca airport',
   coverImage: COVER,
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
-  intro: 'Quick answer: Casablanca Mohammed V Airport (CMN) hosts more than a dozen car rental companies within or near the arrivals hall — international names like Hertz, Avis, Europcar, Sixt and Budget sit alongside local Moroccan agencies. Prices genuinely vary by category: economy cars (Dacia Sandero, Hyundai i10, Kia Picanto) start from around 28€/day, SUVs (Dacia Duster, Renault Kadjar) from 32€/day, and luxury models (Mercedes, BMW, Audi) from 39€/day. The deciding factor between providers usually isn\'t the daily rate itself — it\'s the deposit size, whether insurance is genuinely included, and how the pickup process actually works. This guide covers every model with real 2026 pricing, plus an honest look at how local agencies compare to the international chains.',
+  intro: 'Quick answer: Casablanca Mohammed V Airport (CMN) hosts more than a dozen car rental companies within or near the arrivals hall — international names like Hertz, Avis, Europcar, Sixt and Budget sit alongside local Moroccan agencies. Prices genuinely vary by category: economy cars (Dacia Sandero, Hyundai i10, Kia Picanto) start from around 28€/day, SUVs (Dacia Duster, Renault Kadjar) from 32€/day, and luxury models (Mercedes, BMW, Audi) from 39€/day. The deciding factor between providers usually isn\'t the daily rate itself — it\'s the deposit size, whether insurance is genuinely included, and how the pickup process actually works. This guide covers every model with real 2027 pricing, plus an honest look at how local agencies compare to the international chains.',
   sections: [
     {
       heading: 'Every Car Model at Casablanca Airport — Real Prices',
@@ -98,6 +98,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca Airport (CMN) guide</a>, <a href="/blog/how-to-get-from-casablanca-airport-to-city-centre/">Casablanca Airport to the city</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-airport-car-rental/">Casablanca airport car rental</a>, <a href="/blog/casablanca-airport-guide-cmn/">Casablanca airport (CMN) guide</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -134,9 +140,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Casablanca 2026 : Tous les Modèles vs Hertz, Sixt, Europcar',
-  metaDescription: 'Guide complet location voiture aéroport Casablanca (CMN) : chaque modèle de Dacia à Mercedes avec vrais prix 2026, et comment les agences locales se comparent à Hertz, Sixt, Europcar et Avis sur la caution et l\'assurance.',
-  title: 'Location Voiture Aéroport Casablanca 2026 : Tous les Modèles, Vrais Prix et Comparaison Hertz, Sixt, Europcar',
+  metaTitle: 'Location Voiture Aéroport Casablanca 2027 : Tous les Modèles vs Hertz, Sixt, Europcar',
+  metaDescription: 'Guide complet location voiture aéroport Casablanca (CMN) : chaque modèle de Dacia à Mercedes avec vrais prix 2027, et comment les agences locales se comparent à Hertz, Sixt, Europcar et Avis sur la caution et l\'assurance.',
+  title: 'Location Voiture Aéroport Casablanca 2027 : Tous les Modèles, Vrais Prix et Comparaison Hertz, Sixt, Europcar',
   description: 'Réponse rapide : l\'aéroport Mohammed V de Casablanca (CMN) compte plus d\'une douzaine de compagnies de location près du hall d\'arrivée — chaînes internationales (Hertz, Avis, Europcar, Sixt, Budget) aux côtés d\'agences locales comme la nôtre. Les voitures économiques (Dacia Sandero, Kia Picanto) démarrent autour de 28€/jour, les SUV dès 32€/jour, et le haut de gamme dès 39€/jour. La vraie différence entre agences locales et chaînes internationales tient généralement à la caution et à ce qui est inclus.',
   keyword: 'location voiture aéroport casablanca',
   coverImage: COVER,
@@ -215,6 +221,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/guide-aeroport-casablanca-cmn/">guide de l\'aéroport de Casablanca</a>, <a href="/blog/comment-aller-aeroport-casablanca-centre-ville/">aéroport de Casablanca - centre-ville</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/casablanca-rabat-en-voiture/">Casablanca Rabat en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/location-voiture-aeroport-casablanca-cmn/">location voiture aéroport de Casablanca</a>, <a href="/fr/blog/guide-aeroport-casablanca-cmn/">guide de l’aéroport de Casablanca</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quelle est la voiture la moins chère à louer à l\'aéroport de Casablanca ?', answer: 'Les modèles économiques comme la Dacia Sandero, Hyundai i10, et Kia Picanto sont typiquement les plus abordables, dès environ 28€/jour.' },
@@ -236,9 +248,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'تأجير سيارات مطار الدار البيضاء 2026: كل الموديلات مقابل هيرتز وسيكست ويوروكار',
-  metaDescription: 'دليل شامل لتأجير السيارات بمطار الدار البيضاء (CMN): كل موديل من داسيا لمرسيدس بأسعار حقيقية 2026، وكيف تقارن الوكالات المحلية بهيرتز وسيكست ويوروكار وأفيس من حيث الوديعة والتأمين.',
-  title: 'تأجير سيارات مطار الدار البيضاء 2026: كل الموديلات وأسعار حقيقية ومقارنة مع هيرتز وسيكست ويوروكار',
+  metaTitle: 'تأجير سيارات مطار الدار البيضاء 2027: كل الموديلات مقابل هيرتز وسيكست ويوروكار',
+  metaDescription: 'دليل شامل لتأجير السيارات بمطار الدار البيضاء (CMN): كل موديل من داسيا لمرسيدس بأسعار حقيقية 2027، وكيف تقارن الوكالات المحلية بهيرتز وسيكست ويوروكار وأفيس من حيث الوديعة والتأمين.',
+  title: 'تأجير سيارات مطار الدار البيضاء 2027: كل الموديلات وأسعار حقيقية ومقارنة مع هيرتز وسيكست ويوروكار',
   description: 'إجابة سريعة: يستضيف مطار محمد الخامس بالدار البيضاء (CMN) أكثر من عشرة شركات تأجير سيارات بصالة الوصول أو قربها — سلاسل دولية كهيرتز وأفيس ويوروكار وسيكست وبدجت، إلى جانب وكالات محلية كوكالتنا. السيارات الاقتصادية (داسيا ساندرو، كيا بيكانتو) تبدأ من حوالي 28€/يوم، الدفع الرباعي من 32€/يوم، والفاخرة من 39€/يوم.',
   keyword: 'تأجير سيارات مطار الدار البيضاء',
   coverImage: COVER,
@@ -315,6 +327,12 @@ const AR: BlogPost = {
       heading: 'مساعدة إضافية لوصولك إلى الدار البيضاء',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>، <a href="/blog/kayfa-tasil-min-matar-al-dar-al-bayda-ila-al-madina/">من مطار الدار البيضاء إلى المدينة</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/qiyadat-al-sayyara-fi-al-maghrib/">القيادة في المغرب</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/istajar-sayyara-matar-dar-al-bayda-cmn/">تأجير سيارة في مطار الدار البيضاء</a>, <a href="/ar/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

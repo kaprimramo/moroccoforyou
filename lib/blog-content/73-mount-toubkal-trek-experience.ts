@@ -10,7 +10,7 @@ const GYG_LINK = 'https://www.getyourguide.fr/atlas-l7918/mont-toubkal-ascent-ex
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Mount Toubkal Trek: What to Really Expect on the 2-Day Climb (2026)',
+  metaTitle: 'Mount Toubkal Trek: What to Really Expect on the 2-Day Climb (2027)',
   metaDescription: 'What is the Mount Toubkal 2-day trek actually like? Real day-by-day breakdown, what previous trekkers say about the guides, refuge, food, and summit push, plus honest tips on what to pack and how hard it really is.',
   title: 'Mount Toubkal Trek: What to Really Expect on the 2-Day Climb to North Africa\'s Highest Peak',
   description: 'Quick answer: the standard Mount Toubkal trek is 2 days, 1 night — a moderate but genuinely demanding hike from Imlil to a mountain refuge on day one, followed by a pre-dawn summit push to 4,167m and a long descent back to Imlil on day two. It requires no technical climbing, but altitude, an early 4am wake-up, and a final 500m of loose scree make it harder than it looks on paper. This guide walks through what actually happens each day, based on what past trekkers consistently report, what to pack, and what a licensed guide adds that solo trekking can\'t.',
@@ -18,7 +18,7 @@ const EN: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Mount Toubkal trek 2026 — trekkers ascending the summit ridge at sunrise with the High Atlas Mountains stretching below',
   publishedISO: '2026-09-03',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 12,
   intro: 'Quick answer: the standard 2-day, 1-night Mount Toubkal trek starts with a scenic drive from Marrakech to Imlil, then a 5-6 hour hike through the Mizane Valley to a mountain refuge at around 3,207m, where you sleep before a 4am wake-up for the summit push. The final stretch to 4,167m — the highest point in North Africa — crosses loose scree and takes real effort at altitude, but requires no technical climbing gear. Reviewers across multiple platforms consistently describe it as "tougher than expected" yet "absolutely worth it," with the licensed guide making the difference between a good and a rough experience. Here is what actually happens on each day, based on what recent trekkers report.',
@@ -101,6 +101,12 @@ const EN: BlogPost = {
         body: `<a href="${GYG_LINK}" data-btn="primary">Book the Toubkal Express Trek →</a>`,
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/imlil-atlas-mountains-travel-guide/">Imlil and the Atlas Mountains</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/best-private-morocco-tours/">best private Morocco tours</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -145,7 +151,7 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Trek Toubkal : À Quoi S\'attendre Vraiment sur l\'Ascension de 2 Jours (2026)',
+  metaTitle: 'Trek Toubkal : À Quoi S\'attendre Vraiment sur l\'Ascension de 2 Jours (2027)',
   metaDescription: 'À quoi ressemble vraiment le trek du Toubkal sur 2 jours ? Déroulé jour par jour réel, ce que disent les trekkeurs précédents des guides, du refuge, de la nourriture et de la poussée finale, plus conseils honnêtes sur quoi emporter.',
   title: 'Trek Toubkal : À Quoi S\'attendre Vraiment sur l\'Ascension de 2 Jours vers le Plus Haut Sommet d\'Afrique du Nord',
   description: 'Réponse rapide : le trek standard du Toubkal dure 2 jours, 1 nuit — une randonnée modérée mais vraiment exigeante d\'Imlil à un refuge de montagne le premier jour, suivie d\'une poussée sommet avant l\'aube jusqu\'à 4 167m et une longue descente vers Imlil le deuxième jour. Aucune escalade technique n\'est requise, mais l\'altitude, un réveil à 4h du matin et les derniers 500m d\'éboulis instables rendent l\'expérience plus difficile qu\'il n\'y paraît sur le papier.',
@@ -153,7 +159,7 @@ const FR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Trek Toubkal 2026 — trekkeurs montant la crête du sommet au lever du soleil avec le Haut Atlas s\'étendant en contrebas',
   publishedISO: '2026-09-03',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 12,
   intro: 'Réponse rapide : le trek Toubkal standard de 2 jours, 1 nuit commence par une conduite panoramique de Marrakech à Imlil, puis une randonnée de 5-6 heures à travers la vallée du Mizane jusqu\'à un refuge de montagne à environ 3 207m, où vous dormez avant un réveil à 4h pour la poussée sommet. Le dernier tronçon vers 4 167m — le point le plus haut d\'Afrique du Nord — traverse des éboulis instables et demande un vrai effort en altitude, mais ne nécessite aucun matériel d\'escalade technique. Les avis décrivent constamment l\'expérience comme "plus dure que prévu" mais "totalement méritée", le guide licencié faisant toute la différence entre une bonne et une mauvaise expérience.',
@@ -228,6 +234,12 @@ const FR: BlogPost = {
         body: `<a href="${GYG_LINK}" data-btn="primary">Réservez le Trek Express Toubkal →</a>`,
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-imlil-atlas/">Imlil et l’Atlas</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/fr/blog/meilleurs-circuits-prives-maroc/">meilleurs circuits privés au Maroc</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Qu\'est-ce qui est inclus dans un trek Toubkal de 2 jours ?', answer: 'Un guide local licencié, un soutien mulet pour les bagages, une nuit d\'hébergement au refuge, et les repas pendant le trek sont typiquement inclus.' },
@@ -257,7 +269,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'رحلة توبقال: ماذا تتوقع فعلاً برحلة اليومين (2026)',
+  metaTitle: 'رحلة توبقال: ماذا تتوقع فعلاً برحلة اليومين (2027)',
   metaDescription: 'كيف تبدو رحلة توبقال ليومين فعلاً؟ تفصيل يوم بيوم حقيقي، ما يقوله المتسلقون السابقون عن المرشدين والملجأ والطعام والصعود النهائي، بالإضافة لنصائح صادقة عما تحزم.',
   title: 'رحلة توبقال: ماذا تتوقع فعلاً برحلة اليومين لأعلى قمة بشمال أفريقيا',
   description: 'إجابة سريعة: رحلة توبقال القياسية يومان وليلة واحدة — مشي متوسط لكن متطلب فعلاً من إمليل لملجأ جبلي باليوم الأول، يتبعه صعود قمة قبل الفجر لـ4,167م ونزول طويل لإمليل باليوم الثاني. لا يتطلب تسلقاً تقنياً، لكن الارتفاع والاستيقاظ الساعة 4 فجراً وآخر 500م من ركام فضفاض تجعله أصعب مما يبدو على الورق.',
@@ -265,7 +277,7 @@ const AR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'رحلة توبقال 2026 — متسلقون يصعدون حافة القمة عند الشروق مع جبال الأطلس الكبير ممتدة أسفلهم',
   publishedISO: '2026-09-03',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 12,
   intro: 'إجابة سريعة: تبدأ رحلة توبقال القياسية ليومين وليلة واحدة بقيادة خلابة من مراكش لإمليل، ثم مشي 5-6 ساعات عبر وادي ميزان لملجأ جبلي بارتفاع ~3,207م، حيث تنام قبل استيقاظ الساعة 4 فجراً لصعود القمة. المرحلة الأخيرة لـ4,167م — أعلى نقطة بشمال أفريقيا — تعبر ركاماً فضفاضاً وتتطلب جهداً حقيقياً بالارتفاع، لكن لا تتطلب معدات تسلق تقنية.',
@@ -337,6 +349,12 @@ const AR: BlogPost = {
         label: '🎫 احجز مكانك',
         body: `<a href="${GYG_LINK}" data-btn="primary">احجز رحلة توبقال السريعة ←</a>`,
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-imlil-atlas/">إمليل وجبال الأطلس</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>, <a href="/ar/blog/afdal-jawlat-khasa-maghrib/">أفضل الجولات الخاصة في المغرب</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

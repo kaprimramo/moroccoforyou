@@ -9,15 +9,15 @@ const COVER = pex(12533711);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Merzouga Desert Camps 2026: Sahara Sky, Tassili, Azawad Compared',
-  metaDescription: 'Compare the best luxury desert camps in Merzouga 2026: Sahara Sky, Tassili Luxury Camp, Bivouac Azawad, Sahara Magic and more. Real ratings, prices, and what actually makes a camp "luxury" versus basic.',
-  title: 'Best Merzouga Desert Camps 2026: Sahara Sky, Tassili, Azawad & More Compared',
+  metaTitle: 'Best Merzouga Desert Camps 2027: Sahara Sky, Tassili, Azawad Compared',
+  metaDescription: 'Compare the best luxury desert camps in Merzouga 2027: Sahara Sky, Tassili Luxury Camp, Bivouac Azawad, Sahara Magic and more. Real ratings, prices, and what actually makes a camp "luxury" versus basic.',
+  title: 'Best Merzouga Desert Camps 2027: Sahara Sky, Tassili, Azawad & More Compared',
   description: 'Quick answer: among Merzouga\'s 250+ desert camps, Sahara Sky Luxury Camp (5/5, 370+ reviews) and Tassili Luxury Desert Camp (5/5, 226+ reviews, ranked #4 of 236 properties) consistently rank as the top-rated options, while Bivouac Azawad and Sahara Magic Luxury Camp offer a strong mid-range alternative. This guide compares real ratings, what "luxury" actually means at each price point, and how to choose based on what matters to you — privacy, en-suite bathrooms, or simply the most reliable experience.',
   keyword: 'merzouga desert camp',
   coverImage: COVER,
   coverAlt: 'Merzouga desert camp 2026 — luxury Berber tents illuminated at dusk among the Erg Chebbi sand dunes',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
   intro: 'Quick answer: Merzouga has over 250 desert camps listed on major booking platforms, ranging from simple Berber bivouacs with shared facilities to genuine luxury tented camps with en-suite bathrooms, air conditioning, and spa services. Sahara Sky Luxury Camp and Tassili Luxury Desert Camp consistently top the ratings among reviewers, while properties like Bivouac Azawad and Sahara Magic Luxury Camp deliver strong "glamping" experiences at a more moderate price. This guide compares the most consistently well-reviewed camps, explains what actually separates a genuine luxury camp from one using the label loosely, and covers real prices so you can book the right fit.',
@@ -62,7 +62,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Real 2026 Prices',
+      heading: 'Real 2027 Prices',
       paragraphs: [
         'Prices vary by camp category, room type, and season — here is an honest range based on current listings.',
       ],
@@ -115,6 +115,12 @@ const EN: BlogPost = {
         body: 'See our <a href="/blog/marrakech-to-merzouga-tours-compared">Marrakech to Merzouga Tours guide</a> for full itinerary options, or our complete <a href="/blog/sahara-desert-morocco-travel-guide">Sahara Desert Travel Guide</a> for self-drive logistics. Rent a Dacia Duster 4x4 for the desert approach roads — MAD 350/day (€32). Message us: <a href="https://wa.me/212634276534">WhatsApp +212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/marrakech-to-merzouga-tours-compared/">Marrakech to Merzouga tours</a>, <a href="/blog/best-time-to-visit-sahara-morocco/">best time to visit the Sahara</a>, <a href="/blog/sahara-desert-morocco-travel-guide/">Sahara desert travel guide</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -151,15 +157,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleurs Camps Désert Merzouga 2026 : Sahara Sky, Tassili, Azawad Comparés',
-  metaDescription: 'Comparez les meilleurs camps de luxe dans le désert de Merzouga 2026 : Sahara Sky, Tassili Luxury Camp, Bivouac Azawad, Sahara Magic et plus. Vraies notes, prix, et ce qui différencie vraiment "luxe" de basique.',
-  title: 'Meilleurs Camps Désert Merzouga 2026 : Sahara Sky, Tassili, Azawad & Plus',
+  metaTitle: 'Meilleurs Camps Désert Merzouga 2027 : Sahara Sky, Tassili, Azawad Comparés',
+  metaDescription: 'Comparez les meilleurs camps de luxe dans le désert de Merzouga 2027 : Sahara Sky, Tassili Luxury Camp, Bivouac Azawad, Sahara Magic et plus. Vraies notes, prix, et ce qui différencie vraiment "luxe" de basique.',
+  title: 'Meilleurs Camps Désert Merzouga 2027 : Sahara Sky, Tassili, Azawad & Plus',
   description: 'Réponse rapide : parmi les 250+ camps désert de Merzouga, Sahara Sky Luxury Camp (5/5, 370+ avis) et Tassili Luxury Desert Camp (5/5, 226+ avis) se classent constamment parmi les mieux notés.',
   keyword: 'camp désert merzouga',
   coverImage: COVER,
   coverAlt: 'Camp désert Merzouga 2026 — tentes berbères de luxe illuminées au crépuscule parmi les dunes de l\'Erg Chebbi',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
   intro: 'Réponse rapide : Merzouga compte plus de 250 camps désert listés sur les principales plateformes de réservation, allant de simples bivouacs berbères avec installations partagées à de véritables camps tentés de luxe avec salle de bain privative, climatisation et services spa.',
@@ -198,7 +204,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Vrais Prix 2026',
+      heading: 'Vrais Prix 2027',
       paragraphs: ['Les prix varient selon catégorie, type de chambre et saison.'],
       table: {
         caption: 'Prix camps désert Merzouga 2026',
@@ -229,6 +235,12 @@ const FR: BlogPost = {
         body: 'Voir notre <a href="/blog/excursion-marrakech-merzouga-circuits">guide Excursion Marrakech Merzouga</a>, ou notre <a href="/blog/guide-voyage-sahara-maroc">Guide Voyage Sahara</a> complet. WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/excursion-marrakech-merzouga-circuits/">circuits Marrakech–Merzouga</a>, <a href="/fr/blog/meilleure-periode-visiter-sahara-maroc/">meilleure période pour le Sahara</a>, <a href="/fr/blog/guide-voyage-sahara-maroc/">guide du désert du Sahara</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quel est le meilleur camp de luxe désert à Merzouga ?', answer: 'Sahara Sky Luxury Camp (5/5, 370+ avis) et Tassili Luxury Desert Camp (5/5, 226+ avis) se classent constamment parmi les mieux notés.' },
@@ -247,15 +259,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل مخيمات صحراء مرزوقة الفاخرة 2026: صحارا سكاي وتاسيلي وأزواد',
-  metaDescription: 'قارن أفضل المخيمات الصحراوية الفاخرة بمرزوقة 2026 للمسافرين من الخليج: صحارا سكاي وتاسيلي لاكشري كامب وبيفواك أزواد. تقييمات حقيقية، أسعار، وخيارات خاصة بسائق للعائلات والأزواج.',
-  title: 'أفضل مخيمات صحراء مرزوقة الفاخرة 2026: مقارنة شاملة للخليجيين',
+  metaTitle: 'أفضل مخيمات صحراء مرزوقة الفاخرة 2027: صحارا سكاي وتاسيلي وأزواد',
+  metaDescription: 'قارن أفضل المخيمات الصحراوية الفاخرة بمرزوقة 2027 للمسافرين من الخليج: صحارا سكاي وتاسيلي لاكشري كامب وبيفواك أزواد. تقييمات حقيقية، أسعار، وخيارات خاصة بسائق للعائلات والأزواج.',
+  title: 'أفضل مخيمات صحراء مرزوقة الفاخرة 2027: مقارنة شاملة للخليجيين',
   description: 'إجابة سريعة: من بين أكثر من 250 مخيماً صحراوياً بمرزوقة، يتصدر صحارا سكاي لاكشري كامب (5/5، +370 تقييم) وتاسيلي لاكشري ديزرت كامب (5/5، +226 تقييم) قائمة الأعلى تقييماً باستمرار. لضيوفنا من دول الخليج، نوصي بالمخيمات ذات الخصوصية العالية والحمامات الخاصة وخدمة السائق المباشر من مطار الدار البيضاء أو مراكش.',
   keyword: 'مخيم صحراوي فاخر مرزوقة',
   coverImage: COVER,
   coverAlt: 'مخيم صحراوي فاخر مرزوقة 2026 — خيام بربرية فاخرة مضاءة عند الغسق وسط كثبان عرق الشبي',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
   intro: 'إجابة سريعة: تضم مرزوقة أكثر من 250 مخيماً صحراوياً مدرجاً بمنصات الحجز الرئيسية، تتراوح من مخيمات بربرية بسيطة بمرافق مشتركة إلى مخيمات مخيمية فاخرة حقيقية بحمامات خاصة وتكييف وخدمات سبا. صحارا سكاي لاكشري كامب وتاسيلي لاكشري ديزرت كامب يتصدران التقييمات باستمرار. لضيوفنا من السعودية والإمارات وقطر والكويت، نرتب النقل الفاخر المباشر من المطار للمخيم مع خصوصية كاملة.',
@@ -294,7 +306,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار حقيقية 2026',
+      heading: 'أسعار حقيقية 2027',
       paragraphs: ['الأسعار تتفاوت حسب الفئة ونوع الغرفة والموسم.'],
       table: {
         caption: 'أسعار مخيمات صحراء مرزوقة 2026',
@@ -324,6 +336,12 @@ const AR: BlogPost = {
         label: '🚗 خطط لرحلتك الصحراوية الكاملة',
         body: 'راجع <a href="/blog/rihla-marakish-mirzuqa-jawlat-fakhira">دليل رحلة مراكش-مرزوقة الفاخرة</a>، أو <a href="/blog/dalil-safar-sahara-maghrib">دليل السفر للصحراء</a> الشامل. نرتب استلاماً فاخراً من مطار الدار البيضاء أو مراكش. راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/rihla-marakish-mirzuqa-jawlat-fakhira/">جولات مراكش–مرزوكة</a>, <a href="/ar/blog/afdal-wa9t-lziyarat-sahara-al-maghrib/">أفضل وقت لزيارة الصحراء</a>, <a href="/ar/blog/dalil-safar-sahara-maghrib/">دليل الصحراء</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

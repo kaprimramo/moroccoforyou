@@ -10,15 +10,15 @@ const GYG_LINK = 'https://gyg.me/AnQuWwPi';
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Hammam & Massage Marrakech 2026: What to Really Expect (Traditional & Couples)',
+  metaTitle: 'Hammam & Massage Marrakech 2027: What to Really Expect (Traditional & Couples)',
   metaDescription: 'What actually happens during a traditional Marrakech hammam and massage? Real ritual steps, what past visitors say, couples options, and honest prices — a practical guide, not a brochure.',
-  title: 'Hammam & Massage Marrakech 2026: What to Really Expect',
+  title: 'Hammam & Massage Marrakech 2027: What to Really Expect',
   description: 'Quick answer: a traditional Marrakech hammam session typically runs 3 hours door-to-door and combines a black soap (savon beldi) application, a full-body exfoliation with a kessa glove, a rhassoul clay treatment, and a 45-minute relaxation massage, usually finished with mint tea. Hotel pickup is commonly included. Prices for a well-reviewed traditional package typically run from around 25-50€ per person, with private and couples options costing more. This guide walks through what actually happens step by step, what past visitors consistently mention, and how to choose between solo, couples, and private sessions.',
   keyword: 'hammam marrakech',
   coverImage: COVER,
   coverAlt: 'Hammam massage Marrakech 2026 — traditional Moroccan spa treatment room with black soap and kessa glove exfoliation ritual',
   publishedISO: '2026-09-27',
-  updatedISO: '2026-09-27',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 11,
   intro: 'Quick answer: a traditional Marrakech hammam experience follows a specific ritual — steam opens the pores, black soap (savon beldi) is applied and left to work, then a therapist exfoliates the entire body with a kessa glove to remove dead skin, often followed by a rhassoul clay mask. This is typically paired with a 45-minute relaxation massage using natural oils, and the whole experience — including round-trip hotel pickup — usually runs about 3 hours. It is a genuine cultural wellness practice, not just a spa treatment, and it shows in the details: real therapists, a specific sequence of steps, and a finish with traditional mint tea. Here is exactly what to expect, based on what recent visitors consistently report.',
@@ -79,6 +79,12 @@ const EN: BlogPost = {
         'Based on consistent reviewer feedback, yes — for a genuinely different reason than a typical spa day. The ritual itself is a real cultural practice, not a Western wellness treatment repackaged for tourists, and the exfoliation results (noticeably softer skin) are frequently described as more dramatic than travelers expect going in. It pairs naturally with a day of walking Marrakech\'s medina — many visitors book it specifically to recover from a few days of sightseeing.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/morocco-hammam-guide-tourists/">Morocco hammam guide</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/marrakech-hot-air-balloon-what-to-expect/">hot air balloon in Marrakech</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -115,15 +121,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Hammam & Massage Marrakech 2026 : À Quoi S\'attendre Vraiment (Traditionnel & Couples)',
+  metaTitle: 'Hammam & Massage Marrakech 2027 : À Quoi S\'attendre Vraiment (Traditionnel & Couples)',
   metaDescription: 'Que se passe-t-il vraiment lors d\'un hammam et massage traditionnel à Marrakech ? Vraies étapes du rituel, ce que disent les visiteurs précédents, options couples, et prix honnêtes.',
-  title: 'Hammam & Massage Marrakech 2026 : À Quoi S\'attendre Vraiment',
+  title: 'Hammam & Massage Marrakech 2027 : À Quoi S\'attendre Vraiment',
   description: 'Réponse rapide : une séance de hammam traditionnel à Marrakech dure généralement 3 heures porte-à-porte et combine une application de savon noir (savon beldi), une exfoliation complète au gant de kessa, un soin à l\'argile rhassoul, et un massage relaxant de 45 minutes, terminé par un thé à la menthe. La prise en charge à l\'hôtel est généralement incluse. Les prix pour un forfait traditionnel bien noté tournent généralement autour de 25-50€ par personne.',
   keyword: 'hammam marrakech',
   coverImage: COVER,
   coverAlt: 'Hammam massage Marrakech 2026 — salle de soin spa marocain traditionnel avec savon noir et rituel d\'exfoliation au gant kessa',
   publishedISO: '2026-09-21',
-  updatedISO: '2026-09-21',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 11,
   intro: 'Réponse rapide : une expérience de hammam traditionnel à Marrakech suit un rituel spécifique — la vapeur ouvre les pores, le savon noir (savon beldi) est appliqué et laissé agir, puis un·e thérapeute exfolie tout le corps au gant de kessa pour retirer les peaux mortes, souvent suivi d\'un masque à l\'argile rhassoul. Ceci est typiquement associé à un massage relaxant de 45 minutes aux huiles naturelles, et l\'expérience complète — transfert hôtel aller-retour inclus — dure généralement environ 3 heures.',
@@ -176,6 +182,12 @@ const FR: BlogPost = {
       heading: 'Un Hammam Traditionnel en Vaut-il la Peine ?',
       paragraphs: ['D\'après les retours constants des avis, oui — le rituel lui-même est une vraie pratique culturelle, pas un soin bien-être occidental repackagé pour touristes, et les résultats d\'exfoliation sont fréquemment décrits comme plus spectaculaires qu\'attendu.'],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-hammam-maroc-touristes/">guide du hammam au Maroc</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/fr/blog/montgolfiere-marrakech-a-quoi-sattendre/">montgolfière à Marrakech</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Que se passe-t-il pendant un hammam traditionnel à Marrakech ?', answer: 'La vapeur ouvre les pores, le savon noir est appliqué, puis un·e thérapeute exfolie tout le corps au gant kessa, souvent suivi d\'un masque à l\'argile rhassoul. Ceci est typiquement associé à un massage relaxant de 45 minutes.' },
@@ -197,15 +209,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'حمام وتدليك مراكش 2026: كيف تبدو التجربة فعلاً (تقليدي وللأزواج)',
+  metaTitle: 'حمام وتدليك مراكش 2027: كيف تبدو التجربة فعلاً (تقليدي وللأزواج)',
   metaDescription: 'ماذا يحدث فعلاً بحمام وتدليك تقليدي بمراكش؟ خطوات طقس حقيقية، ما يقوله الزوار السابقون، خيارات الأزواج، وأسعار صادقة.',
-  title: 'حمام وتدليك مراكش 2026: كيف تبدو التجربة فعلاً',
+  title: 'حمام وتدليك مراكش 2027: كيف تبدو التجربة فعلاً',
   description: 'إجابة سريعة: تتبع جلسة حمام تقليدي بمراكش طقساً محدداً — يفتح البخار المسام، يُطبق الصابون الأسود (صابون بلدي) ويُترك ليعمل، ثم يقشر معالج الجسم بالكامل بقفاز الكيس لإزالة الجلد الميت، غالباً متبوعاً بقناع طين الغاسول. يُقترن هذا عادةً بتدليك استرخاء 45 دقيقة بزيوت طبيعية، وتستغرق التجربة الكاملة — شاملة النقل من وإلى الفندق — حوالي 3 ساعات.',
   keyword: 'حمام مراكش',
   coverImage: COVER,
   coverAlt: 'حمام وتدليك مراكش 2026 — غرفة علاج سبا مغربي تقليدي بصابون أسود وطقس تقشير بقفاز الكيس',
   publishedISO: '2026-09-21',
-  updatedISO: '2026-09-21',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 11,
   intro: 'إجابة سريعة: تتبع تجربة الحمام التقليدي بمراكش طقساً محدداً — يفتح البخار المسام، يُطبق الصابون الأسود ويُترك ليعمل، ثم يقشر معالج الجسم بالكامل بقفاز الكيس التقليدي لإزالة الجلد الميت، غالباً متبوعاً بقناع طين الغاسول. يُقترن هذا عادةً بتدليك استرخاء 45 دقيقة بزيوت طبيعية، وتستغرق التجربة الكاملة حوالي 3 ساعات. إنها ممارسة عافية ثقافية حقيقية، ليست مجرد علاج سبا.',
@@ -257,6 +269,12 @@ const AR: BlogPost = {
     {
       heading: 'هل يستحق الحمام التقليدي؟',
       paragraphs: ['وفق ردود التقييمات الثابتة، نعم — الطقس نفسه ممارسة ثقافية حقيقية، ليست علاج عافية غربي معاد تغليفه للسياح، ونتائج التقشير توصف بكثرة بأنها أكثر إثارة من المتوقع.'],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-al-hammam-al-maghribi-lissuwwah/">دليل الحمّام المغربي</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>, <a href="/ar/blog/muntad-marrakesh-madha-tatawaqqa/">المنطاد في مراكش</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

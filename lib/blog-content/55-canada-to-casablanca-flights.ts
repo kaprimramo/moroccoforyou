@@ -9,18 +9,18 @@ const COVER = pex(6587429);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Canada to Casablanca Flights 2026: Montreal & Toronto Routes + Car Rental',
-  metaDescription: 'Direct flights from Canada to Casablanca: Montreal (since 1975, 2 daily) and Toronto (new 2024 route, 3x/week). Real 2026 prices, flight times, and how to rent a car at CMN or Rabat airport on arrival.',
-  title: 'Canada to Casablanca Flights 2026: Montreal & Toronto Direct Routes, Prices & Car Rental Guide',
-  description: 'Quick answer: Canada has two direct routes to Morocco — Montreal (YUL) to Casablanca, running since 1975 with 2 daily Royal Air Maroc flights, and Toronto (YYZ) to Casablanca, a newer route launched December 2024 running 3 times a week. Round-trip fares typically run CAD 550-950. This guide covers real 2026 flight prices and schedules, why most Canadian travelers — both diaspora visiting family and first-time tourists — rent a car on arrival rather than relying on trains and buses, and exactly how to arrange pickup at either Casablanca or Rabat airport.',
+  metaTitle: 'Canada to Casablanca Flights 2027: Montreal & Toronto Routes + Car Rental',
+  metaDescription: 'Direct flights from Canada to Casablanca: Montreal (since 1975, 2 daily) and Toronto (new 2024 route, 3x/week). Real 2027 prices, flight times, and how to rent a car at CMN or Rabat airport on arrival.',
+  title: 'Canada to Casablanca Flights 2027: Montreal & Toronto Direct Routes, Prices & Car Rental Guide',
+  description: 'Quick answer: Canada has two direct routes to Morocco — Montreal (YUL) to Casablanca, running since 1975 with 2 daily Royal Air Maroc flights, and Toronto (YYZ) to Casablanca, a newer route launched December 2024 running 3 times a week. Round-trip fares typically run CAD 550-950. This guide covers real 2027 flight prices and schedules, why most Canadian travelers — both diaspora visiting family and first-time tourists — rent a car on arrival rather than relying on trains and buses, and exactly how to arrange pickup at either Casablanca or Rabat airport.',
   keyword: 'flights from canada to morocco',
   coverImage: COVER,
   coverAlt: 'Flights from Canada to Casablanca 2026 — Royal Air Maroc Boeing 787 Dreamliner at the gate',
   publishedISO: '2026-08-16',
-  updatedISO: '2026-08-16',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 14,
-  intro: 'Quick answer: Canada has two direct air routes to Morocco. Montreal (YUL) to Casablanca has run since 1975 — the oldest and busiest connection, currently operated twice daily by Royal Air Maroc, with round-trip fares typically CAD 550-950. Toronto (YYZ) to Casablanca launched in December 2024, three flights weekly on Royal Air Maroc\'s Boeing 787 Dreamliner, specifically "to meet the growing demand of Moroccans living in Canada, particularly in Ontario," according to the airline\'s CEO. Nearly half of all visitors to Morocco each year are members of the diaspora (MRE — Marocains Résidents à l\'Étranger) returning for family visits, weddings, and property matters, alongside a growing number of Canadian tourists discovering Morocco for the first time. This guide covers real 2026 flight details and the practical question almost everyone asks next: how to get around once you land.',
+  intro: 'Quick answer: Canada has two direct air routes to Morocco. Montreal (YUL) to Casablanca has run since 1975 — the oldest and busiest connection, currently operated twice daily by Royal Air Maroc, with round-trip fares typically CAD 550-950. Toronto (YYZ) to Casablanca launched in December 2024, three flights weekly on Royal Air Maroc\'s Boeing 787 Dreamliner, specifically "to meet the growing demand of Moroccans living in Canada, particularly in Ontario," according to the airline\'s CEO. Nearly half of all visitors to Morocco each year are members of the diaspora (MRE — Marocains Résidents à l\'Étranger) returning for family visits, weddings, and property matters, alongside a growing number of Canadian tourists discovering Morocco for the first time. This guide covers real 2027 flight details and the practical question almost everyone asks next: how to get around once you land.',
   sections: [
     {
       heading: 'Direct Flights from Canada to Casablanca — Montreal vs Toronto',
@@ -88,6 +88,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-airport-guide-cmn/">Casablanca airport (CMN) guide</a>, <a href="/blog/casablanca-airport-car-rental/">Casablanca airport car rental</a>, <a href="/blog/rabat-airport-guide-rba/">Rabat-Salé Airport guide</a>. Official sources: <a href="https://www.royalairmaroc.com/">Royal Air Maroc</a>, <a href="https://www.onda.ma/">ONDA, the airports authority</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -124,15 +130,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Vol Canada Casablanca 2026 : Montréal & Toronto + Location Voiture',
-  metaDescription: 'Vols directs du Canada vers Casablanca : Montréal (depuis 1975, 2/jour) et Toronto (nouvelle route 2024, 3x/semaine). Vrais prix 2026, horaires, et comment louer une voiture à CMN ou à l\'aéroport de Rabat.',
-  title: 'Vol Canada Casablanca 2026 : Montréal & Toronto, Prix Réels et Guide Location Voiture',
-  description: 'Réponse rapide : le Canada a deux routes directes vers le Maroc — Montréal (YUL) vers Casablanca, en service depuis 1975 avec 2 vols quotidiens Royal Air Maroc, et Toronto (YYZ) vers Casablanca, route plus récente lancée en décembre 2024, 3 fois par semaine. Les tarifs aller-retour tournent généralement autour de 550-950 CAD. Ce guide couvre les vrais prix et horaires 2026, pourquoi la plupart des voyageurs canadiens — diaspora visitant la famille et touristes de première fois — louent une voiture à l\'arrivée, et comment organiser la prise en charge à Casablanca ou Rabat.',
+  metaTitle: 'Vol Canada Casablanca 2027 : Montréal & Toronto + Location Voiture',
+  metaDescription: 'Vols directs du Canada vers Casablanca : Montréal (depuis 1975, 2/jour) et Toronto (nouvelle route 2024, 3x/semaine). Vrais prix 2027, horaires, et comment louer une voiture à CMN ou à l\'aéroport de Rabat.',
+  title: 'Vol Canada Casablanca 2027 : Montréal & Toronto, Prix Réels et Guide Location Voiture',
+  description: 'Réponse rapide : le Canada a deux routes directes vers le Maroc — Montréal (YUL) vers Casablanca, en service depuis 1975 avec 2 vols quotidiens Royal Air Maroc, et Toronto (YYZ) vers Casablanca, route plus récente lancée en décembre 2024, 3 fois par semaine. Les tarifs aller-retour tournent généralement autour de 550-950 CAD. Ce guide couvre les vrais prix et horaires 2027, pourquoi la plupart des voyageurs canadiens — diaspora visitant la famille et touristes de première fois — louent une voiture à l\'arrivée, et comment organiser la prise en charge à Casablanca ou Rabat.',
   keyword: 'vol canada maroc',
   coverImage: COVER,
   coverAlt: 'Vols du Canada vers Casablanca 2026 — Boeing 787 Dreamliner de Royal Air Maroc à la porte d\'embarquement',
   publishedISO: '2026-08-16',
-  updatedISO: '2026-08-16',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 14,
   intro: 'Réponse rapide : le Canada dispose de deux routes aériennes directes vers le Maroc. Montréal (YUL) vers Casablanca fonctionne depuis 1975 — la connexion la plus ancienne et la plus fréquentée, actuellement opérée deux fois par jour par Royal Air Maroc, avec des tarifs aller-retour généralement entre 550 et 950 CAD. Toronto (YYZ) vers Casablanca a été lancée en décembre 2024, trois vols hebdomadaires sur le Boeing 787 Dreamliner de Royal Air Maroc, ajoutée spécifiquement "pour répondre à la demande croissante des Marocains vivant au Canada, particulièrement en Ontario", selon le PDG de la compagnie. Près de la moitié des visiteurs annuels du Maroc sont des membres de la diaspora (MRE — Marocains Résidents à l\'Étranger) revenant pour des visites familiales, mariages et démarches immobilières, aux côtés d\'un nombre croissant de touristes canadiens découvrant le Maroc pour la première fois.',
@@ -195,6 +201,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-aeroport-casablanca-cmn/">guide de l’aéroport de Casablanca</a>, <a href="/fr/blog/location-voiture-aeroport-casablanca-cmn/">location voiture aéroport de Casablanca</a>, <a href="/fr/blog/location-voiture-aeroport-rabat-rba/">guide de l’aéroport Rabat-Salé</a>. Sources officielles : <a href="https://www.royalairmaroc.com/">Royal Air Maroc</a>, <a href="https://www.onda.ma/">ONDA, l’office des aéroports</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Y a-t-il un vol direct du Canada vers le Maroc ?', answer: 'Oui — deux routes directes. Montréal (YUL) vers Casablanca fonctionne depuis 1975, maintenant deux fois par jour sur Royal Air Maroc. Toronto (YYZ) vers Casablanca a été lancée en décembre 2024, trois fois par semaine sur un Boeing 787 Dreamliner.' },
@@ -216,15 +228,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'رحلة كندا الدار البيضاء 2026: مونتريال وتورونتو + تأجير السيارات',
-  metaDescription: 'رحلات مباشرة من كندا للدار البيضاء: مونتريال (منذ 1975، رحلتان يومياً) وتورونتو (مسار جديد 2024، 3 مرات أسبوعياً). أسعار حقيقية 2026، وكيفية استئجار سيارة بمطار CMN أو الرباط.',
-  title: 'رحلة كندا الدار البيضاء 2026: مسارات مونتريال وتورونتو المباشرة، الأسعار ودليل تأجير السيارات',
+  metaTitle: 'رحلة كندا الدار البيضاء 2027: مونتريال وتورونتو + تأجير السيارات',
+  metaDescription: 'رحلات مباشرة من كندا للدار البيضاء: مونتريال (منذ 1975، رحلتان يومياً) وتورونتو (مسار جديد 2024، 3 مرات أسبوعياً). أسعار حقيقية 2027، وكيفية استئجار سيارة بمطار CMN أو الرباط.',
+  title: 'رحلة كندا الدار البيضاء 2027: مسارات مونتريال وتورونتو المباشرة، الأسعار ودليل تأجير السيارات',
   description: 'إجابة سريعة: كندا لديها مساران مباشران للمغرب — مونتريال (YUL) للدار البيضاء، يعمل منذ 1975 برحلتين يومياً لرايال إير ماروك، وتورونتو (YYZ) للدار البيضاء، مسار أحدث أُطلق ديسمبر 2024 يعمل 3 مرات أسبوعياً. أسعار الذهاب والإياب عادةً 550-950 دولار كندي.',
   keyword: 'رحلة كندا المغرب',
   coverImage: COVER,
   coverAlt: 'رحلات من كندا للدار البيضاء 2026 — طائرة بوينغ 787 دريملاينر لرايال إير ماروك عند البوابة',
   publishedISO: '2026-08-16',
-  updatedISO: '2026-08-16',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 14,
   intro: 'إجابة سريعة: لدى كندا مساران جويان مباشران للمغرب. مونتريال (YUL) للدار البيضاء يعمل منذ 1975 — الاتصال الأقدم والأكثر ازدحاماً، تديره الآن رايال إير ماروك مرتين يومياً، بأسعار ذهاب وإياب عادةً 550-950 دولار كندي. تورونتو (YYZ) للدار البيضاء أُطلق ديسمبر 2024، ثلاث رحلات أسبوعياً على بوينغ 787 دريملاينر لرايال إير ماروك، أُضيف خصيصاً "لتلبية الطلب المتزايد من المغاربة المقيمين بكندا، خاصة بأونتاريو" وفق الرئيس التنفيذي للشركة. قرابة نصف زوار المغرب السنويين أعضاء الجالية (MRE) العائدون لزيارات عائلية وأعراس ومعاملات عقارية.',
@@ -286,6 +298,12 @@ const AR: BlogPost = {
           ['التكلفة لعائلة من 4+', 'غالباً مماثلة أو أرخص من 4 تذاكر قطار/حافلة', 'السعر للشخص يتراكم بسرعة للعائلات'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>, <a href="/ar/blog/istajar-sayyara-matar-dar-al-bayda-cmn/">تأجير سيارة في مطار الدار البيضاء</a>, <a href="/ar/blog/dalil-matar-al-ribat-rba/">دليل مطار الرباط-سلا</a>. مصادر رسمية: <a href="https://www.royalairmaroc.com/">الخطوط الملكية المغربية</a>, <a href="https://www.onda.ma/">المكتب الوطني للمطارات ONDA</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

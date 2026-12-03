@@ -17,7 +17,7 @@ const EN: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Low-cost flights to Morocco 2026 — airplane on the tarmac at a Moroccan airport with mountains in the background',
   publishedISO: '2026-08-14',
-  updatedISO: '2026-08-14',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 12,
   intro: 'Quick answer: Morocco has just entered its biggest-ever budget airline season. Ryanair alone launched a record Winter 2026-27 schedule on August 6 — 5.3 million seats across 156 routes connecting 13 Moroccan airports to 14 European countries, including 17 brand-new routes. Combined with Transavia, easyJet, Volotea, Wizz Air and domestic carrier Air Arabia Maroc, total low-cost seat capacity to Morocco surpassed 12 million in 2025, up 12% year-on-year. Here is exactly what changed, which airport fits your route best, and how to plan ground transportation once you land.',
@@ -106,6 +106,12 @@ const EN: BlogPost = {
         'This aviation expansion sits inside a record-breaking period for Moroccan tourism. The country welcomed 19.8 million visitors in 2025 — a 14% increase — making it Africa\'s most-visited destination for the second consecutive year, ahead of Egypt. Morocco is targeting 20 million+ visitors, with low-cost aviation formally identified as a central pillar alongside a 38 billion MAD airport investment program through 2030, including expanding Marrakech Menara from 9 million to 16 million annual passenger capacity.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-airport-guide-rba/">Rabat-Salé Airport guide</a>, <a href="/blog/casablanca-airport-guide-cmn/">Casablanca airport (CMN) guide</a>, <a href="/blog/how-to-get-from-rabat-airport-to-city-centre/">Rabat airport to the city centre</a>. Official sources: <a href="https://www.ryanair.com/">Ryanair</a>, <a href="https://www.onda.ma/">ONDA, the airports authority</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'What new low-cost flights are available to Morocco in 2026?', answer: 'Ryanair launched 17 new routes for Winter 2026-27, including Rabat-Stockholm, Rabat-Krakow, Marrakech-Wroclaw, Marrakech-Sofia, and four new Agadir routes. Transavia added a seasonal Rotterdam-Oujda route. Total low-cost capacity to Morocco exceeds 12 million seats annually.' },
@@ -135,7 +141,7 @@ const FR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Vols low-cost vers le Maroc 2026 — avion sur le tarmac d\'un aéroport marocain avec montagnes en arrière-plan',
   publishedISO: '2026-08-14',
-  updatedISO: '2026-08-14',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 12,
   intro: 'Réponse rapide : le Maroc vient d\'entrer dans sa plus grande saison low-cost jamais enregistrée. Ryanair seul a lancé un programme record pour l\'hiver 2026-27 le 6 août — 5,3 millions de sièges sur 156 routes reliant 13 aéroports marocains à 14 pays européens, dont 17 toutes nouvelles routes. Combinée à Transavia, easyJet, Volotea, Wizz Air et le transporteur national Air Arabia Maroc, la capacité totale low-cost vers le Maroc a dépassé 12 millions de sièges en 2025, en hausse de 12% sur un an.',
@@ -215,6 +221,12 @@ const FR: BlogPost = {
       heading: 'La Vue d\'Ensemble — Le Boom Touristique du Maroc',
       paragraphs: ['Le pays a accueilli 19,8 millions de visiteurs en 2025 — une hausse de 14% — devenant la destination la plus visitée d\'Afrique pour la deuxième année consécutive, devant l\'Égypte.'],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/location-voiture-aeroport-rabat-rba/">guide de l’aéroport Rabat-Salé</a>, <a href="/fr/blog/guide-aeroport-casablanca-cmn/">guide de l’aéroport de Casablanca</a>, <a href="/fr/blog/aeroport-rabat-sale-centre-ville-taxi-bus-tram/">aéroport de Rabat vers le centre-ville</a>. Sources officielles : <a href="https://www.ryanair.com/">Ryanair</a>, <a href="https://www.onda.ma/">ONDA, l’office des aéroports</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quels nouveaux vols low-cost sont disponibles vers le Maroc en 2026 ?', answer: 'Ryanair a lancé 17 nouvelles routes pour l\'hiver 2026-27, incluant Rabat-Stockholm, Rabat-Cracovie, Marrakech-Wroclaw, Marrakech-Sofia, et quatre nouvelles routes Agadir.' },
@@ -244,7 +256,7 @@ const AR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'رحلات جوية رخيصة إلى المغرب 2026 — طائرة على المدرج بمطار مغربي',
   publishedISO: '2026-08-14',
-  updatedISO: '2026-08-14',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 12,
   intro: 'إجابة سريعة: دخل المغرب أكبر موسم طيران اقتصادي في تاريخه. أطلقت رايان إير برنامجاً قياسياً لشتاء 2026-27 — 5.3 مليون مقعد عبر 156 مساراً تربط 13 مطاراً مغربياً بـ14 دولة أوروبية.',
@@ -304,6 +316,12 @@ const AR: BlogPost = {
     {
       heading: 'الصورة الأكبر — ازدهار السياحة',
       paragraphs: ['استقبل المغرب 19.8 مليون زائر في 2025 — زيادة 14%، متجاوزاً مصر كأكثر وجهة أفريقية زيارة.'],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-matar-al-ribat-rba/">دليل مطار الرباط-سلا</a>, <a href="/ar/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>, <a href="/ar/blog/min-matar-al-ribat-sala-ila-wasat-al-madina/">من مطار الرباط إلى وسط المدينة</a>. مصادر رسمية: <a href="https://www.ryanair.com/">Ryanair</a>, <a href="https://www.onda.ma/">المكتب الوطني للمطارات ONDA</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

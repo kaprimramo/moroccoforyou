@@ -9,18 +9,18 @@ const COVER = pex(35068628);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Casablanca 2026: Best Hotels (Sofitel, Four Seasons & More)',
-  metaDescription: 'Complete guide to the best hotels in Casablanca 2026: Sofitel Tour Blanche, Four Seasons, Royal Mansour, Kenzi Tower and more. Real prices from $29-660/night, ratings, and which neighborhood to pick.',
-  title: 'Where to Stay in Casablanca 2026: Best Hotels Compared',
-  description: 'Quick answer: Casablanca has 353+ hotels ranging from budget guesthouses under $30/night to Royal Mansour\'s $660/night suites. Sofitel Casablanca Tour Blanche leads on review volume (3,298 reviews, 4.5/5) and central location, while Four Seasons and Royal Mansour anchor the Anfa district\'s luxury scene. This guide compares real 2026 prices and ratings so you can book with confidence.',
+  metaTitle: 'Where to Stay in Casablanca 2027: Best Hotels (Sofitel, Four Seasons & More)',
+  metaDescription: 'Complete guide to the best hotels in Casablanca 2027: Sofitel Tour Blanche, Four Seasons, Royal Mansour, Kenzi Tower and more. Real prices from $29-660/night, ratings, and which neighborhood to pick.',
+  title: 'Where to Stay in Casablanca 2027: Best Hotels Compared',
+  description: 'Quick answer: Casablanca has 353+ hotels ranging from budget guesthouses under $30/night to Royal Mansour\'s $660/night suites. Sofitel Casablanca Tour Blanche leads on review volume (3,298 reviews, 4.5/5) and central location, while Four Seasons and Royal Mansour anchor the Anfa district\'s luxury scene. This guide compares real 2027 prices and ratings so you can book with confidence.',
   keyword: 'where to stay casablanca',
   coverImage: COVER,
   coverAlt: 'Where to stay in Casablanca 2026 — hotel rooftop terrace overlooking the Casablanca skyline and Atlantic coast at dusk',
   publishedISO: '2026-08-23',
-  updatedISO: '2026-08-23',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
-  intro: 'Quick answer: Casablanca has more than 353 hotels, split between the business-dense city centre and the more residential, upscale Anfa district. Sofitel Casablanca Tour Blanche is the most-reviewed property in the city (3,298 reviews, 4.5/5) and sits centrally, while Four Seasons Hotel Casablanca (4.4/5, 1,228 reviews, from $620) and Royal Mansour Casablanca (4.7/5, from $660) anchor the top end in the Anfa neighborhood locals call "Beverly Hills." Kenzi Tower Hotel offers strong mid-range value near Twin Center with panoramic city views. This guide compares real 2026 prices and ratings across every budget.',
+  intro: 'Quick answer: Casablanca has more than 353 hotels, split between the business-dense city centre and the more residential, upscale Anfa district. Sofitel Casablanca Tour Blanche is the most-reviewed property in the city (3,298 reviews, 4.5/5) and sits centrally, while Four Seasons Hotel Casablanca (4.4/5, 1,228 reviews, from $620) and Royal Mansour Casablanca (4.7/5, from $660) anchor the top end in the Anfa neighborhood locals call "Beverly Hills." Kenzi Tower Hotel offers strong mid-range value near Twin Center with panoramic city views. This guide compares real 2027 prices and ratings across every budget.',
   sections: [
     {
       heading: 'Casablanca Accommodation Areas — Quick Overview',
@@ -58,7 +58,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Real 2026 Prices by Budget',
+      heading: 'Real 2027 Prices by Budget',
       paragraphs: ['Casablanca offers a genuinely wide range, from sub-$30 budget stays to $660+/night luxury suites.'],
       table: {
         caption: 'Casablanca accommodation prices by budget 2026',
@@ -88,6 +88,12 @@ const EN: BlogPost = {
         label: '🚗 Renting a Car for Your Casablanca Stay',
         body: 'We arrange rental cars with free meet & greet at Casablanca Airport (CMN) — economy from MAD 250/day (€23), executive sedans from MAD 960/day (€89) if your hotel is business-focused. See our full <a href="/blog/casablanca-airport-guide-cmn">Casablanca Airport Guide</a>, or message us on WhatsApp: <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
+    },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/blog/best-restaurants-casablanca-2026/">where to eat in Casablanca</a>, <a href="/blog/casablanca-airport-guide-cmn/">Casablanca airport (CMN) guide</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -125,15 +131,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Casablanca 2026 : Meilleurs Hôtels (Sofitel, Four Seasons et Plus)',
-  metaDescription: 'Guide complet des meilleurs hôtels à Casablanca 2026 : Sofitel Tour Blanche, Four Seasons, Royal Mansour, Kenzi Tower et plus. Vrais prix dès 29-660$/nuit, notes, et quel quartier choisir.',
-  title: 'Où Dormir à Casablanca 2026 : Meilleurs Hôtels Comparés',
+  metaTitle: 'Où Dormir à Casablanca 2027 : Meilleurs Hôtels (Sofitel, Four Seasons et Plus)',
+  metaDescription: 'Guide complet des meilleurs hôtels à Casablanca 2027 : Sofitel Tour Blanche, Four Seasons, Royal Mansour, Kenzi Tower et plus. Vrais prix dès 29-660$/nuit, notes, et quel quartier choisir.',
+  title: 'Où Dormir à Casablanca 2027 : Meilleurs Hôtels Comparés',
   description: 'Réponse rapide : Casablanca compte 353+ hôtels allant de maisons d\'hôtes économiques sous 30$/nuit aux suites de Royal Mansour à 660$/nuit. Sofitel Casablanca Tour Blanche mène sur le volume d\'avis (3 298 avis, 4,5/5) et l\'emplacement central.',
   keyword: 'où dormir casablanca',
   coverImage: COVER,
   coverAlt: 'Où dormir à Casablanca 2026 — terrasse sur le toit d\'hôtel surplombant la skyline de Casablanca et la côte atlantique au crépuscule',
   publishedISO: '2026-08-23',
-  updatedISO: '2026-08-23',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
   intro: 'Réponse rapide : Casablanca compte plus de 353 hôtels, répartis entre le centre-ville dense en affaires et le quartier plus résidentiel et haut de gamme d\'Anfa. Sofitel Casablanca Tour Blanche est la propriété la plus commentée de la ville (3 298 avis, 4,5/5) et se situe centralement, tandis que Four Seasons Hotel Casablanca (4,4/5, 1 228 avis, dès 620$) et Royal Mansour Casablanca (4,7/5, dès 660$) ancrent le haut de gamme dans le quartier Anfa que les locaux surnomment "Beverly Hills".',
@@ -171,7 +177,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Vrais Prix 2026 par Budget',
+      heading: 'Vrais Prix 2027 par Budget',
       paragraphs: ['Casablanca offre une gamme vraiment large.'],
       table: {
         caption: 'Prix hébergement Casablanca par budget 2026',
@@ -202,6 +208,12 @@ const FR: BlogPost = {
         body: 'Nous organisons des locations avec accueil gratuit à l\'aéroport de Casablanca (CMN) — économique dès MAD 250/jour (23€), berlines executive dès MAD 960/jour (89€). Voir notre <a href="/blog/guide-aeroport-casablanca-cmn">Guide Aéroport de Casablanca</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/blog/meilleurs-restaurants-casablanca-2026/">où manger à Casablanca</a>, <a href="/fr/blog/guide-aeroport-casablanca-cmn/">guide de l’aéroport de Casablanca</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quel est le meilleur hôtel où dormir à Casablanca ?', answer: 'Royal Mansour Casablanca détient la meilleure note de la ville (4,7/5). Pour le choix le plus sûr vu le volume d\'avis, Sofitel Casablanca Tour Blanche est le plus commenté avec 3 298 avis (4,5/5).' },
@@ -223,15 +235,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أين تقيم بالدار البيضاء 2026: أفضل الفنادق (سوفيتيل، فور سيزونز والمزيد)',
-  metaDescription: 'دليل شامل لأفضل الفنادق بالدار البيضاء 2026: سوفيتيل تور بلانش، فور سيزونز، رويال منصور، كنزي تاور والمزيد. أسعار حقيقية من 29-660$/ليلة.',
-  title: 'أين تقيم بالدار البيضاء 2026: أفضل الفنادق مقارنة',
+  metaTitle: 'أين تقيم بالدار البيضاء 2027: أفضل الفنادق (سوفيتيل، فور سيزونز والمزيد)',
+  metaDescription: 'دليل شامل لأفضل الفنادق بالدار البيضاء 2027: سوفيتيل تور بلانش، فور سيزونز، رويال منصور، كنزي تاور والمزيد. أسعار حقيقية من 29-660$/ليلة.',
+  title: 'أين تقيم بالدار البيضاء 2027: أفضل الفنادق مقارنة',
   description: 'إجابة سريعة: تضم الدار البيضاء +353 فندقاً من دور ضيافة اقتصادية تحت 30$/ليلة لأجنحة رويال منصور بـ660$/ليلة. سوفيتيل تور بلانش يقود بحجم التقييمات (3,298 تقييم، 4.5/5) وموقع مركزي.',
   keyword: 'أين تقيم الدار البيضاء',
   coverImage: COVER,
   coverAlt: 'أين تقيم بالدار البيضاء 2026 — تراس فندق بالسطح يطل على أفق الدار البيضاء والساحل الأطلسي عند الغسق',
   publishedISO: '2026-08-23',
-  updatedISO: '2026-08-23',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
   intro: 'إجابة سريعة: تضم الدار البيضاء أكثر من 353 فندقاً، مقسمة بين وسط المدينة الكثيف بالأعمال وحي أنفا الأكثر سكنية وراقياً. سوفيتيل الدار البيضاء تور بلانش أكثر عقار تقييماً بالمدينة (3,298 تقييم، 4.5/5) ويقع مركزياً، بينما فور سيزونز (4.4/5، 1,228 تقييم، من 620$) ورويال منصور (4.7/5، من 660$) يرسخان الفخامة بحي أنفا الذي يلقبه السكان المحليون بـ"بيفرلي هيلز".',
@@ -269,7 +281,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار حقيقية 2026 حسب الميزانية',
+      heading: 'أسعار حقيقية 2027 حسب الميزانية',
       paragraphs: ['الدار البيضاء تقدم نطاقاً واسعاً فعلاً.'],
       table: {
         caption: 'أسعار إقامة الدار البيضاء حسب الميزانية 2026',
@@ -299,6 +311,12 @@ const AR: BlogPost = {
         label: '🚗 استأجر سيارة لإقامتك بالدار البيضاء',
         body: 'نرتب تأجير سيارات باستقبال مجاني بمطار الدار البيضاء (CMN) — اقتصادية من MAD 250/يوم (23€)، سيدانات تنفيذية من MAD 960/يوم (89€). راجع <a href="/blog/dalil-matar-dar-al-bayda-cmn">دليل مطار الدار البيضاء</a>، أو راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>, <a href="/ar/blog/afdal-mata3im-casablanca-2026/">أين تأكل في الدار البيضاء</a>, <a href="/ar/blog/dalil-matar-dar-al-bayda-cmn/">دليل مطار الدار البيضاء</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

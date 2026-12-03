@@ -19,10 +19,10 @@ const EN: BlogPost = {
   coverImage: COVER,
   coverAlt: 'The Odyssey filming locations Morocco 2026 — Ait Benhaddou UNESCO ksar which served as Troy in Christopher Nolan\'s film',
   publishedISO: '2026-08-11',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
-  intro: 'Christopher Nolan\'s The Odyssey opened in July 2026 with $264 million worldwide — the biggest global debut of his career, ahead of The Dark Knight Rises and Oppenheimer — and much of its most memorable imagery was filmed in Morocco. The $250 million adaptation of Homer\'s epic, starring Matt Damon as Odysseus alongside Anne Hathaway, Tom Holland, Zendaya, Charlize Theron and Robert Pattinson, used Moroccan landscapes for the burning city of Troy, the beach where the Trojan Horse is discovered, palace interiors, and the mystical island of Ogygia. Our Casablanca-based team already drives clients through several of these exact locations on our standard Sahara and coastal routes — here is exactly what was filmed where, and how to see it for yourself.',
+  intro: 'Quick answer: Christopher Nolan\'s The Odyssey opened in July 2026 with $264 million worldwide — the biggest global debut of his career, ahead of The Dark Knight Rises and Oppenheimer — and much of its most memorable imagery was filmed in Morocco. The $250 million adaptation of Homer\'s epic, starring Matt Damon as Odysseus alongside Anne Hathaway, Tom Holland, Zendaya, Charlize Theron and Robert Pattinson, used Moroccan landscapes for the burning city of Troy, the beach where the Trojan Horse is discovered, palace interiors, and the mystical island of Ogygia. Our Casablanca-based team already drives clients through several of these exact locations on our standard Sahara and coastal routes — here is exactly what was filmed where, and how to see it for yourself.',
   sections: [
     {
       heading: 'The Odyssey — Quick Facts',
@@ -144,6 +144,12 @@ const EN: BlogPost = {
         'The light that made these locations worth filming is seasonal. October through April brings the clearest, most dramatic light across the Aït Benhaddou–Ouarzazate–Sahara corridor, with comfortable daytime temperatures. Essaouira is a genuinely year-round destination thanks to its coastal breeze, though its famous wind is strongest in summer — good for kitesurfers, less ideal for calm beach photography.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/ouarzazate-travel-guide/">Ouarzazate travel guide</a>, <a href="/blog/sahara-desert-morocco-travel-guide/">Sahara desert travel guide</a>, <a href="/blog/essaouira-travel-guide/">Essaouira travel guide</a>. Official sources: <a href="https://whc.unesco.org/en/list/444/">UNESCO: Ksar of Ait-Ben-Haddou</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -172,7 +178,7 @@ const EN: BlogPost = {
     },
   ],
   peopleAlsoAsk: [
-    { question: 'How much money has The Odyssey made?', answer: 'The Odyssey opened with $264.1 million worldwide in July 2026 — Christopher Nolan\'s biggest global opening ever, surpassing The Dark Knight Rises\' $249 million debut in 2012. Domestically it opened to $124.5 million, the third-largest live-action opening of 2026.' },
+    { question: 'How much money has The Odyssey made?', answer: 'The Odyssey opened with $264.1 million worldwide in July 2026 — Christopher Nolan\'s biggest global opening ever, surpassing The Dark Knight Rises\' $249 million debut in 2012. Domestically it opened to $124.5 million. It went on to pass $1 billion after three weeks and more than $1.677 billion worldwide, becoming Universal Pictures’ biggest film of all time.' },
     { question: 'What other movies were filmed at Aït Benhaddou?', answer: 'Aït Benhaddou has appeared in numerous major productions since the 1960s, including Lawrence of Arabia, both of Ridley Scott\'s Gladiator films, The Mummy, Kingdom of Heaven, Game of Thrones (as Yunkai), and now Christopher Nolan\'s The Odyssey (as Troy). It has been called "Africa\'s Hollywood" due to its long filming history.' },
     { question: 'Is Essaouira worth visiting besides the film connection?', answer: 'Yes — independent of any film history, Essaouira is a UNESCO World Heritage-listed medina known for its 18th-century ramparts, blue fishing boats, strong Atlantic winds ideal for windsurfing and kitesurfing, fresh seafood, and a genuinely relaxed atmosphere compared to Marrakech. It has drawn filmmakers since Orson Welles shot Othello there in 1949.' },
   ],
@@ -192,10 +198,10 @@ const FR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Lieux de tournage L\'Odyssée Maroc 2026 — Ksar UNESCO d\'Aït Benhaddou qui a servi de Troie dans le film de Christopher Nolan',
   publishedISO: '2026-08-11',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
-  intro: 'L\'Odyssée de Christopher Nolan a ouvert en juillet 2026 avec 264 millions de dollars dans le monde — le plus grand démarrage mondial de sa carrière, devant The Dark Knight Rises et Oppenheimer — et une grande partie de ses images les plus mémorables a été tournée au Maroc. L\'adaptation à 250 millions de dollars de l\'épopée d\'Homère, avec Matt Damon dans le rôle d\'Ulysse aux côtés d\'Anne Hathaway, Tom Holland, Zendaya, Charlize Theron et Robert Pattinson, a utilisé les paysages marocains pour la cité en flammes de Troie, la plage où le Cheval de Troie est découvert, des intérieurs de palais, et l\'île mystique d\'Ogygie. Notre équipe casablancaise conduit déjà des clients à travers plusieurs de ces lieux exacts sur nos circuits standards Sahara et côtiers.',
+  intro: 'Réponse rapide : L\'Odyssée de Christopher Nolan a ouvert en juillet 2026 avec 264 millions de dollars dans le monde — le plus grand démarrage mondial de sa carrière, devant The Dark Knight Rises et Oppenheimer — et une grande partie de ses images les plus mémorables a été tournée au Maroc. L\'adaptation à 250 millions de dollars de l\'épopée d\'Homère, avec Matt Damon dans le rôle d\'Ulysse aux côtés d\'Anne Hathaway, Tom Holland, Zendaya, Charlize Theron et Robert Pattinson, a utilisé les paysages marocains pour la cité en flammes de Troie, la plage où le Cheval de Troie est découvert, des intérieurs de palais, et l\'île mystique d\'Ogygie. Notre équipe casablancaise conduit déjà des clients à travers plusieurs de ces lieux exacts sur nos circuits standards Sahara et côtiers.',
   sections: [
     {
       heading: 'L\'Odyssée — Chiffres Clés',
@@ -306,6 +312,12 @@ const FR: BlogPost = {
       heading: 'Meilleure Période pour la Même Lumière',
       paragraphs: ['Octobre à avril offre la lumière la plus claire sur le corridor Aït Benhaddou–Ouarzazate–Sahara.'],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-ouarzazate/">guide de Ouarzazate</a>, <a href="/fr/blog/guide-voyage-sahara-maroc/">guide du désert du Sahara</a>, <a href="/fr/blog/guide-voyage-essaouira/">guide d’Essaouira</a>. Sources officielles : <a href="https://whc.unesco.org/fr/list/444/">UNESCO : ksar d’Aït-Ben-Haddou</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Où a été tournée L\'Odyssée au Maroc ?', answer: 'Cinq lieux confirmés : Aït Benhaddou (Troie), Essaouira (Cheval de Troie), Studios Atlas d\'Ouarzazate (base), Marrakech/Tahannaout (intérieurs), Dune Blanche de Dakhla (Ogygie).' },
@@ -315,7 +327,7 @@ const FR: BlogPost = {
     { question: 'Qu\'est-ce qui est controversé à propos de Dakhla ?', answer: 'Dakhla se situe au Sahara occidental, territoire dont la souveraineté est contestée.' },
   ],
   peopleAlsoAsk: [
-    { question: 'Combien d\'argent L\'Odyssée a-t-elle rapporté ?', answer: '264,1 millions de dollars dans le monde en juillet 2026 — plus grand démarrage mondial de Nolan.' },
+    { question: 'Combien d\'argent L\'Odyssée a-t-elle rapporté ?', answer: '264,1 millions de dollars dans le monde pour son démarrage en juillet 2026, le plus grand de Nolan. Le film a ensuite dépassé 1,677 milliard de dollars dans le monde et est devenu le plus gros succès de l’histoire d’Universal Pictures.' },
     { question: 'Quels autres films ont été tournés à Aït Benhaddou ?', answer: 'Lawrence d\'Arabie, les deux Gladiator, La Momie, Kingdom of Heaven, Game of Thrones, et maintenant L\'Odyssée.' },
     { question: 'Essaouira vaut-elle le détour indépendamment du film ?', answer: 'Oui — médina classée UNESCO connue pour ses remparts, ses bateaux bleus et ses vents atlantiques.' },
   ],
@@ -335,10 +347,10 @@ const AR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'أماكن تصوير الأوديسة في المغرب 2026 — قصبة آيت بن حدو المدرجة في اليونسكو التي مثلت طروادة',
   publishedISO: '2026-08-11',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
-  intro: 'افتُتح فيلم الأوديسة لكريستوفر نولان في يوليو 2026 بإيرادات 264.1 مليون دولار عالمياً — أكبر افتتاح عالمي في مسيرته، متجاوزاً The Dark Knight Rises وOppenheimer — وصُوِّر جزء كبير من أكثر مشاهده تأثيراً في المغرب.',
+  intro: 'الإجابة المختصرة: افتُتح فيلم الأوديسة لكريستوفر نولان في يوليو 2026 بإيرادات 264.1 مليون دولار عالمياً — أكبر افتتاح عالمي في مسيرته، متجاوزاً The Dark Knight Rises وOppenheimer — وصُوِّر جزء كبير من أكثر مشاهده تأثيراً في المغرب.',
   sections: [
     {
       heading: 'الأوديسة — حقائق سريعة',
@@ -441,6 +453,12 @@ const AR: BlogPost = {
       heading: 'أفضل وقت لنفس الضوء السينمائي',
       paragraphs: ['أكتوبر حتى أبريل يجلب أوضح ضوء عبر الممر.'],
     },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-warzazat/">دليل ورزازات</a>, <a href="/ar/blog/dalil-safar-sahara-maghrib/">دليل الصحراء</a>, <a href="/ar/blog/dalil-safar-essaouira/">دليل الصويرة</a>. مصادر رسمية: <a href="https://whc.unesco.org/ar/list/444/">اليونسكو: قصر آيت بن حدو</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'أين صُوِّر فيلم الأوديسة في المغرب؟', answer: 'خمسة مواقع مؤكدة: آيت بن حدو (طروادة)، الصويرة (حصان طروادة)، ورززات (قاعدة الإنتاج)، مراكش (داخليات)، الداخلة (أوجيجيا).' },
@@ -450,7 +468,7 @@ const AR: BlogPost = {
     { question: 'ما المثير للجدل بخصوص الداخلة؟', answer: 'تقع في الصحراء الغربية، إقليم متنازع على سيادته.' },
   ],
   peopleAlsoAsk: [
-    { question: 'كم من المال حقق الفيلم؟', answer: '264.1 مليون دولار عالمياً في يوليو 2026.' },
+    { question: 'كم من المال حقق الفيلم؟', answer: 'افتُتح بـ264.1 مليون دولار عالميًا في يوليو 2026، ثم تجاوزت إيراداته 1.677 مليار دولار عالميًا ليصبح أنجح فيلم في تاريخ Universal Pictures.' },
     { question: 'ما الأفلام الأخرى المصورة بآيت بن حدو؟', answer: 'Lawrence of Arabia وGladiator وGame of Thrones والآن الأوديسة.' },
     { question: 'هل تستحق الصويرة الزيارة بعيداً عن الفيلم؟', answer: 'نعم — مدينة عتيقة يونسكو بأسوار وقوارب زرقاء ورياح أطلسية.' },
   ],

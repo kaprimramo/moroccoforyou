@@ -9,10 +9,10 @@ const COVER = pex(22711558);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Marrakech Travel Guide 2026 — Is It Worth Visiting? Local Expert Answers',
-  metaDescription: 'Complete Marrakech travel guide 2026: Jemaa el-Fnaa, souks, Majorelle Garden, best riads, food guide, day trips, World Cup 2030 update, and honest comparison vs Fes, Chefchaouen & Agadir.',
-  title: 'Marrakech Travel Guide 2026: Everything You Need to Know (By Locals Who Live Here)',
-  description: 'The complete Marrakech guide written by a Casablanca-based team that handles hundreds of Morocco road trips per year. Is Marrakech worth it in 2026? Honest answer. Best neighborhoods, souks strategy, where locals actually eat, how to survive Jemaa el-Fnaa, Marrakech vs every other Moroccan city, and the World Cup 2030 angle nobody else is covering.',
+  metaTitle: 'Marrakech Travel Guide 2027 — Is It Worth Visiting? Local Expert Answers',
+  metaDescription: 'Complete Marrakech travel guide 2027: Jemaa el-Fnaa, souks, Majorelle Garden, best riads, food guide, day trips, World Cup 2030 update, and honest comparison vs Fes, Chefchaouen & Agadir.',
+  title: 'Marrakech Travel Guide 2027: Everything You Need to Know (By Locals Who Live Here)',
+  description: 'The complete Marrakech guide written by a Casablanca-based team that handles hundreds of Morocco road trips per year. Is Marrakech worth it in 2027? Honest answer. Best neighborhoods, souks strategy, where locals actually eat, how to survive Jemaa el-Fnaa, Marrakech vs every other Moroccan city, and the World Cup 2030 angle nobody else is covering.',
   keyword: 'marrakech travel guide',
   coverImage: COVER,
   coverAlt: 'Marrakech travel guide 2026 — Jemaa el-Fnaa square at dusk with Koutoubia Mosque minaret and Atlas Mountains',
@@ -20,10 +20,10 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 18,
-  intro: 'Marrakech is Morocco\'s most visited city, its most photographed city, and — depending on who you ask — either its most exciting or its most exhausting. Our team has sent hundreds of clients to Marrakech from Casablanca Airport over the past five years. We know what they loved, what overwhelmed them, what they wish someone had warned them about, and what most travel guides get wrong. This is the Marrakech guide we give our own clients before they set off on the A7 motorway. Honest, practical, written by people who live in Morocco — not bloggers passing through for three days.',
+  intro: 'Quick answer: Marrakech is Morocco\'s most visited city, its most photographed city, and — depending on who you ask — either its most exciting or its most exhausting. Our team has sent hundreds of clients to Marrakech from Casablanca Airport over the past five years. We know what they loved, what overwhelmed them, what they wish someone had warned them about, and what most travel guides get wrong. This is the Marrakech guide we give our own clients before they set off on the A7 motorway. Honest, practical, written by people who live in Morocco — not bloggers passing through for three days.',
   sections: [
     {
-      heading: 'Is Marrakech Worth Visiting in 2026? The Honest Local Answer',
+      heading: 'Is Marrakech Worth Visiting in 2027? The Honest Local Answer',
       paragraphs: [
         'Yes — but with clear expectations. Marrakech is one of the most sensory-intense cities on earth: a UNESCO-listed medina where 1,000 years of history collides with 21st-century tourism, where the call to prayer competes with snake charmers, and where the world\'s most theatrical public square runs on chaos that somehow works. It is extraordinary. It is also, at times, exhausting.',
         'The travelers who love Marrakech are those who engage with it on its own terms: who slow down in the souks, who accept that getting lost is the point, who eat where locals eat rather than where the signboards say "Tourist Menu", and who understand that the vendor pressure they\'ll encounter is part of a centuries-old commercial culture — not a personal attack.',
@@ -35,7 +35,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Marrakech Quick Facts 2026',
+      heading: 'Marrakech Quick Facts 2027',
       paragraphs: [
         'Everything you need to know before arrival — the practical facts most guides bury in paragraph 15.',
       ],
@@ -270,6 +270,12 @@ const EN: BlogPost = {
         'Marrakech in summer (July–August) requires a riad with a pool or air conditioning. Do not book a riad with "natural ventilation" for summer — it means no air conditioning, and temperatures reach 40°C+.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/marrakech-hot-air-balloon-what-to-expect/">hot air balloon in Marrakech</a>, <a href="/blog/marrakech-to-merzouga-tours-compared/">Marrakech to Merzouga tours</a>, <a href="/blog/imlil-atlas-mountains-travel-guide/">Imlil and the Atlas Mountains</a>. Official sources: <a href="https://www.visitmorocco.com/en">Visit Morocco, the national tourist board</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -306,10 +312,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Marrakech 2026 — Vaut-il le Détour ? Réponse d\'un Local',
-  metaDescription: 'Guide complet Marrakech 2026 : Jemaa el-Fnaa, souks, Jardin Majorelle, meilleurs riads, guide gastronomique, excursions, mise à jour Coupe du Monde 2030 et comparaison honnête vs Fès, Chefchaouen et Agadir.',
-  title: 'Guide Voyage Marrakech 2026 : Tout Ce Qu\'il Faut Savoir (Par des Locaux)',
-  description: 'Le guide complet de Marrakech rédigé par une équipe basée à Casablanca qui gère des centaines de road trips au Maroc par an. Marrakech vaut-il le détour en 2026 ? Réponse honnête. Meilleurs quartiers, stratégie souks, où mangent les locaux, comment survivre à Jemaa el-Fnaa, Marrakech vs toutes les autres villes marocaines, et l\'angle Coupe du Monde 2030.',
+  metaTitle: 'Guide Voyage Marrakech 2027 — Vaut-il le Détour ? Réponse d\'un Local',
+  metaDescription: 'Guide complet Marrakech 2027 : Jemaa el-Fnaa, souks, Jardin Majorelle, meilleurs riads, guide gastronomique, excursions, mise à jour Coupe du Monde 2030 et comparaison honnête vs Fès, Chefchaouen et Agadir.',
+  title: 'Guide Voyage Marrakech 2027 : Tout Ce Qu\'il Faut Savoir (Par des Locaux)',
+  description: 'Le guide complet de Marrakech rédigé par une équipe basée à Casablanca qui gère des centaines de road trips au Maroc par an. Marrakech vaut-il le détour en 2027 ? Réponse honnête. Meilleurs quartiers, stratégie souks, où mangent les locaux, comment survivre à Jemaa el-Fnaa, Marrakech vs toutes les autres villes marocaines, et l\'angle Coupe du Monde 2030.',
   keyword: 'guide voyage marrakech',
   coverImage: COVER,
   coverAlt: 'Guide voyage Marrakech 2026 — Place Jemaa el-Fnaa au crépuscule avec minaret Koutoubia et Atlas',
@@ -317,10 +323,10 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 18,
-  intro: 'Marrakech est la ville la plus visitée du Maroc, la plus photographiée, et — selon les avis — soit la plus excitante soit la plus épuisante. Notre équipe a envoyé des centaines de clients à Marrakech depuis l\'aéroport de Casablanca ces cinq dernières années. Nous savons ce qu\'ils ont adoré, ce qui les a débordés, ce qu\'ils auraient voulu qu\'on leur dise avant, et ce que la plupart des guides de voyage ratent. Voici le guide Marrakech que nous donnons à nos propres clients avant qu\'ils s\'élancent sur l\'autoroute A7.',
+  intro: 'Réponse rapide : Marrakech est la ville la plus visitée du Maroc, la plus photographiée, et — selon les avis — soit la plus excitante soit la plus épuisante. Notre équipe a envoyé des centaines de clients à Marrakech depuis l\'aéroport de Casablanca ces cinq dernières années. Nous savons ce qu\'ils ont adoré, ce qui les a débordés, ce qu\'ils auraient voulu qu\'on leur dise avant, et ce que la plupart des guides de voyage ratent. Voici le guide Marrakech que nous donnons à nos propres clients avant qu\'ils s\'élancent sur l\'autoroute A7.',
   sections: [
     {
-      heading: 'Marrakech vaut-il le détour en 2026 ? La réponse honnête des locaux',
+      heading: 'Marrakech vaut-il le détour en 2027 ? La réponse honnête des locaux',
       paragraphs: [
         'Oui — mais avec des attentes claires. Marrakech est l\'une des villes les plus intenses sur le plan sensoriel au monde : une médina classée UNESCO où 1 000 ans d\'histoire se confrontent au tourisme du 21e siècle, où l\'appel à la prière rivalise avec les charmeurs de serpents, et où la place publique la plus théâtrale du monde fonctionne sur un chaos qui, d\'une façon mystérieuse, fonctionne. C\'est extraordinaire. C\'est aussi, parfois, épuisant.',
         'Les voyageurs qui adorent Marrakech sont ceux qui s\'engagent avec la ville selon ses propres règles : qui ralentissent dans les souks, qui acceptent que se perdre est le but, qui mangent où mangent les locaux plutôt que là où les panneaux disent "Menu Touristique", et qui comprennent que la pression des vendeurs qu\'ils rencontreront fait partie d\'une culture commerciale vieille de plusieurs siècles.',
@@ -332,7 +338,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Marrakech en Chiffres — Infos Essentielles 2026',
+      heading: 'Marrakech en Chiffres — Infos Essentielles 2027',
       paragraphs: [
         'Tout ce qu\'il faut savoir avant d\'arriver — les faits pratiques que la plupart des guides enterrent au paragraphe 15.',
       ],
@@ -556,6 +562,12 @@ const FR: BlogPost = {
         'Marrakech en été (juillet–août) nécessite un riad avec piscine ou climatisation. Ne réservez pas un riad avec "ventilation naturelle" en été — les températures atteignent 40°C+.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/montgolfiere-marrakech-a-quoi-sattendre/">montgolfière à Marrakech</a>, <a href="/fr/blog/excursion-marrakech-merzouga-circuits/">circuits Marrakech–Merzouga</a>, <a href="/fr/blog/guide-voyage-imlil-atlas/">Imlil et l’Atlas</a>. Sources officielles : <a href="https://www.visitmorocco.com/fr">Visit Morocco, l’office national du tourisme</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -592,10 +604,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر لمراكش 2026 — هل تستحق الزيارة؟ إجابة المحليين',
-  metaDescription: 'دليل شامل لمراكش 2026: جامع الفنا، الأسواق، حديقة ماجوريل، أفضل الرياضات، دليل المطاعم، رحلات يوم، تحديث كأس العالم 2030 ومقارنة صادقة مع فاس وشفشاون وأكادير.',
-  title: 'دليل السفر لمراكش 2026: كل ما تحتاج معرفته (من المحليين)',
-  description: 'الدليل الشامل لمراكش من فريق مقيم في الدار البيضاء يدير مئات الرحلات البرية بالمغرب سنوياً. هل مراكش تستحق الزيارة في 2026؟ إجابة صادقة. أفضل الأحياء، استراتيجية الأسواق، أين يأكل المحليون فعلاً، كيف تنجو في جامع الفنا، مراكش مقابل كل مدينة مغربية أخرى، وزاوية كأس العالم 2030.',
+  metaTitle: 'دليل السفر لمراكش 2027 — هل تستحق الزيارة؟ إجابة المحليين',
+  metaDescription: 'دليل شامل لمراكش 2027: جامع الفنا، الأسواق، حديقة ماجوريل، أفضل الرياضات، دليل المطاعم، رحلات يوم، تحديث كأس العالم 2030 ومقارنة صادقة مع فاس وشفشاون وأكادير.',
+  title: 'دليل السفر لمراكش 2027: كل ما تحتاج معرفته (من المحليين)',
+  description: 'الدليل الشامل لمراكش من فريق مقيم في الدار البيضاء يدير مئات الرحلات البرية بالمغرب سنوياً. هل مراكش تستحق الزيارة في 2027؟ إجابة صادقة. أفضل الأحياء، استراتيجية الأسواق، أين يأكل المحليون فعلاً، كيف تنجو في جامع الفنا، مراكش مقابل كل مدينة مغربية أخرى، وزاوية كأس العالم 2030.',
   keyword: 'دليل السفر لمراكش',
   coverImage: COVER,
   coverAlt: 'دليل السفر لمراكش 2026 — ساحة جامع الفنا عند الغسق مع مئذنة الكتبية وجبال الأطلس',
@@ -603,10 +615,10 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 18,
-  intro: 'مراكش هي أكثر مدن المغرب زيارةً وتصويراً — وحسب من تسأل، إما أكثرها إثارةً أو أكثرها إرهاقاً. فريقنا أرسل مئات العملاء إلى مراكش من مطار الدار البيضاء على مدى خمس سنوات. نعرف ما أحبوه، وما أربكهم، وما كانوا يتمنون أن ينبههم إليه أحد، وما تخطئه معظم أدلة السفر. هذا هو دليل مراكش الذي نعطيه لعملائنا قبل انطلاقهم على الطريق السريع A7.',
+  intro: 'الإجابة المختصرة: مراكش هي أكثر مدن المغرب زيارةً وتصويراً — وحسب من تسأل، إما أكثرها إثارةً أو أكثرها إرهاقاً. فريقنا أرسل مئات العملاء إلى مراكش من مطار الدار البيضاء على مدى خمس سنوات. نعرف ما أحبوه، وما أربكهم، وما كانوا يتمنون أن ينبههم إليه أحد، وما تخطئه معظم أدلة السفر. هذا هو دليل مراكش الذي نعطيه لعملائنا قبل انطلاقهم على الطريق السريع A7.',
   sections: [
     {
-      heading: 'هل مراكش تستحق الزيارة في 2026؟ الإجابة الصادقة من المحليين',
+      heading: 'هل مراكش تستحق الزيارة في 2027؟ الإجابة الصادقة من المحليين',
       paragraphs: [
         'نعم — لكن مع توقعات واضحة. مراكش واحدة من أكثر المدن حدةً للحواس على وجه الأرض: مدينة عتيقة مدرجة في اليونسكو تتصادم فيها ألف سنة من التاريخ مع سياحة القرن الحادي والعشرين، حيث يتنافس الأذان مع حاوي الأفاعي، وحيث أكثر ساحات العامة مسرحيةً في العالم تعمل بفوضى تنجح رغم كل شيء. إنها استثنائية. وهي أيضاً، أحياناً، مُرهقة.',
         'المسافرون الذين يحبون مراكش هم أولئك الذين يتعاملون معها وفق شروطها الخاصة: يتباطؤون في الأسواق، يقبلون أن الضياع هو الهدف، يأكلون حيث يأكل المحليون، ويفهمون أن ضغط البائعين الذي سيواجهونه جزء من ثقافة تجارية عريقة وليس هجوماً شخصياً.',
@@ -618,7 +630,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'مراكش بالأرقام — المعلومات الأساسية 2026',
+      heading: 'مراكش بالأرقام — المعلومات الأساسية 2027',
       paragraphs: [
         'كل ما تحتاج معرفته قبل الوصول — الحقائق العملية التي تدفنها معظم الأدلة في الفقرة الخامسة عشرة.',
       ],
@@ -840,6 +852,12 @@ const AR: BlogPost = {
         'حديقة ماجوريل: احجز عبر الإنترنت قبل يوم. الطوابير بالمشي في الموسم العالي قد تصل 45–60 دقيقة.',
         'المدينة ليلاً آمنة ومختلفة كلياً عن النهار — ضغط البائعين ينخفض بشكل كبير بعد الغروب. أفضل وقت لتجول الأسواق: 19–21.',
         'مراكش في الصيف (يوليو–أغسطس) تتطلب رياضاً بمسبح أو تكييف. لا تحجز رياضاً بـ"تهوية طبيعية" في الصيف — الحرارة تصل 40°م+.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/muntad-marrakesh-madha-tatawaqqa/">المنطاد في مراكش</a>, <a href="/ar/blog/rihla-marakish-mirzuqa-jawlat-fakhira/">جولات مراكش–مرزوكة</a>, <a href="/ar/blog/dalil-safar-imlil-atlas/">إمليل وجبال الأطلس</a>. مصادر رسمية: <a href="https://www.visitmorocco.com/ar">بوابة المغرب السياحية الرسمية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

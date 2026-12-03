@@ -9,15 +9,15 @@ const COVER = pex(1549180);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Surf Camps in Morocco 2026: Taghazout, Tamraght & Imsouane Compared',
-  metaDescription: 'Compare the best surf camps in Morocco 2026: Surf Maroc (Amouage), Dfrost Almugar, Blue Waves Surf House, Original Surf Morocco, Pure Surf Camp and more. Real prices from €309-800/week, ratings, and which camp fits your level.',
-  title: 'Best Surf Camps in Morocco 2026: Taghazout, Tamraght & Imsouane Compared',
-  description: 'Quick answer: Morocco\'s surf coast hosts the highest concentration of surf camps in Africa outside South Africa, ranging from budget hostels around €309/week to boutique four-star retreats with alcohol licenses and private pools. Surf Maroc\'s Amouage in Taghazout leads on luxury; Blue Waves Surf House in Tamraght and Anza is consistently praised for its boho design; Original Surf Morocco and Pure Surf Camp offer strong budget-to-mid-range value. This guide compares real 2026 camps, prices, and which one fits your level and budget.',
+  metaTitle: 'Best Surf Camps in Morocco 2027: Taghazout, Tamraght & Imsouane Compared',
+  metaDescription: 'Compare the best surf camps in Morocco 2027: Surf Maroc (Amouage), Dfrost Almugar, Blue Waves Surf House, Original Surf Morocco, Pure Surf Camp and more. Real prices from €309-800/week, ratings, and which camp fits your level.',
+  title: 'Best Surf Camps in Morocco 2027: Taghazout, Tamraght & Imsouane Compared',
+  description: 'Quick answer: Morocco\'s surf coast hosts the highest concentration of surf camps in Africa outside South Africa, ranging from budget hostels around €309/week to boutique four-star retreats with alcohol licenses and private pools. Surf Maroc\'s Amouage in Taghazout leads on luxury; Blue Waves Surf House in Tamraght and Anza is consistently praised for its boho design; Original Surf Morocco and Pure Surf Camp offer strong budget-to-mid-range value. This guide compares real 2027 camps, prices, and which one fits your level and budget.',
   keyword: 'surf camp morocco',
   coverImage: COVER,
   coverAlt: 'Best surf camps in Morocco 2026 — rooftop terrace of a surf camp overlooking the Atlantic coast at Taghazout with surfboards lined up',
   publishedISO: '2026-08-23',
-  updatedISO: '2026-08-23',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 14,
   intro: 'Quick answer: Taghazout and Tamraght host the densest concentration of surf camps in Africa outside South Africa, spanning every budget from €309/week hostel-style packages to €800+/week boutique retreats. Surf Maroc\'s flagship Amouage property in Taghazout stands out for genuine luxury — a 4-star build with the town\'s first alcohol license and views over Anchor Point. Blue Waves Surf House (with locations in Tamraght and Anza) is a consistent favourite for its boho-Berber design and cactus-garden rooftop. If you would rather learn in a small group with individual feedback, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a> in Anza, Tamraght and Imsouane caps its coaching at four surfers per coach. For our full breakdown of the surf spots themselves — Anchor Point, Imsouane\'s Bay, and everywhere in between — see our companion <a href="/blog/surf-morocco-complete-guide">Surfing in Morocco Complete Guide</a>. This guide focuses specifically on where to stay.',
@@ -63,7 +63,7 @@ const EN: BlogPost = {
       ],
     },
     {
-      heading: 'Real 2026 Prices by Budget',
+      heading: 'Real 2027 Prices by Budget',
       paragraphs: [
         'Morocco consistently undercuts equivalent European surf camps on price, which is part of why it has become such a popular winter destination.',
       ],
@@ -103,6 +103,12 @@ const EN: BlogPost = {
         label: '🚗 Rent a Car Instead of Relying on Camp Transport',
         body: 'If you want the freedom to explore beyond your camp\'s daily surf guiding — visiting Paradise Valley, driving to Imsouane independently, or continuing on to Essaouira — a rental car gives genuine flexibility. Economy from MAD 250/day (€23), pick up at Agadir Airport with free meet & greet. See our full <a href="/blog/agadir-car-rental-airport">Agadir Car Rental Guide</a>, or message us: <a href="https://wa.me/212634276534">WhatsApp +212 634 276 534</a>',
       },
+    },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/surf-morocco-complete-guide/">surfing in Morocco</a>, <a href="/blog/agadir-travel-guide/">Agadir travel guide</a>, <a href="/blog/agadir-car-rental-airport/">Agadir airport car rental</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -148,15 +154,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleurs Camps de Surf au Maroc 2026 : Taghazout, Tamraght & Imsouane Comparés',
-  metaDescription: 'Comparez les meilleurs camps de surf au Maroc 2026 : Surf Maroc (Amouage), Dfrost Almugar, Blue Waves Surf House, Original Surf Morocco, Pure Surf Camp et plus. Vrais prix dès 309-800€/semaine.',
-  title: 'Meilleurs Camps de Surf au Maroc 2026 : Taghazout, Tamraght & Imsouane Comparés',
+  metaTitle: 'Meilleurs Camps de Surf au Maroc 2027 : Taghazout, Tamraght & Imsouane Comparés',
+  metaDescription: 'Comparez les meilleurs camps de surf au Maroc 2027 : Surf Maroc (Amouage), Dfrost Almugar, Blue Waves Surf House, Original Surf Morocco, Pure Surf Camp et plus. Vrais prix dès 309-800€/semaine.',
+  title: 'Meilleurs Camps de Surf au Maroc 2027 : Taghazout, Tamraght & Imsouane Comparés',
   description: 'Réponse rapide : la côte de surf marocaine héberge la plus forte concentration de camps de surf d\'Afrique hors Afrique du Sud, allant d\'auberges économiques à ~309€/semaine à des retraites boutique 4 étoiles avec licence alcool et piscines privées.',
   keyword: 'camp surf maroc',
   coverImage: COVER,
   coverAlt: 'Meilleurs camps de surf au Maroc 2026 — terrasse sur le toit d\'un camp de surf surplombant la côte atlantique à Taghazout',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 14,
   intro: 'Réponse rapide : Taghazout et Tamraght hébergent la concentration la plus dense de camps de surf d\'Afrique hors Afrique du Sud, couvrant tous les budgets de 309€/semaine style auberge à 800€+/semaine retraites boutique. La propriété phare Amouage de Surf Maroc à Taghazout se démarque par un luxe véritable — construction 4 étoiles avec la première licence alcool de la ville et vues sur Anchor Point. Si vous préférez apprendre en petit groupe avec un retour individuel, <a href="https://moroccosurfclub.com/">Morocco Surf Club</a> à Anza, Tamraght et Imsouane limite ses cours à quatre surfeurs par coach. Pour notre analyse complète des spots de surf eux-mêmes, voir notre guide compagnon <a href="/blog/guide-complet-surf-maroc">Surf au Maroc Guide Complet</a>. Ce guide se concentre spécifiquement sur où loger.',
@@ -196,7 +202,7 @@ const FR: BlogPost = {
       ],
     },
     {
-      heading: 'Vrais Prix 2026 par Budget',
+      heading: 'Vrais Prix 2027 par Budget',
       paragraphs: ['Le Maroc reste constamment moins cher que les camps de surf européens équivalents.'],
       table: {
         caption: 'Prix camps de surf Maroc par budget 2026',
@@ -230,6 +236,12 @@ const FR: BlogPost = {
         body: 'Économique dès MAD 250/jour (23€), prise en charge à l\'aéroport d\'Agadir. Voir notre <a href="/blog/location-voiture-agadir-aeroport">Guide Location Voiture Agadir</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-complet-surf-maroc/">surf au Maroc</a>, <a href="/fr/blog/guide-voyage-agadir/">guide d’Agadir</a>, <a href="/fr/blog/location-voiture-agadir-aeroport/">location voiture aéroport d’Agadir</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quel est le meilleur camp de surf au Maroc ?', answer: 'Cela dépend de vos priorités. Amouage de Surf Maroc mène sur le luxe véritable. Pure Surf Camp Morocco offre une forte valeur économique dès 309€/semaine.' },
@@ -253,15 +265,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل معسكرات ركوب الأمواج بالمغرب 2026: تاغازوت وتامراغت وإمسوان',
-  metaDescription: 'قارن أفضل معسكرات ركوب الأمواج بالمغرب 2026: سيرف ماروك (أموواج)، دفروست ألموغار، بلو ويفز سيرف هاوس، أوريجينال سيرف مروكو والمزيد. أسعار حقيقية من 309-800€/أسبوع.',
-  title: 'أفضل معسكرات ركوب الأمواج بالمغرب 2026: تاغازوت وتامراغت وإمسوان مقارنة',
+  metaTitle: 'أفضل معسكرات ركوب الأمواج بالمغرب 2027: تاغازوت وتامراغت وإمسوان',
+  metaDescription: 'قارن أفضل معسكرات ركوب الأمواج بالمغرب 2027: سيرف ماروك (أموواج)، دفروست ألموغار، بلو ويفز سيرف هاوس، أوريجينال سيرف مروكو والمزيد. أسعار حقيقية من 309-800€/أسبوع.',
+  title: 'أفضل معسكرات ركوب الأمواج بالمغرب 2027: تاغازوت وتامراغت وإمسوان مقارنة',
   description: 'إجابة سريعة: يستضيف ساحل ركوب الأمواج المغربي أعلى تركيز معسكرات ركوب أمواج بأفريقيا خارج جنوب أفريقيا. راجع دليلنا المصاحب لمواقع ركوب الأمواج نفسها. يركز هذا الدليل تحديداً على أين تقيم.',
   keyword: 'معسكر ركوب الأمواج المغرب',
   coverImage: COVER,
   coverAlt: 'أفضل معسكرات ركوب الأمواج بالمغرب 2026 — تراس معسكر ركوب أمواج بالسطح يطل على الساحل الأطلسي بتاغازوت',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 14,
   intro: 'إجابة سريعة: تستضيف تاغازوت وتامراغت أكثف تركيز معسكرات ركوب أمواج بأفريقيا خارج جنوب أفريقيا. عقار أموواج الرائد لسيرف ماروك بتاغازوت يبرز بفخامة حقيقية. لمن يفضل التعلم ضمن مجموعة صغيرة مع ملاحظات فردية، يحدّ <a href="https://moroccosurfclub.com/">مروكو سيرف كلوب</a> في أنزا وتامراغت وإمسوان حصصه بأربعة متزلجين كحد أقصى لكل مدرب. راجع دليلنا المصاحب لمواقع ركوب الأمواج. يركز هذا الدليل تحديداً على أين تقيم.',
@@ -298,7 +310,7 @@ const AR: BlogPost = {
       ],
     },
     {
-      heading: 'أسعار حقيقية 2026 حسب الميزانية',
+      heading: 'أسعار حقيقية 2027 حسب الميزانية',
       paragraphs: ['المغرب يبقى دائماً أرخص من معسكرات ركوب الأمواج الأوروبية المماثلة.'],
       table: {
         caption: 'أسعار معسكرات ركوب الأمواج بالمغرب حسب الميزانية 2026',
@@ -317,6 +329,12 @@ const AR: BlogPost = {
         label: '🚗 استأجر سيارة بدلاً من نقل المعسكر',
         body: 'اقتصادية من MAD 250/يوم (23€). راجع <a href="/blog/istijar-sayyara-matar-agadir">دليل تأجير سيارات مطار أكادير</a>، أو راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-shamil-rukub-al-amwaj-maghrib/">ركوب الأمواج في المغرب</a>, <a href="/ar/blog/dalil-safar-agadir/">دليل أكادير</a>, <a href="/ar/blog/istijar-sayyara-matar-agadir/">تأجير سيارة في مطار أكادير</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

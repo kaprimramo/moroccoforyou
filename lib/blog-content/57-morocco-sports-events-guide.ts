@@ -17,7 +17,7 @@ const EN: BlogPost = {
   coverImage: COVER,
   coverAlt: 'International sports events in Morocco — tennis court at the Grand Prix Hassan II tournament in Marrakech',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
   intro: 'Quick answer: Morocco has built a genuinely packed annual sporting calendar over the past two decades — an ATP 250 tennis tournament in Marrakech (the Grand Prix Hassan II, Africa\'s longest-running men\'s tour event), a WTA tournament in Rabat, major marathons in Marrakech, Casablanca and Merzouga, Diamond League athletics in Rabat, Formula E street racing in Marrakech, and a national football scene now building toward co-hosting the 2030 FIFA World Cup alongside Spain and Portugal. This guide is designed as a living reference — not a single-year event list — covering the recurring fixtures that return year after year, so it stays useful long after any individual "2026" or "2027" edition has passed.',
@@ -99,6 +99,12 @@ const EN: BlogPost = {
         body: 'Whether you\'re following the tennis circuit from Marrakech to Rabat, running a marathon and continuing on to explore the country, or building a full 2030 World Cup itinerary, we arrange rental cars with free meet & greet at Casablanca Airport (CMN) — economy from MAD 250/day (€23), executive and 4x4 options available. Message us your dates on WhatsApp: <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>. Official sources: <a href="https://www.visitmorocco.com/en">Visit Morocco, the national tourist board</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -143,7 +149,7 @@ const FR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Événements sportifs internationaux au Maroc — court de tennis au tournoi Grand Prix Hassan II à Marrakech',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
   intro: 'Réponse rapide : le Maroc a discrètement bâti un calendrier sportif annuel véritablement chargé au cours des deux dernières décennies — un tournoi ATP 250 à Marrakech (le Grand Prix Hassan II, l\'événement masculin du tour le plus ancien d\'Afrique), un tournoi WTA à Rabat, de grands marathons à Marrakech, Casablanca et Merzouga, l\'athlétisme Diamond League à Rabat, la course de rue Formule E à Marrakech, et une scène footballistique nationale se préparant maintenant à co-organiser la Coupe du Monde FIFA 2030 aux côtés de l\'Espagne et du Portugal.',
@@ -217,6 +223,12 @@ const FR: BlogPost = {
         body: 'Que vous suiviez le circuit tennis de Marrakech à Rabat, couriez un marathon, ou construisiez un itinéraire complet Coupe du Monde 2030, nous organisons des locations avec accueil gratuit à l\'aéroport de Casablanca (CMN) — économique dès MAD 250/jour (23€). Contactez-nous : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/fr/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>. Sources officielles : <a href="https://www.visitmorocco.com/fr">Visit Morocco, l’office national du tourisme</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quels événements sportifs internationaux le Maroc accueille-t-il ?', answer: 'Le Maroc accueille un tournoi de tennis ATP (Grand Prix Hassan II) à Marrakech chaque printemps, un tournoi WTA à Rabat, de grands marathons à Marrakech, Casablanca et au Sahara, l\'athlétisme Diamond League à Rabat, la Formule E à Marrakech, et a accueilli ou accueillera la CAN 2025, la CAN Femmes 2026, et la Coupe du Monde FIFA 2030.' },
@@ -246,7 +258,7 @@ const AR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'الفعاليات الرياضية الدولية بالمغرب — ملعب تنس ببطولة الجائزة الكبرى الحسن الثاني بمراكش',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
   intro: 'إجابة سريعة: بنى المغرب بهدوء تقويماً رياضياً سنوياً حافلاً فعلاً على مدى العقدين الماضيين — بطولة ATP 250 بمراكش (الجائزة الكبرى الحسن الثاني، أقدم حدث رجالي بجولة أفريقيا)، بطولة WTA بالرباط، ماراثونات كبرى بمراكش والدار البيضاء ومرزوقة، ألعاب قوى دايموند ليغ بالرباط، سباق شوارع فورمولا إي بمراكش، ومشهد كرة قدم وطني يستعد الآن لاستضافة كأس العالم فيفا 2030 مع إسبانيا والبرتغال.',
@@ -319,6 +331,12 @@ const AR: BlogPost = {
         label: '🚗 خطط لتأجير سيارتك للرحلة الرياضية',
         body: 'سواء تابعت جولة التنس من مراكش للرباط، ركضت ماراثوناً، أو بنيت برنامجاً كاملاً لكأس العالم 2030، نرتب تأجير سيارات باستقبال مجاني بمطار الدار البيضاء (CMN) — اقتصادية من MAD 250/يوم (23€). راسلنا: <a href="https://wa.me/212634276534">212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>, <a href="/ar/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>. مصادر رسمية: <a href="https://www.visitmorocco.com/ar">بوابة المغرب السياحية الرسمية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

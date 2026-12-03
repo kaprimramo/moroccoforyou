@@ -10,7 +10,7 @@ const GYG_LINK = 'https://www.getyourguide.com/marrakesh-l208/marrakech-vol-en-m
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Hot Air Balloon Marrakech: What It\'s Really Like at Sunrise (2026)',
+  metaTitle: 'Hot Air Balloon Marrakech: What It\'s Really Like at Sunrise (2027)',
   metaDescription: 'What actually happens on a Marrakech hot air balloon flight? Real pickup times, the Agafay Desert launch, the Berber breakfast, prices, and what past flyers consistently say about the experience.',
   title: 'Hot Air Balloon Marrakech: What It\'s Really Like to Fly Over the Atlas at Sunrise',
   description: 'Quick answer: a Marrakech hot air balloon flight starts with a pre-dawn hotel pickup (usually around 5-6am), an hour\'s drive to the launch site in the Agafay Desert or Atlas foothills, a roughly 60-minute flight as the sun rises over the mountains, and a traditional Berber breakfast served in a tent on landing, before a 4x4 ride back to your hotel by late morning. Prices run from around €280-310 per person for a shared flight. This guide walks through what actually happens, based on what recent flyers consistently report — the good, the occasional wait, and why almost everyone calls it a highlight of their trip.',
@@ -18,7 +18,7 @@ const EN: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Hot air balloon Marrakech 2026 — colorful balloon rising at sunrise over the Agafay Desert with the Atlas Mountains in the background',
   publishedISO: '2026-09-03',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 11,
   intro: 'Quick answer: a Marrakech hot air balloon flight is a genuinely early start — hotel pickup around 5-6am, roughly an hour\'s drive out to the launch site in the Agafay Desert or the foothills of the Atlas Mountains, then a 60-minute flight as the sky turns gold and rose over the mountains below. You land, watch the crew pack away the balloon, and sit down to a Berber breakfast in a tent — mint tea, msemen flatbread, honey, olives, fresh cheese and eggs — before a 4x4 takes you back to Marrakech, usually by late morning. It is repeatedly described by past flyers as the single highlight of their whole Morocco trip, even by people who admit they don\'t normally love heights.',
@@ -99,6 +99,12 @@ const EN: BlogPost = {
         'Ballooning runs nearly year-round in Marrakech, though conditions genuinely differ by season — October through April tends to offer the calmest, most reliably clear mornings, while summer flights (June-August) require an even earlier start to beat the heat before the desert warms up.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/imlil-atlas-mountains-travel-guide/">Imlil and the Atlas Mountains</a>, <a href="/blog/marrakech-hammam-massage-what-to-expect/">hammam and massage in Marrakech</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -135,7 +141,7 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Montgolfière Marrakech : À Quoi S\'attendre Vraiment au Lever du Soleil (2026)',
+  metaTitle: 'Montgolfière Marrakech : À Quoi S\'attendre Vraiment au Lever du Soleil (2027)',
   metaDescription: 'Que se passe-t-il vraiment lors d\'un vol en montgolfière à Marrakech ? Vrais horaires de prise en charge, le décollage dans le désert d\'Agafay, le petit-déjeuner berbère, les prix, et ce que disent constamment les voyageurs.',
   title: 'Montgolfière Marrakech : À Quoi S\'attendre Vraiment pour Survoler l\'Atlas au Lever du Soleil',
   description: 'Réponse rapide : un vol en montgolfière à Marrakech commence par une prise en charge hôtel avant l\'aube (généralement vers 5-6h), une heure de route jusqu\'au site de décollage dans le désert d\'Agafay ou les contreforts de l\'Atlas, un vol d\'environ 60 minutes alors que le soleil se lève sur les montagnes, et un petit-déjeuner berbère traditionnel servi sous tente à l\'atterrissage, avant un retour en 4x4 à votre hôtel en fin de matinée. Les prix tournent autour de 280-310€ par personne pour un vol partagé.',
@@ -143,7 +149,7 @@ const FR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Montgolfière Marrakech 2026 — montgolfière colorée s\'élevant au lever du soleil au-dessus du désert d\'Agafay avec l\'Atlas en arrière-plan',
   publishedISO: '2026-09-03',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 11,
   intro: 'Réponse rapide : un vol en montgolfière à Marrakech commence vraiment tôt — prise en charge hôtel vers 5-6h, environ une heure de route jusqu\'au site de décollage dans le désert d\'Agafay ou les contreforts de l\'Atlas, puis un vol de 60 minutes alors que le ciel devient doré et rose au-dessus des montagnes. Vous atterrissez, regardez l\'équipe ranger la montgolfière, et vous installez pour un petit-déjeuner berbère sous tente — thé à la menthe, msemen, miel, olives, fromage frais et œufs — avant qu\'un 4x4 vous ramène à Marrakech, généralement en fin de matinée. C\'est décrit à répétition comme le point fort de tout le voyage au Maroc, même par des personnes qui n\'aiment normalement pas les hauteurs.',
@@ -212,6 +218,12 @@ const FR: BlogPost = {
       heading: 'Meilleure Période de l\'Année pour Voler',
       paragraphs: ['Les vols fonctionnent presque toute l\'année à Marrakech, bien que les conditions diffèrent vraiment selon la saison — octobre à avril offre généralement les matinées les plus calmes et fiables.'],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/fr/blog/guide-voyage-imlil-atlas/">Imlil et l’Atlas</a>, <a href="/fr/blog/hammam-massage-marrakech-a-quoi-sattendre/">hammam et massage à Marrakech</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coûte un vol en montgolfière à Marrakech ?', answer: 'Les vols groupe partagé coûtent typiquement dès environ 280-310€ par personne, incluant prise en charge hôtel, le vol, petit-déjeuner berbère, et certificat de vol.' },
@@ -233,7 +245,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'منطاد مراكش: كيف تبدو التجربة فعلاً عند شروق الشمس (2026)',
+  metaTitle: 'منطاد مراكش: كيف تبدو التجربة فعلاً عند شروق الشمس (2027)',
   metaDescription: 'ماذا يحدث فعلاً برحلة منطاد الهواء الساخن بمراكش؟ أوقات استلام حقيقية، الانطلاق من صحراء أكافاي، الفطور الأمازيغي، الأسعار، وما يقوله المسافرون السابقون باستمرار عن التجربة.',
   title: 'منطاد مراكش: كيف تبدو التجربة فعلاً للتحليق فوق الأطلس عند الشروق',
   description: 'إجابة سريعة: تبدأ رحلة منطاد مراكش باستلام فندقي قبل الفجر (عادةً حوالي 5-6 صباحاً)، ساعة قيادة لموقع الانطلاق بصحراء أكافاي أو سفوح الأطلس، رحلة حوالي 60 دقيقة بينما تشرق الشمس فوق الجبال، وفطور أمازيغي تقليدي يُقدَّم بخيمة عند الهبوط، قبل نقل بسيارة دفع رباعي لفندقك بحلول أواخر الصباح. الأسعار تتراوح حوالي 280-310€ للشخص لرحلة مشتركة.',
@@ -241,7 +253,7 @@ const AR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'منطاد مراكش 2026 — منطاد ملون يرتفع عند الشروق فوق صحراء أكافاي مع جبال الأطلس بالخلفية',
   publishedISO: '2026-09-03',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 11,
   intro: 'إجابة سريعة: تبدأ رحلة منطاد مراكش باكراً فعلاً — استلام فندقي حوالي 5-6 صباحاً، حوالي ساعة قيادة لموقع الانطلاق بصحراء أكافاي أو سفوح الأطلس، ثم رحلة 60 دقيقة بينما تتحول السماء لذهبية ووردية فوق الجبال أسفل. تهبط، تشاهد الطاقم يطوي المنطاد، وتجلس لفطور أمازيغي بخيمة — شاي نعناع وخبز مسمن وعسل وزيتون وجبن طازج وبيض — قبل أن تعيدك سيارة دفع رباعي لمراكش، عادةً بحلول أواخر الصباح. يوصف باستمرار من مسافرين سابقين كنقطة رحلتهم المغربية الأبرز، حتى من أشخاص يعترفون بعدم حبهم عادةً للارتفاعات.',
@@ -309,6 +321,12 @@ const AR: BlogPost = {
     {
       heading: 'أفضل وقت بالسنة للطيران',
       paragraphs: ['الطيران يعمل تقريباً طوال السنة بمراكش، رغم اختلاف الظروف فعلاً حسب الموسم — أكتوبر حتى أبريل يقدم عموماً أهدأ الصباحات وأكثرها وضوحاً موثوقية.'],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>, <a href="/ar/blog/dalil-safar-imlil-atlas/">إمليل وجبال الأطلس</a>, <a href="/ar/blog/hammam-tadlik-marakish-madha-tatawaqqa/">الحمام والتدليك في مراكش</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

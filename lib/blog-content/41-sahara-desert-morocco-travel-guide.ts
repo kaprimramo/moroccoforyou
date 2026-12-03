@@ -9,18 +9,18 @@ const COVER = pex(4869960);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Sahara Desert Morocco Travel Guide 2026 — Merzouga, Erg Chebbi, Zagora, Prices & Safety',
-  metaDescription: 'Complete Sahara Desert Morocco guide 2026: Merzouga vs Zagora, real prices, safety, best time to visit, distances from every Moroccan city, camel treks, desert camps, and how to get there by car or tour.',
-  title: 'Sahara Desert Morocco Travel Guide 2026: Everything You Need to Know Before You Go',
-  description: 'The complete Sahara guide written by a Casablanca-based team that sends travelers to Merzouga and Zagora year-round. Real 2026 prices, honest safety answer, Merzouga vs Zagora, distances from every major Moroccan city, camel trek tips, desert camp guide, and how to plan the trip whether you drive yourself or book a tour.',
+  metaTitle: 'Sahara Desert Morocco Travel Guide 2027 — Merzouga, Erg Chebbi, Zagora, Prices & Safety',
+  metaDescription: 'Complete Sahara Desert Morocco guide 2027: Merzouga vs Zagora, real prices, safety, best time to visit, distances from every Moroccan city, camel treks, desert camps, and how to get there by car or tour.',
+  title: 'Sahara Desert Morocco Travel Guide 2027: Everything You Need to Know Before You Go',
+  description: 'The complete Sahara guide written by a Casablanca-based team that sends travelers to Merzouga and Zagora year-round. Real 2027 prices, honest safety answer, Merzouga vs Zagora, distances from every major Moroccan city, camel trek tips, desert camp guide, and how to plan the trip whether you drive yourself or book a tour.',
   keyword: 'sahara desert morocco travel guide',
   coverImage: COVER,
   coverAlt: 'Sahara Desert Morocco travel guide 2026 — golden dunes of Erg Chebbi near Merzouga at sunset',
   publishedISO: '2026-08-10',
-  updatedISO: '2026-08-10',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 17,
-  intro: 'The Sahara is the reason many travelers come to Morocco in the first place — and it is also the part of the trip most people get wrong. Which dunes: Merzouga or Zagora? Do you need a 4x4? Is it safe, especially traveling solo or as a woman? How much should it actually cost? Our Casablanca-based team has sent hundreds of clients into the Sahara over the years, whether self-driving from Casablanca Airport or connecting them with trusted desert camps. This guide answers every question honestly, with real 2026 prices and distances from every major Moroccan city — no vague "book with us, it will be amazing" filler.',
+  intro: 'Quick answer: The Sahara is the reason many travelers come to Morocco in the first place — and it is also the part of the trip most people get wrong. Which dunes: Merzouga or Zagora? Do you need a 4x4? Is it safe, especially traveling solo or as a woman? How much should it actually cost? Our Casablanca-based team has sent hundreds of clients into the Sahara over the years, whether self-driving from Casablanca Airport or connecting them with trusted desert camps. This guide answers every question honestly, with real 2027 prices and distances from every major Moroccan city — no vague "book with us, it will be amazing" filler.',
   sections: [
     {
       heading: 'Merzouga vs Zagora — Which Sahara Should You Visit?',
@@ -91,7 +91,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Is the Sahara Desert Safe? The Honest 2026 Answer',
+      heading: 'Is the Sahara Desert Safe? The Honest 2027 Answer',
       paragraphs: [
         'Yes — the Sahara region around Merzouga and Zagora is genuinely safe for tourists. Violent crime against travelers in the desert region is extremely rare. The real risks are environmental (heat, dehydration, sun exposure) and a small number of avoidable booking scams — not personal safety threats.',
         'For solo female travelers specifically: the Sahara consistently ranks as one of the more comfortable parts of a Morocco trip. Desert camps are managed environments with staff whose job is guest wellbeing, tents are private, and the transition from town noise to desert silence is often described as the calmest part of the whole trip. The main practical concern reported is not danger but the transfer moment from village to camp at dusk — mention any nervousness to your guide, who will position you comfortably within the group.',
@@ -110,7 +110,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Sahara Tour Prices — What You Should Actually Pay in 2026',
+      heading: 'Sahara Tour Prices — What You Should Actually Pay in 2027',
       paragraphs: [
         'Sahara tour pricing varies enormously depending on group size, camp quality, and route. Here is an honest 2026 price breakdown so you know what is fair.',
       ],
@@ -227,6 +227,12 @@ const EN: BlogPost = {
         'While the Sahara itself is not a host city, the route to Merzouga passes through or near several 2030 World Cup host cities — Marrakech and, further afield via connecting roads, Agadir. Travelers combining a World Cup match with a Sahara extension should plan for the 8–10 hour drive as a genuine 2-day addition to their trip, not a rushed side trip.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/merzouga-desert-camps-compared/">Merzouga desert camps compared</a>, <a href="/blog/marrakech-to-merzouga-tours-compared/">Marrakech to Merzouga tours</a>, <a href="/blog/best-time-to-visit-sahara-morocco/">best time to visit the Sahara</a>. Official sources: <a href="https://www.royalairmaroc.com/">Royal Air Maroc</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -263,18 +269,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Sahara Maroc 2026 — Merzouga, Erg Chebbi, Zagora, Prix et Sécurité',
-  metaDescription: 'Guide complet du Sahara marocain 2026 : Merzouga vs Zagora, prix réels, sécurité, meilleure période, distances depuis toutes les villes du Maroc, treks à dos de chameau, camps du désert.',
-  title: 'Guide Voyage Sahara Maroc 2026 : Tout Ce Qu\'il Faut Savoir Avant de Partir',
-  description: 'Le guide Sahara complet rédigé par une équipe basée à Casablanca qui envoie des voyageurs à Merzouga et Zagora toute l\'année. Prix réels 2026, réponse honnête sur la sécurité, Merzouga vs Zagora, distances depuis toutes les grandes villes marocaines, conseils trek à dos de chameau, guide des camps du désert.',
+  metaTitle: 'Guide Voyage Sahara Maroc 2027 — Merzouga, Erg Chebbi, Zagora, Prix et Sécurité',
+  metaDescription: 'Guide complet du Sahara marocain 2027 : Merzouga vs Zagora, prix réels, sécurité, meilleure période, distances depuis toutes les villes du Maroc, treks à dos de chameau, camps du désert.',
+  title: 'Guide Voyage Sahara Maroc 2027 : Tout Ce Qu\'il Faut Savoir Avant de Partir',
+  description: 'Le guide Sahara complet rédigé par une équipe basée à Casablanca qui envoie des voyageurs à Merzouga et Zagora toute l\'année. Prix réels 2027, réponse honnête sur la sécurité, Merzouga vs Zagora, distances depuis toutes les grandes villes marocaines, conseils trek à dos de chameau, guide des camps du désert.',
   keyword: 'guide voyage sahara maroc',
   coverImage: COVER,
   coverAlt: 'Guide voyage Sahara Maroc 2026 — dunes dorées de l\'Erg Chebbi près de Merzouga au coucher du soleil',
   publishedISO: '2026-08-10',
-  updatedISO: '2026-08-10',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 17,
-  intro: 'Le Sahara est souvent la raison première pour laquelle les voyageurs viennent au Maroc — et c\'est aussi la partie du voyage la plus souvent mal préparée. Merzouga ou Zagora ? Faut-il un 4x4 ? Est-ce sûr, en solo ou en tant que femme ? Combien cela devrait-il vraiment coûter ? Notre équipe casablancaise a envoyé des centaines de clients dans le Sahara au fil des années. Ce guide répond honnêtement à chaque question, avec des prix réels 2026 et des distances depuis toutes les grandes villes marocaines.',
+  intro: 'Réponse rapide : Le Sahara est souvent la raison première pour laquelle les voyageurs viennent au Maroc — et c\'est aussi la partie du voyage la plus souvent mal préparée. Merzouga ou Zagora ? Faut-il un 4x4 ? Est-ce sûr, en solo ou en tant que femme ? Combien cela devrait-il vraiment coûter ? Notre équipe casablancaise a envoyé des centaines de clients dans le Sahara au fil des années. Ce guide répond honnêtement à chaque question, avec des prix réels 2027 et des distances depuis toutes les grandes villes marocaines.',
   sections: [
     {
       heading: 'Merzouga vs Zagora — Quel Sahara Visiter ?',
@@ -344,7 +350,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Le Sahara Est-il Sûr ? La Réponse Honnête 2026',
+      heading: 'Le Sahara Est-il Sûr ? La Réponse Honnête 2027',
       paragraphs: [
         'Oui — la région du Sahara autour de Merzouga et Zagora est réellement sûre pour les touristes. La criminalité violente contre les voyageurs y est extrêmement rare. Les vrais risques sont environnementaux (chaleur, déshydratation) et un petit nombre d\'arnaques de réservation évitables.',
         'Pour les voyageuses seules en particulier : le Sahara se classe régulièrement parmi les parties les plus confortables d\'un voyage au Maroc. Les camps du désert sont des environnements gérés avec un personnel dédié au bien-être des invités.',
@@ -362,7 +368,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Prix des Tours Sahara — Ce Que Vous Devriez Vraiment Payer en 2026',
+      heading: 'Prix des Tours Sahara — Ce Que Vous Devriez Vraiment Payer en 2027',
       paragraphs: ['Voici une répartition honnête des prix 2026 pour savoir ce qui est juste.'],
       table: {
         caption: 'Prix des tours Sahara Maroc 2026 — fourchettes réelles',
@@ -457,6 +463,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/camps-desert-merzouga-compares/">camps du désert de Merzouga comparés</a>, <a href="/fr/blog/excursion-marrakech-merzouga-circuits/">circuits Marrakech–Merzouga</a>, <a href="/fr/blog/meilleure-periode-visiter-sahara-maroc/">meilleure période pour le Sahara</a>. Sources officielles : <a href="https://www.royalairmaroc.com/">Royal Air Maroc</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -493,18 +505,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر للصحراء المغربية 2026 — مرزوقة، عرق الشبي، زاكورة، الأسعار والأمان',
-  metaDescription: 'دليل شامل للصحراء المغربية 2026: مرزوقة مقابل زاكورة، أسعار حقيقية، الأمان، أفضل وقت للزيارة، المسافات من كل مدينة مغربية، رحلات الجمال، مخيمات الصحراء.',
-  title: 'دليل السفر للصحراء المغربية 2026: كل ما تحتاج معرفته قبل الذهاب',
-  description: 'دليل الصحراء الشامل من فريق مقيم في الدار البيضاء يرسل مسافرين لمرزوقة وزاكورة على مدار السنة. أسعار حقيقية 2026، إجابة صادقة عن الأمان، مرزوقة مقابل زاكورة، المسافات من كل مدينة مغربية كبرى، نصائح رحلة الجمال، دليل مخيمات الصحراء.',
+  metaTitle: 'دليل السفر للصحراء المغربية 2027 — مرزوقة، عرق الشبي، زاكورة، الأسعار والأمان',
+  metaDescription: 'دليل شامل للصحراء المغربية 2027: مرزوقة مقابل زاكورة، أسعار حقيقية، الأمان، أفضل وقت للزيارة، المسافات من كل مدينة مغربية، رحلات الجمال، مخيمات الصحراء.',
+  title: 'دليل السفر للصحراء المغربية 2027: كل ما تحتاج معرفته قبل الذهاب',
+  description: 'دليل الصحراء الشامل من فريق مقيم في الدار البيضاء يرسل مسافرين لمرزوقة وزاكورة على مدار السنة. أسعار حقيقية 2027، إجابة صادقة عن الأمان، مرزوقة مقابل زاكورة، المسافات من كل مدينة مغربية كبرى، نصائح رحلة الجمال، دليل مخيمات الصحراء.',
   keyword: 'دليل السفر للصحراء المغربية',
   coverImage: COVER,
   coverAlt: 'دليل السفر للصحراء المغربية 2026 — كثبان عرق الشبي الذهبية قرب مرزوقة عند الغروب',
   publishedISO: '2026-08-10',
-  updatedISO: '2026-08-10',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 17,
-  intro: 'الصحراء هي السبب الذي يدفع كثيراً من المسافرين للمجيء إلى المغرب أساساً — وهي أيضاً الجزء الذي يخطئ فيه معظم الناس في التخطيط. مرزوقة أم زاكورة؟ هل تحتاج دفعاً رباعياً؟ هل هي آمنة، خاصة للمسافرات المنفردات؟ كم يجب أن تكلف فعلاً؟ فريقنا المقيم في الدار البيضاء أرسل مئات العملاء للصحراء على مر السنين. هذا الدليل يجيب بصدق على كل سؤال، بأسعار حقيقية 2026 ومسافات من كل مدينة مغربية كبرى.',
+  intro: 'الإجابة المختصرة: الصحراء هي السبب الذي يدفع كثيراً من المسافرين للمجيء إلى المغرب أساساً — وهي أيضاً الجزء الذي يخطئ فيه معظم الناس في التخطيط. مرزوقة أم زاكورة؟ هل تحتاج دفعاً رباعياً؟ هل هي آمنة، خاصة للمسافرات المنفردات؟ كم يجب أن تكلف فعلاً؟ فريقنا المقيم في الدار البيضاء أرسل مئات العملاء للصحراء على مر السنين. هذا الدليل يجيب بصدق على كل سؤال، بأسعار حقيقية 2027 ومسافات من كل مدينة مغربية كبرى.',
   sections: [
     {
       heading: 'مرزوقة مقابل زاكورة — أي صحراء تزور؟',
@@ -570,7 +582,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'هل الصحراء آمنة؟ الإجابة الصادقة 2026',
+      heading: 'هل الصحراء آمنة؟ الإجابة الصادقة 2027',
       paragraphs: [
         'نعم — منطقة الصحراء حول مرزوقة وزاكورة آمنة فعلاً للسياح. الجريمة العنيفة ضد المسافرين نادرة جداً هناك. المخاطر الحقيقية بيئية (الحرارة، الجفاف) وعدد صغير من عمليات نصب حجز يمكن تجنبها.',
         'للمسافرات المنفردات تحديداً: الصحراء تُصنَّف باستمرار كأحد أكثر أجزاء رحلة المغرب راحةً. مخيمات الصحراء بيئات مُدارة بموظفين مهمتهم راحة الضيوف.',
@@ -588,7 +600,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار جولات الصحراء — ما يجب أن تدفعه فعلاً 2026',
+      heading: 'أسعار جولات الصحراء — ما يجب أن تدفعه فعلاً 2027',
       paragraphs: ['إليك تفصيل أسعار صادق 2026 لتعرف ما هو عادل.'],
       table: {
         caption: 'أسعار جولات الصحراء المغربية 2026 — نطاقات حقيقية',
@@ -680,6 +692,12 @@ const AR: BlogPost = {
           ['زاكورة', '370 كم، ~6 ساعات', 'بوابة عرق الشيغاكة', 'نعم إن كان المسار عرق الشيغاكة'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/mukhayamat-sahra-mirzuqa-fakhira/">مقارنة مخيمات مرزوكة</a>, <a href="/ar/blog/rihla-marakish-mirzuqa-jawlat-fakhira/">جولات مراكش–مرزوكة</a>, <a href="/ar/blog/afdal-wa9t-lziyarat-sahara-al-maghrib/">أفضل وقت لزيارة الصحراء</a>. مصادر رسمية: <a href="https://www.royalairmaroc.com/">الخطوط الملكية المغربية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

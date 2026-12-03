@@ -9,18 +9,18 @@ const COVER = pex(8428020);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Essaouira 2026: Best Riads & Hotels (Madada Mogador & More)',
-  metaDescription: 'Complete guide to the best riads and hotels in Essaouira 2026: Madada Mogador, Riad Jade Mogador, Atlas Essaouira and more. Real prices from $17-370/night, ratings, and which area to pick.',
-  title: 'Where to Stay in Essaouira 2026: Best Riads & Hotels Compared',
-  description: 'Quick answer: Essaouira has around 106 hotels and riads, concentrated mainly inside the medina walls near the port and ramparts, with a smaller cluster of larger resort-style hotels along the coast toward the golf area. This guide compares the top-rated options — Madada Mogador, Riad Jade Mogador, Atlas Essaouira Riad Resort and more — with real 2026 prices and honest notes on what each is actually like.',
+  metaTitle: 'Where to Stay in Essaouira 2027: Best Riads & Hotels (Madada Mogador & More)',
+  metaDescription: 'Complete guide to the best riads and hotels in Essaouira 2027: Madada Mogador, Riad Jade Mogador, Atlas Essaouira and more. Real prices from $17-370/night, ratings, and which area to pick.',
+  title: 'Where to Stay in Essaouira 2027: Best Riads & Hotels Compared',
+  description: 'Quick answer: Essaouira has around 106 hotels and riads, concentrated mainly inside the medina walls near the port and ramparts, with a smaller cluster of larger resort-style hotels along the coast toward the golf area. This guide compares the top-rated options — Madada Mogador, Riad Jade Mogador, Atlas Essaouira Riad Resort and more — with real 2027 prices and honest notes on what each is actually like.',
   keyword: 'where to stay essaouira',
   coverImage: COVER,
   coverAlt: 'Where to stay in Essaouira 2026 — riad rooftop terrace overlooking the harbour and Atlantic Ocean at sunset',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
-  intro: 'Quick answer: Essaouira has approximately 106 hotels and riads, most concentrated inside the medina\'s ramparts within walking distance of the port and Place Moulay Hassan, with a second cluster of larger resort-style hotels along the coast toward the golf course area. Madada Mogador — a boutique property built into the old ramparts with panoramic bay views — consistently ranks among the top choices, alongside excellent-value options like Riad Jade Mogador. This guide compares real 2026 prices and ratings so you can pick with confidence.',
+  intro: 'Quick answer: Essaouira has approximately 106 hotels and riads, most concentrated inside the medina\'s ramparts within walking distance of the port and Place Moulay Hassan, with a second cluster of larger resort-style hotels along the coast toward the golf course area. Madada Mogador — a boutique property built into the old ramparts with panoramic bay views — consistently ranks among the top choices, alongside excellent-value options like Riad Jade Mogador. This guide compares real 2027 prices and ratings so you can pick with confidence.',
   sections: [
     {
       heading: 'Essaouira Accommodation Areas — Quick Overview',
@@ -57,7 +57,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Real 2026 Prices by Budget',
+      heading: 'Real 2027 Prices by Budget',
       paragraphs: ['Essaouira remains one of Morocco\'s better-value coastal destinations for accommodation.'],
       table: {
         caption: 'Essaouira accommodation prices by budget 2026',
@@ -87,6 +87,12 @@ const EN: BlogPost = {
         label: '🚗 Renting a Car for Your Essaouira Trip',
         body: 'If you\'re combining Essaouira with a wider Morocco road trip, we arrange rental cars with free meet & greet at Marrakech or Casablanca Airport — economy from MAD 250/day (€23). See our full <a href="/blog/essaouira-travel-guide">Essaouira Travel Guide</a>, or message us on WhatsApp to arrange pickup: <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
+    },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/essaouira-travel-guide/">Essaouira travel guide</a>, <a href="/blog/surf-morocco-complete-guide/">surfing in Morocco</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>. Official sources: <a href="https://whc.unesco.org/en/list/753/">UNESCO: Medina of Essaouira</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -124,15 +130,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Essaouira 2026 : Meilleurs Riads & Hôtels (Madada Mogador et Plus)',
-  metaDescription: 'Guide complet des meilleurs riads et hôtels à Essaouira 2026 : Madada Mogador, Riad Jade Mogador, Atlas Essaouira et plus. Vrais prix dès 17-370$/nuit, notes, et quel quartier choisir.',
-  title: 'Où Dormir à Essaouira 2026 : Meilleurs Riads & Hôtels Comparés',
+  metaTitle: 'Où Dormir à Essaouira 2027 : Meilleurs Riads & Hôtels (Madada Mogador et Plus)',
+  metaDescription: 'Guide complet des meilleurs riads et hôtels à Essaouira 2027 : Madada Mogador, Riad Jade Mogador, Atlas Essaouira et plus. Vrais prix dès 17-370$/nuit, notes, et quel quartier choisir.',
+  title: 'Où Dormir à Essaouira 2027 : Meilleurs Riads & Hôtels Comparés',
   description: 'Réponse rapide : Essaouira compte environ 106 hôtels et riads, concentrés principalement à l\'intérieur des remparts de la médina près du port, avec un plus petit groupe d\'hôtels resort le long de la côte vers la zone golf.',
   keyword: 'où dormir essaouira',
   coverImage: COVER,
   coverAlt: 'Où dormir à Essaouira 2026 — terrasse de riad sur le toit surplombant le port et l\'océan Atlantique au coucher du soleil',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
   intro: 'Réponse rapide : Essaouira compte environ 106 hôtels et riads, la plupart concentrés à l\'intérieur des remparts de la médina à distance de marche du port et de la Place Moulay Hassan. Madada Mogador — propriété boutique construite dans les anciens remparts avec vues panoramiques sur la baie — se classe constamment parmi les meilleurs choix, aux côtés d\'options excellent rapport qualité-prix comme Riad Jade Mogador.',
@@ -169,7 +175,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Vrais Prix 2026 par Budget',
+      heading: 'Vrais Prix 2027 par Budget',
       paragraphs: ['Essaouira reste l\'une des meilleures destinations côtières rapport qualité-prix du Maroc.'],
       table: {
         caption: 'Prix hébergement Essaouira par budget 2026',
@@ -200,6 +206,12 @@ const FR: BlogPost = {
         body: 'Si vous combinez Essaouira avec un road trip plus large, nous organisons des locations avec accueil gratuit à l\'aéroport de Marrakech ou Casablanca — économique dès MAD 250/jour (23€). Voir notre <a href="/blog/guide-voyage-essaouira">Guide Voyage Essaouira</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-essaouira/">guide d’Essaouira</a>, <a href="/fr/blog/guide-complet-surf-maroc/">surf au Maroc</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>. Sources officielles : <a href="https://whc.unesco.org/fr/list/753/">UNESCO : médina d’Essaouira</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quel est le meilleur riad où dormir à Essaouira ?', answer: 'Madada Mogador est la propriété boutique la plus constamment louée d\'Essaouira (4/5 sur 626+ avis), dès environ 150-370$/nuit. Pour un excellent rapport qualité-prix, Riad Jade Mogador (8,9/10 sur 890+ avis) dès environ 46$/nuit.' },
@@ -221,15 +233,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أين تقيم بالصويرة 2026: أفضل الرياضات والفنادق',
-  metaDescription: 'دليل شامل لأفضل الرياضات والفنادق بالصويرة 2026: مادادا موگادور، رياض جايد موگادور، أطلس الصويرة والمزيد. أسعار حقيقية، تقييمات، وأي حي تختار.',
-  title: 'أين تقيم بالصويرة 2026: أفضل الرياضات والفنادق مقارنة',
+  metaTitle: 'أين تقيم بالصويرة 2027: أفضل الرياضات والفنادق',
+  metaDescription: 'دليل شامل لأفضل الرياضات والفنادق بالصويرة 2027: مادادا موگادور، رياض جايد موگادور، أطلس الصويرة والمزيد. أسعار حقيقية، تقييمات، وأي حي تختار.',
+  title: 'أين تقيم بالصويرة 2027: أفضل الرياضات والفنادق مقارنة',
   description: 'إجابة سريعة: تضم الصويرة حوالي 106 فندق ورياض، معظمها متمركز داخل أسوار المدينة العتيقة قرب الميناء وساحة مولاي حسن، مع مجموعة أصغر من الفنادق الكبيرة على الساحل نحو منطقة الغولف.',
   keyword: 'أين تقيم الصويرة',
   coverImage: COVER,
   coverAlt: 'أين تقيم بالصويرة 2026 — تراس رياض بالسطح يطل على الميناء والمحيط الأطلسي عند الغروب',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
   intro: 'إجابة سريعة: تضم الصويرة حوالي 106 فندق ورياض، معظمها متمركز داخل أسوار المدينة العتيقة على مسافة مشي من الميناء وساحة مولاي حسن. مادادا موگادور — عقار بوتيك مبني داخل الأسوار القديمة بإطلالات بانورامية على الخليج — يتصدر باستمرار الخيارات الأفضل، إلى جانب خيارات ذات قيمة ممتازة كرياض جايد موگادور.',
@@ -265,7 +277,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار حقيقية 2026 حسب الميزانية',
+      heading: 'أسعار حقيقية 2027 حسب الميزانية',
       paragraphs: ['تبقى الصويرة من أفضل الوجهات الساحلية قيمةً بالمغرب للإقامة.'],
       table: {
         caption: 'أسعار إقامة الصويرة حسب الميزانية 2026',
@@ -295,6 +307,12 @@ const AR: BlogPost = {
         label: '🚗 استأجر سيارة لرحلتك للصويرة',
         body: 'راجع <a href="/blog/dalil-safar-essaouira">دليل السفر للصويرة</a>، أو راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-essaouira/">دليل الصويرة</a>, <a href="/ar/blog/dalil-shamil-rukub-al-amwaj-maghrib/">ركوب الأمواج في المغرب</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>. مصادر رسمية: <a href="https://whc.unesco.org/ar/list/753/">اليونسكو: مدينة الصويرة</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

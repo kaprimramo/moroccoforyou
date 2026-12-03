@@ -17,7 +17,7 @@ const EN: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Morocco events calendar 2026 — crowd at an outdoor music festival stage with traditional Moroccan lanterns at night',
   publishedISO: '2026-08-14',
-  updatedISO: '2026-08-14',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
   intro: 'Quick answer: from August through December 2026, Morocco hosts seven major events worth planning a trip around — an alternative music showcase in Casablanca, a jazz festival in Tangier, a centuries-old Amazigh gathering in the Middle Atlas, an electronic-and-wellness festival on the Essaouira coast, a date harvest celebration in the Sahara gateway town of Erfoud, an international music industry showcase in Rabat, and Morocco\'s most prestigious film festival in Marrakech. Morocco is not only a destination of landscapes and medinas — the country\'s festival calendar genuinely changes the atmosphere of a trip, filling streets with music, expanding food scenes, and offering cultural experiences far beyond standard sightseeing. Here is every confirmed date for the remainder of 2026, what each event actually involves, and the practical planning details our team gives clients booking around them.',
@@ -126,6 +126,12 @@ const EN: BlogPost = {
         'Check exact dates closer to your trip — several of these events (particularly Imilchil, which follows a traditional calendar) can shift by a few days from initial announcements.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/how-many-days-in-morocco-is-enough/">how many days in Morocco</a>. Official sources: <a href="https://www.visitmorocco.com/en">Visit Morocco, the national tourist board</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -170,7 +176,7 @@ const FR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'Calendrier événements Maroc 2026 — foule sur une scène de festival de musique en plein air avec lanternes marocaines traditionnelles la nuit',
   publishedISO: '2026-08-14',
-  updatedISO: '2026-08-14',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
   intro: 'Réponse rapide : d\'août à décembre 2026, le Maroc accueille sept événements majeurs qui valent la peine de planifier un voyage autour — une vitrine musicale alternative à Casablanca, un festival de jazz à Tanger, un rassemblement amazigh séculaire dans le Moyen Atlas, un festival électronique et bien-être sur la côte d\'Essaouira, une célébration de la récolte des dattes dans la ville-porte du Sahara Erfoud, une vitrine de l\'industrie musicale internationale à Rabat, et le festival de cinéma le plus prestigieux du Maroc à Marrakech.',
@@ -265,6 +271,12 @@ const FR: BlogPost = {
         'Vérifiez les dates exactes plus près de votre voyage — plusieurs de ces événements peuvent varier de quelques jours.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/fr/blog/combien-de-jours-prevoir-au-maroc/">combien de jours au Maroc</a>. Sources officielles : <a href="https://www.visitmorocco.com/fr">Visit Morocco, l’office national du tourisme</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quels événements se déroulent au Maroc pour le reste de 2026 ?', answer: 'D\'août à décembre 2026 : L\'Boulevard à Casablanca (4-6 sept), Tanjazz à Tanger (18-20 sept), le Moussem d\'Imilchil (~18-21 sept), Festival Moga à Essaouira (30 sept-4 oct), Festival des Dattes d\'Erfoud (octobre), Visa For Music à Rabat (18-21 nov), et le Festival du Film de Marrakech (20-28 nov).' },
@@ -294,7 +306,7 @@ const AR: BlogPost = {
   coverImage: COVER,
   coverAlt: 'تقويم فعاليات المغرب 2026 — حشد على مسرح مهرجان موسيقي في الهواء الطلق بفوانيس مغربية تقليدية ليلاً',
   publishedISO: '2026-08-14',
-  updatedISO: '2026-08-14',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
   intro: 'إجابة سريعة: من أغسطس حتى ديسمبر 2026، يستضيف المغرب سبع فعاليات كبرى تستحق التخطيط لرحلة حولها. المغرب ليس فقط وجهة مناظر ومدن عتيقة — تقويم مهرجانات البلد يغير فعلاً أجواء الرحلة.',
@@ -387,6 +399,12 @@ const AR: BlogPost = {
         'خطط لأيام راحة على جانبي المهرجان.',
         'لموسم إمليل تحديداً، توقع بنية تحتية أساسية.',
         'تحقق من المواعيد الدقيقة قرب رحلتك.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>, <a href="/ar/blog/kam-yawman-tahtaj-fi-al-maghrib/">كم يومًا تحتاج في المغرب</a>. مصادر رسمية: <a href="https://www.visitmorocco.com/ar">بوابة المغرب السياحية الرسمية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

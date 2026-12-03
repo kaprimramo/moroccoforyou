@@ -9,18 +9,18 @@ const COVER = pex(38785627);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Essaouira Travel Guide 2026 — Morocco\'s Windy City: Ramparts, Gnaoua Festival & Prices',
-  metaDescription: 'Complete Essaouira travel guide 2026: UNESCO medina, Skala ramparts, port fish market, Gnaoua Festival dates, surf and windsurf spots, argan cooperatives, driving distances, and honest comparison with Agadir and Marrakech.',
-  title: 'Essaouira Travel Guide 2026: Morocco\'s Windy City Where Marrakech Comes to Breathe',
-  description: 'The complete Essaouira guide written by a Casablanca-based team that drives clients to Essaouira as both a day trip and a coastal escape. Real 2026 prices, the honest wind-versus-beach trade-off, Gnaoua Festival dates, the Game of Thrones and Odyssey filming connection, argan oil cooperatives, and exact distances from every Moroccan city.',
+  metaTitle: 'Essaouira Travel Guide 2027 — Morocco\'s Windy City: Ramparts, Gnaoua Festival & Prices',
+  metaDescription: 'Complete Essaouira travel guide 2027: UNESCO medina, Skala ramparts, port fish market, Gnaoua Festival dates, surf and windsurf spots, argan cooperatives, driving distances, and honest comparison with Agadir and Marrakech.',
+  title: 'Essaouira Travel Guide 2027: Morocco\'s Windy City Where Marrakech Comes to Breathe',
+  description: 'The complete Essaouira guide written by a Casablanca-based team that drives clients to Essaouira as both a day trip and a coastal escape. Real 2027 prices, the honest wind-versus-beach trade-off, Gnaoua Festival dates, the Game of Thrones and Odyssey filming connection, argan oil cooperatives, and exact distances from every Moroccan city.',
   keyword: 'essaouira travel guide',
   coverImage: COVER,
   coverAlt: 'Essaouira travel guide 2026 — blue fishing boats in the harbour with the 18th-century Skala ramparts and medina walls',
   publishedISO: '2026-08-11',
-  updatedISO: '2026-08-11',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 16,
-  intro: 'If Marrakech is Morocco turned up to full volume, Essaouira is where the country exhales. A fortified 18th-century port town on the Atlantic coast, Essaouira trades souk chaos for salt air, snake charmers for seagulls, and desert heat for a wind so constant it shaped the entire local culture. Our Casablanca-based team drives clients to Essaouira constantly, usually as a coastal counterpoint to Marrakech\'s intensity. This is the honest, practical guide we give them.',
+  intro: 'Quick answer: If Marrakech is Morocco turned up to full volume, Essaouira is where the country exhales. A fortified 18th-century port town on the Atlantic coast, Essaouira trades souk chaos for salt air, snake charmers for seagulls, and desert heat for a wind so constant it shaped the entire local culture. Our Casablanca-based team drives clients to Essaouira constantly, usually as a coastal counterpoint to Marrakech\'s intensity. This is the honest, practical guide we give them.',
   sections: [
     {
       heading: 'Is Essaouira Worth Visiting? The Honest Answer',
@@ -35,7 +35,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Essaouira Quick Facts 2026',
+      heading: 'Essaouira Quick Facts 2027',
       paragraphs: ['Everything you need to know before arrival.'],
       table: {
         caption: 'Essaouira essential facts 2026',
@@ -214,6 +214,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/where-to-stay-essaouira-best-riads/">where to stay in Essaouira</a>, <a href="/blog/surf-morocco-complete-guide/">surfing in Morocco</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>. Official sources: <a href="https://whc.unesco.org/en/list/753/">UNESCO: Medina of Essaouira</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -225,8 +231,8 @@ const EN: BlogPost = {
       answer: 'Essaouira is 175–190 km from Marrakech, taking approximately 2h15–2h30 to drive via the direct road.',
     },
     {
-      question: 'When is the Gnaoua Festival in Essaouira 2026?',
-      answer: 'The Gnaoua World Music Festival 2026 runs June 25–27, with the main stage at Place Moulay Hassan and free performances throughout the medina, beach and ramparts. Book accommodation 3–6 months ahead.',
+      question: 'When is the Gnaoua Festival in Essaouira?',
+      answer: 'The Gnaoua World Music Festival is held every year in late June; the 2026 edition ran June 25–27, with the main stage at Place Moulay Hassan and free performances throughout the medina, beach and ramparts. Check the official dates for the next edition and book accommodation 3–6 months ahead.',
     },
     {
       question: 'Can you swim at Essaouira beach?',
@@ -250,18 +256,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Essaouira 2026 — La Ville du Vent : Remparts, Festival Gnaoua et Prix',
-  metaDescription: 'Guide complet Essaouira 2026 : medina UNESCO, remparts de la Skala, marche aux poissons, dates du Festival Gnaoua, spots de surf et windsurf, cooperatives d\'argan, distances, comparaison honnete avec Agadir et Marrakech.',
-  title: 'Guide Voyage Essaouira 2026 : La Ville du Vent Ou Marrakech Vient Respirer',
-  description: 'Le guide Essaouira complet redige par une equipe casablancaise qui conduit des clients a Essaouira, en excursion ou en escapade cotiere. Vrais prix 2026, le compromis vent-plage honnete, dates du Festival Gnaoua, la connexion Game of Thrones et Odyssee, cooperatives d\'huile d\'argan, distances exactes.',
+  metaTitle: 'Guide Voyage Essaouira 2027 — La Ville du Vent : Remparts, Festival Gnaoua et Prix',
+  metaDescription: 'Guide complet Essaouira 2027 : medina UNESCO, remparts de la Skala, marche aux poissons, dates du Festival Gnaoua, spots de surf et windsurf, cooperatives d\'argan, distances, comparaison honnete avec Agadir et Marrakech.',
+  title: 'Guide Voyage Essaouira 2027 : La Ville du Vent Ou Marrakech Vient Respirer',
+  description: 'Le guide Essaouira complet redige par une equipe casablancaise qui conduit des clients a Essaouira, en excursion ou en escapade cotiere. Vrais prix 2027, le compromis vent-plage honnete, dates du Festival Gnaoua, la connexion Game of Thrones et Odyssee, cooperatives d\'huile d\'argan, distances exactes.',
   keyword: 'guide voyage essaouira',
   coverImage: COVER,
   coverAlt: 'Guide voyage Essaouira 2026 — bateaux de peche bleus dans le port avec les remparts de la Skala du 18e siecle',
   publishedISO: '2026-08-11',
-  updatedISO: '2026-08-11',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Specialiste Road Trip Maroc',
   readingMinutes: 16,
-  intro: 'Si Marrakech est le Maroc pousse a plein volume, Essaouira est l\'endroit ou le pays expire. Ville portuaire fortifiee du 18e siecle sur la cote atlantique, Essaouira echange le chaos des souks contre l\'air sale et la chaleur du desert contre un vent constant qui a faconne toute la culture locale. Notre equipe casablancaise conduit constamment des clients a Essaouira, comme contrepoint cotier a l\'intensite de Marrakech.',
+  intro: 'Réponse rapide : Si Marrakech est le Maroc pousse a plein volume, Essaouira est l\'endroit ou le pays expire. Ville portuaire fortifiee du 18e siecle sur la cote atlantique, Essaouira echange le chaos des souks contre l\'air sale et la chaleur du desert contre un vent constant qui a faconne toute la culture locale. Notre equipe casablancaise conduit constamment des clients a Essaouira, comme contrepoint cotier a l\'intensite de Marrakech.',
   sections: [
     {
       heading: 'Essaouira Vaut-elle le Detour ? La Reponse Honnete',
@@ -276,7 +282,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Essaouira en Chiffres — Infos Essentielles 2026',
+      heading: 'Essaouira en Chiffres — Infos Essentielles 2027',
       paragraphs: ['Tout ce qu\'il faut savoir avant d\'arriver.'],
       table: {
         caption: 'Infos essentielles Essaouira 2026',
@@ -452,6 +458,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/ou-dormir-essaouira-meilleurs-riads/">où dormir à Essaouira</a>, <a href="/fr/blog/guide-complet-surf-maroc/">surf au Maroc</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>. Sources officielles : <a href="https://whc.unesco.org/fr/list/753/">UNESCO : médina d’Essaouira</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Essaouira vaut-elle le detour ?', answer: 'Oui — medina UNESCO intacte, remparts, fruits de mer frais, atmosphere detendue comparee a Marrakech. Meilleur en ajout 1-2 jours qu\'en sejour plage autonome.' },
@@ -473,18 +485,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر للصويرة 2026 — مدينة الريح: الأسوار، مهرجان كناوة والأسعار',
-  metaDescription: 'دليل شامل للصويرة 2026: المدينة العتيقة يونسكو، أسوار الصقالة، سوق السمك، مواعيد مهرجان كناوة، مواقع ركوب الأمواج، تعاونيات الأرغان، مقارنة مع أكادير ومراكش.',
-  title: 'دليل السفر للصويرة 2026: مدينة الريح حيث تأتي مراكش لتتنفس',
-  description: 'دليل الصويرة الشامل من فريق مقيم في الدار البيضاء يقود عملاء للصويرة. أسعار حقيقية 2026، مقايضة الريح والشاطئ، مواعيد مهرجان كناوة، ارتباط الأفلام، مسافات دقيقة.',
+  metaTitle: 'دليل السفر للصويرة 2027 — مدينة الريح: الأسوار، مهرجان كناوة والأسعار',
+  metaDescription: 'دليل شامل للصويرة 2027: المدينة العتيقة يونسكو، أسوار الصقالة، سوق السمك، مواعيد مهرجان كناوة، مواقع ركوب الأمواج، تعاونيات الأرغان، مقارنة مع أكادير ومراكش.',
+  title: 'دليل السفر للصويرة 2027: مدينة الريح حيث تأتي مراكش لتتنفس',
+  description: 'دليل الصويرة الشامل من فريق مقيم في الدار البيضاء يقود عملاء للصويرة. أسعار حقيقية 2027، مقايضة الريح والشاطئ، مواعيد مهرجان كناوة، ارتباط الأفلام، مسافات دقيقة.',
   keyword: 'دليل السفر للصويرة',
   coverImage: COVER,
   coverAlt: 'دليل السفر للصويرة 2026 — قوارب صيد زرقاء مع أسوار الصقالة من القرن 18',
   publishedISO: '2026-08-11',
-  updatedISO: '2026-08-11',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 16,
-  intro: 'إذا كانت مراكش المغرب بأقصى صوت، فالصويرة حيث يتنفس البلد. مدينة ميناء محصنة من القرن 18، تستبدل فوضى الأسواق بهواء البحر وحرارة الصحراء بريح ثابتة شكلت الثقافة المحلية. فريقنا يقود عملاء للصويرة باستمرار كنظير ساحلي لحدة مراكش.',
+  intro: 'الإجابة المختصرة: إذا كانت مراكش المغرب بأقصى صوت، فالصويرة حيث يتنفس البلد. مدينة ميناء محصنة من القرن 18، تستبدل فوضى الأسواق بهواء البحر وحرارة الصحراء بريح ثابتة شكلت الثقافة المحلية. فريقنا يقود عملاء للصويرة باستمرار كنظير ساحلي لحدة مراكش.',
   sections: [
     {
       heading: 'هل الصويرة تستحق الزيارة؟',
@@ -499,7 +511,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'الصويرة بالأرقام 2026',
+      heading: 'الصويرة بالأرقام 2027',
       paragraphs: ['كل ما تحتاج معرفته قبل الوصول.'],
       table: {
         caption: 'المعلومات الأساسية 2026',
@@ -670,6 +682,12 @@ const AR: BlogPost = {
           ['منطقة الشاطئ', 'فنادق حديثة', 'الراكبون، العائلات', 'MAD 400-1500'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/ayna-tuqim-essaouira/">أين تقيم في الصويرة</a>, <a href="/ar/blog/dalil-shamil-rukub-al-amwaj-maghrib/">ركوب الأمواج في المغرب</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>. مصادر رسمية: <a href="https://whc.unesco.org/ar/list/753/">اليونسكو: مدينة الصويرة</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

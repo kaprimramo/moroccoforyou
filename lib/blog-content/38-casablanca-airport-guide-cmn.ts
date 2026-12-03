@@ -9,10 +9,10 @@ const COVER = pex(36467138);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Casablanca Airport (CMN) Guide 2026: Terminals, Transport & Tips',
-  title: 'Casablanca Airport (CMN) Guide 2026: Terminals, Transport & Tips',
-  metaDescription: 'Complete Casablanca Mohammed V Airport guide 2026: which terminal, train vs taxi vs car rental prices, hotels near CMN, and insider tips from a local team.',
-  description: 'The only CMN airport guide written by people who work there. Real 2026 prices for trains, taxis and car rental, which terminal your flight uses, where to find the ONCF train, how to avoid the taxi touts, hotels near the airport, and why renting a car at CMN is usually the smartest first decision of your Morocco trip.',
+  metaTitle: 'Casablanca Airport (CMN) Guide 2027: Terminals, Transport & Tips',
+  title: 'Casablanca Airport (CMN) Guide 2027: Terminals, Transport & Tips',
+  metaDescription: 'Complete Casablanca Mohammed V Airport guide 2027: which terminal, train vs taxi vs car rental prices, hotels near CMN, and insider tips from a local team.',
+  description: 'The only CMN airport guide written by people who work there. Real 2027 prices for trains, taxis and car rental, which terminal your flight uses, where to find the ONCF train, how to avoid the taxi touts, hotels near the airport, and why renting a car at CMN is usually the smartest first decision of your Morocco trip.',
   keyword: 'casablanca airport guide cmn',
   coverImage: COVER,
   coverAlt: 'Casablanca Mohammed V Airport CMN arrivals hall — complete guide to terminals, transport and car rental',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Airport Car Rental Specialist',
   readingMinutes: 14,
-  intro: 'Casablanca Mohammed V International Airport (CMN) is Morocco\'s busiest and most important gateway — handling over 10 million passengers per year and connecting the country to more than 110 destinations across Europe, Africa, North America, and the Middle East. It is also, for most international visitors, the very first place they encounter Morocco. This guide covers everything you need: which terminal you\'ll arrive in, exactly how to get to the city or start your road trip, real 2026 prices for every transport option, how to handle the taxi situation (important), hotels near the airport, and the facilities available inside. Written by our Casablanca-based team who operates from CMN daily.',
+  intro: 'Quick answer: Casablanca Mohammed V International Airport (CMN) is Morocco\'s busiest and most important gateway — handling over 10 million passengers per year and connecting the country to more than 110 destinations across Europe, Africa, North America, and the Middle East. It is also, for most international visitors, the very first place they encounter Morocco. This guide covers everything you need: which terminal you\'ll arrive in, exactly how to get to the city or start your road trip, real 2027 prices for every transport option, how to handle the taxi situation (important), hotels near the airport, and the facilities available inside. Written by our Casablanca-based team who operates from CMN daily.',
   sections: [
     {
       heading: 'Casablanca Airport (CMN) — Key Facts',
@@ -224,6 +224,12 @@ const EN: BlogPost = {
         body: 'ONCF train from Casa Voyageurs to CMN: MAD 50–70, 35 minutes. Last train usually around midnight. Petit taxi from city to train station: MAD 20–50. Grand taxi direct from city to CMN: MAD 250–300. MoroccoForYou Cars can arrange return drop-off at CMN — confirm when booking your rental.',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-airport-car-rental/">Casablanca airport car rental</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>, <a href="/blog/rabat-airport-guide-rba/">Rabat-Salé Airport guide</a>. Official sources: <a href="https://www.onda.ma/">ONDA, the airports authority</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -260,10 +266,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Aéroport Casablanca CMN 2026 — Terminaux, Transport & Conseils',
-  metaDescription: 'Guide complet aéroport Mohammed V Casablanca (CMN) 2026 : terminaux, train vs taxi vs location voiture, hôtels près de CMN, salons, Wi-Fi et que faire à l\'arrivée.',
-  title: 'Guide Complet Aéroport de Casablanca (CMN) 2026 — Tout Savoir Avant d\'Atterrir',
-  description: 'Le seul guide CMN écrit par des gens qui y travaillent. Prix 2026 réels pour trains, taxis et location voiture, quel terminal utilise votre vol, où trouver le train ONCF, comment éviter les arnaques taxi, hôtels près de l\'aéroport, et pourquoi louer une voiture à CMN est souvent la meilleure première décision de votre voyage.',
+  metaTitle: 'Guide Aéroport Casablanca CMN 2027 — Terminaux, Transport & Conseils',
+  metaDescription: 'Guide complet aéroport Mohammed V Casablanca (CMN) 2027 : terminaux, train vs taxi vs location voiture, hôtels près de CMN, salons, Wi-Fi et que faire à l\'arrivée.',
+  title: 'Guide Complet Aéroport de Casablanca (CMN) 2027 — Tout Savoir Avant d\'Atterrir',
+  description: 'Le seul guide CMN écrit par des gens qui y travaillent. Prix 2027 réels pour trains, taxis et location voiture, quel terminal utilise votre vol, où trouver le train ONCF, comment éviter les arnaques taxi, hôtels près de l\'aéroport, et pourquoi louer une voiture à CMN est souvent la meilleure première décision de votre voyage.',
   keyword: 'guide aéroport casablanca cmn',
   coverImage: COVER,
   coverAlt: 'Hall des arrivées aéroport Casablanca Mohammed V CMN — guide complet terminaux transport et location voiture',
@@ -271,7 +277,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Spécialiste Location Voiture Aéroport Casablanca',
   readingMinutes: 14,
-  intro: 'L\'aéroport International Mohammed V de Casablanca (CMN) est la porte d\'entrée la plus fréquentée du Maroc — plus de 10 millions de passagers par an et plus de 110 destinations desservies à travers l\'Europe, l\'Afrique, l\'Amérique du Nord et le Moyen-Orient. C\'est aussi, pour la plupart des visiteurs internationaux, le tout premier endroit où ils découvrent le Maroc. Ce guide couvre tout : quel terminal vous accueille, comment rejoindre la ville ou démarrer votre road trip, les vrais tarifs 2026 de chaque option de transport, comment gérer les taxis (important), les hôtels proches et les équipements disponibles. Rédigé par notre équipe casablancaise qui opère depuis CMN au quotidien.',
+  intro: 'Réponse rapide : L\'aéroport International Mohammed V de Casablanca (CMN) est la porte d\'entrée la plus fréquentée du Maroc — plus de 10 millions de passagers par an et plus de 110 destinations desservies à travers l\'Europe, l\'Afrique, l\'Amérique du Nord et le Moyen-Orient. C\'est aussi, pour la plupart des visiteurs internationaux, le tout premier endroit où ils découvrent le Maroc. Ce guide couvre tout : quel terminal vous accueille, comment rejoindre la ville ou démarrer votre road trip, les vrais tarifs 2027 de chaque option de transport, comment gérer les taxis (important), les hôtels proches et les équipements disponibles. Rédigé par notre équipe casablancaise qui opère depuis CMN au quotidien.',
   sections: [
     {
       heading: 'Aéroport de Casablanca (CMN) — Chiffres Clés',
@@ -468,6 +474,12 @@ const FR: BlogPost = {
         body: 'Train ONCF depuis Casa Voyageurs vers CMN : MAD 50–70, 35 minutes. Dernier train vers minuit. Petit taxi depuis la ville vers la gare : MAD 20–50. Grand taxi direct ville vers CMN : MAD 250–300. MoroccoForYou Cars peut organiser un retour à CMN — à confirmer à la réservation.',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/location-voiture-aeroport-casablanca-cmn/">location voiture aéroport de Casablanca</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>, <a href="/fr/blog/location-voiture-aeroport-rabat-rba/">guide de l’aéroport Rabat-Salé</a>. Sources officielles : <a href="https://www.onda.ma/">ONDA, l’office des aéroports</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -504,10 +516,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل مطار الدار البيضاء CMN 2026 — الصالات والنقل ونصائح من المحليين',
-  metaDescription: 'دليل شامل لمطار محمد الخامس الدار البيضاء (CMN) 2026: الصالات، القطار مقابل التاكسي مقابل تأجير السيارة، فنادق قرب CMN، الصالات، Wi-Fi وماذا تفعل عند الوصول.',
-  title: 'دليل مطار الدار البيضاء (CMN) الشامل 2026 — كل ما تحتاج معرفته قبل الهبوط',
-  description: 'الدليل الوحيد لـCMN المكتوب من أشخاص يعملون هناك. أسعار 2026 الحقيقية للقطارات والتاكسيات وتأجير السيارة، أي صالة تستخدم رحلتك، أين تجد قطار ONCF، كيف تتجنب نصابي التاكسي، فنادق قرب المطار، ولماذا استئجار سيارة في CMN هو في الغالب أفضل قرار أول في رحلتك.',
+  metaTitle: 'دليل مطار الدار البيضاء CMN 2027 — الصالات والنقل ونصائح من المحليين',
+  metaDescription: 'دليل شامل لمطار محمد الخامس الدار البيضاء (CMN) 2027: الصالات، القطار مقابل التاكسي مقابل تأجير السيارة، فنادق قرب CMN، الصالات، Wi-Fi وماذا تفعل عند الوصول.',
+  title: 'دليل مطار الدار البيضاء (CMN) الشامل 2027 — كل ما تحتاج معرفته قبل الهبوط',
+  description: 'الدليل الوحيد لـCMN المكتوب من أشخاص يعملون هناك. أسعار 2027 الحقيقية للقطارات والتاكسيات وتأجير السيارة، أي صالة تستخدم رحلتك، أين تجد قطار ONCF، كيف تتجنب نصابي التاكسي، فنادق قرب المطار، ولماذا استئجار سيارة في CMN هو في الغالب أفضل قرار أول في رحلتك.',
   keyword: 'دليل مطار الدار البيضاء cmn',
   coverImage: COVER,
   coverAlt: 'صالة الوصول مطار الدار البيضاء محمد الخامس CMN — دليل شامل للصالات والنقل وتأجير السيارة',
@@ -515,7 +527,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — متخصص تأجير السيارات مطار الدار البيضاء',
   readingMinutes: 14,
-  intro: 'مطار محمد الخامس الدولي بالدار البيضاء (CMN) هو البوابة الأكثر ازدحاماً في المغرب — أكثر من 10 ملايين مسافر سنوياً وأكثر من 110 وجهة عبر أوروبا وأفريقيا وأمريكا الشمالية والشرق الأوسط. هو أيضاً، بالنسبة لمعظم الزوار الدوليين، أول مكان يلتقون فيه بالمغرب. يغطي هذا الدليل كل شيء: أي صالة تستقبلك، كيف تصل للمدينة أو تبدأ رحلتك البرية، أسعار 2026 الحقيقية لكل خيار نقل، كيف تتعامل مع التاكسيات (مهم)، الفنادق القريبة والمرافق المتاحة. كُتب من فريقنا المقيم في الدار البيضاء الذي يعمل من CMN يومياً.',
+  intro: 'الإجابة المختصرة: مطار محمد الخامس الدولي بالدار البيضاء (CMN) هو البوابة الأكثر ازدحاماً في المغرب — أكثر من 10 ملايين مسافر سنوياً وأكثر من 110 وجهة عبر أوروبا وأفريقيا وأمريكا الشمالية والشرق الأوسط. هو أيضاً، بالنسبة لمعظم الزوار الدوليين، أول مكان يلتقون فيه بالمغرب. يغطي هذا الدليل كل شيء: أي صالة تستقبلك، كيف تصل للمدينة أو تبدأ رحلتك البرية، أسعار 2027 الحقيقية لكل خيار نقل، كيف تتعامل مع التاكسيات (مهم)، الفنادق القريبة والمرافق المتاحة. كُتب من فريقنا المقيم في الدار البيضاء الذي يعمل من CMN يومياً.',
   sections: [
     {
       heading: 'مطار الدار البيضاء (CMN) — الأرقام الأساسية',
@@ -711,6 +723,12 @@ const AR: BlogPost = {
         label: '🚕 الوصول لـCMN للمغادرة',
         body: 'قطار ONCF من Casa Voyageurs لـCMN: MAD 50–70، 35 دقيقة. آخر قطار عادةً حوالي منتصف الليل. تاكسي صغير من المدينة للمحطة: MAD 20–50. تاكسي كبير مباشر من المدينة لـCMN: MAD 250–300. يمكن لـMoroccoForYou Cars ترتيب إعادة السيارة في CMN — أكد عند الحجز.',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/istajar-sayyara-matar-dar-al-bayda-cmn/">تأجير سيارة في مطار الدار البيضاء</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>, <a href="/ar/blog/dalil-matar-al-ribat-rba/">دليل مطار الرباط-سلا</a>. مصادر رسمية: <a href="https://www.onda.ma/">المكتب الوطني للمطارات ONDA</a>, <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

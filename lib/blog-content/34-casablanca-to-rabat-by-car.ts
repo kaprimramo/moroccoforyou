@@ -9,9 +9,9 @@ const COVER = pex(33662300);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Casablanca to Rabat by Car: Distance, Time & Best Route (2026)',
+  metaTitle: 'Casablanca to Rabat by Car: Distance, Time & Best Route (2027)',
   metaDescription: 'Casablanca to Rabat distance, driving time, and the best route — plus stops along the way, train vs car comparison, and how to rent a car at Casablanca Airport.',
-  title: 'Casablanca to Rabat by Car: Distance, Driving Time, Route & Stops (2026 Guide)',
+  title: 'Casablanca to Rabat by Car: Distance, Driving Time, Route & Stops (2027 Guide)',
   description: 'Everything you need for the Casablanca to Rabat drive: real distance and driving time, the best route via the A1 motorway, worthwhile stops along the way, how it compares to the train, and where to rent a car.',
   keyword: 'casablanca to rabat by car',
   coverImage: COVER,
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial — Casablanca',
   readingMinutes: 10,
-  intro: 'Casablanca to Rabat is the shortest and easiest drive on Morocco\'s entire motorway network — a straight shot up the Atlantic coast that takes under an hour on a good day. It is also one of the most-searched Morocco travel routes, because so many visitors land at Casablanca Mohammed V Airport (CMN) and need to know exactly how to reach the capital. This guide gives you the real distance and driving time (not the optimistic ones), the best route, worthwhile stops along the way, how driving compares to the train, and how to rent a car for the trip.',
+  intro: 'Quick answer: Casablanca to Rabat is the shortest and easiest drive on Morocco\'s entire motorway network — a straight shot up the Atlantic coast that takes under an hour on a good day. It is also one of the most-searched Morocco travel routes, because so many visitors land at Casablanca Mohammed V Airport (CMN) and need to know exactly how to reach the capital. This guide gives you the real distance and driving time (not the optimistic ones), the best route, worthwhile stops along the way, how driving compares to the train, and how to rent a car for the trip.',
   sections: [
     {
       heading: 'Casablanca to Rabat Distance',
@@ -133,6 +133,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-travel-guide/">Rabat travel guide</a>, <a href="/blog/how-to-get-from-rabat-airport-to-city-centre/">Rabat airport to the city centre</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>, <a href="https://whc.unesco.org/en/list/1401/">UNESCO: Rabat, Modern Capital and Historic City</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -169,8 +175,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Casablanca à Rabat en Voiture 2026 : Distance, Péage & Temps Réel',
-  title: 'Casablanca à Rabat en Voiture 2026 : Distance, Péage & Temps Réel',
+  metaTitle: 'Casablanca à Rabat en Voiture 2027 : Distance, Péage & Temps Réel',
+  title: 'Casablanca à Rabat en Voiture 2027 : Distance, Péage & Temps Réel',
   metaDescription: 'Casablanca à Rabat : 95-120 km, 1h-1h20 via autoroute A1. Péage 25 MAD. Guide complet de l\'itinéraire et location de voiture depuis Casablanca.',
   description: 'Tout ce qu\'il faut savoir pour le trajet Casablanca-Rabat : distance et temps réels, meilleure route via l\'autoroute A1, arrêts intéressants en chemin, comparaison avec le train, et où louer une voiture.',
   keyword: 'casablanca rabat en voiture',
@@ -180,7 +186,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial — Casablanca',
   readingMinutes: 10,
-  intro: 'Casablanca à Rabat est le trajet le plus court et le plus simple de tout le réseau autoroutier marocain — une ligne droite le long de la côte atlantique qui prend moins d\'une heure par beau temps. C\'est aussi l\'un des itinéraires de voyage les plus recherchés au Maroc, car de nombreux visiteurs atterrissent à l\'aéroport Mohammed V de Casablanca (CMN) et ont besoin de savoir exactement comment rejoindre la capitale. Ce guide vous donne la vraie distance et le vrai temps de trajet, la meilleure route, les arrêts intéressants en chemin, la comparaison avec le train, et comment louer une voiture pour le trajet.',
+  intro: 'Réponse rapide : Casablanca à Rabat est le trajet le plus court et le plus simple de tout le réseau autoroutier marocain — une ligne droite le long de la côte atlantique qui prend moins d\'une heure par beau temps. C\'est aussi l\'un des itinéraires de voyage les plus recherchés au Maroc, car de nombreux visiteurs atterrissent à l\'aéroport Mohammed V de Casablanca (CMN) et ont besoin de savoir exactement comment rejoindre la capitale. Ce guide vous donne la vraie distance et le vrai temps de trajet, la meilleure route, les arrêts intéressants en chemin, la comparaison avec le train, et comment louer une voiture pour le trajet.',
   sections: [
     {
       heading: 'Distance Casablanca-Rabat',
@@ -293,6 +299,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l\'aéroport Rabat-Salé</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-rabat/">guide de Rabat</a>, <a href="/fr/blog/aeroport-rabat-sale-centre-ville-taxi-bus-tram/">aéroport de Rabat vers le centre-ville</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>, <a href="https://whc.unesco.org/fr/list/1401/">UNESCO : Rabat, capitale moderne et ville historique</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -329,8 +341,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'من الدار البيضاء إلى الرباط بالسيارة 2026 — المسافة والسعر والوقت الحقيقي',
-  title: 'من الدار البيضاء إلى الرباط بالسيارة 2026 — المسافة والسعر والوقت الحقيقي',
+  metaTitle: 'من الدار البيضاء إلى الرباط بالسيارة 2027 — المسافة والسعر والوقت الحقيقي',
+  title: 'من الدار البيضاء إلى الرباط بالسيارة 2027 — المسافة والسعر والوقت الحقيقي',
   metaDescription: 'الدار البيضاء للرباط بالسيارة: 95-120 كم، ساعة إلى 1:20، رسوم 25 درهماً. دليل كامل للطريق السريع A1 وتأجير السيارات من الدار البيضاء.',
   description: 'كل ما تحتاجه لرحلة الدار البيضاء-الرباط: المسافة والوقت الحقيقيان، أفضل طريق عبر الطريق السريع A1، محطات تستحق التوقف، مقارنة مع القطار، وأين تستأجر سيارة.',
   keyword: 'من الدار البيضاء إلى الرباط بالسيارة',
@@ -340,7 +352,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou — الدار البيضاء',
   readingMinutes: 10,
-  intro: 'الدار البيضاء إلى الرباط هي أقصر وأسهل رحلة قيادة على شبكة الطرق السريعة المغربية بأكملها — خط مستقيم على طول الساحل الأطلسي يستغرق أقل من ساعة في يوم جيد. إنها أيضاً واحدة من أكثر مسارات السفر بحثاً بالمغرب، لأن العديد من الزوار يهبطون في مطار محمد الخامس بالدار البيضاء (CMN) ويحتاجون معرفة كيفية الوصول للعاصمة بالضبط. يقدم هذا الدليل المسافة والوقت الحقيقيين، أفضل طريق، محطات تستحق التوقف في الطريق، مقارنة مع القطار، وكيفية استئجار سيارة للرحلة.',
+  intro: 'الإجابة المختصرة: الدار البيضاء إلى الرباط هي أقصر وأسهل رحلة قيادة على شبكة الطرق السريعة المغربية بأكملها — خط مستقيم على طول الساحل الأطلسي يستغرق أقل من ساعة في يوم جيد. إنها أيضاً واحدة من أكثر مسارات السفر بحثاً بالمغرب، لأن العديد من الزوار يهبطون في مطار محمد الخامس بالدار البيضاء (CMN) ويحتاجون معرفة كيفية الوصول للعاصمة بالضبط. يقدم هذا الدليل المسافة والوقت الحقيقيين، أفضل طريق، محطات تستحق التوقف في الطريق، مقارنة مع القطار، وكيفية استئجار سيارة للرحلة.',
   sections: [
     {
       heading: 'المسافة من الدار البيضاء إلى الرباط',
@@ -451,6 +463,12 @@ const AR: BlogPost = {
       heading: 'للتخطيط لبقية الرحلة',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-ribat/">دليل الرباط</a>، <a href="/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>، <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-ribat/">دليل الرباط</a>, <a href="/ar/blog/min-matar-al-ribat-sala-ila-wasat-al-madina/">من مطار الرباط إلى وسط المدينة</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>, <a href="https://whc.unesco.org/ar/list/1401/">اليونسكو: الرباط، العاصمة الحديثة والمدينة التاريخية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

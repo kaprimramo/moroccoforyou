@@ -9,10 +9,10 @@ const COVER = pex(5022341);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Marrakech to Chefchaouen by Car 2026 — Route, Distance & Real Driving Times',
+  metaTitle: 'Marrakech to Chefchaouen by Car 2027 — Route, Distance & Real Driving Times',
   metaDescription: 'Complete guide to driving from Marrakech to Chefchaouen: 560-680 km depending on route, 7-9 hours, best stops (Casablanca, Rabat, or the scenic Ifrane route), toll costs, and why splitting the drive over 2 days beats a single long day.',
-  title: 'Marrakech to Chefchaouen by Car 2026: The Complete Route, Distance & Timing Guide',
-  description: 'Quick answer: Marrakech to Chefchaouen is 560-680 km depending on the route chosen, taking 7-9 hours of pure driving — too far for a comfortable single day. This guide compares the fast coastal-motorway route via Casablanca and Rabat against the scenic inland route via Ifrane, with real 2026 tolls, fuel costs, and the best places to break the journey, written by a Casablanca-based team that drives this exact corridor regularly.',
+  title: 'Marrakech to Chefchaouen by Car 2027: The Complete Route, Distance & Timing Guide',
+  description: 'Quick answer: Marrakech to Chefchaouen is 560-680 km depending on the route chosen, taking 7-9 hours of pure driving — too far for a comfortable single day. This guide compares the fast coastal-motorway route via Casablanca and Rabat against the scenic inland route via Ifrane, with real 2027 tolls, fuel costs, and the best places to break the journey, written by a Casablanca-based team that drives this exact corridor regularly.',
   keyword: 'marrakech to chefchaouen by car',
   coverImage: COVER,
   coverAlt: 'Marrakech to Chefchaouen by car 2026 — winding mountain road through the Middle Atlas cedar forest near Ifrane',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 14,
-  intro: 'Quick answer: driving from Marrakech to Chefchaouen covers 560-680 km depending on your chosen route, with 7-9 hours of pure driving time — genuinely too far to attempt comfortably in a single day, despite what some quick trip-planning tools suggest. Marrakech and Chefchaouen sit at opposite ends of Morocco: one at the foot of the High Atlas in the south, the other tucked into the Rif Mountains near the Mediterranean in the far north. This guide compares the two realistic route options, gives honest 2026 driving times and toll costs, and explains exactly why our team recommends splitting this specific drive over two days rather than one.',
+  intro: 'Quick answer: driving from Marrakech to Chefchaouen covers 560-680 km depending on your chosen route, with 7-9 hours of pure driving time — genuinely too far to attempt comfortably in a single day, despite what some quick trip-planning tools suggest. Marrakech and Chefchaouen sit at opposite ends of Morocco: one at the foot of the High Atlas in the south, the other tucked into the Rif Mountains near the Mediterranean in the far north. This guide compares the two realistic route options, gives honest 2027 driving times and toll costs, and explains exactly why our team recommends splitting this specific drive over two days rather than one.',
   sections: [
     {
       heading: 'How Far Is It, Really? The Distance Confusion Explained',
@@ -132,6 +132,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-to-chefchaouen-by-car/">Rabat to Chefchaouen by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>, <a href="/blog/where-to-stay-chefchaouen-best-riads/">where to stay in Chefchaouen</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -168,9 +174,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Marrakech à Chefchaouen en Voiture 2026 — Itinéraire, Distance et Temps Réels',
+  metaTitle: 'Marrakech à Chefchaouen en Voiture 2027 — Itinéraire, Distance et Temps Réels',
   metaDescription: 'Guide complet pour conduire de Marrakech à Chefchaouen : 560-680 km selon l\'itinéraire, 7-9 heures, meilleurs arrêts (Casablanca, Rabat, ou la route panoramique d\'Ifrane), coûts de péage.',
-  title: 'Marrakech à Chefchaouen en Voiture 2026 : Itinéraire Complet, Distance et Timing',
+  title: 'Marrakech à Chefchaouen en Voiture 2027 : Itinéraire Complet, Distance et Timing',
   description: 'Réponse rapide : Marrakech à Chefchaouen fait 560-680 km selon l\'itinéraire choisi, avec 7-9 heures de conduite pure — trop loin pour une journée confortable. Ce guide compare la route rapide autoroutière via Casablanca et Rabat contre la route panoramique intérieure via Ifrane.',
   keyword: 'marrakech à chefchaouen en voiture',
   coverImage: COVER,
@@ -179,7 +185,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 14,
-  intro: 'Réponse rapide : conduire de Marrakech à Chefchaouen couvre 560-680 km selon l\'itinéraire choisi, avec 7-9 heures de conduite pure — vraiment trop loin pour tenter confortablement en une seule journée. Marrakech et Chefchaouen se situent aux extrémités opposées du Maroc. Ce guide compare les deux options d\'itinéraire réalistes, donne des temps de conduite et coûts de péage honnêtes 2026.',
+  intro: 'Réponse rapide : conduire de Marrakech à Chefchaouen couvre 560-680 km selon l\'itinéraire choisi, avec 7-9 heures de conduite pure — vraiment trop loin pour tenter confortablement en une seule journée. Marrakech et Chefchaouen se situent aux extrémités opposées du Maroc. Ce guide compare les deux options d\'itinéraire réalistes, donne des temps de conduite et coûts de péage honnêtes 2027.',
   sections: [
     {
       heading: 'Quelle Distance Réellement ? La Confusion Expliquée',
@@ -276,6 +282,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/rabat-chefchaouen-en-voiture/">Rabat–Chefchaouen en voiture</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>, <a href="/fr/blog/ou-dormir-chefchaouen-meilleurs-riads/">où dormir à Chefchaouen</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quelle est la distance Marrakech-Chefchaouen en voiture ?', answer: '560-580 km via l\'autoroute directe par Casablanca et Rabat, ou 600-680 km via l\'itinéraire panoramique intérieur. 7-7,5 heures de conduite pure sur autoroute, ou 8-9 heures sur l\'itinéraire panoramique.' },
@@ -297,9 +309,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'من مراكش إلى شفشاون بالسيارة 2026 — المسار والمسافة والأوقات الحقيقية',
+  metaTitle: 'من مراكش إلى شفشاون بالسيارة 2027 — المسار والمسافة والأوقات الحقيقية',
   metaDescription: 'دليل شامل للقيادة من مراكش لشفشاون: 560-680 كم حسب المسار، 7-9 ساعات، أفضل التوقفات (الدار البيضاء، الرباط، أو طريق إفران الخلاب)، تكاليف الرسوم.',
-  title: 'من مراكش إلى شفشاون بالسيارة 2026: دليل المسار والمسافة والتوقيت الكامل',
+  title: 'من مراكش إلى شفشاون بالسيارة 2027: دليل المسار والمسافة والتوقيت الكامل',
   description: 'إجابة سريعة: القيادة من مراكش لشفشاون تغطي 560-680 كم حسب المسار المختار، بـ7-9 ساعات قيادة خالصة — بعيد فعلاً لمحاولته بارتياح في يوم واحد.',
   keyword: 'من مراكش إلى شفشاون بالسيارة',
   coverImage: COVER,
@@ -401,6 +413,12 @@ const AR: BlogPost = {
       heading: 'للتخطيط لبقية الرحلة',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/dalil-safar-shafshawan/">دليل شفشاون</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/min-al-ribat-ila-shafshawan-bis-sayyara/">من الرباط إلى شفشاون بالسيارة</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>, <a href="/ar/blog/ayna-tuqim-shafshawan/">أين تقيم في شفشاون</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

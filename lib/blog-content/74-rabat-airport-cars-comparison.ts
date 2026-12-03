@@ -9,9 +9,9 @@ const COVER = pex(7144207);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rabat-Salé Airport Car Rental 2026: Every Model, Real Prices & How to Avoid Hidden Fees',
-  metaDescription: 'Complete guide to car rental at Rabat-Salé Airport (RBA): every model with real 2026 prices, required documents, deposit rules, and how to avoid the hidden fees and surprise charges other travelers have reported.',
-  title: 'Rabat-Salé Airport Car Rental 2026: Every Model, Real Prices & How to Avoid Hidden Fees',
+  metaTitle: 'Rabat-Salé Airport Car Rental 2027: Every Model, Real Prices & How to Avoid Hidden Fees',
+  metaDescription: 'Complete guide to car rental at Rabat-Salé Airport (RBA): every model with real 2027 prices, required documents, deposit rules, and how to avoid the hidden fees and surprise charges other travelers have reported.',
+  title: 'Rabat-Salé Airport Car Rental 2027: Every Model, Real Prices & How to Avoid Hidden Fees',
   description: 'Quick answer: Rabat-Salé Airport (RBA) hosts international chains (Hertz, Sixt, Europcar, Avis, Budget) alongside local agencies, with cars typically averaging around 28-32€/day. The daily rate itself is rarely the issue — the real complaints from travelers center on hidden fees, surprise "upgrade" charges at the counter, and in some cases providers with no actual desk at the airport. This guide covers every model with real pricing, what documents you need, and exactly how to avoid the problems other travelers have reported.',
   keyword: 'rabat salé airport car rental',
   coverImage: COVER,
@@ -95,6 +95,12 @@ const EN: BlogPost = {
         'Once you have the car, the airport sits close to the A1 and A2 motorways. These guides cover the most common first drives from RBA: <a href="/blog/how-to-get-from-rabat-airport-to-city-centre/">Rabat-Salé Airport to the city centre</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>, <a href="/blog/rabat-to-tangier-by-car/">Rabat to Tangier by car</a> and <a href="/blog/rabat-to-chefchaouen-by-car/">Rabat to Chefchaouen by car</a>. For toll prices on every route, see <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-airport-guide-rba/">Rabat-Salé Airport guide</a>, <a href="/blog/how-to-get-from-rabat-airport-to-city-centre/">Rabat airport to the city centre</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>. Official sources: <a href="https://www.onda.ma/">ONDA, the airports authority</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -135,9 +141,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Rabat-Salé 2026 : Tous les Modèles, Vrais Prix et Comment Éviter les Frais Cachés',
-  metaDescription: 'Guide complet location voiture aéroport Rabat-Salé (RBA) : chaque modèle avec vrais prix 2026, documents requis, règles de caution, et comment éviter les frais cachés signalés par d\'autres voyageurs.',
-  title: 'Location Voiture Aéroport Rabat-Salé 2026 : Tous les Modèles, Vrais Prix et Comment Éviter les Frais Cachés',
+  metaTitle: 'Location Voiture Aéroport Rabat-Salé 2027 : Tous les Modèles, Vrais Prix et Comment Éviter les Frais Cachés',
+  metaDescription: 'Guide complet location voiture aéroport Rabat-Salé (RBA) : chaque modèle avec vrais prix 2027, documents requis, règles de caution, et comment éviter les frais cachés signalés par d\'autres voyageurs.',
+  title: 'Location Voiture Aéroport Rabat-Salé 2027 : Tous les Modèles, Vrais Prix et Comment Éviter les Frais Cachés',
   description: 'Réponse rapide : l\'aéroport Rabat-Salé (RBA) héberge des chaînes internationales (Hertz, Sixt, Europcar, Avis, Budget) aux côtés d\'agences locales, avec des voitures autour de 28-32€/jour en moyenne. Le tarif journalier lui-même est rarement le problème — les vraies plaintes des voyageurs concernent les frais cachés, les "upgrades" surprises au comptoir, et parfois des prestataires sans vrai comptoir à l\'aéroport.',
   keyword: 'location voiture aéroport rabat salé',
   coverImage: COVER,
@@ -211,6 +217,12 @@ const FR: BlogPost = {
         'Une fois la voiture récupérée, l\'aéroport est proche des autoroutes A1 et A2. Ces guides couvrent les premiers trajets les plus courants depuis RBA : <a href="/blog/aeroport-rabat-sale-centre-ville-taxi-bus-tram/">aéroport Rabat-Salé - centre-ville</a>, <a href="/blog/rabat-fes-en-voiture/">Rabat Fès en voiture</a>, <a href="/blog/rabat-tanger-en-voiture/">Rabat Tanger en voiture</a> et <a href="/blog/rabat-chefchaouen-en-voiture/">Rabat Chefchaouen en voiture</a>. Pour les péages sur chaque trajet, voir <a href="/blog/peage-autoroute-maroc-tarifs/">péage autoroute Maroc</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/location-voiture-aeroport-rabat-rba/">guide de l’aéroport Rabat-Salé</a>, <a href="/fr/blog/aeroport-rabat-sale-centre-ville-taxi-bus-tram/">aéroport de Rabat vers le centre-ville</a>, <a href="/fr/blog/rabat-fes-en-voiture/">Rabat–Fès en voiture</a>. Sources officielles : <a href="https://www.onda.ma/">ONDA, l’office des aéroports</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coûte la location d\'une voiture à l\'aéroport Rabat-Salé ?', answer: 'Les compactes coûtent en moyenne autour de 28-32€/jour, avec des modèles économiques parfois disponibles dès environ 26€/jour.' },
@@ -233,9 +245,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'تأجير سيارات مطار الرباط-سلا 2026: كل الموديلات وأسعار حقيقية وتجنب الرسوم الخفية',
-  metaDescription: 'دليل شامل لتأجير السيارات بمطار الرباط-سلا (RBA): كل موديل بأسعار حقيقية 2026، الوثائق المطلوبة، قواعد الوديعة، وكيفية تجنب الرسوم الخفية التي أبلغ عنها مسافرون آخرون.',
-  title: 'تأجير سيارات مطار الرباط-سلا 2026: كل الموديلات وأسعار حقيقية وتجنب الرسوم الخفية',
+  metaTitle: 'تأجير سيارات مطار الرباط-سلا 2027: كل الموديلات وأسعار حقيقية وتجنب الرسوم الخفية',
+  metaDescription: 'دليل شامل لتأجير السيارات بمطار الرباط-سلا (RBA): كل موديل بأسعار حقيقية 2027، الوثائق المطلوبة، قواعد الوديعة، وكيفية تجنب الرسوم الخفية التي أبلغ عنها مسافرون آخرون.',
+  title: 'تأجير سيارات مطار الرباط-سلا 2027: كل الموديلات وأسعار حقيقية وتجنب الرسوم الخفية',
   description: 'إجابة سريعة: يستضيف مطار الرباط-سلا (RBA) سلاسل دولية (هيرتز، سيكست، يوروكار، أفيس، بدجت) إلى جانب وكالات محلية، بسيارات تبلغ حوالي 28-32€/يوم بالمتوسط. السعر اليومي نفسه نادراً ما يكون المشكلة — الشكاوى الحقيقية من المسافرين تتمحور حول الرسوم الخفية وعروض "الترقية" المفاجئة بالمكتب.',
   keyword: 'تأجير سيارات مطار الرباط سلا',
   coverImage: COVER,
@@ -307,6 +319,12 @@ const AR: BlogPost = {
       heading: 'من مطار الرباط-سلا: إلى أين بعد ذلك',
       paragraphs: [
         'بعد استلام السيارة، تجد المطار قريباً من الطريقين السيارين A1 وA2. تغطي هذه الأدلة أكثر الرحلات الأولى شيوعاً من المطار: <a href="/blog/min-matar-al-ribat-sala-ila-wasat-al-madina/">من مطار الرباط-سلا إلى وسط المدينة</a>، و<a href="/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>، و<a href="/blog/min-al-ribat-ila-tanja-bis-sayyara/">من الرباط إلى طنجة بالسيارة</a>، و<a href="/blog/min-al-ribat-ila-shafshawan-bis-sayyara/">من الرباط إلى شفشاون بالسيارة</a>. ولرسوم الطريق السيار في كل مسار، اطلع على <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار في المغرب</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-matar-al-ribat-rba/">دليل مطار الرباط-سلا</a>, <a href="/ar/blog/min-matar-al-ribat-sala-ila-wasat-al-madina/">من مطار الرباط إلى وسط المدينة</a>, <a href="/ar/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>. مصادر رسمية: <a href="https://www.onda.ma/">المكتب الوطني للمطارات ONDA</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

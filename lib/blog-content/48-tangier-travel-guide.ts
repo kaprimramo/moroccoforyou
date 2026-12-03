@@ -9,18 +9,18 @@ const COVER = pex(6555970);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Tangier Travel Guide 2026 — Morocco\'s #1 Destination: Gateway Between Two Continents',
-  metaDescription: 'Complete Tangier travel guide 2026: Cape Spartel, Hercules Caves, Kasbah Museum, ferry from Spain, Al Boraq high-speed train, American Legation Museum, halal luxury hotels, and real prices for Morocco\'s fastest-growing city.',
-  title: 'Tangier Travel Guide 2026: Morocco\'s #1 Destination — Where Two Continents Meet',
-  description: 'The complete Tangier guide written by a Casablanca-based team that connects clients to Morocco\'s northern gateway daily via the Al Boraq high-speed train. In 2026 Tangier overtook Marrakech as Morocco\'s #1 tourism destination — here is why, with real prices, ferry and train logistics, and honest advice for every kind of traveler, from European day-trippers to Gulf luxury seekers.',
+  metaTitle: 'Tangier Travel Guide 2027 — Morocco\'s #1 Destination: Gateway Between Two Continents',
+  metaDescription: 'Complete Tangier travel guide 2027: Cape Spartel, Hercules Caves, Kasbah Museum, ferry from Spain, Al Boraq high-speed train, American Legation Museum, halal luxury hotels, and real prices for Morocco\'s fastest-growing city.',
+  title: 'Tangier Travel Guide 2027: Morocco\'s #1 Destination — Where Two Continents Meet',
+  description: 'The complete Tangier guide written by a Casablanca-based team that connects clients to Morocco\'s northern gateway daily via the Al Boraq high-speed train. In 2027 Tangier overtook Marrakech as Morocco\'s #1 tourism destination — here is why, with real prices, ferry and train logistics, and honest advice for every kind of traveler, from European day-trippers to Gulf luxury seekers.',
   keyword: 'tangier travel guide',
   coverImage: COVER,
   coverAlt: 'Tangier travel guide 2026 — view across the Strait of Gibraltar from Cape Spartel where the Atlantic meets the Mediterranean',
   publishedISO: '2026-08-13',
-  updatedISO: '2026-08-13',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 18,
-  intro: 'Quick answer: in 2026, Tangier overtook Marrakech to become Morocco\'s #1 tourism destination — driven by billions of dirhams in new infrastructure, the Al Boraq high-speed train cutting the Casablanca connection to 2h10, a growing luxury hotel scene, and its unmatched position just 14 km from Spain across the Strait of Gibraltar. For over a century this port city has drawn a strange and brilliant mix of people — Phoenician traders, international diplomats, Beat Generation writers, rock stars, and now a new wave of travelers rediscovering a city that is simultaneously ancient, cosmopolitan, and genuinely affordable. Our Casablanca-based team moves clients through Tangier constantly via the high-speed rail corridor. This is the honest, practical guide we give them.',
+  intro: 'Quick answer: in 2027, Tangier overtook Marrakech to become Morocco\'s #1 tourism destination — driven by billions of dirhams in new infrastructure, the Al Boraq high-speed train cutting the Casablanca connection to 2h10, a growing luxury hotel scene, and its unmatched position just 14 km from Spain across the Strait of Gibraltar. For over a century this port city has drawn a strange and brilliant mix of people — Phoenician traders, international diplomats, Beat Generation writers, rock stars, and now a new wave of travelers rediscovering a city that is simultaneously ancient, cosmopolitan, and genuinely affordable. Our Casablanca-based team moves clients through Tangier constantly via the high-speed rail corridor. This is the honest, practical guide we give them.',
   sections: [
     {
       heading: 'Is Tangier Worth Visiting? The Honest Answer',
@@ -35,7 +35,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Tangier Quick Facts 2026',
+      heading: 'Tangier Quick Facts 2027',
       paragraphs: ['Everything you need to know before arrival.'],
       table: {
         caption: 'Tangier essential facts 2026',
@@ -235,10 +235,16 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-to-tangier-by-car/">Rabat to Tangier by car</a>, <a href="/blog/where-to-stay-tangier-best-hotels/">where to stay in Tangier</a>, <a href="/blog/tangier-private-tours/">Tangier private tours</a>. Official sources: <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
-      question: 'Is Tangier worth visiting in 2026?',
+      question: 'Is Tangier worth visiting in 2027?',
       answer: 'Yes — in 2026 Tangier officially overtook Marrakech as Morocco\'s #1 tourism destination by visitor growth, driven by major infrastructure investment, the Al Boraq high-speed train connection, and a wave of new luxury hospitality. It offers a genuine medina and kasbah experience, unique layered international history, and a position just 14 km from Spain, all at a fraction of European prices.',
     },
     {
@@ -271,18 +277,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Tanger 2026 — Destination #1 du Maroc : Porte Entre Deux Continents',
-  metaDescription: 'Guide complet Tanger 2026 : Cap Spartel, Grottes d\'Hercule, Musée de la Kasbah, ferry depuis l\'Espagne, train Al Boraq, Musée de la Légation Américaine, hôtels de luxe halal, et vrais prix.',
-  title: 'Guide Voyage Tanger 2026 : Destination #1 du Maroc — Où Deux Continents se Rencontrent',
-  description: 'Le guide Tanger complet rédigé par une équipe casablancaise qui connecte des clients à la porte nord du Maroc quotidiennement via le train à grande vitesse Al Boraq. En 2026, Tanger a détrôné Marrakech comme destination touristique n°1 du Maroc.',
+  metaTitle: 'Guide Voyage Tanger 2027 — Destination #1 du Maroc : Porte Entre Deux Continents',
+  metaDescription: 'Guide complet Tanger 2027 : Cap Spartel, Grottes d\'Hercule, Musée de la Kasbah, ferry depuis l\'Espagne, train Al Boraq, Musée de la Légation Américaine, hôtels de luxe halal, et vrais prix.',
+  title: 'Guide Voyage Tanger 2027 : Destination #1 du Maroc — Où Deux Continents se Rencontrent',
+  description: 'Le guide Tanger complet rédigé par une équipe casablancaise qui connecte des clients à la porte nord du Maroc quotidiennement via le train à grande vitesse Al Boraq. En 2027, Tanger a détrôné Marrakech comme destination touristique n°1 du Maroc.',
   keyword: 'guide voyage tanger',
   coverImage: COVER,
   coverAlt: 'Guide voyage Tanger 2026 — vue sur le détroit de Gibraltar depuis le Cap Spartel où l\'Atlantique rencontre la Méditerranée',
   publishedISO: '2026-08-13',
-  updatedISO: '2026-08-13',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 18,
-  intro: 'Réponse rapide : en 2026, Tanger a détrôné Marrakech pour devenir la destination touristique n°1 du Maroc — portée par des milliards de dirhams d\'infrastructures nouvelles, le train à grande vitesse Al Boraq réduisant la liaison Casablanca à 2h10, une scène hôtelière de luxe croissante, et sa position unique à seulement 14 km de l\'Espagne. Notre équipe casablancaise fait transiter des clients par Tanger constamment via le corridor ferroviaire à grande vitesse. Voici le guide honnête et pratique que nous leur donnons.',
+  intro: 'Réponse rapide : en 2027, Tanger a détrôné Marrakech pour devenir la destination touristique n°1 du Maroc — portée par des milliards de dirhams d\'infrastructures nouvelles, le train à grande vitesse Al Boraq réduisant la liaison Casablanca à 2h10, une scène hôtelière de luxe croissante, et sa position unique à seulement 14 km de l\'Espagne. Notre équipe casablancaise fait transiter des clients par Tanger constamment via le corridor ferroviaire à grande vitesse. Voici le guide honnête et pratique que nous leur donnons.',
   sections: [
     {
       heading: 'Tanger Vaut-elle le Détour ? La Réponse Honnête',
@@ -297,7 +303,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Tanger en Chiffres — Infos Essentielles 2026',
+      heading: 'Tanger en Chiffres — Infos Essentielles 2027',
       paragraphs: ['Tout ce qu\'il faut savoir avant d\'arriver.'],
       table: {
         caption: 'Infos essentielles Tanger 2026',
@@ -441,6 +447,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/rabat-tanger-en-voiture/">Rabat–Tanger en voiture</a>, <a href="/fr/blog/ou-dormir-tanger-meilleurs-hotels/">où dormir à Tanger</a>, <a href="/fr/blog/excursions-privees-tanger/">excursions privées depuis Tanger</a>. Sources officielles : <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Tanger vaut-elle le détour en 2026 ?', answer: 'Oui — en 2026 Tanger a officiellement détrôné Marrakech comme destination touristique n°1 du Maroc par croissance de visiteurs, portée par les infrastructures et le train Al Boraq.' },
@@ -462,18 +474,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر لطنجة 2026 — الوجهة الأولى في المغرب: بوابة بين قارتين',
-  metaDescription: 'دليل شامل لطنجة 2026: رأس سبارطيل، مغارات هرقل، متحف القصبة، العبّارة من إسبانيا، قطار البراق السريع، متحف السفارة الأمريكية، فنادق فاخرة حلال، وأسعار حقيقية.',
-  title: 'دليل السفر لطنجة 2026: الوجهة الأولى في المغرب — حيث تلتقي القارتان',
-  description: 'دليل طنجة الشامل من فريق مقيم في الدار البيضاء ينقل عملاء لبوابة المغرب الشمالية يومياً عبر قطار البراق السريع. في 2026 تجاوزت طنجة مراكش لتصبح الوجهة السياحية الأولى في المغرب.',
+  metaTitle: 'دليل السفر لطنجة 2027 — الوجهة الأولى في المغرب: بوابة بين قارتين',
+  metaDescription: 'دليل شامل لطنجة 2027: رأس سبارطيل، مغارات هرقل، متحف القصبة، العبّارة من إسبانيا، قطار البراق السريع، متحف السفارة الأمريكية، فنادق فاخرة حلال، وأسعار حقيقية.',
+  title: 'دليل السفر لطنجة 2027: الوجهة الأولى في المغرب — حيث تلتقي القارتان',
+  description: 'دليل طنجة الشامل من فريق مقيم في الدار البيضاء ينقل عملاء لبوابة المغرب الشمالية يومياً عبر قطار البراق السريع. في 2027 تجاوزت طنجة مراكش لتصبح الوجهة السياحية الأولى في المغرب.',
   keyword: 'دليل السفر لطنجة',
   coverImage: COVER,
   coverAlt: 'دليل السفر لطنجة 2026 — إطلالة على مضيق جبل طارق من رأس سبارطيل حيث يلتقي الأطلسي بالمتوسط',
   publishedISO: '2026-08-13',
-  updatedISO: '2026-08-13',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 18,
-  intro: 'إجابة سريعة: في 2026 تجاوزت طنجة مراكش لتصبح الوجهة السياحية الأولى في المغرب — مدفوعة باستثمارات بنية تحتية ضخمة، وقطار البراق السريع الذي يختصر الاتصال بالدار البيضاء إلى 2:10 ساعة، ومشهد فنادق فاخرة متنامٍ، وموقعها الفريد على بعد 14 كم فقط من إسبانيا. فريقنا المقيم في الدار البيضاء ينقل عملاء عبر طنجة باستمرار عبر ممر السكك الحديدية السريع. هذا هو الدليل الصادق والعملي الذي نعطيهم إياه.',
+  intro: 'إجابة سريعة: في 2027 تجاوزت طنجة مراكش لتصبح الوجهة السياحية الأولى في المغرب — مدفوعة باستثمارات بنية تحتية ضخمة، وقطار البراق السريع الذي يختصر الاتصال بالدار البيضاء إلى 2:10 ساعة، ومشهد فنادق فاخرة متنامٍ، وموقعها الفريد على بعد 14 كم فقط من إسبانيا. فريقنا المقيم في الدار البيضاء ينقل عملاء عبر طنجة باستمرار عبر ممر السكك الحديدية السريع. هذا هو الدليل الصادق والعملي الذي نعطيهم إياه.',
   sections: [
     {
       heading: 'هل طنجة تستحق الزيارة؟ الإجابة الصادقة',
@@ -488,7 +500,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'طنجة بالأرقام — المعلومات الأساسية 2026',
+      heading: 'طنجة بالأرقام — المعلومات الأساسية 2027',
       paragraphs: ['كل ما تحتاج معرفته قبل الوصول.'],
       table: {
         caption: 'المعلومات الأساسية عن طنجة 2026',
@@ -631,6 +643,12 @@ const AR: BlogPost = {
           ['المارينا', 'جديد، راقٍ', 'الخليج، الفخامة', 'MAD 800–3,500+ (74–325€+)'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/min-al-ribat-ila-tanja-bis-sayyara/">من الرباط إلى طنجة بالسيارة</a>, <a href="/ar/blog/ayna-tuqim-tanja/">أين تقيم في طنجة</a>, <a href="/ar/blog/jawlat-khasa-tanja/">جولات خاصة من طنجة</a>. مصادر رسمية: <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

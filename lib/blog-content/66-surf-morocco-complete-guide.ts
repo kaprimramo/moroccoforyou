@@ -9,18 +9,18 @@ const COVER = pex(38938004);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Surfing in Morocco 2026: Complete Guide to Every Spot, Camp & Competition',
-  metaDescription: 'The complete Morocco surf guide 2026: every major spot from Anchor Point to Imsouane, surf camp prices, difficulty levels, WSL Pro Taghazout Bay dates, car rental logistics, and distances between breaks.',
-  title: 'Surfing in Morocco 2026: The Complete Guide to Every Spot, Camp & Competition',
-  description: 'Quick answer: Morocco\'s Atlantic coast concentrates more named surf breaks per kilometre than almost anywhere outside Indonesia — from Taghazout\'s world-famous Anchor Point to the mellow beginner beaches of Tamraght, the legendary long wave at Imsouane, and the wind-powered breaks of Essaouira and Sidi Kaouki. This guide covers every major spot with real difficulty levels, surf camp prices, exact distances between breaks, car rental logistics, and the confirmed 2026 competition calendar — written for surfers planning a trip, whether it\'s your first time in the water or you\'re chasing Anchor Point at its best.',
+  metaTitle: 'Surfing in Morocco 2027: Complete Guide to Every Spot, Camp & Competition',
+  metaDescription: 'The complete Morocco surf guide 2027: every major spot from Anchor Point to Imsouane, surf camp prices, difficulty levels, WSL Pro Taghazout Bay dates, car rental logistics, and distances between breaks.',
+  title: 'Surfing in Morocco 2027: The Complete Guide to Every Spot, Camp & Competition',
+  description: 'Quick answer: Morocco\'s Atlantic coast concentrates more named surf breaks per kilometre than almost anywhere outside Indonesia — from Taghazout\'s world-famous Anchor Point to the mellow beginner beaches of Tamraght, the legendary long wave at Imsouane, and the wind-powered breaks of Essaouira and Sidi Kaouki. This guide covers every major spot with real difficulty levels, surf camp prices, exact distances between breaks, car rental logistics, and the confirmed 2027 competition calendar — written for surfers planning a trip, whether it\'s your first time in the water or you\'re chasing Anchor Point at its best.',
   keyword: 'surfing in morocco',
   coverImage: COVER,
   coverAlt: 'Surfing in Morocco 2026 — surfer riding a long right-hand wave at Anchor Point Taghazout with the Atlas foothills in the background',
   publishedISO: '2026-08-23',
-  updatedISO: '2026-08-23',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 18,
-  intro: 'Quick answer: Morocco is Europe\'s closest long-haul surf destination — 2-4 hours\' flying time direct to Agadir — with one of the most concentrated surf coastlines on earth. The stretch from Tamri south through Taghazout, Tamraght, and down to Imsouane packs in more named breaks per kilometre than almost anywhere outside Indonesia: Anchor Point, Killer Point, Boilers, Hash Point, Banana Point, Devil\'s Rock, and the legendary Bay at Imsouane, one of the longest rideable waves in Africa. Further north, Essaouira and Sidi Kaouki add wind-powered breaks better suited to intermediate surfers, while south of Agadir, Mirleft, Legzira and Sidi Ifni offer the same quality waves with a fraction of the crowds. This guide covers every zone, real difficulty levels, camp prices, and the confirmed 2026 competition calendar that now puts Morocco firmly on the professional surfing map.',
+  intro: 'Quick answer: Morocco is Europe\'s closest long-haul surf destination — 2-4 hours\' flying time direct to Agadir — with one of the most concentrated surf coastlines on earth. The stretch from Tamri south through Taghazout, Tamraght, and down to Imsouane packs in more named breaks per kilometre than almost anywhere outside Indonesia: Anchor Point, Killer Point, Boilers, Hash Point, Banana Point, Devil\'s Rock, and the legendary Bay at Imsouane, one of the longest rideable waves in Africa. Further north, Essaouira and Sidi Kaouki add wind-powered breaks better suited to intermediate surfers, while south of Agadir, Mirleft, Legzira and Sidi Ifni offer the same quality waves with a fraction of the crowds. This guide covers every zone, real difficulty levels, camp prices, and the confirmed 2027 competition calendar that now puts Morocco firmly on the professional surfing map.',
   sections: [
     {
       heading: 'Morocco Surf Zones — Complete Overview',
@@ -102,7 +102,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Morocco\'s 2026 Surf Competition Calendar',
+      heading: 'Morocco\'s 2027 Surf Competition Calendar',
       paragraphs: [
         'Morocco has become a fixture on the professional surfing calendar, with Taghazout Bay now hosting internationally sanctioned events.',
       ],
@@ -121,7 +121,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Surf Camp Prices — Real 2026 Rates',
+      heading: 'Surf Camp Prices — Real 2027 Rates',
       paragraphs: [
         'Taghazout and Tamraght host the highest concentration of surf camps in Africa outside South Africa, spanning every budget.',
       ],
@@ -170,6 +170,12 @@ const EN: BlogPost = {
         body: 'See our <a href="/blog/marrakech-to-merzouga-tours-compared">Marrakech to Merzouga Tours guide</a> or <a href="/blog/sahara-desert-morocco-travel-guide">Sahara Desert Travel Guide</a> to combine a Taghazout surf week with a desert circuit — a rental car makes this genuinely straightforward from Agadir.',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/best-surf-camps-morocco/">best surf camps in Morocco</a>, <a href="/blog/agadir-travel-guide/">Agadir travel guide</a>, <a href="/blog/essaouira-travel-guide/">Essaouira travel guide</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -206,15 +212,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Surf au Maroc 2026 : Guide Complet de Chaque Spot, Camp et Compétition',
-  metaDescription: 'Le guide complet du surf au Maroc 2026 : chaque spot majeur d\'Anchor Point à Imsouane, prix des camps de surf, niveaux de difficulté, dates WSL Pro Taghazout Bay, logistique location voiture, distances entre les breaks.',
-  title: 'Surf au Maroc 2026 : Le Guide Complet de Chaque Spot, Camp et Compétition',
-  description: 'Réponse rapide : la côte atlantique du Maroc concentre plus de breaks de surf nommés au kilomètre que presque partout ailleurs hors Indonésie — d\'Anchor Point à Taghazout aux plages douces pour débutants de Tamraght, la légendaire longue vague d\'Imsouane, et les breaks propulsés par le vent d\'Essaouira et Sidi Kaouki. Ce guide couvre chaque spot majeur avec niveaux de difficulté réels, prix des camps de surf, distances exactes entre breaks, logistique location voiture, et le calendrier de compétitions 2026 confirmé.',
+  metaTitle: 'Surf au Maroc 2027 : Guide Complet de Chaque Spot, Camp et Compétition',
+  metaDescription: 'Le guide complet du surf au Maroc 2027 : chaque spot majeur d\'Anchor Point à Imsouane, prix des camps de surf, niveaux de difficulté, dates WSL Pro Taghazout Bay, logistique location voiture, distances entre les breaks.',
+  title: 'Surf au Maroc 2027 : Le Guide Complet de Chaque Spot, Camp et Compétition',
+  description: 'Réponse rapide : la côte atlantique du Maroc concentre plus de breaks de surf nommés au kilomètre que presque partout ailleurs hors Indonésie — d\'Anchor Point à Taghazout aux plages douces pour débutants de Tamraght, la légendaire longue vague d\'Imsouane, et les breaks propulsés par le vent d\'Essaouira et Sidi Kaouki. Ce guide couvre chaque spot majeur avec niveaux de difficulté réels, prix des camps de surf, distances exactes entre breaks, logistique location voiture, et le calendrier de compétitions 2027 confirmé.',
   keyword: 'surf au maroc',
   coverImage: COVER,
   coverAlt: 'Surf au Maroc 2026 — surfeur sur une longue vague droite à Anchor Point Taghazout avec les contreforts de l\'Atlas en arrière-plan',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 18,
   intro: 'Réponse rapide : le Maroc est la destination surf longue distance la plus proche d\'Europe — 2 à 4 heures de vol direct vers Agadir — avec l\'une des côtes de surf les plus concentrées sur terre. Le tronçon de Tamri au sud jusqu\'à Taghazout, Tamraght, et jusqu\'à Imsouane regroupe plus de breaks nommés au kilomètre que presque partout ailleurs hors Indonésie : Anchor Point, Killer Point, Boilers, Hash Point, Banana Point, Devil\'s Rock, et la légendaire Bay à Imsouane, l\'une des vagues les plus longues d\'Afrique.',
@@ -291,7 +297,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Calendrier de Compétitions Surf Maroc 2026',
+      heading: 'Calendrier de Compétitions Surf Maroc 2027',
       paragraphs: ['Le Maroc est devenu un incontournable du calendrier professionnel de surf.'],
       table: {
         caption: 'Compétitions de surf au Maroc 2026',
@@ -308,7 +314,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Prix des Camps de Surf — Vrais Tarifs 2026',
+      heading: 'Prix des Camps de Surf — Vrais Tarifs 2027',
       paragraphs: ['Taghazout et Tamraght accueillent la plus forte concentration de camps de surf d\'Afrique hors Afrique du Sud.'],
       table: {
         caption: 'Prix des camps de surf au Maroc 2026',
@@ -340,6 +346,12 @@ const FR: BlogPost = {
         body: 'Une voiture de location vous permet de chasser les meilleures conditions à travers les zones. Économique dès MAD 250/jour (23€), prise en charge à l\'aéroport d\'Agadir. Voir notre <a href="/blog/location-voiture-agadir-aeroport">Guide Location Voiture Agadir</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/meilleurs-camps-surf-maroc/">meilleurs surf camps du Maroc</a>, <a href="/fr/blog/guide-voyage-agadir/">guide d’Agadir</a>, <a href="/fr/blog/guide-voyage-essaouira/">guide d’Essaouira</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Où est le meilleur endroit pour surfer au Maroc ?', answer: 'Taghazout est la capitale du surf marocain — abrite le célèbre Anchor Point et la plus forte concentration de camps de surf d\'Afrique hors Afrique du Sud.' },
@@ -361,15 +373,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'ركوب الأمواج بالمغرب 2026: الدليل الشامل لكل موقع ومعسكر ومسابقة',
-  metaDescription: 'الدليل الشامل لركوب الأمواج بالمغرب 2026: كل موقع رئيسي من أنكور بوينت لإمسوان، أسعار معسكرات ركوب الأمواج، مستويات الصعوبة، مواعيد WSL برو تاغازوت باي، لوجستيات تأجير السيارات، المسافات بين المواقع.',
-  title: 'ركوب الأمواج بالمغرب 2026: الدليل الشامل لكل موقع ومعسكر ومسابقة',
-  description: 'إجابة سريعة: يجمع الساحل الأطلسي للمغرب مواقع ركوب أمواج مسماة أكثر لكل كيلومتر من أي مكان تقريباً خارج إندونيسيا — من أنكور بوينت الشهير عالمياً بتاغازوت لشواطئ تامراغت اللطيفة للمبتدئين، الموجة الطويلة الأسطورية بإمسوان، ومواقع الرياح بالصويرة وسيدي كاوكي. يغطي هذا الدليل كل موقع رئيسي بمستويات صعوبة حقيقية وأسعار معسكرات وتقويم مسابقات 2026 المؤكد.',
+  metaTitle: 'ركوب الأمواج بالمغرب 2027: الدليل الشامل لكل موقع ومعسكر ومسابقة',
+  metaDescription: 'الدليل الشامل لركوب الأمواج بالمغرب 2027: كل موقع رئيسي من أنكور بوينت لإمسوان، أسعار معسكرات ركوب الأمواج، مستويات الصعوبة، مواعيد WSL برو تاغازوت باي، لوجستيات تأجير السيارات، المسافات بين المواقع.',
+  title: 'ركوب الأمواج بالمغرب 2027: الدليل الشامل لكل موقع ومعسكر ومسابقة',
+  description: 'إجابة سريعة: يجمع الساحل الأطلسي للمغرب مواقع ركوب أمواج مسماة أكثر لكل كيلومتر من أي مكان تقريباً خارج إندونيسيا — من أنكور بوينت الشهير عالمياً بتاغازوت لشواطئ تامراغت اللطيفة للمبتدئين، الموجة الطويلة الأسطورية بإمسوان، ومواقع الرياح بالصويرة وسيدي كاوكي. يغطي هذا الدليل كل موقع رئيسي بمستويات صعوبة حقيقية وأسعار معسكرات وتقويم مسابقات 2027 المؤكد.',
   keyword: 'ركوب الأمواج المغرب',
   coverImage: COVER,
   coverAlt: 'ركوب الأمواج بالمغرب 2026 — راكب أمواج على موجة يمينية طويلة بأنكور بوينت تاغازوت مع سفوح الأطلس بالخلفية',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 18,
   intro: 'إجابة سريعة: المغرب أقرب وجهة ركوب أمواج بعيدة المدى لأوروبا — 2-4 ساعات طيران مباشر لأكادير — بواحد من أكثر سواحل ركوب الأمواج تركيزاً على وجه الأرض. الشريط من تامري جنوباً عبر تاغازوت وتامراغت وصولاً لإمسوان يضم مواقع مسماة أكثر لكل كيلومتر من أي مكان تقريباً خارج إندونيسيا: أنكور بوينت وكيلر بوينت وبويلرز وهاش بوينت وبنانا بوينت وديفلز روك، والخليج الأسطوري بإمسوان، إحدى أطول الموجات القابلة للركوب بأفريقيا.',
@@ -446,7 +458,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'تقويم مسابقات ركوب الأمواج بالمغرب 2026',
+      heading: 'تقويم مسابقات ركوب الأمواج بالمغرب 2027',
       paragraphs: ['أصبح المغرب ثابتاً بتقويم ركوب الأمواج الاحترافي.'],
       table: {
         caption: 'مسابقات ركوب الأمواج بالمغرب 2026',
@@ -463,7 +475,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار معسكرات ركوب الأمواج — أسعار حقيقية 2026',
+      heading: 'أسعار معسكرات ركوب الأمواج — أسعار حقيقية 2027',
       paragraphs: ['تاغازوت وتامراغت تستضيفان أعلى تركيز معسكرات ركوب أمواج بأفريقيا خارج جنوب أفريقيا.'],
       table: {
         caption: 'أسعار معسكرات ركوب الأمواج بالمغرب 2026',
@@ -492,6 +504,12 @@ const AR: BlogPost = {
         label: '🚗 استأجر سيارة لرحلة ركوب أمواجك',
         body: 'سيارة إيجار تتيح لك مطاردة أفضل الظروف عبر المناطق. اقتصادية من MAD 250/يوم (23€)، استلام بمطار أكادير. راجع <a href="/blog/istijar-sayyara-matar-agadir">دليل تأجير سيارات مطار أكادير</a>، أو راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/afdal-mukhayamat-rukub-al-amwaj-maghrib/">أفضل مخيمات ركوب الأمواج</a>, <a href="/ar/blog/dalil-safar-agadir/">دليل أكادير</a>, <a href="/ar/blog/dalil-safar-essaouira/">دليل الصويرة</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

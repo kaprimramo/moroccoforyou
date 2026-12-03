@@ -9,18 +9,18 @@ const COVER = pex(11344766);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Tangier 2026: Best Hotels (Barcelo, Hilton & More)',
-  metaDescription: 'Complete guide to the best hotels in Tangier 2026: Barcelo Tanger, Hilton Tangier City Center, Hilton Al Houara Resort, Kenzi Solazur and more. Real prices from $86-194/night, ratings, and which area to pick.',
-  title: 'Where to Stay in Tangier 2026: Best Hotels Compared',
-  description: 'Quick answer: Tangier has over 3,500 hotel options ranging from beachfront resorts 20 minutes outside the city to city-centre chains steps from the medina. This guide compares the top-rated properties — Barcelo Tanger, Hilton Tangier City Center, Hilton Tangier Al Houara Resort & Spa, Hilton Garden Inn and Kenzi Solazur — with real 2026 prices and honest notes on each.',
+  metaTitle: 'Where to Stay in Tangier 2027: Best Hotels (Barcelo, Hilton & More)',
+  metaDescription: 'Complete guide to the best hotels in Tangier 2027: Barcelo Tanger, Hilton Tangier City Center, Hilton Al Houara Resort, Kenzi Solazur and more. Real prices from $86-194/night, ratings, and which area to pick.',
+  title: 'Where to Stay in Tangier 2027: Best Hotels Compared',
+  description: 'Quick answer: Tangier has over 3,500 hotel options ranging from beachfront resorts 20 minutes outside the city to city-centre chains steps from the medina. This guide compares the top-rated properties — Barcelo Tanger, Hilton Tangier City Center, Hilton Tangier Al Houara Resort & Spa, Hilton Garden Inn and Kenzi Solazur — with real 2027 prices and honest notes on each.',
   keyword: 'where to stay tangier',
   coverImage: COVER,
   coverAlt: 'Where to stay in Tangier 2026 — hotel pool terrace overlooking the Strait of Gibraltar at sunset',
   publishedISO: '2026-08-23',
-  updatedISO: '2026-08-23',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
-  intro: 'Quick answer: Tangier has more than 3,500 hotel options as of March 2026, split clearly between city-centre chains within walking distance of the medina and beachfront resorts 20-25 minutes outside town. Barcelo Tanger and Hilton Tangier City Center consistently post the strongest guest scores (8.8-9/10) for a central base, while Hilton Tangier Al Houara Resort & Spa delivers a genuine beach resort experience on 60 acres of protected forest, 15 minutes from the airport. This guide compares real 2026 prices and ratings so you can book with confidence.',
+  intro: 'Quick answer: Tangier has more than 3,500 hotel options as of March 2026, split clearly between city-centre chains within walking distance of the medina and beachfront resorts 20-25 minutes outside town. Barcelo Tanger and Hilton Tangier City Center consistently post the strongest guest scores (8.8-9/10) for a central base, while Hilton Tangier Al Houara Resort & Spa delivers a genuine beach resort experience on 60 acres of protected forest, 15 minutes from the airport. This guide compares real 2027 prices and ratings so you can book with confidence.',
   sections: [
     {
       heading: 'Tangier Accommodation Areas — Quick Overview',
@@ -57,7 +57,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Real 2026 Prices by Budget',
+      heading: 'Real 2027 Prices by Budget',
       paragraphs: ['Tangier offers a genuinely wide range across both city-centre and resort options.'],
       table: {
         caption: 'Tangier accommodation prices by budget 2026',
@@ -86,6 +86,12 @@ const EN: BlogPost = {
         label: '🚗 Renting a Car for Your Tangier Trip',
         body: 'If you\'re combining Tangier with Chefchaouen or a wider north Morocco loop, we arrange rental cars with free meet & greet at Tangier or Casablanca Airport — economy from MAD 250/day (€23). See our full <a href="/blog/tangier-travel-guide">Tangier Travel Guide</a>, or message us on WhatsApp: <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
+    },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/tangier-travel-guide/">Tangier travel guide</a>, <a href="/blog/rabat-to-tangier-by-car/">Rabat to Tangier by car</a>, <a href="/blog/tangier-private-tours/">Tangier private tours</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
     },
   ],
   faqs: [
@@ -123,15 +129,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Tanger 2026 : Meilleurs Hôtels (Barcelo, Hilton et Plus)',
-  metaDescription: 'Guide complet des meilleurs hôtels à Tanger 2026 : Barcelo Tanger, Hilton Tangier City Center, Hilton Al Houara Resort, Kenzi Solazur et plus. Vrais prix dès 86-194$/nuit, notes, et quel quartier choisir.',
-  title: 'Où Dormir à Tanger 2026 : Meilleurs Hôtels Comparés',
-  description: 'Réponse rapide : Tanger compte plus de 3 500 options d\'hôtels allant de resorts en bord de mer à 20 minutes de la ville à des chaînes centre-ville à quelques pas de la médina. Ce guide compare les propriétés les mieux notées avec vrais prix 2026.',
+  metaTitle: 'Où Dormir à Tanger 2027 : Meilleurs Hôtels (Barcelo, Hilton et Plus)',
+  metaDescription: 'Guide complet des meilleurs hôtels à Tanger 2027 : Barcelo Tanger, Hilton Tangier City Center, Hilton Al Houara Resort, Kenzi Solazur et plus. Vrais prix dès 86-194$/nuit, notes, et quel quartier choisir.',
+  title: 'Où Dormir à Tanger 2027 : Meilleurs Hôtels Comparés',
+  description: 'Réponse rapide : Tanger compte plus de 3 500 options d\'hôtels allant de resorts en bord de mer à 20 minutes de la ville à des chaînes centre-ville à quelques pas de la médina. Ce guide compare les propriétés les mieux notées avec vrais prix 2027.',
   keyword: 'où dormir tanger',
   coverImage: COVER,
   coverAlt: 'Où dormir à Tanger 2026 — terrasse piscine d\'hôtel surplombant le détroit de Gibraltar au coucher du soleil',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
   intro: 'Réponse rapide : Tanger compte plus de 3 500 options d\'hôtels en mars 2026, divisées clairement entre chaînes centre-ville à distance de marche de la médina et resorts en bord de mer à 20-25 minutes de la ville. Barcelo Tanger et Hilton Tangier City Center affichent constamment les meilleures notes clients (8,8-9/10) pour une base centrale, tandis que Hilton Tangier Al Houara Resort & Spa offre une véritable expérience resort plage sur 60 hectares de forêt protégée, à 15 minutes de l\'aéroport.',
@@ -169,7 +175,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Vrais Prix 2026 par Budget',
+      heading: 'Vrais Prix 2027 par Budget',
       paragraphs: ['Tanger offre une gamme vraiment large entre options centre-ville et resort.'],
       table: {
         caption: 'Prix hébergement Tanger par budget 2026',
@@ -199,6 +205,12 @@ const FR: BlogPost = {
         body: 'Nous organisons des locations avec accueil gratuit à l\'aéroport de Tanger ou Casablanca — économique dès MAD 250/jour (23€). Voir notre <a href="/blog/guide-voyage-tanger">Guide Voyage Tanger</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-tanger/">guide de Tanger</a>, <a href="/fr/blog/rabat-tanger-en-voiture/">Rabat–Tanger en voiture</a>, <a href="/fr/blog/excursions-privees-tanger/">excursions privées depuis Tanger</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quel est le meilleur hôtel où dormir à Tanger ?', answer: 'Hilton Tangier City Center affiche les meilleures notes parmi les options centrales (9/10 sur 530+ avis). Pour une expérience resort complète, Hilton Al Houara Resort & Spa (8,6/10).' },
@@ -220,15 +232,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أين تقيم بطنجة 2026: أفضل الفنادق (بارسيلو، هيلتون والمزيد)',
-  metaDescription: 'دليل شامل لأفضل الفنادق بطنجة 2026: بارسيلو طنجة، هيلتون طنجة سيتي سنتر، هيلتون الحوارة ريزورت، كنزي سولازور والمزيد. أسعار حقيقية من 86-194$/ليلة.',
-  title: 'أين تقيم بطنجة 2026: أفضل الفنادق مقارنة',
+  metaTitle: 'أين تقيم بطنجة 2027: أفضل الفنادق (بارسيلو، هيلتون والمزيد)',
+  metaDescription: 'دليل شامل لأفضل الفنادق بطنجة 2027: بارسيلو طنجة، هيلتون طنجة سيتي سنتر، هيلتون الحوارة ريزورت، كنزي سولازور والمزيد. أسعار حقيقية من 86-194$/ليلة.',
+  title: 'أين تقيم بطنجة 2027: أفضل الفنادق مقارنة',
   description: 'إجابة سريعة: تضم طنجة أكثر من 3,500 خيار فندقي من منتجعات بحرية على بعد 20 دقيقة للمدينة لسلاسل وسط المدينة على خطوات من المدينة العتيقة. هيلتون طنجة سيتي سنتر وبارسيلو طنجة يحققان باستمرار أقوى تقييمات (8.8-9/10).',
   keyword: 'أين تقيم طنجة',
   coverImage: COVER,
   coverAlt: 'أين تقيم بطنجة 2026 — تراس مسبح فندق يطل على مضيق جبل طارق عند الغروب',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
   intro: 'إجابة سريعة: تضم طنجة أكثر من 3,500 خيار فندقي بمارس 2026، مقسمة بوضوح بين سلاسل وسط المدينة على مسافة مشي من المدينة العتيقة ومنتجعات بحرية على بعد 20-25 دقيقة من المدينة. بارسيلو طنجة وهيلتون طنجة سيتي سنتر يحققان باستمرار أقوى تقييمات ضيوف (8.8-9/10) لقاعدة مركزية، بينما هيلتون طنجة الحوارة ريزورت يقدم تجربة منتجع بحري حقيقية على 60 فداناً من غابة محمية.',
@@ -266,7 +278,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار حقيقية 2026 حسب الميزانية',
+      heading: 'أسعار حقيقية 2027 حسب الميزانية',
       paragraphs: ['طنجة تقدم نطاقاً واسعاً فعلاً بين خيارات وسط المدينة والمنتجع.'],
       table: {
         caption: 'أسعار إقامة طنجة حسب الميزانية 2026',
@@ -295,6 +307,12 @@ const AR: BlogPost = {
         label: '🚗 استأجر سيارة لرحلتك لطنجة',
         body: 'نرتب تأجير سيارات باستقبال مجاني بمطار طنجة أو الدار البيضاء — من MAD 250/يوم (23€). راجع <a href="/blog/dalil-safar-tanja">دليل السفر لطنجة</a>، أو راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-tanja/">دليل طنجة</a>, <a href="/ar/blog/min-al-ribat-ila-tanja-bis-sayyara/">من الرباط إلى طنجة بالسيارة</a>, <a href="/ar/blog/jawlat-khasa-tanja/">جولات خاصة من طنجة</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

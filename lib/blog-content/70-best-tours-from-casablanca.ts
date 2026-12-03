@@ -9,15 +9,15 @@ const COVER = pex(6587481);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Tours from Casablanca 2026: City Tours, Layover Options & Multi-Day Circuits',
-  metaDescription: 'Compare the best tours from Casablanca 2026: half-day city tours, layover-friendly options, desert tours, and 5-15 day Morocco circuits starting from Casablanca. Real prices and how to choose.',
-  title: 'Best Tours from Casablanca 2026: City Tours, Layover Options & Multi-Day Circuits',
+  metaTitle: 'Best Tours from Casablanca 2027: City Tours, Layover Options & Multi-Day Circuits',
+  metaDescription: 'Compare the best tours from Casablanca 2027: half-day city tours, layover-friendly options, desert tours, and 5-15 day Morocco circuits starting from Casablanca. Real prices and how to choose.',
+  title: 'Best Tours from Casablanca 2027: City Tours, Layover Options & Multi-Day Circuits',
   description: 'Quick answer: Casablanca works as a starting point for three distinct types of tours — half-day city tours covering the Hassan II Mosque and Corniche, layover-friendly options for travelers with only a few hours between flights, and multi-day circuits (typically 7-15 days) covering Chefchaouen, Fes, the Sahara and Marrakech. This guide compares real options and prices for each.',
   keyword: 'casablanca tours',
   coverImage: COVER,
   coverAlt: 'Best tours from Casablanca 2026 — guided group at the Hassan II Mosque with the Atlantic coast visible behind',
   publishedISO: '2026-08-23',
-  updatedISO: '2026-08-23',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 12,
   intro: 'Quick answer: Casablanca serves three distinct tour needs. For a few hours between flights, layover-friendly city tours cover the Hassan II Mosque, the Corniche and the old medina in 3-4 hours. For a full day, city tours add the Habous Quarter and local markets. For travelers using Casablanca as their Morocco entry point, multi-day circuits (commonly 7, 8, 10, or up to 15 days) run from Casablanca through Chefchaouen, Fes, the Sahara desert and Marrakech before returning. This guide compares real options across all three.',
@@ -86,6 +86,12 @@ const EN: BlogPost = {
         body: 'A rental car gives full control over timing, stops, and pace — particularly useful for multi-day circuits where a guided tour\'s fixed schedule may not match your interests. Economy from MAD 250/day (€23), Dacia Duster 4x4 from MAD 350/day (€32) recommended for Sahara or Atlas routes. Pick up at Casablanca Airport with free meet & greet. See our full <a href="/blog/casablanca-airport-guide-cmn">Casablanca Airport Guide</a>, or message us: <a href="https://wa.me/212634276534">WhatsApp +212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/blog/best-private-morocco-tours/">best private Morocco tours</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>. Official sources: <a href="https://fmh2.ma/en/mosque/visits/paid-visits">Hassan II Mosque visits</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -122,15 +128,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleures Excursions depuis Casablanca 2026 : Visites Ville, Escale et Circuits',
-  metaDescription: 'Comparez les meilleures excursions depuis Casablanca 2026 : visites ville demi-journée, options adaptées aux escales, excursions désert, et circuits Maroc 5-15 jours au départ de Casablanca.',
-  title: 'Meilleures Excursions depuis Casablanca 2026 : Visites Ville, Escale et Circuits Multi-Jours',
+  metaTitle: 'Meilleures Excursions depuis Casablanca 2027 : Visites Ville, Escale et Circuits',
+  metaDescription: 'Comparez les meilleures excursions depuis Casablanca 2027 : visites ville demi-journée, options adaptées aux escales, excursions désert, et circuits Maroc 5-15 jours au départ de Casablanca.',
+  title: 'Meilleures Excursions depuis Casablanca 2027 : Visites Ville, Escale et Circuits Multi-Jours',
   description: 'Réponse rapide : Casablanca fonctionne comme point de départ pour trois types d\'excursions distincts — visites ville demi-journée couvrant la Mosquée Hassan II et la Corniche, options adaptées aux escales pour voyageurs avec seulement quelques heures entre vols, et circuits multi-jours (typiquement 7-15 jours) couvrant Chefchaouen, Fès, le Sahara et Marrakech.',
   keyword: 'excursions casablanca',
   coverImage: COVER,
   coverAlt: 'Meilleures excursions depuis Casablanca 2026 — groupe guidé à la Mosquée Hassan II avec la côte atlantique visible derrière',
   publishedISO: '2026-08-23',
-  updatedISO: '2026-08-23',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 12,
   intro: 'Réponse rapide : Casablanca sert trois besoins d\'excursion distincts. Pour quelques heures entre vols, les visites ville adaptées aux escales couvrent la Mosquée Hassan II, la Corniche et l\'ancienne médina en 3-4 heures. Pour une journée complète, les visites ville ajoutent le Quartier Habous et les marchés locaux. Pour les voyageurs utilisant Casablanca comme point d\'entrée au Maroc, les circuits multi-jours (communément 7, 8, 10, ou jusqu\'à 15 jours) partent de Casablanca à travers Chefchaouen, Fès, le désert du Sahara et Marrakech.',
@@ -191,6 +197,12 @@ const FR: BlogPost = {
         body: 'Économique dès MAD 250/jour (23€), Dacia Duster 4x4 dès MAD 350/jour (32€) recommandé pour Sahara ou Atlas. Prise en charge à l\'aéroport de Casablanca. Voir notre <a href="/blog/guide-aeroport-casablanca-cmn">Guide Aéroport de Casablanca</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/blog/meilleurs-circuits-prives-maroc/">meilleurs circuits privés au Maroc</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>. Sources officielles : <a href="https://fmh2.ma/en/mosque/visits/paid-visits">visites de la mosquée Hassan II</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Puis-je faire une visite de Casablanca pendant une escale ?', answer: 'Oui — avec une escale de 5+ heures, une visite escale dédiée (typiquement 3-4 heures) couvrant la Mosquée Hassan II, la Corniche et une marche rapide médina est vraiment faisable.' },
@@ -212,15 +224,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل الجولات من الدار البيضاء 2026: جولات المدينة والترانزيت والمسارات متعددة الأيام',
-  metaDescription: 'قارن أفضل الجولات من الدار البيضاء 2026: جولات مدينة نصف يوم، خيارات مناسبة للترانزيت، جولات صحراوية، ومسارات مغرب 5-15 يوماً انطلاقاً من الدار البيضاء.',
-  title: 'أفضل الجولات من الدار البيضاء 2026: جولات المدينة والترانزيت والمسارات متعددة الأيام',
+  metaTitle: 'أفضل الجولات من الدار البيضاء 2027: جولات المدينة والترانزيت والمسارات متعددة الأيام',
+  metaDescription: 'قارن أفضل الجولات من الدار البيضاء 2027: جولات مدينة نصف يوم، خيارات مناسبة للترانزيت، جولات صحراوية، ومسارات مغرب 5-15 يوماً انطلاقاً من الدار البيضاء.',
+  title: 'أفضل الجولات من الدار البيضاء 2027: جولات المدينة والترانزيت والمسارات متعددة الأيام',
   description: 'إجابة سريعة: الدار البيضاء تخدم ثلاثة احتياجات جولات مختلفة. لبضع ساعات بين الرحلات، جولات المدينة المناسبة للترانزيت تغطي مسجد الحسن الثاني والكورنيش والمدينة العتيقة القديمة بـ3-4 ساعات. ليوم كامل، جولات المدينة تضيف حي الحبوس والأسواق المحلية. لمسافري الدار البيضاء كنقطة دخول للمغرب، المسارات متعددة الأيام تمتد من الدار البيضاء عبر شفشاون وفاس والصحراء ومراكش.',
   keyword: 'جولات الدار البيضاء',
   coverImage: COVER,
   coverAlt: 'أفضل الجولات من الدار البيضاء 2026 — مجموعة مرشدة بمسجد الحسن الثاني مع الساحل الأطلسي مرئياً بالخلفية',
   publishedISO: '2026-08-23',
-  updatedISO: '2026-08-23',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 12,
   intro: 'إجابة سريعة: الدار البيضاء تخدم ثلاثة احتياجات جولات مختلفة. لبضع ساعات بين الرحلات، جولات المدينة المناسبة للترانزيت تغطي المعالم الأساسية بـ3-4 ساعات. لمسافري الدار البيضاء كنقطة دخول للمغرب، المسارات متعددة الأيام (عادةً 7 أو 8 أو 10 أو حتى 15 يوماً) تمتد عبر شفشاون وفاس والصحراء ومراكش.',
@@ -280,6 +292,12 @@ const AR: BlogPost = {
         label: '🚗 استأجر سيارة بدلاً من جولة مرشدة',
         body: 'اقتصادية من MAD 250/يوم (23€)، داشيا دوستر 4x4 من MAD 350/يوم (32€) موصى بها للصحراء أو الأطلس. راجع <a href="/blog/dalil-matar-dar-al-bayda-cmn">دليل مطار الدار البيضاء</a>، أو راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>, <a href="/ar/blog/afdal-jawlat-khasa-maghrib/">أفضل الجولات الخاصة في المغرب</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>. مصادر رسمية: <a href="https://fmh2.ma/en/mosque/visits/paid-visits">زيارات مسجد الحسن الثاني</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

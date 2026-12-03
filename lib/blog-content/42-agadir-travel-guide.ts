@@ -9,10 +9,10 @@ const COVER = pex(34855142);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Agadir Travel Guide 2026 — Beaches, Taghazout Surf, Paradise Valley & Real Prices',
-  metaDescription: 'Complete Agadir travel guide 2026: best beaches, Taghazout surf, Paradise Valley, Souk El Had, Danialand, hidden Anti-Atlas gems, driving distances from every city, real prices and honest advice.',
-  title: 'Agadir Travel Guide 2026: Morocco\'s Sun-Kissed Beach Capital — Everything You Need to Know',
-  description: 'The complete Agadir guide written by a Casablanca-based team that drives clients to Agadir year-round. Real 2026 prices, 300 days of sunshine explained, Taghazout surf culture, hidden Anti-Atlas gorges nobody talks about, honest comparison with Essaouira, and exact driving distances from every Moroccan city.',
+  metaTitle: 'Agadir Travel Guide 2027 — Beaches, Taghazout Surf, Paradise Valley & Real Prices',
+  metaDescription: 'Complete Agadir travel guide 2027: best beaches, Taghazout surf, Paradise Valley, Souk El Had, Danialand, hidden Anti-Atlas gems, driving distances from every city, real prices and honest advice.',
+  title: 'Agadir Travel Guide 2027: Morocco\'s Sun-Kissed Beach Capital — Everything You Need to Know',
+  description: 'The complete Agadir guide written by a Casablanca-based team that drives clients to Agadir year-round. Real 2027 prices, 300 days of sunshine explained, Taghazout surf culture, hidden Anti-Atlas gorges nobody talks about, honest comparison with Essaouira, and exact driving distances from every Moroccan city.',
   keyword: 'agadir travel guide',
   coverImage: COVER,
   coverAlt: 'Agadir travel guide 2026 — Agadir Bay beach and Corniche promenade with the Kasbah Oufella above',
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 17,
-  intro: 'Agadir is Morocco\'s answer to the question "what if a beach resort city had 300 days of sunshine, a 10km stretch of golden sand, and one of Africa\'s best surf breaks 20 minutes up the coast?" Rebuilt almost entirely after the devastating 1960 earthquake, Agadir is deliberately modern — no ancient medina maze here, but a relaxed, palm-lined Corniche, a thriving surf culture at Taghazout, and a warm winter climate that keeps Europeans coming when the rest of Morocco (and Europe) shivers. Our Casablanca-based team drives clients south to Agadir throughout the year. This is the honest, practical guide we give them — including the Anti-Atlas gorges and desert circuits that almost no other Agadir guide mentions.',
+  intro: 'Quick answer: Agadir is Morocco\'s answer to the question "what if a beach resort city had 300 days of sunshine, a 10km stretch of golden sand, and one of Africa\'s best surf breaks 20 minutes up the coast?" Rebuilt almost entirely after the devastating 1960 earthquake, Agadir is deliberately modern — no ancient medina maze here, but a relaxed, palm-lined Corniche, a thriving surf culture at Taghazout, and a warm winter climate that keeps Europeans coming when the rest of Morocco (and Europe) shivers. Our Casablanca-based team drives clients south to Agadir throughout the year. This is the honest, practical guide we give them — including the Anti-Atlas gorges and desert circuits that almost no other Agadir guide mentions.',
   sections: [
     {
       heading: 'Is Agadir Worth Visiting? The Honest Answer',
@@ -35,7 +35,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Agadir Quick Facts 2026',
+      heading: 'Agadir Quick Facts 2027',
       paragraphs: ['Everything you need to know before arrival.'],
       table: {
         caption: 'Agadir essential facts 2026',
@@ -265,6 +265,12 @@ const EN: BlogPost = {
         body: 'Many of our clients do both: 2–3 nights Agadir for beach and surf, then drive the coastal road to Essaouira (2h15) for 1–2 nights of medina culture before continuing to Marrakech. This combination captures the best of Morocco\'s Atlantic coast without compromise. +212 634 276 534',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/surf-morocco-complete-guide/">surfing in Morocco</a>, <a href="/blog/essaouira-travel-guide/">Essaouira travel guide</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>. Official sources: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -301,10 +307,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Agadir 2026 — Plages, Surf Taghazout, Paradise Valley et Vrais Prix',
-  metaDescription: 'Guide complet Agadir 2026 : meilleures plages, surf à Taghazout, Paradise Valley, Souk El Had, Danialand, joyaux cachés de l\'Anti-Atlas, distances depuis chaque ville, vrais prix.',
-  title: 'Guide Voyage Agadir 2026 : La Capitale Balnéaire Ensoleillée du Maroc — Tout Savoir',
-  description: 'Le guide Agadir complet rédigé par une équipe basée à Casablanca qui conduit des clients à Agadir toute l\'année. Vrais prix 2026, explication des 300 jours de soleil, culture surf de Taghazout, gorges cachées de l\'Anti-Atlas, comparaison honnête avec Essaouira, et distances exactes depuis chaque ville marocaine.',
+  metaTitle: 'Guide Voyage Agadir 2027 — Plages, Surf Taghazout, Paradise Valley et Vrais Prix',
+  metaDescription: 'Guide complet Agadir 2027 : meilleures plages, surf à Taghazout, Paradise Valley, Souk El Had, Danialand, joyaux cachés de l\'Anti-Atlas, distances depuis chaque ville, vrais prix.',
+  title: 'Guide Voyage Agadir 2027 : La Capitale Balnéaire Ensoleillée du Maroc — Tout Savoir',
+  description: 'Le guide Agadir complet rédigé par une équipe basée à Casablanca qui conduit des clients à Agadir toute l\'année. Vrais prix 2027, explication des 300 jours de soleil, culture surf de Taghazout, gorges cachées de l\'Anti-Atlas, comparaison honnête avec Essaouira, et distances exactes depuis chaque ville marocaine.',
   keyword: 'guide voyage agadir',
   coverImage: COVER,
   coverAlt: 'Guide voyage Agadir 2026 — plage de la baie d\'Agadir et promenade de la Corniche avec la Kasbah Oufella au-dessus',
@@ -312,7 +318,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 17,
-  intro: 'Agadir est la réponse du Maroc à la question : "et si une ville balnéaire avait 300 jours de soleil par an, une bande de sable doré de 10 km, et l\'un des meilleurs spots de surf d\'Afrique à 20 minutes le long de la côte ?" Reconstruite presque entièrement après le séisme dévastateur de 1960, Agadir est délibérément moderne — pas de dédale de médina ancienne ici, mais une Corniche bordée de palmiers, une culture surf florissante à Taghazout, et un climat hivernal doux qui attire les Européens quand le reste du Maroc (et l\'Europe) grelotte. Notre équipe casablancaise conduit des clients vers le sud à Agadir toute l\'année. Voici le guide honnête et pratique que nous leur donnons.',
+  intro: 'Réponse rapide : Agadir est la réponse du Maroc à la question : "et si une ville balnéaire avait 300 jours de soleil par an, une bande de sable doré de 10 km, et l\'un des meilleurs spots de surf d\'Afrique à 20 minutes le long de la côte ?" Reconstruite presque entièrement après le séisme dévastateur de 1960, Agadir est délibérément moderne — pas de dédale de médina ancienne ici, mais une Corniche bordée de palmiers, une culture surf florissante à Taghazout, et un climat hivernal doux qui attire les Européens quand le reste du Maroc (et l\'Europe) grelotte. Notre équipe casablancaise conduit des clients vers le sud à Agadir toute l\'année. Voici le guide honnête et pratique que nous leur donnons.',
   sections: [
     {
       heading: 'Agadir Vaut-elle le Détour ? La Réponse Honnête',
@@ -327,7 +333,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Agadir en Chiffres — Infos Essentielles 2026',
+      heading: 'Agadir en Chiffres — Infos Essentielles 2027',
       paragraphs: ['Tout ce qu\'il faut savoir avant d\'arriver.'],
       table: {
         caption: 'Infos essentielles Agadir 2026',
@@ -538,6 +544,12 @@ const FR: BlogPost = {
         body: 'Beaucoup de nos clients font les deux : 2–3 nuits Agadir pour plage et surf, puis conduite sur la route côtière vers Essaouira (2h15) pour 1–2 nuits de culture médina avant de continuer vers Marrakech. +212 634 276 534',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-complet-surf-maroc/">surf au Maroc</a>, <a href="/fr/blog/guide-voyage-essaouira/">guide d’Essaouira</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>. Sources officielles : <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -574,10 +586,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر لأكادير 2026 — الشواطئ، ركوب أمواج تاغازوت، وادي الفردوس والأسعار الحقيقية',
-  metaDescription: 'دليل شامل لأكادير 2026: أفضل الشواطئ، ركوب الأمواج في تاغازوت، وادي الفردوس، سوق الحد، دانيالاند، جواهر الأطلس الصغير الخفية، المسافات من كل مدينة، أسعار حقيقية.',
-  title: 'دليل السفر لأكادير 2026: عاصمة المغرب الشاطئية المشمسة — كل ما تحتاج معرفته',
-  description: 'دليل أكادير الشامل من فريق مقيم في الدار البيضاء يقود عملاء لأكادير على مدار السنة. أسعار حقيقية 2026، شرح 300 يوم من الشمس، ثقافة ركوب الأمواج في تاغازوت، أودية الأطلس الصغير الخفية، مقارنة صادقة مع الصويرة، ومسافات دقيقة من كل مدينة مغربية.',
+  metaTitle: 'دليل السفر لأكادير 2027 — الشواطئ، ركوب أمواج تاغازوت، وادي الفردوس والأسعار الحقيقية',
+  metaDescription: 'دليل شامل لأكادير 2027: أفضل الشواطئ، ركوب الأمواج في تاغازوت، وادي الفردوس، سوق الحد، دانيالاند، جواهر الأطلس الصغير الخفية، المسافات من كل مدينة، أسعار حقيقية.',
+  title: 'دليل السفر لأكادير 2027: عاصمة المغرب الشاطئية المشمسة — كل ما تحتاج معرفته',
+  description: 'دليل أكادير الشامل من فريق مقيم في الدار البيضاء يقود عملاء لأكادير على مدار السنة. أسعار حقيقية 2027، شرح 300 يوم من الشمس، ثقافة ركوب الأمواج في تاغازوت، أودية الأطلس الصغير الخفية، مقارنة صادقة مع الصويرة، ومسافات دقيقة من كل مدينة مغربية.',
   keyword: 'دليل السفر لأكادير',
   coverImage: COVER,
   coverAlt: 'دليل السفر لأكادير 2026 — شاطئ خليج أكادير وممشى الكورنيش مع قصبة أوفلا فوقه',
@@ -585,7 +597,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 17,
-  intro: 'أكادير هي إجابة المغرب على السؤال: "ماذا لو كانت مدينة منتجع شاطئي تملك 300 يوم من الشمس، وشريط رمل ذهبي بطول 10 كم، وأحد أفضل موجات ركوب الأمواج في أفريقيا على بعد 20 دقيقة على الساحل؟" أُعيد بناؤها بالكامل تقريباً بعد زلزال 1960 المدمر، أكادير حديثة عن قصد — لا متاهة مدينة عتيقة هنا، لكن كورنيش مصفوف بالنخيل، وثقافة ركوب أمواج مزدهرة في تاغازوت، ومناخ شتوي دافئ يجذب الأوروبيين حين يرتجف بقية المغرب (وأوروبا). فريقنا المقيم في الدار البيضاء يقود عملاء جنوباً لأكادير طوال السنة. هذا هو الدليل الصادق والعملي الذي نعطيهم إياه.',
+  intro: 'الإجابة المختصرة: أكادير هي إجابة المغرب على السؤال: "ماذا لو كانت مدينة منتجع شاطئي تملك 300 يوم من الشمس، وشريط رمل ذهبي بطول 10 كم، وأحد أفضل موجات ركوب الأمواج في أفريقيا على بعد 20 دقيقة على الساحل؟" أُعيد بناؤها بالكامل تقريباً بعد زلزال 1960 المدمر، أكادير حديثة عن قصد — لا متاهة مدينة عتيقة هنا، لكن كورنيش مصفوف بالنخيل، وثقافة ركوب أمواج مزدهرة في تاغازوت، ومناخ شتوي دافئ يجذب الأوروبيين حين يرتجف بقية المغرب (وأوروبا). فريقنا المقيم في الدار البيضاء يقود عملاء جنوباً لأكادير طوال السنة. هذا هو الدليل الصادق والعملي الذي نعطيهم إياه.',
   sections: [
     {
       heading: 'هل أكادير تستحق الزيارة؟ الإجابة الصادقة',
@@ -600,7 +612,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أكادير بالأرقام — المعلومات الأساسية 2026',
+      heading: 'أكادير بالأرقام — المعلومات الأساسية 2027',
       paragraphs: ['كل ما تحتاج معرفته قبل الوصول.'],
       table: {
         caption: 'المعلومات الأساسية عن أكادير 2026',
@@ -808,6 +820,12 @@ const AR: BlogPost = {
         label: '🗺️ توصيتنا',
         body: 'كثير من عملائنا يفعلون الاثنين: 2–3 ليالٍ أكادير للشاطئ والسيرف، ثم قيادة الطريق الساحلي للصويرة (2:15) لليلة أو ليلتين من ثقافة المدينة العتيقة قبل متابعة لمراكش. +212 634 276 534',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-shamil-rukub-al-amwaj-maghrib/">ركوب الأمواج في المغرب</a>, <a href="/ar/blog/dalil-safar-essaouira/">دليل الصويرة</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>. مصادر رسمية: <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

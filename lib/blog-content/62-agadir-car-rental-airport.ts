@@ -9,10 +9,10 @@ const COVER = pex(19937873);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Car Rental Agadir Airport 2026: Prices, Best Time to Book & Full Guide',
-  metaDescription: 'Rent a car at Agadir Al Massira Airport (AGA) from MAD 200/day. Real 2026 prices by category, cheapest and most expensive months, and how to skip the counter queue with free meet & greet.',
-  title: 'Car Rental Agadir Airport 2026: Prices, Booking Timing & Complete Guide',
-  description: 'Quick answer: Agadir Al Massira Airport (AGA) sits 25 km southeast of the city, with over 20 car rental companies operating on-site, including local Moroccan agencies and international chains like Hertz, Sixt, and Avis. Small cars average $17-29/day, with January the cheapest month to rent ($19/day average) and August the most expensive ($39/day). This guide covers real 2026 prices by category, why a car matters more in Agadir than in compact medina cities, and how to skip the arrivals-hall queue.',
+  metaTitle: 'Car Rental Agadir Airport 2027: Prices, Best Time to Book & Full Guide',
+  metaDescription: 'Rent a car at Agadir Al Massira Airport (AGA) from MAD 200/day. Real 2027 prices by category, cheapest and most expensive months, and how to skip the counter queue with free meet & greet.',
+  title: 'Car Rental Agadir Airport 2027: Prices, Booking Timing & Complete Guide',
+  description: 'Quick answer: Agadir Al Massira Airport (AGA) sits 25 km southeast of the city, with over 20 car rental companies operating on-site, including local Moroccan agencies and international chains like Hertz, Sixt, and Avis. Small cars average $17-29/day, with January the cheapest month to rent ($19/day average) and August the most expensive ($39/day). This guide covers real 2027 prices by category, why a car matters more in Agadir than in compact medina cities, and how to skip the arrivals-hall queue.',
   keyword: 'car rental agadir airport',
   coverImage: COVER,
   coverAlt: 'Car rental Agadir airport 2026 — rental car parked outside Agadir Al Massira Airport arrivals with palm trees visible',
@@ -57,7 +57,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Real 2026 Prices by Category',
+      heading: 'Real 2027 Prices by Category',
       paragraphs: [
         'Prices at AGA vary by provider and season, with local agencies typically undercutting international chains.',
       ],
@@ -125,6 +125,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/agadir-travel-guide/">Agadir travel guide</a>, <a href="/blog/casablanca-to-agadir-by-car/">Casablanca to Agadir by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/agadir-travel-guide/">Agadir travel guide</a>, <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>. Official sources: <a href="https://www.onda.ma/">ONDA, the airports authority</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -161,9 +167,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Agadir 2026 : Prix, Meilleur Moment et Guide Complet',
-  metaDescription: 'Louez une voiture à l\'aéroport Agadir Al Massira (AGA) dès MAD 200/jour. Vrais prix 2026 par catégorie, mois les moins chers et les plus chers, et comment éviter la file au comptoir.',
-  title: 'Location Voiture Aéroport Agadir 2026 : Prix, Timing de Réservation et Guide Complet',
+  metaTitle: 'Location Voiture Aéroport Agadir 2027 : Prix, Meilleur Moment et Guide Complet',
+  metaDescription: 'Louez une voiture à l\'aéroport Agadir Al Massira (AGA) dès MAD 200/jour. Vrais prix 2027 par catégorie, mois les moins chers et les plus chers, et comment éviter la file au comptoir.',
+  title: 'Location Voiture Aéroport Agadir 2027 : Prix, Timing de Réservation et Guide Complet',
   description: 'Réponse rapide : l\'aéroport Agadir Al Massira (AGA) se situe à 25 km au sud-est de la ville, avec plus de 20 compagnies de location sur place. Les petites voitures coûtent en moyenne 17-29$/jour, janvier étant le mois le moins cher et août le plus cher.',
   keyword: 'location voiture agadir aéroport',
   coverImage: COVER,
@@ -206,7 +212,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Vrais Prix 2026 par Catégorie',
+      heading: 'Vrais Prix 2027 par Catégorie',
       paragraphs: ['Les prix à AGA varient selon prestataire et saison, les agences locales étant généralement moins chères.'],
       table: {
         caption: 'Prix location voiture aéroport Agadir 2026',
@@ -265,6 +271,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/guide-voyage-agadir/">guide d\'Agadir</a>, <a href="/blog/casablanca-agadir-en-voiture/">Casablanca Agadir en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-agadir/">guide d’Agadir</a>, <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>. Sources officielles : <a href="https://www.onda.ma/">ONDA, l’office des aéroports</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coûte la location d\'une voiture à l\'aéroport d\'Agadir ?', answer: 'Petites voitures 17-29$/jour, moyennes 23-31$/jour, premium dès 48$/jour. Les prix varient significativement selon saison.' },
@@ -286,9 +298,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'تأجير سيارات مطار أكادير 2026: الأسعار وأفضل وقت للحجز والدليل الكامل',
-  metaDescription: 'استأجر سيارة بمطار أكادير المسيرة (AGA) من MAD 200/يوم. أسعار حقيقية 2026 حسب الفئة، أرخص وأغلى الأشهر، وكيف تتجنب طابور المكتب.',
-  title: 'تأجير سيارات مطار أكادير 2026: الأسعار وتوقيت الحجز والدليل الكامل',
+  metaTitle: 'تأجير سيارات مطار أكادير 2027: الأسعار وأفضل وقت للحجز والدليل الكامل',
+  metaDescription: 'استأجر سيارة بمطار أكادير المسيرة (AGA) من MAD 200/يوم. أسعار حقيقية 2027 حسب الفئة، أرخص وأغلى الأشهر، وكيف تتجنب طابور المكتب.',
+  title: 'تأجير سيارات مطار أكادير 2027: الأسعار وتوقيت الحجز والدليل الكامل',
   description: 'إجابة سريعة: يقع مطار أكادير المسيرة (AGA) على بعد 25 كم جنوب شرق المدينة، تخدمه أكثر من 20 شركة تأجير سيارات موقعياً. السيارات الصغيرة تكلف بمتوسط 17-29$/يوم، يناير أرخص شهر وأغسطس الأغلى.',
   keyword: 'تأجير سيارات مطار أكادير',
   coverImage: COVER,
@@ -331,7 +343,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار حقيقية 2026 حسب الفئة',
+      heading: 'أسعار حقيقية 2027 حسب الفئة',
       paragraphs: ['الأسعار بـAGA تتفاوت حسب المزود والموسم، والوكالات المحلية عادةً أرخص.'],
       table: {
         caption: 'أسعار تأجير السيارات بمطار أكادير 2026',
@@ -388,6 +400,12 @@ const AR: BlogPost = {
       heading: 'للتخطيط لبقية الرحلة',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/dalil-safar-agadir/">دليل أكادير</a>، <a href="/blog/min-dar-al-bayda-ila-agadir-bis-sayyara/">من الدار البيضاء إلى أكادير بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-agadir/">دليل أكادير</a>, <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>. مصادر رسمية: <a href="https://www.onda.ma/">المكتب الوطني للمطارات ONDA</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

@@ -9,18 +9,18 @@ const COVER = pex(9422948);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Chefchaouen Travel Guide 2026 — The Blue City: 50 Things You Need to Know',
-  metaDescription: 'Complete Chefchaouen travel guide 2026: why it\'s blue, best photo spots, Spanish Mosque, Akchour waterfalls, where to stay, what to eat, how to get there by car from Casablanca, Fes & Tangier.',
-  title: 'Chefchaouen Travel Guide 2026: 50 Things to Know About Morocco\'s Blue City (By Locals)',
+  metaTitle: 'Chefchaouen Travel Guide 2027 — The Blue City: 50 Things You Need to Know',
+  metaDescription: 'Complete Chefchaouen travel guide 2027: why it\'s blue, best photo spots, Spanish Mosque, Akchour waterfalls, where to stay, what to eat, how to get there by car from Casablanca, Fes & Tangier.',
+  title: 'Chefchaouen Travel Guide 2027: 50 Things to Know About Morocco\'s Blue City (By Locals)',
   description: 'Everything about Chefchaouen written by people who\'ve driven there hundreds of times — why the city is really blue, the photo spots nobody shows you, where to stay inside the medina, Akchour waterfalls, the best food, and how to combine it with Fes or Tangier on a road trip.',
   keyword: 'chefchaouen travel guide',
   coverImage: COVER,
   coverAlt: 'Chefchaouen blue city Morocco travel guide — cobalt alleyways and blue-painted medina streets in the Rif Mountains',
   publishedISO: '2026-02-22',
-  updatedISO: '2026-08-05',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 18,
-  intro: 'Chefchaouen is unlike anywhere else on earth. A mountain town painted in a hundred shades of blue, tucked into the folds of the Rif Mountains three hours from Casablanca, surrounded by cedar forests, wild thyme, and trails that reward the people who come prepared. It is also one of the most photographed places in Africa — which means it is simultaneously breathtaking and, in the wrong hour, completely overwhelmed with day-trippers pointing cameras at cats. This guide is built on the knowledge of our Casablanca-based team who have driven clients to Chefchaouen more times than we can count. We know where the light is best, which streets are actually private, how to avoid the tour-bus rush, and what makes the difference between a rushed day trip and a stay you remember for years. Here are 50 things to know — the practical, the beautiful, the counterintuitive, and the things most guides skip entirely.',
+  intro: 'Quick answer: Chefchaouen is unlike anywhere else on earth. A mountain town painted in a hundred shades of blue, tucked into the folds of the Rif Mountains three hours from Casablanca, surrounded by cedar forests, wild thyme, and trails that reward the people who come prepared. It is also one of the most photographed places in Africa — which means it is simultaneously breathtaking and, in the wrong hour, completely overwhelmed with day-trippers pointing cameras at cats. This guide is built on the knowledge of our Casablanca-based team who have driven clients to Chefchaouen more times than we can count. We know where the light is best, which streets are actually private, how to avoid the tour-bus rush, and what makes the difference between a rushed day trip and a stay you remember for years. Here are 50 things to know — the practical, the beautiful, the counterintuitive, and the things most guides skip entirely.',
   sections: [
     {
       heading: 'Why Is Chefchaouen Blue? The Real Answer (It\'s Complicated)',
@@ -227,6 +227,12 @@ const EN: BlogPost = {
         body: 'Rent your car at Casablanca Airport (CMN) with free meet & greet in the arrivals hall. Economy cars from 250 MAD/day (€23). We\'ll recommend the right car for the mountain roads and give you the local road notes no GPS app knows. +212 634 276 534',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-to-chefchaouen-by-car/">Rabat to Chefchaouen by car</a>, <a href="/blog/where-to-stay-chefchaouen-best-riads/">where to stay in Chefchaouen</a>, <a href="/blog/tangier-travel-guide/">Tangier travel guide</a>. Official sources: <a href="https://www.visitmorocco.com/en">Visit Morocco, the national tourist board</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -263,18 +269,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Chefchaouen 2026 — La Ville Bleue : 50 Choses à Savoir',
-  metaDescription: 'Guide complet Chefchaouen 2026 : pourquoi c\'est bleu, meilleurs spots photos, Mosquée Espagnole, cascades d\'Akchour, où dormir, quoi manger, comment y aller depuis Casablanca, Fès et Tanger.',
-  title: 'Guide Voyage Chefchaouen 2026 : 50 Choses à Savoir sur la Ville Bleue du Maroc (Par des Locaux)',
+  metaTitle: 'Guide Voyage Chefchaouen 2027 — La Ville Bleue : 50 Choses à Savoir',
+  metaDescription: 'Guide complet Chefchaouen 2027 : pourquoi c\'est bleu, meilleurs spots photos, Mosquée Espagnole, cascades d\'Akchour, où dormir, quoi manger, comment y aller depuis Casablanca, Fès et Tanger.',
+  title: 'Guide Voyage Chefchaouen 2027 : 50 Choses à Savoir sur la Ville Bleue du Maroc (Par des Locaux)',
   description: 'Tout sur Chefchaouen écrit par des gens qui y ont conduit des centaines de fois — pourquoi la ville est vraiment bleue, les spots photos que personne ne montre, où dormir dans la médina, les cascades d\'Akchour, la meilleure nourriture, et comment la combiner avec Fès ou Tanger en road trip.',
   keyword: 'guide voyage chefchaouen',
   coverImage: COVER,
   coverAlt: 'Guide voyage Chefchaouen ville bleue Maroc — ruelles cobaltées et médina peinte en bleu dans le Rif',
   publishedISO: '2026-02-22',
-  updatedISO: '2026-08-05',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 18,
-  intro: 'Chefchaouen est unique au monde. Une ville de montagne peinte en cent nuances de bleu, nichée dans les plis du Rif à trois heures de Casablanca, entourée de forêts de cèdres, de thym sauvage et de sentiers qui récompensent ceux qui arrivent préparés. C\'est aussi l\'un des endroits les plus photographiés d\'Afrique — ce qui signifie qu\'il est simultanément à couper le souffle et, au mauvais moment, complètement submergé par des touristes en excursion. Ce guide est construit sur la connaissance de notre équipe casablancaise qui a conduit des clients à Chefchaouen plus de fois qu\'on ne peut compter. Nous savons où la lumière est la meilleure, quelles rues sont privées, comment éviter la ruée des cars de touristes, et ce qui fait la différence entre une excursion rapide et un séjour dont on se souvient des années. Voici 50 choses à savoir — le pratique, le beau, le contre-intuitif, et ce que la plupart des guides ignorent.',
+  intro: 'Réponse rapide : Chefchaouen est unique au monde. Une ville de montagne peinte en cent nuances de bleu, nichée dans les plis du Rif à trois heures de Casablanca, entourée de forêts de cèdres, de thym sauvage et de sentiers qui récompensent ceux qui arrivent préparés. C\'est aussi l\'un des endroits les plus photographiés d\'Afrique — ce qui signifie qu\'il est simultanément à couper le souffle et, au mauvais moment, complètement submergé par des touristes en excursion. Ce guide est construit sur la connaissance de notre équipe casablancaise qui a conduit des clients à Chefchaouen plus de fois qu\'on ne peut compter. Nous savons où la lumière est la meilleure, quelles rues sont privées, comment éviter la ruée des cars de touristes, et ce qui fait la différence entre une excursion rapide et un séjour dont on se souvient des années. Voici 50 choses à savoir — le pratique, le beau, le contre-intuitif, et ce que la plupart des guides ignorent.',
   sections: [
     {
       heading: 'Pourquoi Chefchaouen est Bleue ? La Vraie Réponse (C\'est Compliqué)',
@@ -480,6 +486,12 @@ const FR: BlogPost = {
         body: 'Louez votre voiture à l\'aéroport de Casablanca (CMN) avec accueil gratuit dans le hall des arrivées. Voitures économiques à partir de 250 MAD/jour (23€). Nous vous recommanderons la bonne voiture pour les routes de montagne et vous donnerons les notes de route locales qu\'aucun GPS ne connaît. +212 634 276 534',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/rabat-chefchaouen-en-voiture/">Rabat–Chefchaouen en voiture</a>, <a href="/fr/blog/ou-dormir-chefchaouen-meilleurs-riads/">où dormir à Chefchaouen</a>, <a href="/fr/blog/guide-voyage-tanger/">guide de Tanger</a>. Sources officielles : <a href="https://www.visitmorocco.com/fr">Visit Morocco, l’office national du tourisme</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -516,18 +528,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر لشفشاون 2026 — المدينة الزرقاء: 50 شيئاً تحتاج معرفته',
-  metaDescription: 'دليل شامل لشفشاون 2026: لماذا هي زرقاء، أفضل نقاط التصوير، المسجد الإسباني، شلالات أكشور، أين تقيم، ماذا تأكل، كيف تصل من الدار البيضاء وفاس وطنجة.',
-  title: 'دليل السفر لشفشاون 2026: 50 شيئاً تعرفه عن المدينة الزرقاء بالمغرب (من المحليين)',
+  metaTitle: 'دليل السفر لشفشاون 2027 — المدينة الزرقاء: 50 شيئاً تحتاج معرفته',
+  metaDescription: 'دليل شامل لشفشاون 2027: لماذا هي زرقاء، أفضل نقاط التصوير، المسجد الإسباني، شلالات أكشور، أين تقيم، ماذا تأكل، كيف تصل من الدار البيضاء وفاس وطنجة.',
+  title: 'دليل السفر لشفشاون 2027: 50 شيئاً تعرفه عن المدينة الزرقاء بالمغرب (من المحليين)',
   description: 'كل شيء عن شفشاون من أناس قادوا إليها مئات المرات — لماذا المدينة زرقاء فعلاً، نقاط التصوير التي لا يريك إياها أحد، أين تقيم داخل المدينة العتيقة، شلالات أكشور، أفضل طعام، وكيف تدمجها مع فاس أو طنجة في رحلة برية.',
   keyword: 'دليل السفر لشفشاون',
   coverImage: COVER,
   coverAlt: 'دليل السفر لشفشاون المدينة الزرقاء المغرب — أزقة كوبالتية ومدينة عتيقة مطلية بالأزرق في جبال الريف',
   publishedISO: '2026-02-22',
-  updatedISO: '2026-08-05',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 18,
-  intro: 'شفشاون لا مثيل لها في العالم. مدينة جبلية مطلية بمئة درجة من الأزرق، محاطة بطيات جبال الريف على بعد ثلاث ساعات من الدار البيضاء، تحيط بها غابات الأرز والزعتر البري والمسارات التي تكافئ من يأتيها مستعداً. إنها أيضاً واحدة من أكثر الأماكن تصويراً في أفريقيا — مما يعني أنها في آنٍ واحد ساحرة ومزدحمة في الوقت الخاطئ بزوار يومٍ يصوّرون القطط. هذا الدليل مبني على معرفة فريقنا المقيم في الدار البيضاء الذي أوصل عملاء إلى شفشاون أكثر مما يمكن إحصاؤه. نعرف أين يكون الضوء في أفضل حالاته، أي الشوارع خاصة، كيف تتجنب حشود حافلات السياحة، وما الذي يصنع الفرق بين زيارة متسرعة وإقامة تبقى في الذاكرة لسنوات. إليك 50 شيئاً تعرفه.',
+  intro: 'الإجابة المختصرة: شفشاون لا مثيل لها في العالم. مدينة جبلية مطلية بمئة درجة من الأزرق، محاطة بطيات جبال الريف على بعد ثلاث ساعات من الدار البيضاء، تحيط بها غابات الأرز والزعتر البري والمسارات التي تكافئ من يأتيها مستعداً. إنها أيضاً واحدة من أكثر الأماكن تصويراً في أفريقيا — مما يعني أنها في آنٍ واحد ساحرة ومزدحمة في الوقت الخاطئ بزوار يومٍ يصوّرون القطط. هذا الدليل مبني على معرفة فريقنا المقيم في الدار البيضاء الذي أوصل عملاء إلى شفشاون أكثر مما يمكن إحصاؤه. نعرف أين يكون الضوء في أفضل حالاته، أي الشوارع خاصة، كيف تتجنب حشود حافلات السياحة، وما الذي يصنع الفرق بين زيارة متسرعة وإقامة تبقى في الذاكرة لسنوات. إليك 50 شيئاً تعرفه.',
   sections: [
     {
       heading: 'لماذا شفشاون زرقاء؟ الإجابة الحقيقية (إنها معقدة)',
@@ -732,6 +744,12 @@ const AR: BlogPost = {
         label: '🚗 خطط لرحلتك البرية إلى شفشاون',
         body: 'استأجر سيارتك من مطار الدار البيضاء (CMN) مع استقبال مجاني في صالة الوصول. سيارات اقتصادية من 250 درهم/يوم (23€). سنوصي بالسيارة الصحيحة للطرق الجبلية ونعطيك ملاحظات الطرق المحلية التي لا يعرفها أي GPS. +212 634 276 534',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/min-al-ribat-ila-shafshawan-bis-sayyara/">من الرباط إلى شفشاون بالسيارة</a>, <a href="/ar/blog/ayna-tuqim-shafshawan/">أين تقيم في شفشاون</a>, <a href="/ar/blog/dalil-safar-tanja/">دليل طنجة</a>. مصادر رسمية: <a href="https://www.visitmorocco.com/ar">بوابة المغرب السياحية الرسمية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

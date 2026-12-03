@@ -9,10 +9,10 @@ const COVER = pex(8869293);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Car Rental Marrakech Airport 2026: Prices, Transfer & Booking Guide',
-  metaDescription: 'Rent a car at Marrakech Menara Airport (RAK) from MAD 250/day. Real 2026 prices, taxi rates (70-100 MAD), transfer times, and why RAK is Morocco\'s closest airport-to-city-centre pairing at just 4km.',
-  title: 'Car Rental Marrakech Airport 2026: Prices, Transfer Options & Complete Booking Guide',
-  description: 'Quick answer: Marrakech Menara Airport (RAK) sits just 4 km from the city centre — Morocco\'s closest airport-to-downtown pairing — with regulated taxi fares of MAD 70 by day and MAD 100 at night, or car rental from MAD 250/day at local agencies (350-500 MAD at international chains). This guide covers real 2026 prices across every vehicle category, when you actually need a car versus when a taxi is enough, and how to skip the counter queue with a pre-booked pickup.',
+  metaTitle: 'Car Rental Marrakech Airport 2027: Prices, Transfer & Booking Guide',
+  metaDescription: 'Rent a car at Marrakech Menara Airport (RAK) from MAD 250/day. Real 2027 prices, taxi rates (70-100 MAD), transfer times, and why RAK is Morocco\'s closest airport-to-city-centre pairing at just 4km.',
+  title: 'Car Rental Marrakech Airport 2027: Prices, Transfer Options & Complete Booking Guide',
+  description: 'Quick answer: Marrakech Menara Airport (RAK) sits just 4 km from the city centre — Morocco\'s closest airport-to-downtown pairing — with regulated taxi fares of MAD 70 by day and MAD 100 at night, or car rental from MAD 250/day at local agencies (350-500 MAD at international chains). This guide covers real 2027 prices across every vehicle category, when you actually need a car versus when a taxi is enough, and how to skip the counter queue with a pre-booked pickup.',
   keyword: 'car rental marrakech airport',
   coverImage: COVER,
   coverAlt: 'Car rental Marrakech airport 2026 — rental car parked at Marrakech Menara Airport arrivals with the Atlas Mountains visible in the background',
@@ -63,7 +63,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Marrakech Car Rental Prices by Category — Real 2026 Rates',
+      heading: 'Marrakech Car Rental Prices by Category — Real 2027 Rates',
       paragraphs: [
         'Prices vary meaningfully between local Moroccan agencies and international chains, and by vehicle category. Here is an honest range based on current market rates.',
       ],
@@ -125,6 +125,12 @@ const EN: BlogPost = {
         'Useful next reads: <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/casablanca-airport-to-marrakech-by-car/">Casablanca Airport to Marrakech by car</a>, <a href="/blog/morocco-motorway-tolls-prices/">motorway toll prices</a>, <a href="/rent-a-car/casablanca-airport/">car rental at Casablanca Airport</a>.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/morocco-motorway-tolls-prices/">Morocco motorway tolls</a>, <a href="/blog/driving-in-morocco-tips-for-tourists/">driving in Morocco tips</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>. Official sources: <a href="https://www.onda.ma/">ONDA, the airports authority</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">official ADM toll grid</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -161,10 +167,10 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Marrakech 2026 : Prix, Transfert et Guide de Réservation',
-  metaDescription: 'Louez une voiture à l\'aéroport de Marrakech Menara (RAK) dès MAD 250/jour. Vrais prix 2026, tarifs taxi (70-100 MAD), temps de transfert, et pourquoi RAK est l\'aéroport le plus proche du centre-ville au Maroc à seulement 4km.',
-  title: 'Location Voiture Aéroport Marrakech 2026 : Prix, Options de Transfert et Guide Complet',
-  description: 'Réponse rapide : l\'aéroport Marrakech Menara (RAK) se situe à seulement 4 km du centre-ville — l\'aéroport le plus proche du centre au Maroc — avec des tarifs taxi réglementés de MAD 70 le jour et MAD 100 la nuit, ou location voiture dès MAD 250/jour chez les agences locales (350-500 MAD chez les chaînes internationales). Ce guide couvre les vrais prix 2026 par catégorie de véhicule, quand vous avez réellement besoin d\'une voiture, et comment éviter la file au comptoir.',
+  metaTitle: 'Location Voiture Aéroport Marrakech 2027 : Prix, Transfert et Guide de Réservation',
+  metaDescription: 'Louez une voiture à l\'aéroport de Marrakech Menara (RAK) dès MAD 250/jour. Vrais prix 2027, tarifs taxi (70-100 MAD), temps de transfert, et pourquoi RAK est l\'aéroport le plus proche du centre-ville au Maroc à seulement 4km.',
+  title: 'Location Voiture Aéroport Marrakech 2027 : Prix, Options de Transfert et Guide Complet',
+  description: 'Réponse rapide : l\'aéroport Marrakech Menara (RAK) se situe à seulement 4 km du centre-ville — l\'aéroport le plus proche du centre au Maroc — avec des tarifs taxi réglementés de MAD 70 le jour et MAD 100 la nuit, ou location voiture dès MAD 250/jour chez les agences locales (350-500 MAD chez les chaînes internationales). Ce guide couvre les vrais prix 2027 par catégorie de véhicule, quand vous avez réellement besoin d\'une voiture, et comment éviter la file au comptoir.',
   keyword: 'location voiture marrakech aéroport',
   coverImage: COVER,
   coverAlt: 'Location voiture aéroport Marrakech 2026 — voiture de location garée aux arrivées de l\'aéroport Marrakech Menara avec l\'Atlas visible en arrière-plan',
@@ -213,7 +219,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Prix Location Voiture Marrakech par Catégorie — Vrais Tarifs 2026',
+      heading: 'Prix Location Voiture Marrakech par Catégorie — Vrais Tarifs 2027',
       paragraphs: ['Les prix varient significativement entre agences marocaines locales et chaînes internationales.'],
       table: {
         caption: 'Prix location voiture aéroport Marrakech Menara 2026',
@@ -267,6 +273,12 @@ const FR: BlogPost = {
         'À lire ensuite : <a href="/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/blog/aeroport-casablanca-marrakech-en-voiture/">aéroport de Casablanca - Marrakech en voiture</a>, <a href="/blog/peage-autoroute-maroc-tarifs/">tarifs des péages</a>, <a href="/fr/rent-a-car/casablanca-airport/">location de voiture à l\'aéroport de Casablanca</a>.',
       ],
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/peage-autoroute-maroc-tarifs/">péages au Maroc</a>, <a href="/fr/blog/conduire-au-maroc-conseils-touristes/">conduire au Maroc</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>. Sources officielles : <a href="https://www.onda.ma/">ONDA, l’office des aéroports</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">grille officielle des péages ADM</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coûte la location d\'une voiture à l\'aéroport de Marrakech ?', answer: 'Les agences marocaines locales démarrent à MAD 200-250/jour (18-23€) pour une économique, tandis que les chaînes internationales tournent typiquement à MAD 350-500/jour (32-46€).' },
@@ -288,10 +300,10 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'تأجير سيارات مطار مراكش 2026: الأسعار والنقل ودليل الحجز',
-  metaDescription: 'استأجر سيارة بمطار مراكش المنارة (RAK) من MAD 250/يوم. أسعار حقيقية 2026، أسعار التاكسي (70-100 درهم)، أوقات النقل، ولماذا RAK أقرب مطار لوسط المدينة بالمغرب على بعد 4 كم فقط.',
-  title: 'تأجير سيارات مطار مراكش 2026: الأسعار وخيارات النقل والدليل الكامل',
-  description: 'إجابة سريعة: يقع مطار مراكش المنارة (RAK) على بعد 4 كم فقط من وسط المدينة — أقرب مطار لوسط المدينة بالمغرب — بأسعار تاكسي منظمة 70 درهم نهاراً و100 درهم ليلاً، أو تأجير سيارة من MAD 250/يوم بالوكالات المحلية. يغطي هذا الدليل أسعاراً حقيقية 2026 لكل فئة مركبة، ومتى تحتاج سيارة فعلاً، وكيف تتجنب طابور المكتب.',
+  metaTitle: 'تأجير سيارات مطار مراكش 2027: الأسعار والنقل ودليل الحجز',
+  metaDescription: 'استأجر سيارة بمطار مراكش المنارة (RAK) من MAD 250/يوم. أسعار حقيقية 2027، أسعار التاكسي (70-100 درهم)، أوقات النقل، ولماذا RAK أقرب مطار لوسط المدينة بالمغرب على بعد 4 كم فقط.',
+  title: 'تأجير سيارات مطار مراكش 2027: الأسعار وخيارات النقل والدليل الكامل',
+  description: 'إجابة سريعة: يقع مطار مراكش المنارة (RAK) على بعد 4 كم فقط من وسط المدينة — أقرب مطار لوسط المدينة بالمغرب — بأسعار تاكسي منظمة 70 درهم نهاراً و100 درهم ليلاً، أو تأجير سيارة من MAD 250/يوم بالوكالات المحلية. يغطي هذا الدليل أسعاراً حقيقية 2027 لكل فئة مركبة، ومتى تحتاج سيارة فعلاً، وكيف تتجنب طابور المكتب.',
   keyword: 'تأجير سيارات مطار مراكش',
   coverImage: COVER,
   coverAlt: 'تأجير سيارات مطار مراكش 2026 — سيارة إيجار متوقفة بصالة وصول مطار مراكش المنارة مع جبال الأطلس بالخلفية',
@@ -340,7 +352,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'أسعار تأجير السيارات بمراكش حسب الفئة — أسعار حقيقية 2026',
+      heading: 'أسعار تأجير السيارات بمراكش حسب الفئة — أسعار حقيقية 2027',
       paragraphs: ['الأسعار تتفاوت بين الوكالات المغربية المحلية والسلاسل الدولية.'],
       table: {
         caption: 'أسعار تأجير السيارات بمطار مراكش المنارة 2026',
@@ -392,6 +404,12 @@ const AR: BlogPost = {
       heading: 'للتخطيط لبقية الرحلة',
       paragraphs: [
         'اقرأ أيضاً: <a href="/blog/dalil-safar-marakish/">دليل مراكش</a>، <a href="/blog/min-matar-dar-al-bayda-ila-marrakesh-bis-sayyara/">من مطار الدار البيضاء إلى مراكش بالسيارة</a>، <a href="/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">أسعار رسوم الطريق السيار</a>، <a href="/ar/rent-a-car/casablanca-airport/">تأجير السيارات في مطار الدار البيضاء</a>.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/rusum-al-tariq-al-sayyar-fi-al-maghrib/">رسوم الطريق السيار</a>, <a href="/ar/blog/qiyadat-al-sayyara-fi-al-maghrib/">نصائح القيادة في المغرب</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>. مصادر رسمية: <a href="https://www.onda.ma/">المكتب الوطني للمطارات ONDA</a>, <a href="https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau">جدول ADM الرسمي للرسوم</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

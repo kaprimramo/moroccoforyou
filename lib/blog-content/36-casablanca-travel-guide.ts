@@ -9,9 +9,9 @@ const COVER = pex(36467138);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Casablanca Travel Guide 2026: Complete Guide to Morocco\'s Business Capital',
-  title: 'Casablanca Travel Guide 2026: Complete Guide to Morocco\'s Business Capital',
-  metaDescription: 'Everything to see in Casablanca 2026: Hassan II Mosque, the Corniche, best restaurants, and honest advice from locals. Real prices, distances, and how to get around.',
+  metaTitle: 'Casablanca Travel Guide 2027: Complete Guide to Morocco\'s Business Capital',
+  title: 'Casablanca Travel Guide 2027: Complete Guide to Morocco\'s Business Capital',
+  metaDescription: 'Everything to see in Casablanca 2027: Hassan II Mosque, the Corniche, best restaurants, and honest advice from locals. Real prices, distances, and how to get around.',
   description: 'The complete Casablanca travel guide written by our Casablanca-based team — not a travel blogger passing through for 48 hours. Hassan II Mosque insider tips, the neighborhoods most guides skip, honest answer to "is Casablanca worth visiting," and the car rental advice that makes every day trip actually work.',
   keyword: 'casablanca travel guide',
   coverImage: COVER,
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Car Rental Specialist',
   readingMinutes: 15,
-  intro: 'Most Casablanca travel guides are written by bloggers who spent 36 hours here on the way to Marrakech. We live here. Our team has operated from Casablanca Mohammed V Airport since 2019, and we handle hundreds of Morocco road trips per year — which means we know what visitors actually find when they arrive, what they miss, what surprises them, and what they wish someone had told them before landing. This is the guide we give our own clients before they start their Morocco trip. Honest, local, and built around what actually works in 2026.',
+  intro: 'Quick answer: Most Casablanca travel guides are written by bloggers who spent 36 hours here on the way to Marrakech. We live here. Our team has operated from Casablanca Mohammed V Airport since 2019, and we handle hundreds of Morocco road trips per year — which means we know what visitors actually find when they arrive, what they miss, what surprises them, and what they wish someone had told them before landing. This is the guide we give our own clients before they start their Morocco trip. Honest, local, and built around what actually works in 2027.',
   sections: [
     {
       heading: 'Is Casablanca Worth Visiting? The Honest Local Answer',
@@ -224,6 +224,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/best-restaurants-casablanca-2026/">where to eat in Casablanca</a>, <a href="/blog/where-to-stay-casablanca-best-hotels/">where to stay in Casablanca</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>. Official sources: <a href="https://fmh2.ma/en/mosque/visits/paid-visits">Hassan II Mosque visits</a>, <a href="https://www.onda.ma/">ONDA, the airports authority</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -260,9 +266,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Casablanca 2026 — Vaut-il le Détour ? Réponse de Locaux',
-  metaDescription: 'Guide complet Casablanca 2026 : Mosquée Hassan II, Corniche, meilleurs restaurants, nightlife, excursions et location voiture. Rédigé par notre équipe casablancaise.',
-  title: 'Guide Voyage Casablanca 2026 : Tout Ce Qu\'il Faut Savoir (Par des Locaux)',
+  metaTitle: 'Guide Voyage Casablanca 2027 — Vaut-il le Détour ? Réponse de Locaux',
+  metaDescription: 'Guide complet Casablanca 2027 : Mosquée Hassan II, Corniche, meilleurs restaurants, nightlife, excursions et location voiture. Rédigé par notre équipe casablancaise.',
+  title: 'Guide Voyage Casablanca 2027 : Tout Ce Qu\'il Faut Savoir (Par des Locaux)',
   description: 'Le guide complet de Casablanca rédigé par notre équipe basée à Casablanca — pas un blogueur de passage pour 48 heures. Conseils insider sur la Mosquée Hassan II, les quartiers que la plupart des guides ignorent, réponse honnête à "Casablanca vaut-il le détour ?", et les conseils de location voiture qui rendent chaque excursion possible.',
   keyword: 'guide voyage casablanca',
   coverImage: COVER,
@@ -271,7 +277,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Location Voiture',
   readingMinutes: 15,
-  intro: 'La plupart des guides de Casablanca sont écrits par des blogueurs qui ont passé 36 heures ici en route pour Marrakech. Nous, on vit ici. Notre équipe opère depuis l\'aéroport Mohammed V de Casablanca depuis 2019 et gère des centaines de road trips au Maroc par an — ce qui signifie qu\'on sait ce que les visiteurs trouvent vraiment à l\'arrivée, ce qu\'ils ratent, ce qui les surprend, et ce qu\'ils auraient aimé savoir avant d\'atterrir. C\'est le guide qu\'on donne à nos propres clients avant leur voyage au Maroc. Honnête, local, et construit autour de ce qui marche vraiment en 2026.',
+  intro: 'Réponse rapide : La plupart des guides de Casablanca sont écrits par des blogueurs qui ont passé 36 heures ici en route pour Marrakech. Nous, on vit ici. Notre équipe opère depuis l\'aéroport Mohammed V de Casablanca depuis 2019 et gère des centaines de road trips au Maroc par an — ce qui signifie qu\'on sait ce que les visiteurs trouvent vraiment à l\'arrivée, ce qu\'ils ratent, ce qui les surprend, et ce qu\'ils auraient aimé savoir avant d\'atterrir. C\'est le guide qu\'on donne à nos propres clients avant leur voyage au Maroc. Honnête, local, et construit autour de ce qui marche vraiment en 2027.',
   sections: [
     {
       heading: 'Casablanca vaut-il le détour ? La réponse honnête des locaux',
@@ -475,6 +481,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/meilleurs-restaurants-casablanca-2026/">où manger à Casablanca</a>, <a href="/fr/blog/ou-dormir-casablanca-meilleurs-hotels/">où dormir à Casablanca</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>. Sources officielles : <a href="https://fmh2.ma/en/mosque/visits/paid-visits">visites de la mosquée Hassan II</a>, <a href="https://www.onda.ma/">ONDA, l’office des aéroports</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -511,9 +523,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر للدار البيضاء 2026 — هل تستحق الزيارة؟ إجابة المحليين',
-  metaDescription: 'دليل شامل للدار البيضاء 2026: مسجد الحسن الثاني، الكورنيش، أفضل المطاعم، الحياة الليلية، رحلات يوم ومعلومات تأجير السيارات. من فريق محلي مقيم في الدار البيضاء.',
-  title: 'دليل السفر للدار البيضاء 2026: كل ما تحتاج معرفته (من المحليين)',
+  metaTitle: 'دليل السفر للدار البيضاء 2027 — هل تستحق الزيارة؟ إجابة المحليين',
+  metaDescription: 'دليل شامل للدار البيضاء 2027: مسجد الحسن الثاني، الكورنيش، أفضل المطاعم، الحياة الليلية، رحلات يوم ومعلومات تأجير السيارات. من فريق محلي مقيم في الدار البيضاء.',
+  title: 'دليل السفر للدار البيضاء 2027: كل ما تحتاج معرفته (من المحليين)',
   description: 'الدليل الشامل للدار البيضاء من فريقنا المقيم في الدار البيضاء — ليس مدوّن مر من هنا 36 ساعة. نصائح داخلية عن مسجد الحسن الثاني، الأحياء التي تتجاهلها معظم الأدلة، إجابة صادقة على "هل تستحق الدار البيضاء الزيارة؟"، ونصائح تأجير السيارات التي تجعل كل رحلة يوم ممكنة.',
   keyword: 'دليل السفر للدار البيضاء',
   coverImage: COVER,
@@ -522,7 +534,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في تأجير السيارات',
   readingMinutes: 15,
-  intro: 'معظم أدلة الدار البيضاء كتبها مدونون أمضوا 36 ساعة هنا في طريقهم إلى مراكش. نحن نعيش هنا. فريقنا يعمل من مطار محمد الخامس بالدار البيضاء منذ 2019 ويدير مئات الرحلات البرية بالمغرب سنوياً — مما يعني أننا نعرف ما يجده الزوار فعلاً عند الوصول، وما يفوتونه، وما يفاجئهم، وما يتمنون معرفته قبل الهبوط. هذا هو الدليل الذي نعطيه لعملائنا قبل بدء رحلتهم المغربية. صادق ومحلي ومبني على ما يعمل فعلاً في 2026.',
+  intro: 'الإجابة المختصرة: معظم أدلة الدار البيضاء كتبها مدونون أمضوا 36 ساعة هنا في طريقهم إلى مراكش. نحن نعيش هنا. فريقنا يعمل من مطار محمد الخامس بالدار البيضاء منذ 2019 ويدير مئات الرحلات البرية بالمغرب سنوياً — مما يعني أننا نعرف ما يجده الزوار فعلاً عند الوصول، وما يفوتونه، وما يفاجئهم، وما يتمنون معرفته قبل الهبوط. هذا هو الدليل الذي نعطيه لعملائنا قبل بدء رحلتهم المغربية. صادق ومحلي ومبني على ما يعمل فعلاً في 2027.',
   sections: [
     {
       heading: 'هل الدار البيضاء تستحق الزيارة؟ الإجابة الصادقة من المحليين',
@@ -724,6 +736,12 @@ const AR: BlogPost = {
           ['أعطها أكثر من يوم واحد', 'تقريباً كل مسافر يقضي يومين في الدار البيضاء يقول إنه كان يتمنى التخطيط لثلاثة.'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/afdal-mata3im-casablanca-2026/">أين تأكل في الدار البيضاء</a>, <a href="/ar/blog/ayna-tuqim-dar-al-bayda/">أين تقيم في الدار البيضاء</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>. مصادر رسمية: <a href="https://fmh2.ma/en/mosque/visits/paid-visits">زيارات مسجد الحسن الثاني</a>, <a href="https://www.onda.ma/">المكتب الوطني للمطارات ONDA</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

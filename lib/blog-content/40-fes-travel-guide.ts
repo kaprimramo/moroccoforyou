@@ -9,9 +9,9 @@ const COVER = pex(33514523);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Fes Travel Guide 2026 — Morocco\'s Spiritual Capital: What Nobody Tells You',
-  metaDescription: 'Complete Fes travel guide 2026: medina navigation, Chouara Tannery, Al-Qarawiyyin (world\'s oldest university), best riads, food, day trips to Meknes and Volubilis. Written by Morocco locals.',
-  title: 'Fes Travel Guide 2026: Morocco\'s Spiritual Capital — 40 Things to Know Before You Arrive',
+  metaTitle: 'Fes Travel Guide 2027 — Morocco\'s Spiritual Capital: What Nobody Tells You',
+  metaDescription: 'Complete Fes travel guide 2027: medina navigation, Chouara Tannery, Al-Qarawiyyin (world\'s oldest university), best riads, food, day trips to Meknes and Volubilis. Written by Morocco locals.',
+  title: 'Fes Travel Guide 2027: Morocco\'s Spiritual Capital — 40 Things to Know Before You Arrive',
   description: 'The Fes guide written by people who send hundreds of travelers there from Casablanca every year. How to navigate the world\'s largest car-free urban area, the tannery secret nobody shares, why Al-Qarawiyyin matters, the honest comparison with Marrakech, and the day trips that make Fes the best base in northern Morocco.',
   keyword: 'fes travel guide',
   coverImage: COVER,
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 16,
-  intro: 'If Marrakech is Morocco\'s theatrical heart, Fes is its soul. Founded in 789 AD, Fes is one of the oldest cities in the Islamic world and home to the most extraordinary living medieval city on earth — a UNESCO-listed medina of 9,000+ alleyways where donkeys still deliver goods, artisans still work in 12th-century techniques, and the world\'s oldest continuously operating university still teaches. Our Casablanca-based team has driven hundreds of clients to Fes over five years. We know what overwhelms first-timers, what gets missed, and what separates a frustrating experience from a transformative one. This is that guide.',
+  intro: 'Quick answer: If Marrakech is Morocco\'s theatrical heart, Fes is its soul. Founded in 789 AD, Fes is one of the oldest cities in the Islamic world and home to the most extraordinary living medieval city on earth — a UNESCO-listed medina of 9,000+ alleyways where donkeys still deliver goods, artisans still work in 12th-century techniques, and the world\'s oldest continuously operating university still teaches. Our Casablanca-based team has driven hundreds of clients to Fes over five years. We know what overwhelms first-timers, what gets missed, and what separates a frustrating experience from a transformative one. This is that guide.',
   sections: [
     {
       heading: 'Is Fes Worth Visiting? The Honest Answer',
@@ -35,7 +35,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Fes Quick Facts 2026',
+      heading: 'Fes Quick Facts 2027',
       paragraphs: [
         'The essentials before you arrive.',
       ],
@@ -295,6 +295,12 @@ const EN: BlogPost = {
         'The best time to arrive in Fes is late afternoon — check into your riad, walk to the Marinid Tombs for sunset, have dinner in the medina. Your first full day is then ready for the tanneries and madrasas.',
       ],
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>, <a href="/blog/sahara-desert-morocco-travel-guide/">Sahara desert travel guide</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>. Official sources: <a href="https://whc.unesco.org/en/list/170/">UNESCO: Medina of Fez</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -331,9 +337,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Fès 2026 — La Capitale Spirituelle du Maroc : Ce Que Personne ne Vous Dit',
-  metaDescription: 'Guide complet Fès 2026 : navigation médina, Tannerie Chouara, Al-Qarawiyyin (plus ancienne université du monde), meilleurs riads, gastronomie, excursions Meknès et Volubilis.',
-  title: 'Guide Voyage Fès 2026 : La Capitale Spirituelle du Maroc — 40 Choses à Savoir Avant d\'Arriver',
+  metaTitle: 'Guide Voyage Fès 2027 — La Capitale Spirituelle du Maroc : Ce Que Personne ne Vous Dit',
+  metaDescription: 'Guide complet Fès 2027 : navigation médina, Tannerie Chouara, Al-Qarawiyyin (plus ancienne université du monde), meilleurs riads, gastronomie, excursions Meknès et Volubilis.',
+  title: 'Guide Voyage Fès 2027 : La Capitale Spirituelle du Maroc — 40 Choses à Savoir Avant d\'Arriver',
   description: 'Le guide Fès rédigé par des gens qui y envoient des centaines de voyageurs depuis Casablanca chaque année. Comment naviguer la plus grande zone urbaine piétonne au monde, le secret de la tannerie que personne ne partage, pourquoi Al-Qarawiyyin est importante, la comparaison honnête avec Marrakech, et les excursions qui font de Fès la meilleure base du nord Maroc.',
   keyword: 'guide voyage fès',
   coverImage: COVER,
@@ -342,7 +348,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 16,
-  intro: 'Si Marrakech est le cœur théâtral du Maroc, Fès en est l\'âme. Fondée en 789 ap. J.-C., Fès est l\'une des plus anciennes villes du monde islamique et abrite la plus extraordinaire ville médiévale vivante sur terre — une médina classée UNESCO de 9 000+ ruelles où les ânes livrent encore des marchandises, où les artisans travaillent encore selon des techniques du 12e siècle, et où la plus ancienne université en activité continue au monde enseigne encore. Notre équipe casablancaise a conduit des centaines de clients à Fès sur cinq ans. Ce guide est le fruit de cette expérience.',
+  intro: 'Réponse rapide : Si Marrakech est le cœur théâtral du Maroc, Fès en est l\'âme. Fondée en 789 ap. J.-C., Fès est l\'une des plus anciennes villes du monde islamique et abrite la plus extraordinaire ville médiévale vivante sur terre — une médina classée UNESCO de 9 000+ ruelles où les ânes livrent encore des marchandises, où les artisans travaillent encore selon des techniques du 12e siècle, et où la plus ancienne université en activité continue au monde enseigne encore. Notre équipe casablancaise a conduit des centaines de clients à Fès sur cinq ans. Ce guide est le fruit de cette expérience.',
   sections: [
     {
       heading: 'Fès vaut-il le détour ? La réponse honnête',
@@ -356,7 +362,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Fès en Chiffres — Infos Essentielles 2026',
+      heading: 'Fès en Chiffres — Infos Essentielles 2027',
       paragraphs: ['Les essentiels avant d\'arriver.'],
       table: {
         caption: 'Infos essentielles Fès 2026',
@@ -537,6 +543,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/rabat-fes-en-voiture/">Rabat–Fès en voiture</a>, <a href="/fr/blog/guide-voyage-sahara-maroc/">guide du désert du Sahara</a>, <a href="/fr/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>. Sources officielles : <a href="https://whc.unesco.org/fr/list/170/">UNESCO : médina de Fès</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -573,9 +585,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر لفاس 2026 — العاصمة الروحية للمغرب: ما لا يخبرك به أحد',
-  metaDescription: 'دليل شامل لفاس 2026: التنقل في المدينة العتيقة، دباغة شوارة، جامعة القرويين (أقدم جامعة في العالم)، أفضل الرياضات، المطبخ، رحلات مكناس وولوبيليس.',
-  title: 'دليل السفر لفاس 2026: العاصمة الروحية للمغرب — 40 شيئاً تعرفه قبل الوصول',
+  metaTitle: 'دليل السفر لفاس 2027 — العاصمة الروحية للمغرب: ما لا يخبرك به أحد',
+  metaDescription: 'دليل شامل لفاس 2027: التنقل في المدينة العتيقة، دباغة شوارة، جامعة القرويين (أقدم جامعة في العالم)، أفضل الرياضات، المطبخ، رحلات مكناس وولوبيليس.',
+  title: 'دليل السفر لفاس 2027: العاصمة الروحية للمغرب — 40 شيئاً تعرفه قبل الوصول',
   description: 'دليل فاس المكتوب من أشخاص يرسلون إليها مئات المسافرين من الدار البيضاء كل عام. كيف تتنقل في أكبر منطقة حضرية خالية من السيارات في العالم، سر المدبغة الذي لا يشاركه أحد، لماذا تهم القرويين، المقارنة الصادقة مع مراكش، والرحلات اليومية التي تجعل فاس أفضل قاعدة في شمال المغرب.',
   keyword: 'دليل السفر لفاس',
   coverImage: COVER,
@@ -584,7 +596,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 16,
-  intro: 'إذا كانت مراكش قلب المغرب المسرحي، فإن فاس روحه. تأسست عام 789 ميلادي، وهي من أقدم مدن العالم الإسلامي وتضم أكثر المدن القروسطية الحية استثنائيةً على وجه الأرض — مدينة عتيقة مدرجة في اليونسكو بأكثر من 9,000 زقاق حيث لا تزال الحمير تُسلِّم البضائع، ولا يزال الحرفيون يعملون بتقنيات القرن الثاني عشر، ولا تزال أقدم جامعة مستمرة في العالم تُدرِّس. فريقنا المقيم في الدار البيضاء أوصل مئات العملاء إلى فاس على مدى خمس سنوات. هذا هو الدليل الناتج عن تلك التجربة.',
+  intro: 'الإجابة المختصرة: إذا كانت مراكش قلب المغرب المسرحي، فإن فاس روحه. تأسست عام 789 ميلادي، وهي من أقدم مدن العالم الإسلامي وتضم أكثر المدن القروسطية الحية استثنائيةً على وجه الأرض — مدينة عتيقة مدرجة في اليونسكو بأكثر من 9,000 زقاق حيث لا تزال الحمير تُسلِّم البضائع، ولا يزال الحرفيون يعملون بتقنيات القرن الثاني عشر، ولا تزال أقدم جامعة مستمرة في العالم تُدرِّس. فريقنا المقيم في الدار البيضاء أوصل مئات العملاء إلى فاس على مدى خمس سنوات. هذا هو الدليل الناتج عن تلك التجربة.',
   sections: [
     {
       heading: 'هل فاس تستحق الزيارة؟ الإجابة الصادقة',
@@ -598,7 +610,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'فاس بالأرقام — المعلومات الأساسية 2026',
+      heading: 'فاس بالأرقام — المعلومات الأساسية 2027',
       paragraphs: ['الأساسيات قبل الوصول.'],
       table: {
         caption: 'المعلومات الأساسية عن فاس 2026',
@@ -822,6 +834,12 @@ const AR: BlogPost = {
         'ولوبيليس، 95 كم من فاس، من أفضل مواقع الحقبة الرومانية محفوظاً في أفريقيا. الفسيفساء استثنائية.',
         'ميزانية فاس: MAD 500–800/يوم يغطي رياضاً متوسطاً ووجبات مطعم ورسوم دخول. أقل إذا أقمت في رياض اقتصادي وأكلت طعام الشوارع (MAD 200–300/يوم ممكن).',
         'أفضل وقت للوصول إلى فاس هو بعد الظهر — استعمر رياضك، امشِ للمقابر المرينية للغروب، تعشَّ في المدينة. يومك الأول الكامل جاهز للمدابغ والمدارس.',
+      ],
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>, <a href="/ar/blog/dalil-safar-sahara-maghrib/">دليل الصحراء</a>, <a href="/ar/blog/dalil-safar-shafshawan/">دليل شفشاون</a>. مصادر رسمية: <a href="https://whc.unesco.org/ar/list/170/">اليونسكو: مدينة فاس العتيقة</a>, <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
       ],
     },
   ],

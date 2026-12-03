@@ -9,9 +9,9 @@ const COVER = pex(31027334);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rabat Travel Guide 2026 — Morocco\'s Underrated Capital: UNESCO Sites, Prices & Tips',
-  metaDescription: 'Complete Rabat travel guide 2026: Kasbah des Oudayas, Hassan Tower, Chellah Necropolis, UNESCO status explained, Mohammed VI Tower, driving distances, real prices, and honest comparison with Casablanca and Marrakech.',
-  title: 'Rabat Travel Guide 2026: Morocco\'s Capital Nobody Talks About — And Should',
+  metaTitle: 'Rabat Travel Guide 2027 — Morocco\'s Underrated Capital: UNESCO Sites, Prices & Tips',
+  metaDescription: 'Complete Rabat travel guide 2027: Kasbah des Oudayas, Hassan Tower, Chellah Necropolis, UNESCO status explained, Mohammed VI Tower, driving distances, real prices, and honest comparison with Casablanca and Marrakech.',
+  title: 'Rabat Travel Guide 2027: Morocco\'s Capital Nobody Talks About — And Should',
   description: 'The complete Rabat guide written by a Casablanca-based team that drives clients through the capital regularly. Why Rabat is Morocco\'s calmest imperial city, the full 2012 UNESCO story, Chellah\'s storks and Roman ruins, the new Mohammed VI Tower, Rabat-Salé Airport car rental, and honest distances from every Moroccan city.',
   keyword: 'rabat travel guide',
   coverImage: COVER,
@@ -20,7 +20,7 @@ const EN: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 17,
-  intro: 'Rabat is the city most Morocco itineraries skip — and the one nearly every traveler who visits wishes they had given more time. As Morocco\'s political capital since 1912 and a UNESCO World Heritage Site since 2012, Rabat offers imperial monuments, a fortified 12th-century kasbah, Roman ruins inhabited by storks, and an Atlantic coastline — all without the tour-bus crowds of Marrakech or Fes. Our Casablanca-based team drives through Rabat constantly, often as the first or last stop of a Morocco road trip. This is the honest, practical guide we give clients — including exact prices, distances, and why the capital deserves more than a rushed half-day stop. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.',
+  intro: 'Quick answer: Rabat is the city most Morocco itineraries skip — and the one nearly every traveler who visits wishes they had given more time. As Morocco\'s political capital since 1912 and a UNESCO World Heritage Site since 2012, Rabat offers imperial monuments, a fortified 12th-century kasbah, Roman ruins inhabited by storks, and an Atlantic coastline — all without the tour-bus crowds of Marrakech or Fes. Our Casablanca-based team drives through Rabat constantly, often as the first or last stop of a Morocco road trip. This is the honest, practical guide we give clients — including exact prices, distances, and why the capital deserves more than a rushed half-day stop. If you land at Rabat-Salé Airport, you can <a href="/rent-a-car/rabat-airport/">rent a car at Rabat airport (RBA)</a> with MoroccoForYou Cars and have it handed over at arrivals.',
   sections: [
     {
       heading: 'Is Rabat Worth Visiting? The Honest Answer',
@@ -35,7 +35,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Rabat Quick Facts 2026',
+      heading: 'Rabat Quick Facts 2027',
       paragraphs: ['The essentials before you arrive.'],
       table: {
         caption: 'Rabat essential facts 2026',
@@ -208,6 +208,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/where-to-stay-rabat-best-hotels/">where to stay in Rabat</a>, <a href="/blog/how-to-get-from-rabat-airport-to-city-centre/">Rabat airport to the city centre</a>, <a href="/blog/rabat-to-fes-by-car/">Rabat to Fes by car</a>. Official sources: <a href="https://whc.unesco.org/en/list/1401/">UNESCO: Rabat, Modern Capital and Historic City</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (train tickets)</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -244,9 +250,9 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Rabat 2026 — La Capitale Sous-Estimée du Maroc : Sites UNESCO et Prix',
-  metaDescription: 'Guide complet Rabat 2026 : Kasbah des Oudayas, Tour Hassan, Nécropole de Chellah, statut UNESCO expliqué, Tour Mohammed VI, distances, vrais prix, comparaison honnête avec Casablanca et Marrakech.',
-  title: 'Guide Voyage Rabat 2026 : La Capitale du Maroc dont Personne ne Parle — Et Devrait',
+  metaTitle: 'Guide Voyage Rabat 2027 — La Capitale Sous-Estimée du Maroc : Sites UNESCO et Prix',
+  metaDescription: 'Guide complet Rabat 2027 : Kasbah des Oudayas, Tour Hassan, Nécropole de Chellah, statut UNESCO expliqué, Tour Mohammed VI, distances, vrais prix, comparaison honnête avec Casablanca et Marrakech.',
+  title: 'Guide Voyage Rabat 2027 : La Capitale du Maroc dont Personne ne Parle — Et Devrait',
   description: 'Le guide Rabat complet rédigé par une équipe casablancaise qui traverse la capitale régulièrement. Pourquoi Rabat est la ville impériale la plus calme du Maroc, l\'histoire complète UNESCO 2012, les cigognes de Chellah et ruines romaines, la nouvelle Tour Mohammed VI, location voiture à l\'aéroport Rabat-Salé.',
   keyword: 'guide voyage rabat',
   coverImage: COVER,
@@ -255,7 +261,7 @@ const FR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 17,
-  intro: 'Rabat est la ville que la plupart des itinéraires marocains ignorent — et celle que presque tous les voyageurs qui la visitent regrettent de ne pas avoir mieux explorée. Capitale politique du Maroc depuis 1912 et site du patrimoine mondial UNESCO depuis 2012, Rabat offre des monuments impériaux, une kasbah fortifiée du 12e siècle, des ruines romaines habitées par des cigognes, et un littoral atlantique — le tout sans les foules de cars touristiques de Marrakech ou Fès. Notre équipe casablancaise traverse Rabat constamment, souvent comme premier ou dernier arrêt d\'un road trip marocain. Si vous atterrissez à Rabat-Salé, vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l\'aéroport Rabat-Salé (RBA)</a> avec MoroccoForYou Cars, remise aux arrivées.',
+  intro: 'Réponse rapide : Rabat est la ville que la plupart des itinéraires marocains ignorent — et celle que presque tous les voyageurs qui la visitent regrettent de ne pas avoir mieux explorée. Capitale politique du Maroc depuis 1912 et site du patrimoine mondial UNESCO depuis 2012, Rabat offre des monuments impériaux, une kasbah fortifiée du 12e siècle, des ruines romaines habitées par des cigognes, et un littoral atlantique — le tout sans les foules de cars touristiques de Marrakech ou Fès. Notre équipe casablancaise traverse Rabat constamment, souvent comme premier ou dernier arrêt d\'un road trip marocain. Si vous atterrissez à Rabat-Salé, vous pouvez <a href="/fr/rent-a-car/rabat-airport/">louer une voiture à l\'aéroport Rabat-Salé (RBA)</a> avec MoroccoForYou Cars, remise aux arrivées.',
   sections: [
     {
       heading: 'Rabat Vaut-elle le Détour ? La Réponse Honnête',
@@ -270,7 +276,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Rabat en Chiffres — Infos Essentielles 2026',
+      heading: 'Rabat en Chiffres — Infos Essentielles 2027',
       paragraphs: ['Les essentiels avant d\'arriver.'],
       table: {
         caption: 'Infos essentielles Rabat 2026',
@@ -425,6 +431,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/ou-dormir-rabat-meilleurs-hotels/">où dormir à Rabat</a>, <a href="/fr/blog/aeroport-rabat-sale-centre-ville-taxi-bus-tram/">aéroport de Rabat vers le centre-ville</a>, <a href="/fr/blog/rabat-fes-en-voiture/">Rabat–Fès en voiture</a>. Sources officielles : <a href="https://whc.unesco.org/fr/list/1401/">UNESCO : Rabat, capitale moderne et ville historique</a>, <a href="https://www.oncf-voyages.ma/">ONCF Voyages (billets de train)</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -461,9 +473,9 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر للرباط 2026 — عاصمة المغرب غير المُقدَّرة: مواقع يونسكو والأسعار',
-  metaDescription: 'دليل شامل للرباط 2026: قصبة الأوداية، صومعة حسان، مقبرة شالة، شرح وضع اليونسكو، برج محمد السادس، المسافات، أسعار حقيقية، مقارنة صادقة مع الدار البيضاء ومراكش.',
-  title: 'دليل السفر للرباط 2026: عاصمة المغرب التي لا يتحدث عنها أحد — ويجب أن يفعل',
+  metaTitle: 'دليل السفر للرباط 2027 — عاصمة المغرب غير المُقدَّرة: مواقع يونسكو والأسعار',
+  metaDescription: 'دليل شامل للرباط 2027: قصبة الأوداية، صومعة حسان، مقبرة شالة، شرح وضع اليونسكو، برج محمد السادس، المسافات، أسعار حقيقية، مقارنة صادقة مع الدار البيضاء ومراكش.',
+  title: 'دليل السفر للرباط 2027: عاصمة المغرب التي لا يتحدث عنها أحد — ويجب أن يفعل',
   description: 'دليل الرباط الشامل من فريق مقيم في الدار البيضاء يعبر العاصمة بانتظام. لماذا الرباط أهدأ مدينة إمبراطورية في المغرب، قصة اليونسكو 2012 كاملة، لقالق شالة والأطلال الرومانية، برج محمد السادس الجديد، تأجير سيارة مطار الرباط-سلا.',
   keyword: 'دليل السفر للرباط',
   coverImage: COVER,
@@ -472,7 +484,7 @@ const AR: BlogPost = {
   updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 17,
-  intro: 'الرباط هي المدينة التي تتجاهلها معظم برامج المغرب — والتي يتمنى تقريباً كل مسافر زارها لو أعطاها وقتاً أكثر. كعاصمة سياسية للمغرب منذ 1912 وموقع تراث عالمي يونسكو منذ 2012، تقدم الرباط معالم إمبراطورية وقصبة محصنة من القرن 12 وأطلالاً رومانية يسكنها اللقالق وساحلاً أطلسياً — كل هذا بلا حشود حافلات مراكش أو فاس. فريقنا المقيم في الدار البيضاء يعبر الرباط باستمرار، غالباً كأول أو آخر محطة في رحلة مغربية برية. هذا هو الدليل الصادق والعملي الذي نعطيه للعملاء. إذا كنت ستصل إلى مطار الرباط-سلا، يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا (RBA)</a> مع MoroccoForYou Cars وتسلّمها عند الوصول.',
+  intro: 'الإجابة المختصرة: الرباط هي المدينة التي تتجاهلها معظم برامج المغرب — والتي يتمنى تقريباً كل مسافر زارها لو أعطاها وقتاً أكثر. كعاصمة سياسية للمغرب منذ 1912 وموقع تراث عالمي يونسكو منذ 2012، تقدم الرباط معالم إمبراطورية وقصبة محصنة من القرن 12 وأطلالاً رومانية يسكنها اللقالق وساحلاً أطلسياً — كل هذا بلا حشود حافلات مراكش أو فاس. فريقنا المقيم في الدار البيضاء يعبر الرباط باستمرار، غالباً كأول أو آخر محطة في رحلة مغربية برية. هذا هو الدليل الصادق والعملي الذي نعطيه للعملاء. إذا كنت ستصل إلى مطار الرباط-سلا، يمكنك <a href="/ar/rent-a-car/rabat-airport/">استئجار سيارة في مطار الرباط-سلا (RBA)</a> مع MoroccoForYou Cars وتسلّمها عند الوصول.',
   sections: [
     {
       heading: 'هل الرباط تستحق الزيارة؟ الإجابة الصادقة',
@@ -487,7 +499,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'الرباط بالأرقام — المعلومات الأساسية 2026',
+      heading: 'الرباط بالأرقام — المعلومات الأساسية 2027',
       paragraphs: ['الأساسيات قبل الوصول.'],
       table: {
         caption: 'المعلومات الأساسية عن الرباط 2026',
@@ -641,6 +653,12 @@ const AR: BlogPost = {
           ['طعام فرنسي/دولي', 'المدينة الجديدة', 'MAD 150–350', 'يعكس السكان الدبلوماسيين العالميين'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/ayna-tuqim-al-ribat/">أين تقيم في الرباط</a>, <a href="/ar/blog/min-matar-al-ribat-sala-ila-wasat-al-madina/">من مطار الرباط إلى وسط المدينة</a>, <a href="/ar/blog/min-al-ribat-ila-fas-bis-sayyara/">من الرباط إلى فاس بالسيارة</a>. مصادر رسمية: <a href="https://whc.unesco.org/ar/list/1401/">اليونسكو: الرباط، العاصمة الحديثة والمدينة التاريخية</a>, <a href="https://www.oncf-voyages.ma/">ONCF (تذاكر القطار)</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

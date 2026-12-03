@@ -9,17 +9,18 @@ const COVER = pex(4502972);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Restaurants in Casablanca: The Ultimate 2026 Dining Guide',
+  metaTitle: 'Best Restaurants in Casablanca: The Ultimate 2027 Dining Guide',
   metaDescription: 'Discover the elite dining scene in Casablanca. From high-end fine dining and ocean-view restaurants to authentic culinary gems. Prices, locations, and insider tips included.',
-  title: 'Where to Eat in Casablanca: The Definitive 2026 Food Guide',
+  title: 'Where to Eat in Casablanca: The Definitive 2027 Food Guide',
   description: 'A comprehensive, data-driven guide to Casablanca’s culinary scene. Categorized by experience, luxury levels, and neighborhood.',
   keyword: 'best fine dining casablanca, where to eat in casablanca, casablanca luxury restaurants, moroccan gourmet',
   coverImage: COVER,
   coverAlt: 'Luxury dining scene in Casablanca with ocean views',
   publishedISO: '2026-07-17',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 15,
-  intro: 'Casablanca is a city of extreme culinary contrasts. This guide is your tactical map to navigating the city’s vast dining landscape. Whether you are hunting for an Art Deco fine dining experience or authentic Moroccan heritage cuisine, we have curated the best spots with local insights and vibe assessments.',
+  intro: 'Quick answer: Casablanca is a city of extreme culinary contrasts. This guide is your tactical map to navigating the city’s vast dining landscape. Whether you are hunting for an Art Deco fine dining experience or authentic Moroccan heritage cuisine, we have curated the best spots with local insights and vibe assessments.',
   sections: [
     {
       heading: 'Elite Fine Dining & Iconic Landmarks',
@@ -56,7 +57,13 @@ const EN: BlogPost = {
           ['Baobao', 'Asian Fusion', 'Contemporary']
         ]
       }
-    }
+    },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/casablanca-travel-guide/">Casablanca travel guide</a>, <a href="/blog/where-to-stay-casablanca-best-hotels/">where to stay in Casablanca</a>, <a href="/blog/casablanca-to-rabat-by-car/">Casablanca to Rabat by car</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'What are the best luxury restaurants in Casablanca?', answer: 'Rick’s Cafe and Le Cabestan are the most iconic for fine dining with unique atmospheres.' },
@@ -73,17 +80,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleurs Restaurants à Casablanca : Guide Gastronomique 2026',
+  metaTitle: 'Meilleurs Restaurants à Casablanca : Guide Gastronomique 2027',
   metaDescription: 'Découvrez la scène culinaire d\'élite à Casablanca. Tables gastronomiques, restaurants avec vue sur mer et pépites locales.',
-  title: 'Où manger à Casablanca : Le guide gastronomique ultime 2026',
+  title: 'Où manger à Casablanca : Le guide gastronomique ultime 2027',
   description: 'Une sélection exhaustive des meilleures tables de Casablanca, des restaurants gastronomiques aux adresses les plus tendances.',
   keyword: 'restaurants gastronomiques casablanca, ou manger chic casablanca, cuisine marocaine raffinée',
   coverImage: COVER,
   coverAlt: 'Expérience gastronomique à Casablanca',
   publishedISO: '2026-07-17',
+  updatedISO: '2026-12-03',
   author: 'MoroccoForYou Editorial',
   readingMinutes: 15,
-  intro: 'Casablanca ne se dévoile pas qu’à travers ses bâtiments, elle se goûte. Entre l’élégance des tables feutrées et les adresses les plus en vue, voici où la gastronomie casablancaise brille de mille feux.',
+  intro: 'Réponse rapide : Casablanca ne se dévoile pas qu’à travers ses bâtiments, elle se goûte. Entre l’élégance des tables feutrées et les adresses les plus en vue, voici où la gastronomie casablancaise brille de mille feux.',
   sections: [
     {
       heading: 'Les Institutions Gastronomiques',
@@ -100,7 +108,13 @@ const FR: BlogPost = {
           ['La Bavaroise', 'Française', 'Classique Chic']
         ]
       }
-    }
+    },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-casablanca/">guide de Casablanca</a>, <a href="/fr/blog/ou-dormir-casablanca-meilleurs-hotels/">où dormir à Casablanca</a>, <a href="/fr/blog/casablanca-rabat-en-voiture/">Casablanca–Rabat en voiture</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Quels sont les meilleurs restaurants chics à Casablanca ?', answer: 'Le Cabestan et Rick\'s Cafe sont incontournables pour une expérience gastronomique.' }
@@ -116,17 +130,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل مطاعم الدار البيضاء الفاخرة: دليل النخبة 2026',
+  metaTitle: 'أفضل مطاعم الدار البيضاء الفاخرة: دليل النخبة 2027',
   metaDescription: 'دليل النخبة لأفضل المطاعم في الدار البيضاء. تجارب طعام راقية، إطلالات بحرية، وخدمة استثنائية لزوارنا من دول الخليج.',
-  title: 'دليل مطاعم الدار البيضاء: تجربة ذواقة تليق بك (2026)',
+  title: 'دليل مطاعم الدار البيضاء: تجربة ذواقة تليق بك (2027)',
   description: 'قائمة مختارة بعناية لأفخم المطاعم في الدار البيضاء، تجمع بين العراقة والمذاق العصري العالمي.',
   keyword: 'مطاعم فاخرة الدار البيضاء, مطاعم راقية كازا, تجربة طعام النخبة المغرب',
   coverImage: COVER,
   coverAlt: 'تجارب طعام راقية في الدار البيضاء',
   publishedISO: '2026-07-17',
+  updatedISO: '2026-12-03',
   author: 'فريق MoroccoForYou',
   readingMinutes: 15,
-  intro: 'تعتبر الدار البيضاء وجهة مثالية للباحثين عن الرقي والتميز. هذا الدليل موجه لنخبة زوارنا من دول الخليج، حيث جمعنا لكم وجهات الطعام التي توفر الخصوصية، الخدمة الفائقة، والأطباق التي تمزج بين الأصالة المغربية واللمسات العالمية في أرقى الأجواء.',
+  intro: 'الإجابة المختصرة: تعتبر الدار البيضاء وجهة مثالية للباحثين عن الرقي والتميز. هذا الدليل موجه لنخبة زوارنا من دول الخليج، حيث جمعنا لكم وجهات الطعام التي توفر الخصوصية، الخدمة الفائقة، والأطباق التي تمزج بين الأصالة المغربية واللمسات العالمية في أرقى الأجواء.',
   sections: [
     {
       heading: 'وجهات الذواقة: المطاعم الفاخرة والعريقة',
@@ -143,7 +158,13 @@ const AR: BlogPost = {
           ['La Bavaroise', 'فرنسي كلاسيكي', 'خدمة النخبة']
         ]
       }
-    }
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-dar-al-bayda/">دليل الدار البيضاء</a>, <a href="/ar/blog/ayna-tuqim-dar-al-bayda/">أين تقيم في الدار البيضاء</a>, <a href="/ar/blog/min-dar-al-bayda-ila-al-ribat-bis-sayyara/">من الدار البيضاء إلى الرباط بالسيارة</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'ما أفضل المطاعم الفاخرة في الدار البيضاء؟', answer: 'مطعم Rick’s Cafe و Le Cabestan يعتبران الأفضل لتجربة طعام راقية مع إطلالات وأجواء مميزة.' }

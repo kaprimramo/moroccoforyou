@@ -9,18 +9,18 @@ const COVER = pex(32755123);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Imlil & Atlas Mountains Travel Guide 2026: Toubkal Trekking, Riads & How to Get There',
-  metaDescription: 'Complete guide to Imlil and the Atlas Mountains 2026: Mount Toubkal trekking routes, best riads (Atlas Prestige, Riad Jnane, Toubkal Ecolodge), how to get there from Marrakech, prices, and licensed guides.',
-  title: 'Imlil & Atlas Mountains Travel Guide 2026: Toubkal Trekking, Best Riads & Getting There',
-  description: 'Quick answer: Imlil is the gateway village to Mount Toubkal — at 4,167m, the highest peak in North Africa — sitting 65 km (about 1.5 hours) south of Marrakech in the High Atlas Mountains. Nearly every Toubkal trek starts here, and the village itself has grown into a genuinely well-equipped base with mountain riads, licensed guides, and its own waterfall walk. This guide covers real trekking routes and difficulty levels, the best-reviewed riads with 2026 prices, exactly how to get there from Marrakech, and what a licensed guide actually costs.',
+  metaTitle: 'Imlil & Atlas Mountains Travel Guide 2027: Toubkal Trekking, Riads & How to Get There',
+  metaDescription: 'Complete guide to Imlil and the Atlas Mountains 2027: Mount Toubkal trekking routes, best riads (Atlas Prestige, Riad Jnane, Toubkal Ecolodge), how to get there from Marrakech, prices, and licensed guides.',
+  title: 'Imlil & Atlas Mountains Travel Guide 2027: Toubkal Trekking, Best Riads & Getting There',
+  description: 'Quick answer: Imlil is the gateway village to Mount Toubkal — at 4,167m, the highest peak in North Africa — sitting 65 km (about 1.5 hours) south of Marrakech in the High Atlas Mountains. Nearly every Toubkal trek starts here, and the village itself has grown into a genuinely well-equipped base with mountain riads, licensed guides, and its own waterfall walk. This guide covers real trekking routes and difficulty levels, the best-reviewed riads with 2027 prices, exactly how to get there from Marrakech, and what a licensed guide actually costs.',
   keyword: 'imlil',
   coverImage: COVER,
   coverAlt: 'Imlil Atlas Mountains travel guide 2026 — traditional Berber village in the High Atlas with Mount Toubkal visible in the background',
   publishedISO: '2026-09-03',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 15,
-  intro: 'Quick answer: Imlil is a small Berber village 65 km south of Marrakech (roughly 1.5 hours by car) that serves as the starting point for around 90% of treks up Mount Toubkal — at 4,167m, the highest peak in North Africa. Unlike Marrakech, Imlil is quiet, mountain-focused, and entirely built around trekking, with family-run guesthouses, licensed mountain guides, and its own waterfall walk for those not attempting the summit. This guide covers real trekking routes from easy valley walks to the full 2-day Toubkal ascent, the best-reviewed places to stay with real 2026 prices, and exactly how to get there — whether by rental car, private transfer, or the local bus-and-shared-taxi route.',
+  intro: 'Quick answer: Imlil is a small Berber village 65 km south of Marrakech (roughly 1.5 hours by car) that serves as the starting point for around 90% of treks up Mount Toubkal — at 4,167m, the highest peak in North Africa. Unlike Marrakech, Imlil is quiet, mountain-focused, and entirely built around trekking, with family-run guesthouses, licensed mountain guides, and its own waterfall walk for those not attempting the summit. This guide covers real trekking routes from easy valley walks to the full 2-day Toubkal ascent, the best-reviewed places to stay with real 2027 prices, and exactly how to get there — whether by rental car, private transfer, or the local bus-and-shared-taxi route.',
   sections: [
     {
       heading: 'Imlil & Mount Toubkal — Quick Facts',
@@ -149,6 +149,12 @@ const EN: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/mount-toubkal-trek-what-to-expect/">Mount Toubkal trek</a>, <a href="/blog/marrakech-travel-guide/">Marrakech travel guide</a>, <a href="/blog/marrakech-hot-air-balloon-what-to-expect/">hot air balloon in Marrakech</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -185,18 +191,18 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Imlil & Atlas 2026 : Trek Toubkal, Riads et Comment y Aller',
-  metaDescription: 'Guide complet d\'Imlil et de l\'Atlas 2026 : itinéraires de trek du Mont Toubkal, meilleurs riads (Atlas Prestige, Riad Jnane, Toubkal Ecolodge), comment s\'y rendre depuis Marrakech, prix et guides licenciés.',
-  title: 'Guide Voyage Imlil & Atlas 2026 : Trek Toubkal, Meilleurs Riads et Comment y Aller',
-  description: 'Réponse rapide : Imlil est le village porte d\'entrée du Mont Toubkal — à 4 167m, le plus haut sommet d\'Afrique du Nord — à 65 km (environ 1h30) au sud de Marrakech dans le Haut Atlas. Presque tous les treks du Toubkal démarrent ici, et le village lui-même est devenu une base vraiment bien équipée avec des riads de montagne, des guides licenciés, et sa propre randonnée jusqu\'à une cascade. Ce guide couvre les vrais itinéraires de trek et niveaux de difficulté, les riads les mieux notés avec prix 2026, comment s\'y rendre exactement depuis Marrakech, et ce que coûte réellement un guide licencié.',
+  metaTitle: 'Guide Voyage Imlil & Atlas 2027 : Trek Toubkal, Riads et Comment y Aller',
+  metaDescription: 'Guide complet d\'Imlil et de l\'Atlas 2027 : itinéraires de trek du Mont Toubkal, meilleurs riads (Atlas Prestige, Riad Jnane, Toubkal Ecolodge), comment s\'y rendre depuis Marrakech, prix et guides licenciés.',
+  title: 'Guide Voyage Imlil & Atlas 2027 : Trek Toubkal, Meilleurs Riads et Comment y Aller',
+  description: 'Réponse rapide : Imlil est le village porte d\'entrée du Mont Toubkal — à 4 167m, le plus haut sommet d\'Afrique du Nord — à 65 km (environ 1h30) au sud de Marrakech dans le Haut Atlas. Presque tous les treks du Toubkal démarrent ici, et le village lui-même est devenu une base vraiment bien équipée avec des riads de montagne, des guides licenciés, et sa propre randonnée jusqu\'à une cascade. Ce guide couvre les vrais itinéraires de trek et niveaux de difficulté, les riads les mieux notés avec prix 2027, comment s\'y rendre exactement depuis Marrakech, et ce que coûte réellement un guide licencié.',
   keyword: 'imlile',
   coverImage: COVER,
   coverAlt: 'Guide voyage Imlil Atlas 2026 — village berbère traditionnel dans le Haut Atlas avec le Mont Toubkal visible en arrière-plan',
   publishedISO: '2026-09-03',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 15,
-  intro: 'Réponse rapide : Imlil est un petit village berbère à 65 km au sud de Marrakech (environ 1h30 en voiture) qui sert de point de départ à environ 90% des treks vers le Mont Toubkal — à 4 167m, le plus haut sommet d\'Afrique du Nord. Contrairement à Marrakech, Imlil est calme, entièrement axé sur la montagne, avec des maisons d\'hôtes familiales, des guides de montagne licenciés, et sa propre randonnée jusqu\'à une cascade pour ceux qui ne tentent pas le sommet. Ce guide couvre les vrais itinéraires de trek, des marches faciles en vallée à l\'ascension complète du Toubkal sur 2 jours, les meilleurs hébergements avec vrais prix 2026, et comment s\'y rendre exactement.',
+  intro: 'Réponse rapide : Imlil est un petit village berbère à 65 km au sud de Marrakech (environ 1h30 en voiture) qui sert de point de départ à environ 90% des treks vers le Mont Toubkal — à 4 167m, le plus haut sommet d\'Afrique du Nord. Contrairement à Marrakech, Imlil est calme, entièrement axé sur la montagne, avec des maisons d\'hôtes familiales, des guides de montagne licenciés, et sa propre randonnée jusqu\'à une cascade pour ceux qui ne tentent pas le sommet. Ce guide couvre les vrais itinéraires de trek, des marches faciles en vallée à l\'ascension complète du Toubkal sur 2 jours, les meilleurs hébergements avec vrais prix 2027, et comment s\'y rendre exactement.',
   sections: [
     {
       heading: 'Imlil & Mont Toubkal — Chiffres Clés',
@@ -310,6 +316,12 @@ const FR: BlogPost = {
         ],
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/trek-toubkal-a-quoi-sattendre/">trek du Toubkal</a>, <a href="/fr/blog/guide-voyage-marrakech/">guide de Marrakech</a>, <a href="/fr/blog/montgolfiere-marrakech-a-quoi-sattendre/">montgolfière à Marrakech</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'À quelle distance est Imlil de Marrakech ?', answer: 'Imlil est à environ 65 km de Marrakech, environ 1h30 en voiture, transfert privé ou taxi. Pas de bus direct.' },
@@ -331,18 +343,18 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل سفر إمليل والأطلس 2026: تسلق توبقال، الرياضات وكيفية الوصول',
-  metaDescription: 'دليل شامل لإمليل وجبال الأطلس 2026: مسارات تسلق جبل توبقال، أفضل الرياضات (أطلس بريستيج، رياض جنان، توبقال إيكولودج)، كيفية الوصول من مراكش، الأسعار والمرشدين المرخصين.',
-  title: 'دليل سفر إمليل والأطلس 2026: تسلق توبقال وأفضل الرياضات وكيفية الوصول',
-  description: 'إجابة سريعة: إمليل قرية البوابة لجبل توبقال — على ارتفاع 4,167م، أعلى قمة بشمال أفريقيا — على بعد 65 كم (حوالي ساعة ونصف) جنوب مراكش بجبال الأطلس الكبير. تنطلق تقريباً كل رحلات تسلق توبقال من هنا، والقرية نفسها أصبحت قاعدة مجهزة جيداً فعلاً برياضات جبلية ومرشدين مرخصين ونزهة شلال خاصة بها. يغطي هذا الدليل مسارات التسلق الحقيقية ومستويات الصعوبة، أفضل الرياضات تقييماً بأسعار 2026 حقيقية، وكيفية الوصول بالضبط من مراكش.',
+  metaTitle: 'دليل سفر إمليل والأطلس 2027: تسلق توبقال، الرياضات وكيفية الوصول',
+  metaDescription: 'دليل شامل لإمليل وجبال الأطلس 2027: مسارات تسلق جبل توبقال، أفضل الرياضات (أطلس بريستيج، رياض جنان، توبقال إيكولودج)، كيفية الوصول من مراكش، الأسعار والمرشدين المرخصين.',
+  title: 'دليل سفر إمليل والأطلس 2027: تسلق توبقال وأفضل الرياضات وكيفية الوصول',
+  description: 'إجابة سريعة: إمليل قرية البوابة لجبل توبقال — على ارتفاع 4,167م، أعلى قمة بشمال أفريقيا — على بعد 65 كم (حوالي ساعة ونصف) جنوب مراكش بجبال الأطلس الكبير. تنطلق تقريباً كل رحلات تسلق توبقال من هنا، والقرية نفسها أصبحت قاعدة مجهزة جيداً فعلاً برياضات جبلية ومرشدين مرخصين ونزهة شلال خاصة بها. يغطي هذا الدليل مسارات التسلق الحقيقية ومستويات الصعوبة، أفضل الرياضات تقييماً بأسعار 2027 حقيقية، وكيفية الوصول بالضبط من مراكش.',
   keyword: 'إمليل',
   coverImage: COVER,
   coverAlt: 'دليل سفر إمليل الأطلس 2026 — قرية أمازيغية تقليدية بالأطلس الكبير مع جبل توبقال ظاهراً بالخلفية',
   publishedISO: '2026-09-03',
-  updatedISO: '2026-09-03',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 15,
-  intro: 'إجابة سريعة: إمليل قرية أمازيغية صغيرة على بعد 65 كم جنوب مراكش (حوالي ساعة ونصف بالسيارة) تخدم كنقطة انطلاق لحوالي 90% من رحلات تسلق جبل توبقال — على ارتفاع 4,167م، أعلى قمة بشمال أفريقيا. بخلاف مراكش، إمليل هادئة ومركزة على الجبل بالكامل، بدور ضيافة عائلية ومرشدين جبليين مرخصين ونزهة شلال خاصة بها لمن لا يحاول القمة. يغطي هذا الدليل مسارات تسلق حقيقية من مشي وادي سهل لصعود توبقال الكامل ليومين، أفضل أماكن الإقامة تقييماً بأسعار 2026 حقيقية، وكيفية الوصول بالضبط.',
+  intro: 'إجابة سريعة: إمليل قرية أمازيغية صغيرة على بعد 65 كم جنوب مراكش (حوالي ساعة ونصف بالسيارة) تخدم كنقطة انطلاق لحوالي 90% من رحلات تسلق جبل توبقال — على ارتفاع 4,167م، أعلى قمة بشمال أفريقيا. بخلاف مراكش، إمليل هادئة ومركزة على الجبل بالكامل، بدور ضيافة عائلية ومرشدين جبليين مرخصين ونزهة شلال خاصة بها لمن لا يحاول القمة. يغطي هذا الدليل مسارات تسلق حقيقية من مشي وادي سهل لصعود توبقال الكامل ليومين، أفضل أماكن الإقامة تقييماً بأسعار 2027 حقيقية، وكيفية الوصول بالضبط.',
   sections: [
     {
       heading: 'إمليل وجبل توبقال — حقائق سريعة',
@@ -454,6 +466,12 @@ const AR: BlogPost = {
           ['ديسمبر-مارس', 'ثلج وجليد فوق الملجأ', 'تسلق جبال شتوي فقط'],
         ],
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/rihlat-toubkal-madha-tatawaqqa/">صعود جبل توبقال</a>, <a href="/ar/blog/dalil-safar-marakish/">دليل مراكش</a>, <a href="/ar/blog/muntad-marrakesh-madha-tatawaqqa/">المنطاد في مراكش</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

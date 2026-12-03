@@ -9,15 +9,15 @@ const COVER = pex(10188300);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Tangier Private Tours 2026: Chefchaouen, Tetouan & Asilah Day Trips, Real Prices',
-  metaDescription: 'Best private tours from Tangier 2026: Chefchaouen day trips, Tetouan and Asilah combos, Cap Spartel and Hercules Caves. Real prices from $45-385/person, verified reviews, and how to book directly.',
-  title: 'Tangier Private Tours 2026: Chefchaouen, Tetouan & Asilah Day Trips Compared',
+  metaTitle: 'Tangier Private Tours 2027: Chefchaouen, Tetouan & Asilah Day Trips, Real Prices',
+  metaDescription: 'Best private tours from Tangier 2027: Chefchaouen day trips, Tetouan and Asilah combos, Cap Spartel and Hercules Caves. Real prices from $45-385/person, verified reviews, and how to book directly.',
+  title: 'Tangier Private Tours 2027: Chefchaouen, Tetouan & Asilah Day Trips Compared',
   description: 'Quick answer: Tangier\'s position at the crossroads of the Mediterranean and Atlantic — just 14 km from Spain — makes it the natural base for day trips across northern Morocco. The most popular private tour is the Chefchaouen day trip (roughly $45-125/person depending on group size), often combined with Tetouan\'s UNESCO medina or Asilah\'s mural-covered coastal streets. This guide compares real tours, verified prices, and what each itinerary actually covers.',
   keyword: 'tangier private tours',
   coverImage: COVER,
   coverAlt: 'Tangier private tours 2026 — private guide and driver with tourists overlooking the Chefchaouen blue medina from a scenic viewpoint',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 13,
   intro: 'Quick answer: Tangier sits at the meeting point of the Mediterranean and Atlantic, just 14 km from Spain — which makes it the natural launch point for private day trips across northern Morocco. The most-booked tour by far is the Chefchaouen day trip, typically running 8-11 hours with hotel pickup and a local guide, priced from roughly $45/person in a group of 8 up to $125/person for a fully private tour. Many itineraries add Tetouan\'s UNESCO-listed medina or the Akchour waterfalls along the way, while shorter half-day options cover Tangier itself — the Kasbah, Cap Spartel, and Hercules Caves. This guide compares real verified tours and prices so you can choose the right one.',
@@ -97,6 +97,12 @@ const EN: BlogPost = {
         body: 'Chefchaouen, Tetouan and Asilah are all comfortably reachable by rental car, giving you full control over timing and stops. Economy from MAD 250/day (€23). See our full <a href="/blog/marrakech-to-chefchaouen-by-car">Chefchaouen driving guide</a>, or message us to arrange pickup: <a href="https://wa.me/212634276534">WhatsApp +212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/tangier-travel-guide/">Tangier travel guide</a>, <a href="/blog/chefchaouen-travel-guide/">Chefchaouen travel guide</a>, <a href="/blog/rabat-to-tangier-by-car/">Rabat to Tangier by car</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -133,15 +139,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Excursions Privées Tanger 2026 : Chefchaouen, Tétouan & Asilah, Vrais Prix',
-  metaDescription: 'Meilleures excursions privées depuis Tanger 2026 : excursions Chefchaouen, combos Tétouan et Asilah, Cap Spartel et Grottes d\'Hercule. Vrais prix dès 45-385$/personne, avis vérifiés.',
-  title: 'Excursions Privées Tanger 2026 : Chefchaouen, Tétouan & Asilah Comparées',
+  metaTitle: 'Excursions Privées Tanger 2027 : Chefchaouen, Tétouan & Asilah, Vrais Prix',
+  metaDescription: 'Meilleures excursions privées depuis Tanger 2027 : excursions Chefchaouen, combos Tétouan et Asilah, Cap Spartel et Grottes d\'Hercule. Vrais prix dès 45-385$/personne, avis vérifiés.',
+  title: 'Excursions Privées Tanger 2027 : Chefchaouen, Tétouan & Asilah Comparées',
   description: 'Réponse rapide : la position de Tanger au carrefour de la Méditerranée et de l\'Atlantique — à seulement 14 km de l\'Espagne — en fait la base naturelle pour des excursions à travers le nord du Maroc. L\'excursion la plus populaire est la journée à Chefchaouen (environ 45-125$/personne selon la taille du groupe).',
   keyword: 'excursions privées tanger',
   coverImage: COVER,
   coverAlt: 'Excursions privées Tanger 2026 — guide privé et chauffeur avec touristes surplombant la médina bleue de Chefchaouen',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 13,
   intro: 'Réponse rapide : Tanger se situe au point de rencontre de la Méditerranée et de l\'Atlantique, à seulement 14 km de l\'Espagne — ce qui en fait le point de départ naturel pour des excursions privées à travers le nord du Maroc. L\'excursion la plus réservée est de loin celle de Chefchaouen, durant typiquement 8-11 heures avec prise en charge hôtel, à partir d\'environ 45$/personne en groupe de 8 jusqu\'à 125$/personne pour une excursion entièrement privée.',
@@ -211,6 +217,12 @@ const FR: BlogPost = {
         body: 'Chefchaouen, Tétouan et Asilah sont toutes accessibles confortablement en voiture de location. Économique dès MAD 250/jour (23€). Voir notre <a href="/blog/marrakech-a-chefchaouen-en-voiture">guide conduite Chefchaouen</a>, ou WhatsApp : <a href="https://wa.me/212634276534">+212 634 276 534</a>',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-voyage-tanger/">guide de Tanger</a>, <a href="/fr/blog/guide-voyage-chefchaouen/">guide de Chefchaouen</a>, <a href="/fr/blog/rabat-tanger-en-voiture/">Rabat–Tanger en voiture</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Combien coûte une excursion privée de Tanger à Chefchaouen ?', answer: 'De 45$/personne en grand groupe partagé à 125$/personne en excursion entièrement privée, selon la taille du groupe.' },
@@ -232,15 +244,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'جولات خاصة فاخرة من طنجة 2026: شفشاون وتطوان وأصيلة، أسعار وسائق خاص',
-  metaDescription: 'أفضل الجولات الخاصة الفاخرة من طنجة 2026 لضيوف الخليج: رحلات شفشاون بسيارة فاخرة وسائق خاص، تطوان وأصيلة، رأس سبارطيل. حجز مباشر عبر واتساب مع خصوصية كاملة.',
-  title: 'جولات خاصة فاخرة من طنجة 2026: شفشاون وتطوان وأصيلة مع سائق خاص',
+  metaTitle: 'جولات خاصة فاخرة من طنجة 2027: شفشاون وتطوان وأصيلة، أسعار وسائق خاص',
+  metaDescription: 'أفضل الجولات الخاصة الفاخرة من طنجة 2027 لضيوف الخليج: رحلات شفشاون بسيارة فاخرة وسائق خاص، تطوان وأصيلة، رأس سبارطيل. حجز مباشر عبر واتساب مع خصوصية كاملة.',
+  title: 'جولات خاصة فاخرة من طنجة 2027: شفشاون وتطوان وأصيلة مع سائق خاص',
   description: 'إجابة سريعة: موقع طنجة عند ملتقى المتوسط والأطلسي — على بعد 14 كم فقط من إسبانيا — يجعلها القاعدة الطبيعية للجولات الخاصة عبر شمال المغرب. لضيوفنا من السعودية والإمارات وقطر، نرتب جولة يوم كامل لشفشاون بسيارة فاخرة وسائق خاص محترف، مع خصوصية تامة وحجز مباشر عبر واتساب.',
   keyword: 'جولة خاصة فاخرة طنجة',
   coverImage: COVER,
   coverAlt: 'جولات خاصة فاخرة طنجة 2026 — مرشد خاص وسائق مع سياح يطلون على المدينة العتيقة الزرقاء بشفشاون من نقطة مشاهدة خلابة',
   publishedISO: '2026-08-19',
-  updatedISO: '2026-08-19',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 13,
   intro: 'إجابة سريعة: تقع طنجة عند ملتقى المتوسط والأطلسي، على بعد 14 كم فقط من إسبانيا — ما يجعلها نقطة الانطلاق الطبيعية لجولات خاصة عبر شمال المغرب. لضيوفنا من دول الخليج الباحثين عن تجربة فاخرة وخاصة بالكامل، نرتب سيارة فاخرة مع سائق محترف لرحلة شفشاون النموذجية، بدلاً من الجولات الجماعية المشتركة، مع مرونة كاملة بالجدول واختيار التوقفات.',
@@ -309,6 +321,12 @@ const AR: BlogPost = {
         label: '🚗 استأجر سيارتك الفاخرة بطنجة بدلاً من ذلك',
         body: 'شفشاون وتطوان وأصيلة كلها قابلة للوصول بسيارة إيجار، مع تحكم كامل بالتوقيت والتوقفات. نقدم لضيوف الخليج سيارات دفع رباعي فاخرة مع سائق محترف. راجع <a href="/blog/min-marakish-ila-shafshawan-bis-sayyara">دليل القيادة لشفشاون</a>، أو راسلنا: <a href="https://wa.me/212634276534">واتساب 212 634 276 534+</a>',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-safar-tanja/">دليل طنجة</a>, <a href="/ar/blog/dalil-safar-shafshawan/">دليل شفشاون</a>, <a href="/ar/blog/min-al-ribat-ila-tanja-bis-sayyara/">من الرباط إلى طنجة بالسيارة</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

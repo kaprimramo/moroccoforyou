@@ -9,18 +9,18 @@ const COVER = pex(30143183);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Dakhla Travel Guide 2026 — Kitesurfing Paradise, White Dune & Real Prices',
-  metaDescription: 'Complete Dakhla travel guide 2026: kitesurf lagoon spots (PK25, White Dune, Dragon Island), IKO schools, flight times, real prices, and honest advice on whether Dakhla is worth it if you do not kitesurf.',
-  title: 'Dakhla Travel Guide 2026: Morocco\'s Kitesurfing Paradise on the Edge of the Sahara',
-  description: 'Quick answer: Dakhla is a 40km desert peninsula 1,500 km south of Casablanca where a 25km flat-water lagoon meets the Atlantic, making it one of the world\'s top 3 kitesurf and wing-foil destinations with 300+ wind days a year. This guide covers real 2026 prices, the best lagoon spots (PK25 speed spot, White Dune, Dragon Island), flight options, and an honest answer on whether it\'s worth visiting if you don\'t kitesurf.',
+  metaTitle: 'Dakhla Travel Guide 2027 — Kitesurfing Paradise, White Dune & Real Prices',
+  metaDescription: 'Complete Dakhla travel guide 2027: kitesurf lagoon spots (PK25, White Dune, Dragon Island), IKO schools, flight times, real prices, and honest advice on whether Dakhla is worth it if you do not kitesurf.',
+  title: 'Dakhla Travel Guide 2027: Morocco\'s Kitesurfing Paradise on the Edge of the Sahara',
+  description: 'Quick answer: Dakhla is a 40km desert peninsula 1,500 km south of Casablanca where a 25km flat-water lagoon meets the Atlantic, making it one of the world\'s top 3 kitesurf and wing-foil destinations with 300+ wind days a year. This guide covers real 2027 prices, the best lagoon spots (PK25 speed spot, White Dune, Dragon Island), flight options, and an honest answer on whether it\'s worth visiting if you don\'t kitesurf.',
   keyword: 'dakhla travel guide',
   coverImage: COVER,
   coverAlt: 'Dakhla travel guide 2026 — kitesurfer on the flat-water lagoon with the White Dune in the background',
   publishedISO: '2026-08-16',
-  updatedISO: '2026-08-16',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Casablanca Local & Morocco Road Trip Specialist',
   readingMinutes: 15,
-  intro: 'Quick answer: Dakhla is a wind-blasted 40km peninsula on Morocco\'s deep-south Atlantic coast, 1,500 km south of Casablanca, where a sheltered 25km lagoon delivers flat water and steady 18-30 knot wind almost year-round — ranking it among the world\'s top 3 kitesurf and wing-foil destinations alongside spots like Tarifa and Cabarete. Beyond the lagoon: a "moving" White Dune, 3.5-billion-year-old living stromatolite pools, flamingo colonies, and some of the freshest oysters in Morocco. This guide covers exactly what makes Dakhla different from anywhere else in the country, real 2026 prices, the specific lagoon spots worth knowing, and an honest answer to whether it\'s worth the trip if kitesurfing isn\'t your thing.',
+  intro: 'Quick answer: Dakhla is a wind-blasted 40km peninsula on Morocco\'s deep-south Atlantic coast, 1,500 km south of Casablanca, where a sheltered 25km lagoon delivers flat water and steady 18-30 knot wind almost year-round — ranking it among the world\'s top 3 kitesurf and wing-foil destinations alongside spots like Tarifa and Cabarete. Beyond the lagoon: a "moving" White Dune, 3.5-billion-year-old living stromatolite pools, flamingo colonies, and some of the freshest oysters in Morocco. This guide covers exactly what makes Dakhla different from anywhere else in the country, real 2027 prices, the specific lagoon spots worth knowing, and an honest answer to whether it\'s worth the trip if kitesurfing isn\'t your thing.',
   sections: [
     {
       heading: 'Is Dakhla Worth Visiting? The Honest Answer',
@@ -35,7 +35,7 @@ const EN: BlogPost = {
       },
     },
     {
-      heading: 'Dakhla Quick Facts 2026',
+      heading: 'Dakhla Quick Facts 2027',
       paragraphs: ['Everything you need to know before you go.'],
       table: {
         caption: 'Dakhla essential facts 2026',
@@ -175,6 +175,12 @@ const EN: BlogPost = {
         body: 'We arrange rental cars for pickup in Dakhla or Casablanca Airport for travelers combining Dakhla with a wider Morocco trip. Dacia Duster 4x4 recommended for excursions beyond the paved lagoon road — from MAD 350/day (€32), unlimited mileage. See the full itinerary and hotel options on our <a href="/destinations/dakhla">Dakhla trip page</a>, or message us directly on WhatsApp: +212 634 276 534',
       },
     },
+    {
+      heading: 'Plan the next step',
+      paragraphs: [
+        'Read next: <a href="/blog/surf-morocco-complete-guide/">surfing in Morocco</a>, <a href="/blog/low-cost-flights-to-morocco-2026/">low-cost flights to Morocco</a>, <a href="/blog/agadir-travel-guide/">Agadir travel guide</a>. Official sources: <a href="https://www.royalairmaroc.com/">Royal Air Maroc</a>. Flying into the capital? See <a href="/rent-a-car/rabat-airport/">car rental at Rabat-Salé Airport (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -211,15 +217,15 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Dakhla 2026 — Paradis du Kitesurf, Dune Blanche et Vrais Prix',
-  metaDescription: 'Guide complet Dakhla 2026 : spots kitesurf du lagon (PK25, Dune Blanche, Île du Dragon), écoles IKO, vols, vrais prix, et réponse honnête si Dakhla vaut le détour sans kitesurf.',
-  title: 'Guide Voyage Dakhla 2026 : Le Paradis du Kitesurf Marocain aux Portes du Sahara',
+  metaTitle: 'Guide Voyage Dakhla 2027 — Paradis du Kitesurf, Dune Blanche et Vrais Prix',
+  metaDescription: 'Guide complet Dakhla 2027 : spots kitesurf du lagon (PK25, Dune Blanche, Île du Dragon), écoles IKO, vols, vrais prix, et réponse honnête si Dakhla vaut le détour sans kitesurf.',
+  title: 'Guide Voyage Dakhla 2027 : Le Paradis du Kitesurf Marocain aux Portes du Sahara',
   description: 'Réponse rapide : Dakhla est une péninsule désertique de 40km à 1 500 km au sud de Casablanca où un lagon d\'eau plate de 25km rencontre l\'Atlantique, en faisant l\'une des 3 meilleures destinations kitesurf/wing-foil au monde avec plus de 300 jours de vent par an.',
   keyword: 'guide voyage dakhla',
   coverImage: COVER,
   coverAlt: 'Guide voyage Dakhla 2026 — kitesurfeur sur le lagon d\'eau plate avec la Dune Blanche en arrière-plan',
   publishedISO: '2026-08-16',
-  updatedISO: '2026-08-16',
+  updatedISO: '2026-12-03',
   author: 'Omar L. — Local Casablancais & Spécialiste Road Trip Maroc',
   readingMinutes: 15,
   intro: 'Réponse rapide : Dakhla est une péninsule balayée par le vent de 40km sur la côte atlantique du grand sud marocain, à 1 500 km au sud de Casablanca, où un lagon abrité de 25km offre une eau plate et un vent constant de 18-30 nœuds presque toute l\'année — la classant parmi les 3 meilleures destinations kitesurf/wing-foil au monde, aux côtés de Tarifa et Cabarete. Au-delà du lagon : une Dune Blanche "mouvante", des bassins de stromatolites vivants vieux de 3,5 milliards d\'années, des colonies de flamants roses, et certaines des huîtres les plus fraîches du Maroc.',
@@ -237,7 +243,7 @@ const FR: BlogPost = {
       },
     },
     {
-      heading: 'Dakhla en Chiffres — Infos Essentielles 2026',
+      heading: 'Dakhla en Chiffres — Infos Essentielles 2027',
       paragraphs: ['Tout ce qu\'il faut savoir avant de partir.'],
       table: {
         caption: 'Infos essentielles Dakhla 2026',
@@ -352,6 +358,12 @@ const FR: BlogPost = {
         body: 'Nous organisons des locations pour prise en charge à Dakhla ou à l\'aéroport de Casablanca. Dacia Duster 4x4 recommandé — dès MAD 350/jour (32€). Voir notre <a href="/fr/destinations/dakhla">page voyage Dakhla</a>, ou WhatsApp : +212 634 276 534',
       },
     },
+    {
+      heading: 'Pour aller plus loin',
+      paragraphs: [
+        'À lire ensuite : <a href="/fr/blog/guide-complet-surf-maroc/">surf au Maroc</a>, <a href="/fr/blog/vols-low-cost-maroc-2026/">vols low-cost vers le Maroc</a>, <a href="/fr/blog/guide-voyage-agadir/">guide d’Agadir</a>. Sources officielles : <a href="https://www.royalairmaroc.com/">Royal Air Maroc</a>. Vous arrivez à Rabat ? Voir la <a href="/fr/rent-a-car/rabat-airport/">location de voiture à l’aéroport Rabat-Salé (RBA)</a>.',
+      ],
+    },
   ],
   faqs: [
     { question: 'Dakhla vaut-elle le détour sans kitesurf ?', answer: 'Oui si vous aimez la nature sauvage et les huîtres fraîches, mais 80% de l\'infrastructure touristique est construite autour des sports de vent. Pour une plage conventionnelle, Agadir ou Essaouira offrent plus de variété.' },
@@ -373,15 +385,15 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر للداخلة 2026 — جنة ركوب الأمواج الشراعية والكثيب الأبيض وأسعار حقيقية',
-  metaDescription: 'دليل شامل للداخلة 2026: مواقع ركوب الأمواج بالبحيرة (PK25، الكثيب الأبيض، جزيرة التنين)، مدارس IKO، الرحلات، أسعار حقيقية، وإجابة صادقة هل تستحق الداخلة الزيارة بلا ركوب أمواج.',
-  title: 'دليل السفر للداخلة 2026: جنة ركوب الأمواج الشراعية المغربية على أبواب الصحراء',
+  metaTitle: 'دليل السفر للداخلة 2027 — جنة ركوب الأمواج الشراعية والكثيب الأبيض وأسعار حقيقية',
+  metaDescription: 'دليل شامل للداخلة 2027: مواقع ركوب الأمواج بالبحيرة (PK25، الكثيب الأبيض، جزيرة التنين)، مدارس IKO، الرحلات، أسعار حقيقية، وإجابة صادقة هل تستحق الداخلة الزيارة بلا ركوب أمواج.',
+  title: 'دليل السفر للداخلة 2027: جنة ركوب الأمواج الشراعية المغربية على أبواب الصحراء',
   description: 'إجابة سريعة: الداخلة شبه جزيرة صحراوية بطول 40 كم على بعد 1,500 كم جنوب الدار البيضاء، حيث تلتقي بحيرة مسطحة بطول 25 كم بالأطلسي، مما يجعلها من أفضل 3 وجهات ركوب أمواج شراعية بالعالم بأكثر من 300 يوم ريح سنوياً.',
   keyword: 'دليل السفر للداخلة',
   coverImage: COVER,
   coverAlt: 'دليل السفر للداخلة 2026 — راكب أمواج شراعي على البحيرة المسطحة مع الكثيب الأبيض بالخلفية',
   publishedISO: '2026-08-16',
-  updatedISO: '2026-08-16',
+  updatedISO: '2026-12-03',
   author: 'عمر ل. — مقيم في الدار البيضاء ومتخصص في الرحلات البرية بالمغرب',
   readingMinutes: 15,
   intro: 'إجابة سريعة: الداخلة شبه جزيرة تعصف بها الرياح بطول 40 كم على الساحل الأطلسي بأقصى جنوب المغرب، على بعد 1,500 كم جنوب الدار البيضاء، حيث توفر بحيرة محمية بطول 25 كم مياهاً مسطحة ورياحاً ثابتة 18-30 عقدة تقريباً طوال السنة — مصنفة من أفضل 3 وجهات ركوب أمواج شراعية بالعالم.',
@@ -399,7 +411,7 @@ const AR: BlogPost = {
       },
     },
     {
-      heading: 'الداخلة بالأرقام — المعلومات الأساسية 2026',
+      heading: 'الداخلة بالأرقام — المعلومات الأساسية 2027',
       paragraphs: ['كل ما تحتاج معرفته قبل الذهاب.'],
       table: {
         caption: 'المعلومات الأساسية عن الداخلة 2026',
@@ -512,6 +524,12 @@ const AR: BlogPost = {
         label: '🚗 احجز تأجير سيارتك بالداخلة',
         body: 'نرتب تأجير سيارات للاستلام بالداخلة أو مطار الدار البيضاء. داشيا دوستر 4x4 موصى بها — من MAD 350/يوم (32€). راجع <a href="/ar/destinations/dakhla">صفحة رحلة الداخلة</a>، أو واتساب: +212 634 276 534',
       },
+    },
+    {
+      heading: 'خطوتك التالية',
+      paragraphs: [
+        'اقرأ أيضًا: <a href="/ar/blog/dalil-shamil-rukub-al-amwaj-maghrib/">ركوب الأمواج في المغرب</a>, <a href="/ar/blog/rihlat-jawiya-rakhisa-ila-maghrib-2026/">رحلات منخفضة التكلفة إلى المغرب</a>, <a href="/ar/blog/dalil-safar-agadir/">دليل أكادير</a>. مصادر رسمية: <a href="https://www.royalairmaroc.com/">الخطوط الملكية المغربية</a>. إن كنت ستصل إلى العاصمة، اطّلع على <a href="/ar/rent-a-car/rabat-airport/">تأجير السيارات في مطار الرباط-سلا (RBA)</a>.',
+      ],
     },
   ],
   faqs: [

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { DESTINATIONS } from '@/lib/destinations';
 import { dict } from '@/lib/dictionaries';
 import type { Locale } from '@/lib/i18n';
-import { destinationPath, homePath, rentACarPath } from '@/lib/paths';
+import { destinationPath, homePath, plannerPath, rentACarPath } from '@/lib/paths';
 import { blogPath } from '@/lib/blog';
 import { DestinationCard } from '@/components/DestinationCard';
 import { TrustSignals } from '@/components/TrustSignals';
@@ -168,10 +168,11 @@ export function HomeView({ locale }: { locale: Locale }) {
             <p className="mt-5 max-w-xl text-lg text-brand-night/80">{t.hero.subtitle}</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
-                href={destinationPath(locale, 'marrakech')}
-                className="inline-flex items-center justify-center rounded-full bg-brand-terracotta px-6 py-3 text-sm font-semibold text-white hover:bg-brand-night"
+                href={plannerPath(locale)}
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-terracotta to-brand-oasis px-6 py-3 text-sm font-semibold text-white shadow-sm hover:from-brand-night hover:to-brand-night"
               >
-                {t.hero.ctaPlan}
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="h-4 w-4 shrink-0"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2zm7 11l.95 2.55L22.5 16.5l-2.55.95L19 20l-.95-2.55-2.55-.95 2.55-.95L19 13zM5 14l.7 1.8 1.8.7-1.8.7L5 19l-.7-1.8-1.8-.7 1.8-.7L5 14z" /></svg>
+                {t.nav.planWithAi}
               </Link>
               <Link
                 href={rentACarPath(locale)}

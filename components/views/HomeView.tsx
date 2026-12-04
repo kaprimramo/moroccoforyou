@@ -2,13 +2,14 @@ import Link from 'next/link';
 import { DESTINATIONS } from '@/lib/destinations';
 import { dict } from '@/lib/dictionaries';
 import type { Locale } from '@/lib/i18n';
-import { destinationPath, homePath, plannerPath, rentACarPath } from '@/lib/paths';
+import { casablancaRentACarPath, destinationPath, homePath, plannerPath, rentACarPath } from '@/lib/paths';
 import { blogPath } from '@/lib/blog';
 import { DestinationCard } from '@/components/DestinationCard';
 import { TrustSignals } from '@/components/TrustSignals';
 import { FAQ } from '@/components/FAQ';
 import { JsonLd } from '@/components/JsonLd';
 import { WhatsAppCTA } from '@/components/WhatsAppCTA';
+import { whatsappLink } from '@/lib/whatsapp';
 import { faqJsonLd, websiteJsonLd } from '@/lib/seo';
 import { HERO_HOMEPAGE } from '@/lib/destination-media';
 import { LocaleShell } from '@/components/LocaleShell';
@@ -166,25 +167,51 @@ export function HomeView({ locale }: { locale: Locale }) {
               {t.hero.title}
             </h1>
             <p className="mt-5 max-w-xl text-lg text-brand-night/80">{t.hero.subtitle}</p>
-            <div className="mt-7 flex flex-wrap gap-3">
+            <div className="mt-8 flex w-full max-w-xl flex-col gap-3">
               <Link
                 href={plannerPath(locale)}
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-terracotta to-brand-oasis px-6 py-3 text-sm font-semibold text-white shadow-sm hover:from-brand-night hover:to-brand-night"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-brand-terracotta to-brand-oasis px-6 py-4 text-base font-semibold text-white shadow-md transition hover:from-brand-night hover:to-brand-night"
               >
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="h-4 w-4 shrink-0"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2zm7 11l.95 2.55L22.5 16.5l-2.55.95L19 20l-.95-2.55-2.55-.95 2.55-.95L19 13zM5 14l.7 1.8 1.8.7-1.8.7L5 19l-.7-1.8-1.8-.7 1.8-.7L5 14z" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" className="h-5 w-5 shrink-0"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9L12 2zm7 11l.95 2.55L22.5 16.5l-2.55.95L19 20l-.95-2.55-2.55-.95 2.55-.95L19 13zM5 14l.7 1.8 1.8.7-1.8.7L5 19l-.7-1.8-1.8-.7 1.8-.7L5 14z" /></svg>
                 {t.nav.planWithAi}
               </Link>
-              <Link
-                href={rentACarPath(locale)}
-                className="inline-flex items-center justify-center rounded-full border border-brand-night/20 bg-white px-6 py-3 text-sm font-semibold text-brand-night hover:border-brand-terracotta"
+              <div className="grid grid-cols-2 gap-3">
+                <Link
+                  href={rentACarPath(locale)}
+                  className="group flex items-center gap-3 rounded-2xl border border-brand-night/10 bg-white p-3 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-terracotta/60 hover:shadow-md sm:p-4"
+                >
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-cream text-brand-terracotta">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5"><path d="M5 16V11l2-5h10l2 5v5H5z" /><path d="M7.5 16v2M16.5 16v2M5 11h14" /></svg>
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-[11px] font-semibold uppercase tracking-wider text-brand-night/55">{t.nav.rentACar}</span>
+                    <span className="block text-sm font-bold leading-snug text-brand-night">{t.nav.rentRabat}</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true" className="ms-auto hidden h-4 w-4 shrink-0 text-brand-night/40 transition group-hover:translate-x-0.5 group-hover:text-brand-terracotta sm:block rtl:rotate-180"><path d="M9 6l6 6-6 6" /></svg>
+                </Link>
+                <Link
+                  href={casablancaRentACarPath(locale)}
+                  className="group flex items-center gap-3 rounded-2xl border border-brand-night/10 bg-white p-3 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-terracotta/60 hover:shadow-md sm:p-4"
+                >
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-cream text-brand-terracotta">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="h-5 w-5"><path d="M5 16V11l2-5h10l2 5v5H5z" /><path d="M7.5 16v2M16.5 16v2M5 11h14" /></svg>
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-[11px] font-semibold uppercase tracking-wider text-brand-night/55">{t.nav.rentACar}</span>
+                    <span className="block text-sm font-bold leading-snug text-brand-night">{t.nav.rentCasablanca}</span>
+                  </span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true" className="ms-auto hidden h-4 w-4 shrink-0 text-brand-night/40 transition group-hover:translate-x-0.5 group-hover:text-brand-terracotta sm:block rtl:rotate-180"><path d="M9 6l6 6-6 6" /></svg>
+                </Link>
+              </div>
+              <a
+                href={whatsappLink('Hi MoroccoForYou! I’d like help planning a Morocco trip.')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-[#25D366] bg-white/70 px-6 py-3 text-sm font-semibold text-[#128C4B] transition hover:bg-[#25D366]/10"
               >
-                {t.hero.ctaRent}
-              </Link>
-              <WhatsAppCTA
-                message="Hi MoroccoForYou! I’d like help planning a Morocco trip."
-                label={t.hero.ctaWhatsapp}
-                variant="outline"
-              />
+                <svg aria-hidden viewBox="0 0 24 24" className="h-5 w-5 fill-current"><path d="M19.05 4.91A10 10 0 0 0 4.06 18.4L3 22l3.71-1.04A10 10 0 1 0 19.05 4.91Zm-7.04 15.16a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.2.62.59-2.14-.2-.32a8.2 8.2 0 1 1 6.29 3.16Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.4-.13-.56.12-.16.25-.65.8-.8.97-.15.16-.3.18-.55.06-.25-.12-1.06-.39-2.02-1.24-.75-.66-1.25-1.48-1.4-1.74-.15-.25-.02-.39.11-.51.11-.12.25-.3.37-.45.13-.15.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42l-.47-.01a.9.9 0 0 0-.65.3 2.7 2.7 0 0 0-.84 2.02c0 1.19.87 2.34.99 2.5.12.16 1.7 2.6 4.13 3.65.58.25 1.03.4 1.38.51.58.18 1.1.16 1.52.1.46-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.47-.28Z" /></svg>
+                {t.hero.ctaWhatsapp}
+              </a>
             </div>
             <p className="mt-4 text-xs text-brand-night/60">{t.hero.proof}</p>
           </div>

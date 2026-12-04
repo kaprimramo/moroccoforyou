@@ -21,24 +21,24 @@ type Copy = {
 const COPY: Record<Locale, Copy> = {
   en: {
     eyebrow: 'AI TRAVEL PLANNER',
-    title: 'Get a Morocco plan built by locals, not by a generic bot.',
-    body: 'Our AI travel planner was built from scratch by a Casablanca-based team of Moroccan developers and trained on hyper-accurate, insider knowledge — from Marrakech derbs to the last kilometre before the Merzouga dunes. Try it now.',
+    title: 'Your Morocco road trip, planned in 30 seconds.',
+    body: 'Answer 5 quick questions and get a free day-by-day plan: drive times, local tips, activities and the right car from Rabat or Casablanca airport.',
     cta: 'Plan my Morocco trip with AI',
-    chip: 'Built by Moroccans',
+    chip: 'Free · 30 seconds',
   },
   fr: {
     eyebrow: 'PLANIFICATEUR IA',
-    title: 'Un plan Maroc conçu par des locaux, pas par un bot générique.',
-    body: 'Notre planificateur a été construit de zéro par une équipe de développeurs marocains à Casablanca et entraîné avec un savoir local hyper-précis — des derbs de Marrakech au dernier kilomètre avant les dunes de Merzouga. Essayez-le.',
+    title: 'Votre road trip au Maroc, planifié en 30 secondes.',
+    body: 'Répondez à 5 questions et recevez gratuitement un programme jour par jour : temps de route, conseils locaux, activités et la bonne voiture depuis l’aéroport de Rabat ou Casablanca.',
     cta: 'Planifier mon voyage avec l’IA',
-    chip: 'Conçu par des Marocains',
+    chip: 'Gratuit · 30 secondes',
   },
   ar: {
     eyebrow: 'مخططة السفر الذكية',
-    title: 'خطة مغربية من صنّاع محليين، لا من بوت عام.',
-    body: 'مخططنا الذكي بُني من الصفر على يد فريق من المطورين المغاربة في الدار البيضاء، ودُرّب على معرفة محلية دقيقة — من دروب مراكش إلى آخر كيلومتر قبل كثبان مرزوكة. جرّبه الآن.',
+    title: 'رحلتك بالسيارة في المغرب، مخططة في 30 ثانية.',
+    body: 'أجب عن 5 أسئلة واحصل مجاناً على برنامج يوماً بيوم: مدة الطريق ونصائح محلية وأنشطة والسيارة المناسبة من مطار الرباط أو الدار البيضاء.',
     cta: 'خطط لرحلتي بالذكاء الاصطناعي',
-    chip: 'بناها مطورون مغاربة',
+    chip: 'مجاني · 30 ثانية',
   },
 };
 

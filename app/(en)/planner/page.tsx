@@ -3,9 +3,9 @@ import { AIPlannerView } from '@/components/views/AIPlannerView';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'AI Travel Planner Morocco — Built by Local Moroccan Experts',
+  title: 'AI Morocco Trip Planner 2027 — Free Road Trip Plan in 30 Seconds',
   description:
-    'Plan your Morocco trip with the first AI travel planner built from scratch by Moroccan developers in Casablanca. Real prices, real drive times, insider local knowledge for every corner of Morocco.',
+    'Answer 5 quick questions and get a free day-by-day Morocco road trip from Rabat or Casablanca airport: drive times, local tips, activities and the right rental car.',
   path: '/planner/',
   locale: 'en',
 });

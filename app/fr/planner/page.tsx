@@ -3,9 +3,9 @@ import { AIPlannerView } from '@/components/views/AIPlannerView';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Planificateur IA Maroc — Conçu par des experts locaux marocains',
+  title: 'Planificateur de voyage Maroc IA 2027 — Road trip gratuit en 30 s',
   description:
-    'Planifiez votre voyage au Maroc avec le premier planificateur IA construit de zéro par des développeurs marocains à Casablanca. Vrais prix, vraies durées, savoir local sur chaque coin du Maroc.',
+    'Répondez à 5 questions et recevez gratuitement un road trip jour par jour au Maroc depuis l’aéroport de Rabat ou Casablanca : temps de route, conseils locaux, activités et la bonne voiture.',
   path: '/planner/',
   locale: 'fr',
 });

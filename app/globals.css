@@ -53,3 +53,9 @@ a[href*="#main"],
 @media (prefers-reduced-motion: reduce) {
   .rba-chip, .rba-up, .rba-dot, .rba-shine, .rba-check { animation: none; }
 }
+
+/* AI planner: questions slide in */
+@keyframes tripIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  [class*="animate-[tripIn"] { animation: none; }
+}

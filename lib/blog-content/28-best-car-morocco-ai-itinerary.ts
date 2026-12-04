@@ -10,7 +10,7 @@ const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
   metaTitle: 'Best Car to Rent for Your Morocco AI Itinerary — 2027 Guide',
-  metaDescription: 'Which car should you rent for your AI-generated Morocco itinerary? Local experts match every route type — Sahara, Atlas, city, coastal — to the right car category.',
+  metaDescription: 'Which car to rent for your AI-planned Morocco trip? Each route type, from the Sahara to the Atlas, matched to the right car category.',
   title: 'Best Car to Rent for Your Morocco AI Itinerary: Local Expert Guide (2027)',
   description: 'Your AI itinerary is ready — now which car do you need? This guide matches every Morocco route type to the right rental car, with real 2027 prices and local expert corrections to common AI car rental mistakes.',
   keyword: 'best car to rent for morocco ai itinerary',

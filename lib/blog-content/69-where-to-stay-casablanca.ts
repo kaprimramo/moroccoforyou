@@ -9,8 +9,8 @@ const COVER = pex(35068628);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Casablanca 2027: Best Hotels (Sofitel, Four Seasons & More)',
-  metaDescription: 'Complete guide to the best hotels in Casablanca 2027: Sofitel Tour Blanche, Four Seasons, Royal Mansour, Kenzi Tower and more. Real prices from $29-660/night, ratings, and which neighborhood to pick.',
+  metaTitle: 'Where to Stay in Casablanca 2027: Best Hotels',
+  metaDescription: 'The best hotels in Casablanca 2027: Sofitel Tour Blanche, Four Seasons, Royal Mansour and more. Prices from $29 to $660 a night and where to stay.',
   title: 'Where to Stay in Casablanca 2027: Best Hotels Compared',
   description: 'Quick answer: Casablanca has 353+ hotels ranging from budget guesthouses under $30/night to Royal Mansour\'s $660/night suites. Sofitel Casablanca Tour Blanche leads on review volume (3,298 reviews, 4.5/5) and central location, while Four Seasons and Royal Mansour anchor the Anfa district\'s luxury scene. This guide compares real 2027 prices and ratings so you can book with confidence.',
   keyword: 'where to stay casablanca',
@@ -131,8 +131,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Casablanca 2027 : Meilleurs Hôtels (Sofitel, Four Seasons et Plus)',
-  metaDescription: 'Guide complet des meilleurs hôtels à Casablanca 2027 : Sofitel Tour Blanche, Four Seasons, Royal Mansour, Kenzi Tower et plus. Vrais prix dès 29-660$/nuit, notes, et quel quartier choisir.',
+  metaTitle: 'Où dormir à Casablanca 2027 : meilleurs hôtels',
+  metaDescription: 'Meilleurs hôtels de Casablanca 2027 : Sofitel Tour Blanche, Four Seasons, Royal Mansour et plus. De 29 à 660 $ la nuit, et quel quartier choisir.',
   title: 'Où Dormir à Casablanca 2027 : Meilleurs Hôtels Comparés',
   description: 'Réponse rapide : Casablanca compte 353+ hôtels allant de maisons d\'hôtes économiques sous 30$/nuit aux suites de Royal Mansour à 660$/nuit. Sofitel Casablanca Tour Blanche mène sur le volume d\'avis (3 298 avis, 4,5/5) et l\'emplacement central.',
   keyword: 'où dormir casablanca',
@@ -235,7 +235,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أين تقيم بالدار البيضاء 2027: أفضل الفنادق (سوفيتيل، فور سيزونز والمزيد)',
+  metaTitle: 'أين تقيم في الدار البيضاء 2027: أفضل الفنادق',
   metaDescription: 'دليل شامل لأفضل الفنادق بالدار البيضاء 2027: سوفيتيل تور بلانش، فور سيزونز، رويال منصور، كنزي تاور والمزيد. أسعار حقيقية من 29-660$/ليلة.',
   title: 'أين تقيم بالدار البيضاء 2027: أفضل الفنادق مقارنة',
   description: 'إجابة سريعة: تضم الدار البيضاء +353 فندقاً من دور ضيافة اقتصادية تحت 30$/ليلة لأجنحة رويال منصور بـ660$/ليلة. سوفيتيل تور بلانش يقود بحجم التقييمات (3,298 تقييم، 4.5/5) وموقع مركزي.',

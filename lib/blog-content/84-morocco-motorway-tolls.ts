@@ -11,8 +11,8 @@ const ADM = 'https://www.adm.co.ma/fr/grille-tarifaire-sur-le-reseau';
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Morocco Motorway Tolls 2027: Rabat, Casablanca, Tangier, Fes Prices',
-  metaDescription: 'Morocco motorway tolls for a car in 2027 from ADM\'s official grid: Casablanca-Rabat 25 MAD, Rabat-Fes 52 MAD, Rabat-Tangier about 82-92 MAD. Cash, Jawaz and tips from Rabat airport.',
+  metaTitle: 'Morocco Motorway Tolls 2027: Prices by Route',
+  metaDescription: 'Morocco motorway tolls 2027 from the ADM grid: Casablanca–Rabat 25 MAD, Rabat–Fes 52 MAD, Rabat–Tangier about 82–92 MAD.',
   title: 'Morocco Motorway Tolls 2027: Real ADM Prices for Rabat, Casablanca, Tangier, Fes and Marrakech',
   description: `Quick answer: on Morocco's motorways a standard car pays about 25 MAD from Casablanca to Rabat, 52 MAD from Rabat to Fes, roughly 82-92 MAD from Rabat to Tangier and 83-89 MAD from Casablanca to Marrakech. These figures come from the official toll grid of Autoroutes du Maroc (ADM). Pay in cash dirhams or with a Jawaz pass.`,
   keyword: 'morocco motorway tolls',
@@ -115,8 +115,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Péage Autoroute Maroc 2027 : Tarifs Rabat, Casablanca, Tanger, Fès',
-  metaDescription: 'Tarifs péage autoroute Maroc 2027 en voiture selon la grille officielle ADM : Casablanca-Rabat 25 MAD, Rabat-Fès 52 MAD, Rabat-Tanger environ 82-92 MAD. Espèces, Jawaz, conseils.',
+  metaTitle: 'Péage autoroute Maroc 2027 : tarifs par trajet',
+  metaDescription: 'Péage autoroute Maroc 2027 selon la grille ADM : Casablanca–Rabat 25 MAD, Rabat–Fès 52 MAD, Rabat–Tanger environ 82–92 MAD.',
   title: 'Péage Autoroute Maroc 2027 : les Vrais Tarifs ADM pour Rabat, Casablanca, Tanger, Fès et Marrakech',
   description: `Réponse rapide : sur les autoroutes marocaines, une voiture paie environ 25 MAD de Casablanca à Rabat, 52 MAD de Rabat à Fès, environ 82-92 MAD de Rabat à Tanger et 83-89 MAD de Casablanca à Marrakech, d'après la grille officielle d'Autoroutes du Maroc (ADM). Paiement en espèces ou avec le Pass Jawaz.`,
   keyword: 'péage autoroute maroc',
@@ -219,8 +219,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'رسوم الطريق السيار في المغرب 2027: الرباط، الدار البيضاء، طنجة، فاس',
-  metaDescription: 'رسوم الطريق السيار في المغرب 2027 للسيارة حسب جدول ADM الرسمي: الدار البيضاء-الرباط 25 درهماً، الرباط-فاس 52 درهماً، الرباط-طنجة نحو 82-92 درهماً. نقداً أو بجواز.',
+  metaTitle: 'رسوم الطرق السيارة في المغرب 2027: الأسعار',
+  metaDescription: 'رسوم الطرق السيارة في المغرب 2027 حسب ADM: الدار البيضاء-الرباط 25 درهماً، الرباط-فاس 52، الرباط-طنجة نحو 82-92.',
   title: 'رسوم الطريق السيار في المغرب 2027: الأسعار الحقيقية من ADM للرباط والدار البيضاء وطنجة وفاس ومراكش',
   description: 'إجابة سريعة: على الطرق السيارة المغربية تؤدي السيارة نحو 25 درهماً من الدار البيضاء إلى الرباط، و52 درهماً من الرباط إلى فاس، ونحو 82-92 درهماً من الرباط إلى طنجة، و83-89 درهماً من الدار البيضاء إلى مراكش، حسب الجدول الرسمي للشركة الوطنية للطرق السيارة (ADM). الأداء نقداً أو ببطاقة جواز.',
   keyword: 'رسوم الطريق السيار المغرب',

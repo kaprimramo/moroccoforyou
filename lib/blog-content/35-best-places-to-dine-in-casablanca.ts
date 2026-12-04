@@ -10,7 +10,7 @@ const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
   metaTitle: 'Best Restaurants in Casablanca: The Ultimate 2027 Dining Guide',
-  metaDescription: 'Discover the elite dining scene in Casablanca. From high-end fine dining and ocean-view restaurants to authentic culinary gems. Prices, locations, and insider tips included.',
+  metaDescription: 'Where to eat well in Casablanca: fine dining, ocean-view restaurants and authentic local spots, with prices, locations and tips.',
   title: 'Where to Eat in Casablanca: The Definitive 2027 Food Guide',
   description: 'A comprehensive, data-driven guide to Casablanca’s culinary scene. Categorized by experience, luxury levels, and neighborhood.',
   keyword: 'best fine dining casablanca, where to eat in casablanca, casablanca luxury restaurants, moroccan gourmet',

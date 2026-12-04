@@ -6,7 +6,7 @@ import { JsonLd } from '@/components/JsonLd';
 export const metadata: Metadata = buildMetadata({
   title: 'Car Rental Rabat Airport (RBA) & Morocco Trips — MoroccoForYou',
   description:
-    'Car rental at Rabat-Salé Airport (RBA) from MAD 250/day, handed over at arrivals. Plus Morocco trips planned with AI: Fes, Chefchaouen, Tangier, the Sahara. WhatsApp booking.',
+    'Car rental at Rabat-Salé Airport (RBA) from MAD 250/day, handed over at arrivals, plus Morocco trips planned with AI. Book on WhatsApp.',
   path: '/',
   locale: 'en',
 });

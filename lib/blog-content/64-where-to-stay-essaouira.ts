@@ -9,8 +9,8 @@ const COVER = pex(8428020);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Essaouira 2027: Best Riads & Hotels (Madada Mogador & More)',
-  metaDescription: 'Complete guide to the best riads and hotels in Essaouira 2027: Madada Mogador, Riad Jade Mogador, Atlas Essaouira and more. Real prices from $17-370/night, ratings, and which area to pick.',
+  metaTitle: 'Where to Stay in Essaouira 2027: Riads and Hotels',
+  metaDescription: 'The best riads and hotels in Essaouira 2027: Madada Mogador, Riad Jade and more. Prices from $17 to $370 a night and which area to pick.',
   title: 'Where to Stay in Essaouira 2027: Best Riads & Hotels Compared',
   description: 'Quick answer: Essaouira has around 106 hotels and riads, concentrated mainly inside the medina walls near the port and ramparts, with a smaller cluster of larger resort-style hotels along the coast toward the golf area. This guide compares the top-rated options — Madada Mogador, Riad Jade Mogador, Atlas Essaouira Riad Resort and more — with real 2027 prices and honest notes on what each is actually like.',
   keyword: 'where to stay essaouira',
@@ -130,8 +130,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Essaouira 2027 : Meilleurs Riads & Hôtels (Madada Mogador et Plus)',
-  metaDescription: 'Guide complet des meilleurs riads et hôtels à Essaouira 2027 : Madada Mogador, Riad Jade Mogador, Atlas Essaouira et plus. Vrais prix dès 17-370$/nuit, notes, et quel quartier choisir.',
+  metaTitle: 'Où dormir à Essaouira 2027 : riads et hôtels',
+  metaDescription: 'Meilleurs riads et hôtels d’Essaouira 2027 : Madada Mogador, Riad Jade et plus. De 17 à 370 $ la nuit, et quel quartier choisir.',
   title: 'Où Dormir à Essaouira 2027 : Meilleurs Riads & Hôtels Comparés',
   description: 'Réponse rapide : Essaouira compte environ 106 hôtels et riads, concentrés principalement à l\'intérieur des remparts de la médina près du port, avec un plus petit groupe d\'hôtels resort le long de la côte vers la zone golf.',
   keyword: 'où dormir essaouira',

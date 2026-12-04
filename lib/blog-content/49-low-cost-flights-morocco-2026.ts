@@ -9,8 +9,8 @@ const COVER = pex(11047535);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Low-Cost Flights to Morocco 2026 — New Ryanair, Transavia & Wizz Air Routes',
-  metaDescription: 'Morocco just got a record 5.3 million low-cost airline seats for Winter 2026-27, with 17 new Ryanair routes alone. Full guide to new budget airline routes, which Moroccan airports they serve, and how to plan your trip once you land.',
+  metaTitle: 'Low-Cost Flights to Morocco 2026: New Routes',
+  metaDescription: 'A record 5.3 million low-cost seats to Morocco for winter 2026-27, with 17 new Ryanair routes. Which airport to pick and how to plan.',
   title: 'Low-Cost Flights to Morocco 2026: Record New Routes from Ryanair, Transavia, easyJet & Wizz Air',
   description: 'Quick answer: Morocco enters Winter 2026-27 with a record 5.3 million low-cost airline seats, including 17 new Ryanair routes connecting 14 European countries to 13 Moroccan airports. Total budget-airline capacity to Morocco topped 12 million seats in 2025, up 12% year-on-year. This guide covers every new route, which airport to fly into, and exactly what to do once you land.',
   keyword: 'low cost flights morocco 2026',
@@ -133,8 +133,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Vols Low-Cost vers le Maroc 2026 — Nouvelles Routes Ryanair, Transavia et Wizz Air',
-  metaDescription: 'Le Maroc vient d\'obtenir un record de 5,3 millions de sièges low-cost pour l\'hiver 2026-27, avec 17 nouvelles routes Ryanair. Guide complet des nouvelles routes, quel aéroport marocain choisir, et comment planifier votre voyage.',
+  metaTitle: 'Vols low-cost vers le Maroc 2026 : nouvelles routes',
+  metaDescription: 'Record de 5,3 millions de sièges low-cost vers le Maroc pour l’hiver 2026-27, dont 17 nouvelles routes Ryanair. Quel aéroport choisir.',
   title: 'Vols Low-Cost vers le Maroc 2026 : Nouvelles Routes Record de Ryanair, Transavia, easyJet et Wizz Air',
   description: 'Réponse rapide : le Maroc entre dans l\'hiver 2026-27 avec un record de 5,3 millions de sièges low-cost, incluant 17 nouvelles routes Ryanair connectant 14 pays européens à 13 aéroports marocains. La capacité totale low-cost vers le Maroc a dépassé 12 millions de sièges en 2025, en hausse de 12% sur un an.',
   keyword: 'vols low cost maroc 2026',
@@ -248,7 +248,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'رحلات جوية رخيصة إلى المغرب 2026 — مسارات جديدة لرايان إير وترانسافيا وويز إير',
+  metaTitle: 'رحلات جوية رخيصة إلى المغرب 2026: مسارات جديدة',
   metaDescription: 'حصل المغرب على رقم قياسي 5.3 مليون مقعد بشركات طيران منخفضة التكلفة لشتاء 2026-27، مع 17 مساراً جديداً لرايان إير. دليل شامل للمسارات الجديدة.',
   title: 'رحلات جوية رخيصة إلى المغرب 2026: مسارات قياسية جديدة من رايان إير وترانسافيا وويز إير',
   description: 'إجابة سريعة: يدخل المغرب شتاء 2026-27 برقم قياسي 5.3 مليون مقعد، بما فيها 17 مساراً جديداً لرايان إير تربط 14 دولة أوروبية بـ13 مطاراً مغربياً.',

@@ -9,8 +9,8 @@ const COVER = pex(1051073);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Meet & Greet Car Rental Casablanca Airport 2027: Skip the Counter Entirely',
-  metaDescription: 'What is meet-and-greet car rental at Casablanca Airport (CMN), and how does it actually work? No counter queue, no shuttle — a driver meets you at arrivals with the keys. Here\'s exactly what to expect.',
+  metaTitle: 'Meet and Greet Car Rental Casablanca Airport 2027',
+  metaDescription: 'Meet-and-greet car rental at Casablanca airport (CMN): no counter queue, no shuttle, an agent meets you at arrivals with the keys.',
   title: 'Meet & Greet Car Rental Casablanca Airport 2027: Skip the Counter Entirely',
   description: 'Quick answer: meet-and-greet car rental means a driver waits for you directly in the CMN arrivals hall holding a sign with your name — no counter queue, no shuttle bus to an off-site office, no waiting. You hand over your license and passport, sign a short form, and you\'re in the car within minutes. This is different from the standard airport rental process most international chains use, where you either queue at a terminal counter or take a shuttle to a nearby office. Here\'s exactly how it works, who offers it, and what to check before you book.',
   keyword: 'meet and greet car rental casablanca airport',
@@ -119,8 +119,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture avec Accueil Personnalisé Aéroport Casablanca 2027 : Évitez le Comptoir',
-  metaDescription: 'Qu\'est-ce que l\'accueil personnalisé (meet and greet) pour la location de voiture à l\'aéroport de Casablanca (CMN), et comment ça marche vraiment ? Pas de file d\'attente, pas de navette — un chauffeur vous accueille aux arrivées avec les clés.',
+  metaTitle: 'Location avec accueil à l’aéroport de Casablanca 2027',
+  metaDescription: 'La location avec accueil à l’aéroport de Casablanca (CMN) : pas de file ni de navette, un agent vous attend aux arrivées avec les clés.',
   title: 'Location Voiture avec Accueil Personnalisé Aéroport Casablanca 2027 : Évitez le Comptoir',
   description: 'Réponse rapide : l\'accueil personnalisé signifie qu\'un chauffeur vous attend directement dans le hall d\'arrivée de CMN avec une pancarte à votre nom — pas de file d\'attente au comptoir, pas de navette vers un bureau extérieur. Vous présentez permis et passeport, signez un formulaire rapide, et êtes dans la voiture en quelques minutes.',
   keyword: 'location voiture accueil personnalisé aéroport casablanca',
@@ -208,7 +208,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'تأجير سيارات باستقبال شخصي مطار الدار البيضاء 2027: تجنب المكتب تماماً',
+  metaTitle: 'تأجير سيارة باستقبال شخصي في مطار الدار البيضاء 2027',
   metaDescription: 'ما هو الاستقبال الشخصي لتأجير السيارات بمطار الدار البيضاء (CMN)، وكيف يعمل فعلاً؟ بلا طابور، بلا حافلة نقل — سائق يستقبلك بالوصول بالمفاتيح.',
   title: 'تأجير سيارات باستقبال شخصي مطار الدار البيضاء 2027: تجنب المكتب تماماً',
   description: 'إجابة سريعة: الاستقبال الشخصي يعني أن سائقاً ينتظرك مباشرة بصالة وصول CMN حاملاً لافتة باسمك — بلا طابور مكتب، بلا حافلة نقل لمكتب خارجي. تقدم رخصتك وجواز سفرك، توقع نموذجاً قصيراً، وتكون بالسيارة خلال دقائق.',

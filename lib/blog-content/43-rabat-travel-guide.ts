@@ -9,8 +9,8 @@ const COVER = pex(31027334);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rabat Travel Guide 2027 — Morocco\'s Underrated Capital: UNESCO Sites, Prices & Tips',
-  metaDescription: 'Complete Rabat travel guide 2027: Kasbah des Oudayas, Hassan Tower, Chellah Necropolis, UNESCO status explained, Mohammed VI Tower, driving distances, real prices, and honest comparison with Casablanca and Marrakech.',
+  metaTitle: 'Rabat Travel Guide 2027: Morocco’s Underrated Capital',
+  metaDescription: 'Rabat travel guide 2027: Kasbah des Oudayas, Hassan Tower, Chellah, Mohammed VI Tower, real prices and an honest comparison with Casablanca.',
   title: 'Rabat Travel Guide 2027: Morocco\'s Capital Nobody Talks About — And Should',
   description: 'The complete Rabat guide written by a Casablanca-based team that drives clients through the capital regularly. Why Rabat is Morocco\'s calmest imperial city, the full 2012 UNESCO story, Chellah\'s storks and Roman ruins, the new Mohammed VI Tower, Rabat-Salé Airport car rental, and honest distances from every Moroccan city.',
   keyword: 'rabat travel guide',
@@ -250,8 +250,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Rabat 2027 — La Capitale Sous-Estimée du Maroc : Sites UNESCO et Prix',
-  metaDescription: 'Guide complet Rabat 2027 : Kasbah des Oudayas, Tour Hassan, Nécropole de Chellah, statut UNESCO expliqué, Tour Mohammed VI, distances, vrais prix, comparaison honnête avec Casablanca et Marrakech.',
+  metaTitle: 'Guide Rabat 2027 : la capitale sous-estimée',
+  metaDescription: 'Guide Rabat 2027 : kasbah des Oudayas, tour Hassan, Chellah, tour Mohammed VI, vrais prix et comparaison avec Casablanca.',
   title: 'Guide Voyage Rabat 2027 : La Capitale du Maroc dont Personne ne Parle — Et Devrait',
   description: 'Le guide Rabat complet rédigé par une équipe casablancaise qui traverse la capitale régulièrement. Pourquoi Rabat est la ville impériale la plus calme du Maroc, l\'histoire complète UNESCO 2012, les cigognes de Chellah et ruines romaines, la nouvelle Tour Mohammed VI, location voiture à l\'aéroport Rabat-Salé.',
   keyword: 'guide voyage rabat',
@@ -473,7 +473,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر للرباط 2027 — عاصمة المغرب غير المُقدَّرة: مواقع يونسكو والأسعار',
+  metaTitle: 'دليل السفر للرباط 2027: العاصمة التي تستحق الزيارة',
   metaDescription: 'دليل شامل للرباط 2027: قصبة الأوداية، صومعة حسان، مقبرة شالة، شرح وضع اليونسكو، برج محمد السادس، المسافات، أسعار حقيقية، مقارنة صادقة مع الدار البيضاء ومراكش.',
   title: 'دليل السفر للرباط 2027: عاصمة المغرب التي لا يتحدث عنها أحد — ويجب أن يفعل',
   description: 'دليل الرباط الشامل من فريق مقيم في الدار البيضاء يعبر العاصمة بانتظام. لماذا الرباط أهدأ مدينة إمبراطورية في المغرب، قصة اليونسكو 2012 كاملة، لقالق شالة والأطلال الرومانية، برج محمد السادس الجديد، تأجير سيارة مطار الرباط-سلا.',

@@ -9,8 +9,8 @@ const COVER = pex(10188300);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Tangier Private Tours 2027: Chefchaouen, Tetouan & Asilah Day Trips, Real Prices',
-  metaDescription: 'Best private tours from Tangier 2027: Chefchaouen day trips, Tetouan and Asilah combos, Cap Spartel and Hercules Caves. Real prices from $45-385/person, verified reviews, and how to book directly.',
+  metaTitle: 'Tangier Private Tours 2027: Day Trips and Prices',
+  metaDescription: 'Best private tours from Tangier 2027: Chefchaouen day trips, Tetouan and Asilah, Cap Spartel and Hercules Caves. Real prices from $45 to $385 per person.',
   title: 'Tangier Private Tours 2027: Chefchaouen, Tetouan & Asilah Day Trips Compared',
   description: 'Quick answer: Tangier\'s position at the crossroads of the Mediterranean and Atlantic — just 14 km from Spain — makes it the natural base for day trips across northern Morocco. The most popular private tour is the Chefchaouen day trip (roughly $45-125/person depending on group size), often combined with Tetouan\'s UNESCO medina or Asilah\'s mural-covered coastal streets. This guide compares real tours, verified prices, and what each itinerary actually covers.',
   keyword: 'tangier private tours',
@@ -139,8 +139,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Excursions Privées Tanger 2027 : Chefchaouen, Tétouan & Asilah, Vrais Prix',
-  metaDescription: 'Meilleures excursions privées depuis Tanger 2027 : excursions Chefchaouen, combos Tétouan et Asilah, Cap Spartel et Grottes d\'Hercule. Vrais prix dès 45-385$/personne, avis vérifiés.',
+  metaTitle: 'Excursions privées depuis Tanger 2027',
+  metaDescription: 'Excursions privées depuis Tanger 2027 : Chefchaouen, Tétouan et Asilah, cap Spartel, grottes d’Hercule. De 45 à 385 $ par personne.',
   title: 'Excursions Privées Tanger 2027 : Chefchaouen, Tétouan & Asilah Comparées',
   description: 'Réponse rapide : la position de Tanger au carrefour de la Méditerranée et de l\'Atlantique — à seulement 14 km de l\'Espagne — en fait la base naturelle pour des excursions à travers le nord du Maroc. L\'excursion la plus populaire est la journée à Chefchaouen (environ 45-125$/personne selon la taille du groupe).',
   keyword: 'excursions privées tanger',
@@ -244,7 +244,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'جولات خاصة فاخرة من طنجة 2027: شفشاون وتطوان وأصيلة، أسعار وسائق خاص',
+  metaTitle: 'جولات خاصة من طنجة 2027: شفشاون وتطوان وأصيلة',
   metaDescription: 'أفضل الجولات الخاصة الفاخرة من طنجة 2027 لضيوف الخليج: رحلات شفشاون بسيارة فاخرة وسائق خاص، تطوان وأصيلة، رأس سبارطيل. حجز مباشر عبر واتساب مع خصوصية كاملة.',
   title: 'جولات خاصة فاخرة من طنجة 2027: شفشاون وتطوان وأصيلة مع سائق خاص',
   description: 'إجابة سريعة: موقع طنجة عند ملتقى المتوسط والأطلسي — على بعد 14 كم فقط من إسبانيا — يجعلها القاعدة الطبيعية للجولات الخاصة عبر شمال المغرب. لضيوفنا من السعودية والإمارات وقطر، نرتب جولة يوم كامل لشفشاون بسيارة فاخرة وسائق خاص محترف، مع خصوصية تامة وحجز مباشر عبر واتساب.',

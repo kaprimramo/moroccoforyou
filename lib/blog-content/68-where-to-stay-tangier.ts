@@ -9,8 +9,8 @@ const COVER = pex(11344766);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Tangier 2027: Best Hotels (Barcelo, Hilton & More)',
-  metaDescription: 'Complete guide to the best hotels in Tangier 2027: Barcelo Tanger, Hilton Tangier City Center, Hilton Al Houara Resort, Kenzi Solazur and more. Real prices from $86-194/night, ratings, and which area to pick.',
+  metaTitle: 'Where to Stay in Tangier 2027: Best Hotels',
+  metaDescription: 'The best hotels in Tangier 2027: Barcelo, Hilton City Center, Hilton Al Houara and more. Prices from $86 to $194 a night and where to stay.',
   title: 'Where to Stay in Tangier 2027: Best Hotels Compared',
   description: 'Quick answer: Tangier has over 3,500 hotel options ranging from beachfront resorts 20 minutes outside the city to city-centre chains steps from the medina. This guide compares the top-rated properties — Barcelo Tanger, Hilton Tangier City Center, Hilton Tangier Al Houara Resort & Spa, Hilton Garden Inn and Kenzi Solazur — with real 2027 prices and honest notes on each.',
   keyword: 'where to stay tangier',
@@ -129,8 +129,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Tanger 2027 : Meilleurs Hôtels (Barcelo, Hilton et Plus)',
-  metaDescription: 'Guide complet des meilleurs hôtels à Tanger 2027 : Barcelo Tanger, Hilton Tangier City Center, Hilton Al Houara Resort, Kenzi Solazur et plus. Vrais prix dès 86-194$/nuit, notes, et quel quartier choisir.',
+  metaTitle: 'Où dormir à Tanger 2027 : meilleurs hôtels',
+  metaDescription: 'Meilleurs hôtels de Tanger 2027 : Barcelo, Hilton City Center, Hilton Al Houara et plus. De 86 à 194 $ la nuit, et quel quartier choisir.',
   title: 'Où Dormir à Tanger 2027 : Meilleurs Hôtels Comparés',
   description: 'Réponse rapide : Tanger compte plus de 3 500 options d\'hôtels allant de resorts en bord de mer à 20 minutes de la ville à des chaînes centre-ville à quelques pas de la médina. Ce guide compare les propriétés les mieux notées avec vrais prix 2027.',
   keyword: 'où dormir tanger',

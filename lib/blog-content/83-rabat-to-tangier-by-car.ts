@@ -10,8 +10,8 @@ const WA = `<a href="https://wa.me/212634276534">WhatsApp +212 634 276 534</a>`;
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rabat to Tangier by Car (2027 Guide): A1 Route, Toll, Time & Car Rental at Rabat Airport',
-  metaDescription: 'Rabat to Tangier by car: about 247 km on the A1 motorway in roughly 2 h 35. Toll, fuel cost, car vs Al Boraq train vs bus, and how to rent a car at Rabat-Salé Airport (RBA).',
+  metaTitle: 'Rabat to Tangier by Car 2027: A1 Route, Toll, Time',
+  metaDescription: 'Rabat to Tangier by car: about 247 km on the A1, roughly 2 h 35. Toll, fuel, car vs Al Boraq train, and renting at Rabat airport.',
   title: 'Rabat to Tangier by Car: A1 Route, Toll, Time and Car Rental at Rabat Airport (2027 Guide)',
   description: `Quick answer: Rabat to Tangier is about 247 km by road and takes roughly 2 hours 35 minutes on the A1 motorway. Fuel plus toll typically comes to around 340-490 MAD. The Al Boraq train is faster at about 1 hour 20, so a car makes sense for groups, luggage or stops at Larache and Asilah. You can rent a car at Rabat-Salé Airport (RBA) and be on the A1 within minutes.`,
   keyword: 'rabat to tangier by car',
@@ -155,8 +155,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Rabat Tanger en Voiture (Guide 2027) : Route A1, Péage, Durée et Location Aéroport Rabat',
-  metaDescription: 'Rabat-Tanger en voiture : environ 247 km sur l\'A1 en 2 h 35. Péage, coût, voiture ou train Al Boraq ou bus, et location de voiture à l\'aéroport Rabat-Salé (RBA).',
+  metaTitle: 'Rabat–Tanger en voiture 2027 : A1, péage et durée',
+  metaDescription: 'Rabat–Tanger en voiture : environ 247 km sur l’A1 en 2 h 35. Péage, coût, voiture ou train Al Boraq, et location à l’aéroport.',
   title: 'Rabat Tanger en Voiture : Route A1, Péage, Durée et Location à l\'Aéroport de Rabat (Guide 2027)',
   description: `Réponse rapide : Rabat-Tanger fait environ 247 km par la route et prend environ 2 h 35 sur l'autoroute A1. Carburant plus péage reviennent en général à environ 340-490 MAD. Le train Al Boraq est plus rapide, environ 1 h 20 : la voiture est utile pour un groupe, des bagages ou des étapes à Larache et Asilah. Vous pouvez louer une voiture à l'aéroport Rabat-Salé (RBA) et rejoindre l'A1 en quelques minutes.`,
   keyword: 'rabat tanger en voiture',
@@ -300,8 +300,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'من الرباط إلى طنجة بالسيارة (دليل 2027): الطريق السيار A1 والأداء والمدة وكراء السيارات بمطار الرباط',
-  metaDescription: 'من الرباط إلى طنجة بالسيارة: نحو 247 كم على الطريق السيار A1 في حوالي ساعتين و35 دقيقة. الأداء والتكلفة والسيارة أم قطار البراق أم الحافلة، وكيف تستأجر سيارة في مطار الرباط سلا.',
+  metaTitle: 'من الرباط إلى طنجة بالسيارة 2027: الطريق A1 والمدة',
+  metaDescription: 'من الرباط إلى طنجة بالسيارة: نحو 247 كم على A1 في ساعتين و35 دقيقة. الأداء والتكلفة والسيارة أم قطار البراق.',
   title: 'من الرباط إلى طنجة بالسيارة: الطريق السيار A1 والأداء والمدة وكراء السيارات بمطار الرباط (دليل 2027)',
   description: 'إجابة سريعة: تبعد الرباط عن طنجة نحو 247 كم بالطريق وتستغرق الرحلة حوالي ساعتين و35 دقيقة على الطريق السيار A1. الوقود مع الأداء يبلغان عادة نحو 340 إلى 490 درهماً. قطار البراق أسرع بنحو ساعة و20 دقيقة، فالسيارة مناسبة للمجموعات والحقائب والتوقف في العرائش وأصيلة. يمكنك استئجار سيارة في مطار الرباط سلا والالتحاق بـ A1 في دقائق.',
   keyword: 'من الرباط إلى طنجة بالسيارة',

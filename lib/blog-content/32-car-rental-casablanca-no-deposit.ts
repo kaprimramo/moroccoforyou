@@ -158,7 +158,7 @@ const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
   metaTitle: 'Location voiture Casablanca sans caution : pièges 2027',
-  metaDescription: 'Louer une voiture à l’aéroport de Casablanca sans caution ni carte de crédit ? Ne vous faites pas avoir par les frais cachés. Voici la vérité et la vraie solution.',
+  metaDescription: 'Louer à l’aéroport de Casablanca sans caution ni carte de crédit ? Attention aux frais cachés : la vérité et la vraie solution.',
   title: 'La Vérité sur la Location Voiture Casablanca sans Caution : Ce que les Agences vous Cachent (Guide 2027)',
   description: 'Une analyse sans filtre pour louer une voiture au Maroc et à l’aéroport de Casablanca sans caution. Évitez les pièges des enseignes internationales et découvrez la solution Tout Compris.',
   keyword: 'car rental casablanca no deposit',

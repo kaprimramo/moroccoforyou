@@ -9,8 +9,8 @@ const COVER = pex(8425047);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Car Rental Casablanca Airport 2027: Every Model & Price vs Hertz, Sixt, Europcar',
-  metaDescription: 'Complete guide to car rental at Casablanca Airport (CMN): every model from Dacia to Mercedes with real 2027 prices, plus how local agencies compare to Hertz, Sixt, Europcar and Avis on deposit and insurance.',
+  metaTitle: 'Casablanca Airport Car Rental 2027: All Models',
+  metaDescription: 'Car rental at Casablanca Airport (CMN): every model from Dacia to Mercedes with 2027 prices, and how local agencies compare to Hertz and Sixt.',
   title: 'Car Rental Casablanca Airport 2027: Every Model, Real Prices & How Local Agencies Compare to Hertz, Sixt, Europcar',
   description: 'Quick answer: Casablanca Mohammed V Airport (CMN) has over a dozen car rental companies at or near the arrivals hall — international chains like Hertz, Avis, Europcar, Sixt and Budget, alongside local agencies like ours. Economy cars (Dacia Sandero, Kia Picanto) start from around 28€/day, SUVs from 32€/day, and luxury models from 39€/day. The real difference between local agencies and international chains usually comes down to deposit size and what\'s included — this guide breaks down every model, real pricing, and an honest comparison.',
   keyword: 'car rental casablanca airport',
@@ -140,8 +140,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Casablanca 2027 : Tous les Modèles vs Hertz, Sixt, Europcar',
-  metaDescription: 'Guide complet location voiture aéroport Casablanca (CMN) : chaque modèle de Dacia à Mercedes avec vrais prix 2027, et comment les agences locales se comparent à Hertz, Sixt, Europcar et Avis sur la caution et l\'assurance.',
+  metaTitle: 'Location voiture aéroport Casablanca 2027 : modèles',
+  metaDescription: 'Location à l’aéroport de Casablanca (CMN) : chaque modèle de Dacia à Mercedes avec prix 2027, et agences locales face à Hertz et Sixt.',
   title: 'Location Voiture Aéroport Casablanca 2027 : Tous les Modèles, Vrais Prix et Comparaison Hertz, Sixt, Europcar',
   description: 'Réponse rapide : l\'aéroport Mohammed V de Casablanca (CMN) compte plus d\'une douzaine de compagnies de location près du hall d\'arrivée — chaînes internationales (Hertz, Avis, Europcar, Sixt, Budget) aux côtés d\'agences locales comme la nôtre. Les voitures économiques (Dacia Sandero, Kia Picanto) démarrent autour de 28€/jour, les SUV dès 32€/jour, et le haut de gamme dès 39€/jour. La vraie différence entre agences locales et chaînes internationales tient généralement à la caution et à ce qui est inclus.',
   keyword: 'location voiture aéroport casablanca',
@@ -248,8 +248,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'تأجير سيارات مطار الدار البيضاء 2027: كل الموديلات مقابل هيرتز وسيكست ويوروكار',
-  metaDescription: 'دليل شامل لتأجير السيارات بمطار الدار البيضاء (CMN): كل موديل من داسيا لمرسيدس بأسعار حقيقية 2027، وكيف تقارن الوكالات المحلية بهيرتز وسيكست ويوروكار وأفيس من حيث الوديعة والتأمين.',
+  metaTitle: 'تأجير سيارات مطار الدار البيضاء 2027: كل الموديلات',
+  metaDescription: 'تأجير السيارات في مطار الدار البيضاء (CMN): كل موديل من داسيا إلى مرسيدس بأسعار 2027، ومقارنة الوكالات المحلية بالدولية.',
   title: 'تأجير سيارات مطار الدار البيضاء 2027: كل الموديلات وأسعار حقيقية ومقارنة مع هيرتز وسيكست ويوروكار',
   description: 'إجابة سريعة: يستضيف مطار محمد الخامس بالدار البيضاء (CMN) أكثر من عشرة شركات تأجير سيارات بصالة الوصول أو قربها — سلاسل دولية كهيرتز وأفيس ويوروكار وسيكست وبدجت، إلى جانب وكالات محلية كوكالتنا. السيارات الاقتصادية (داسيا ساندرو، كيا بيكانتو) تبدأ من حوالي 28€/يوم، الدفع الرباعي من 32€/يوم، والفاخرة من 39€/يوم.',
   keyword: 'تأجير سيارات مطار الدار البيضاء',

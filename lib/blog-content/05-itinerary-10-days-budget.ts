@@ -169,7 +169,7 @@ const FR: BlogPost = {
   lang: 'fr',
   metaTitle: 'Itinéraire Maroc 10 jours avec budget — Plan détaillé 2027',
   metaDescription:
-    'Itinéraire Maroc 10 jours avec budget 2027 : prix réels en euros par catégorie (sac à dos, milieu de gamme, luxe), jour par jour. Demandez votre devis sur WhatsApp.',
+    'Itinéraire Maroc 10 jours avec budget 2027 : prix réels en euros (sac à dos, milieu de gamme, luxe), jour par jour.',
   title: 'Itinéraire Maroc 10 jours avec budget : le plan 2027',
   description:
     'Un itinéraire 10 jours au Maroc éprouvé sur le terrain, avec budgets réels 2027 en euros — Marrakech, Sahara, Fès, Chefchaouen, et la décomposition du coût en sac à dos, milieu de gamme et luxe.',

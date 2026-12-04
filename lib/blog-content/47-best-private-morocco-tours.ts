@@ -11,8 +11,8 @@ const GYG = '?partner_id=FMSVUZD';
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Private Morocco Tours 2027 — Compare 7 Verified Circuits & Real Prices',
-  metaDescription: 'Compare the best private and small-group Morocco tours 2027: 3 to 10 days, Casablanca and Marrakech departures, Chefchaouen, Fes, Sahara desert camp and Ait Ben Haddou. Real verified prices, ratings and inclusions.',
+  metaTitle: 'Best Private Morocco Tours 2027: 7 Circuits Compared',
+  metaDescription: 'The best private and small-group Morocco tours 2027: 3 to 10 days from Casablanca or Marrakech, with real prices, ratings and what is included.',
   title: 'Best Private Morocco Tours 2027: 7 Verified Circuits Compared, Real Prices',
   description: 'Quick answer: the best private Morocco tours run 3 to 10 days from Casablanca or Marrakech, cost $309-$1,636 per person, and typically cover Chefchaouen, Fes, the Sahara desert (Merzouga/Erg Chebbi), and Ait Ben Haddou before ending in Marrakech. This guide compares 7 verified tours with real 2027 prices, ratings, and exactly what is and isn\'t included — written by a Casablanca-based team that drives this same route year-round.',
   keyword: 'best private morocco tours',
@@ -278,8 +278,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleurs Circuits Privés Maroc 2027 — Comparatif de 7 Circuits Vérifiés',
-  metaDescription: 'Comparez les meilleurs circuits privés et petits groupes au Maroc 2027 : 3 à 10 jours, départs Casablanca et Marrakech, Chefchaouen, Fès, camp désert Sahara et Ait Ben Haddou. Vrais prix vérifiés, notes et inclusions.',
+  metaTitle: 'Meilleurs circuits privés au Maroc 2027 : comparatif',
+  metaDescription: 'Les meilleurs circuits privés et petits groupes au Maroc 2027 : 3 à 10 jours depuis Casablanca ou Marrakech, vrais prix, notes et inclusions.',
   title: 'Meilleurs Circuits Privés Maroc 2027 : 7 Circuits Vérifiés Comparés, Vrais Prix',
   description: 'Réponse rapide : les meilleurs circuits privés au Maroc durent 3 à 10 jours depuis Casablanca ou Marrakech, coûtent 309$ à 1 636$ par personne, et couvrent généralement Chefchaouen, Fès, le désert du Sahara (Merzouga/Erg Chebbi), et Ait Ben Haddou avant de se terminer à Marrakech. Ce guide compare 7 circuits vérifiés avec vrais prix 2027, notes, et ce qui est exactement inclus ou non — rédigé par une équipe casablancaise qui parcourt cette même route toute l\'année.',
   keyword: 'meilleurs circuits privés maroc',
@@ -496,8 +496,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل الجولات الخاصة في المغرب 2027 — مقارنة 7 برامج موثقة وأسعار حقيقية',
-  metaDescription: 'قارن أفضل الجولات الخاصة والجماعية الصغيرة في المغرب 2027: من 3 إلى 10 أيام، انطلاقاً من الدار البيضاء ومراكش، شفشاون، فاس، مخيم صحراء الصحراء وآيت بن حدو. أسعار حقيقية موثقة وتقييمات.',
+  metaTitle: 'أفضل الجولات الخاصة في المغرب 2027: مقارنة 7 برامج',
+  metaDescription: 'أفضل الجولات الخاصة والمجموعات الصغيرة في المغرب 2027: من 3 إلى 10 أيام من الدار البيضاء أو مراكش، بأسعار وتقييمات حقيقية.',
   title: 'أفضل الجولات الخاصة في المغرب 2027: مقارنة 7 برامج موثقة وأسعار حقيقية',
   description: 'إجابة سريعة: أفضل الجولات الخاصة في المغرب تمتد من 3 إلى 10 أيام من الدار البيضاء أو مراكش، تكلف 309-1,636 دولاراً للشخص، وتغطي عادةً مدينة شفشاون الزرقاء وأسواق فاس القديمة ومخيماً صحراوياً قرب مرزوقة ومحاجر تودرا ودادس وقصبة آيت بن حدو قبل الانتهاء في مراكش. يقارن هذا الدليل 7 جولات موثقة بأسعار وتقييمات حقيقية 2027.',
   keyword: 'أفضل الجولات الخاصة في المغرب',

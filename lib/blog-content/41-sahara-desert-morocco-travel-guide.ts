@@ -9,8 +9,8 @@ const COVER = pex(4869960);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Sahara Desert Morocco Travel Guide 2027 — Merzouga, Erg Chebbi, Zagora, Prices & Safety',
-  metaDescription: 'Complete Sahara Desert Morocco guide 2027: Merzouga vs Zagora, real prices, safety, best time to visit, distances from every Moroccan city, camel treks, desert camps, and how to get there by car or tour.',
+  metaTitle: 'Sahara Desert Guide 2027: Merzouga, Zagora, Prices',
+  metaDescription: 'Sahara desert guide 2027: Merzouga vs Zagora, real prices, safety, best time to go, camel treks, desert camps, and how to get there by car.',
   title: 'Sahara Desert Morocco Travel Guide 2027: Everything You Need to Know Before You Go',
   description: 'The complete Sahara guide written by a Casablanca-based team that sends travelers to Merzouga and Zagora year-round. Real 2027 prices, honest safety answer, Merzouga vs Zagora, distances from every major Moroccan city, camel trek tips, desert camp guide, and how to plan the trip whether you drive yourself or book a tour.',
   keyword: 'sahara desert morocco travel guide',
@@ -269,8 +269,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Sahara Maroc 2027 — Merzouga, Erg Chebbi, Zagora, Prix et Sécurité',
-  metaDescription: 'Guide complet du Sahara marocain 2027 : Merzouga vs Zagora, prix réels, sécurité, meilleure période, distances depuis toutes les villes du Maroc, treks à dos de chameau, camps du désert.',
+  metaTitle: 'Guide Sahara Maroc 2027 : Merzouga, Zagora, prix',
+  metaDescription: 'Guide du Sahara marocain 2027 : Merzouga ou Zagora, vrais prix, sécurité, meilleure période, treks à dos de chameau et camps du désert.',
   title: 'Guide Voyage Sahara Maroc 2027 : Tout Ce Qu\'il Faut Savoir Avant de Partir',
   description: 'Le guide Sahara complet rédigé par une équipe basée à Casablanca qui envoie des voyageurs à Merzouga et Zagora toute l\'année. Prix réels 2027, réponse honnête sur la sécurité, Merzouga vs Zagora, distances depuis toutes les grandes villes marocaines, conseils trek à dos de chameau, guide des camps du désert.',
   keyword: 'guide voyage sahara maroc',
@@ -505,7 +505,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر للصحراء المغربية 2027 — مرزوقة، عرق الشبي، زاكورة، الأسعار والأمان',
+  metaTitle: 'دليل الصحراء المغربية 2027: مرزوكة وزاكورة والأسعار',
   metaDescription: 'دليل شامل للصحراء المغربية 2027: مرزوقة مقابل زاكورة، أسعار حقيقية، الأمان، أفضل وقت للزيارة، المسافات من كل مدينة مغربية، رحلات الجمال، مخيمات الصحراء.',
   title: 'دليل السفر للصحراء المغربية 2027: كل ما تحتاج معرفته قبل الذهاب',
   description: 'دليل الصحراء الشامل من فريق مقيم في الدار البيضاء يرسل مسافرين لمرزوقة وزاكورة على مدار السنة. أسعار حقيقية 2027، إجابة صادقة عن الأمان، مرزوقة مقابل زاكورة، المسافات من كل مدينة مغربية كبرى، نصائح رحلة الجمال، دليل مخيمات الصحراء.',

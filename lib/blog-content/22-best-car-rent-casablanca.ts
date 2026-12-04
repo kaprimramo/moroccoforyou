@@ -11,7 +11,7 @@ const EN: BlogPost = {
   lang: 'en',
   metaTitle: 'Best Car to Rent in Casablanca 2027: Economy to 4x4',
   title: 'Best Car to Rent in Casablanca 2027: Economy to 4x4',
-  metaDescription: 'Which car should you rent in Casablanca? Real 2027 prices: Dacia Sandero from MAD 250/day, Duster 4x4 from MAD 350/day. Honest comparison for city driving vs road trips to Marrakech or the Sahara.',
+  metaDescription: 'Which car to rent in Casablanca? 2027 prices: Dacia Sandero from MAD 250/day, Duster 4x4 from MAD 350/day, for city or road trips.',
   description: 'Not sure which car to rent in Casablanca? This guide compares every category — economy, compact, SUV, automatic — by trip type, real 2027 prices and what is actually worth paying for.',
   keyword: 'best car to rent in casablanca morocco',
   coverImage: COVER,

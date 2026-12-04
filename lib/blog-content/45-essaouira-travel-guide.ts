@@ -9,8 +9,8 @@ const COVER = pex(38785627);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Essaouira Travel Guide 2027 — Morocco\'s Windy City: Ramparts, Gnaoua Festival & Prices',
-  metaDescription: 'Complete Essaouira travel guide 2027: UNESCO medina, Skala ramparts, port fish market, Gnaoua Festival dates, surf and windsurf spots, argan cooperatives, driving distances, and honest comparison with Agadir and Marrakech.',
+  metaTitle: 'Essaouira Travel Guide 2027: The Windy City',
+  metaDescription: 'Essaouira travel guide 2027: UNESCO medina, Skala ramparts, fish market, Gnaoua Festival, surf spots, argan cooperatives and driving distances.',
   title: 'Essaouira Travel Guide 2027: Morocco\'s Windy City Where Marrakech Comes to Breathe',
   description: 'The complete Essaouira guide written by a Casablanca-based team that drives clients to Essaouira as both a day trip and a coastal escape. Real 2027 prices, the honest wind-versus-beach trade-off, Gnaoua Festival dates, the Game of Thrones and Odyssey filming connection, argan oil cooperatives, and exact distances from every Moroccan city.',
   keyword: 'essaouira travel guide',
@@ -256,8 +256,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Essaouira 2027 — La Ville du Vent : Remparts, Festival Gnaoua et Prix',
-  metaDescription: 'Guide complet Essaouira 2027 : medina UNESCO, remparts de la Skala, marche aux poissons, dates du Festival Gnaoua, spots de surf et windsurf, cooperatives d\'argan, distances, comparaison honnete avec Agadir et Marrakech.',
+  metaTitle: 'Guide Essaouira 2027 : la ville du vent',
+  metaDescription: 'Guide Essaouira 2027 : médina UNESCO, remparts de la Skala, port, Festival Gnaoua, spots de surf, coopératives d’argan et distances.',
   title: 'Guide Voyage Essaouira 2027 : La Ville du Vent Ou Marrakech Vient Respirer',
   description: 'Le guide Essaouira complet redige par une equipe casablancaise qui conduit des clients a Essaouira, en excursion ou en escapade cotiere. Vrais prix 2027, le compromis vent-plage honnete, dates du Festival Gnaoua, la connexion Game of Thrones et Odyssee, cooperatives d\'huile d\'argan, distances exactes.',
   keyword: 'guide voyage essaouira',
@@ -485,7 +485,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر للصويرة 2027 — مدينة الريح: الأسوار، مهرجان كناوة والأسعار',
+  metaTitle: 'دليل السفر للصويرة 2027: مدينة الرياح',
   metaDescription: 'دليل شامل للصويرة 2027: المدينة العتيقة يونسكو، أسوار الصقالة، سوق السمك، مواعيد مهرجان كناوة، مواقع ركوب الأمواج، تعاونيات الأرغان، مقارنة مع أكادير ومراكش.',
   title: 'دليل السفر للصويرة 2027: مدينة الريح حيث تأتي مراكش لتتنفس',
   description: 'دليل الصويرة الشامل من فريق مقيم في الدار البيضاء يقود عملاء للصويرة. أسعار حقيقية 2027، مقايضة الريح والشاطئ، مواعيد مهرجان كناوة، ارتباط الأفلام، مسافات دقيقة.',

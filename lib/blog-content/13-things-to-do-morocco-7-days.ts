@@ -147,7 +147,7 @@ const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
   metaTitle: 'Que faire au Maroc en 7 jours — Itinéraire parfait 2027',
-  metaDescription: 'Que faire au Maroc en 7 jours : souks de Marrakech, désert du Sahara, médina de Fès, rues bleues de Chefchaouen. Itinéraire jour par jour avec vrais conseils 2027.',
+  metaDescription: 'Maroc en 7 jours : souks de Marrakech, désert du Sahara, médina de Fès et Chefchaouen. Itinéraire jour par jour, conseils 2027.',
   title: 'Que faire au Maroc en 7 jours : l\'itinéraire parfait une semaine (2027)',
   description: 'Les meilleures choses à faire au Maroc en 7 jours : plan jour par jour couvrant Marrakech, le Sahara, Fès et Chefchaouen avec prix réels et conseils locaux.',
   keyword: 'que faire au maroc en 7 jours',

@@ -9,8 +9,8 @@ const COVER = pex(34855142);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Agadir Travel Guide 2027 — Beaches, Taghazout Surf, Paradise Valley & Real Prices',
-  metaDescription: 'Complete Agadir travel guide 2027: best beaches, Taghazout surf, Paradise Valley, Souk El Had, Danialand, hidden Anti-Atlas gems, driving distances from every city, real prices and honest advice.',
+  metaTitle: 'Agadir Travel Guide 2027: Beaches, Surf and Prices',
+  metaDescription: 'Agadir travel guide 2027: best beaches, Taghazout surf, Paradise Valley, Souk El Had, driving distances and real prices.',
   title: 'Agadir Travel Guide 2027: Morocco\'s Sun-Kissed Beach Capital — Everything You Need to Know',
   description: 'The complete Agadir guide written by a Casablanca-based team that drives clients to Agadir year-round. Real 2027 prices, 300 days of sunshine explained, Taghazout surf culture, hidden Anti-Atlas gorges nobody talks about, honest comparison with Essaouira, and exact driving distances from every Moroccan city.',
   keyword: 'agadir travel guide',
@@ -307,8 +307,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Agadir 2027 — Plages, Surf Taghazout, Paradise Valley et Vrais Prix',
-  metaDescription: 'Guide complet Agadir 2027 : meilleures plages, surf à Taghazout, Paradise Valley, Souk El Had, Danialand, joyaux cachés de l\'Anti-Atlas, distances depuis chaque ville, vrais prix.',
+  metaTitle: 'Guide Agadir 2027 : plages, surf et prix',
+  metaDescription: 'Guide Agadir 2027 : plus belles plages, surf à Taghazout, Paradise Valley, Souk El Had, distances depuis chaque ville et vrais prix.',
   title: 'Guide Voyage Agadir 2027 : La Capitale Balnéaire Ensoleillée du Maroc — Tout Savoir',
   description: 'Le guide Agadir complet rédigé par une équipe basée à Casablanca qui conduit des clients à Agadir toute l\'année. Vrais prix 2027, explication des 300 jours de soleil, culture surf de Taghazout, gorges cachées de l\'Anti-Atlas, comparaison honnête avec Essaouira, et distances exactes depuis chaque ville marocaine.',
   keyword: 'guide voyage agadir',
@@ -586,8 +586,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر لأكادير 2027 — الشواطئ، ركوب أمواج تاغازوت، وادي الفردوس والأسعار الحقيقية',
-  metaDescription: 'دليل شامل لأكادير 2027: أفضل الشواطئ، ركوب الأمواج في تاغازوت، وادي الفردوس، سوق الحد، دانيالاند، جواهر الأطلس الصغير الخفية، المسافات من كل مدينة، أسعار حقيقية.',
+  metaTitle: 'دليل السفر لأكادير 2027: الشواطئ والأمواج والأسعار',
+  metaDescription: 'دليل أكادير 2027: أجمل الشواطئ، ركوب الأمواج في تاغازوت، وادي الفردوس، سوق الحد، المسافات والأسعار الحقيقية.',
   title: 'دليل السفر لأكادير 2027: عاصمة المغرب الشاطئية المشمسة — كل ما تحتاج معرفته',
   description: 'دليل أكادير الشامل من فريق مقيم في الدار البيضاء يقود عملاء لأكادير على مدار السنة. أسعار حقيقية 2027، شرح 300 يوم من الشمس، ثقافة ركوب الأمواج في تاغازوت، أودية الأطلس الصغير الخفية، مقارنة صادقة مع الصويرة، ومسافات دقيقة من كل مدينة مغربية.',
   keyword: 'دليل السفر لأكادير',

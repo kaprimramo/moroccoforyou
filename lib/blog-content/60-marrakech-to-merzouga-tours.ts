@@ -9,8 +9,8 @@ const COVER = pex(5614643);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Marrakech to Merzouga Tours 2027: 3, 4 & 5 Days Compared, Real Prices',
-  metaDescription: 'Compare Marrakech to Merzouga desert tours 2027: 3-day, 4-day and 5-day itineraries, real prices, what each includes, and how to choose between shared group and private options.',
+  metaTitle: 'Marrakech to Merzouga Tours 2027: 3, 4 or 5 Days',
+  metaDescription: 'Marrakech to Merzouga desert tours 2027: 3, 4 and 5-day itineraries, real prices, what is included, and shared group vs private.',
   title: 'Marrakech to Merzouga Tours 2027: 3, 4 & 5 Days Compared',
   description: 'Quick answer: Marrakech to Merzouga tours typically run 3, 4, or 5 days, following the same core route through Ait Ben Haddou and the Dades or Todra Gorges before reaching the Erg Chebbi dunes — the difference between durations is pace, not destinations. This guide compares real 2027 pricing and itineraries so you can pick the right length for your trip.',
   keyword: 'marrakech to merzouga',
@@ -99,8 +99,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Excursion Marrakech Merzouga 2027 : 3, 4 & 5 Jours Comparés, Vrais Prix',
-  metaDescription: 'Comparez les circuits désert Marrakech Merzouga 2027 : itinéraires 3, 4 et 5 jours, vrais prix, ce qui est inclus, et comment choisir entre groupe partagé et option privée.',
+  metaTitle: 'Excursion Marrakech–Merzouga 2027 : 3, 4 ou 5 jours',
+  metaDescription: 'Circuits désert Marrakech–Merzouga 2027 : 3, 4 ou 5 jours, vrais prix, ce qui est inclus, et groupe partagé ou circuit privé.',
   title: 'Excursion Marrakech Merzouga 2027 : 3, 4 & 5 Jours Comparés',
   description: 'Réponse rapide : les circuits Marrakech-Merzouga durent généralement 3, 4 ou 5 jours, suivant le même itinéraire via Ait Ben Haddou et les gorges du Dadès ou Todra avant d\'atteindre les dunes de l\'Erg Chebbi.',
   keyword: 'excursion marrakech merzouga',
@@ -179,8 +179,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'رحلة فاخرة من مراكش إلى مرزوقة 2027: جولات خاصة للصحراء، أسعار وتفاصيل',
-  metaDescription: 'أفضل رحلات صحراوية فاخرة من مراكش إلى مرزوقة 2027 للمسافرين من الرياض وجدة ودبي والدوحة والكويت: سائق خاص، سيارة فاخرة، مخيم صحراوي راقٍ، 3-5 أيام، حجز مباشر عبر واتساب.',
+  metaTitle: 'رحلات من مراكش إلى مرزوكة 2027: جولات خاصة',
+  metaDescription: 'رحلات صحراوية من مراكش إلى مرزوكة 2027 للمسافرين من الخليج: سائق خاص، مخيم راقٍ، من 3 إلى 5 أيام، والحجز عبر واتساب.',
   title: 'رحلة فاخرة من مراكش إلى مرزوقة 2027: جولات خاصة للصحراء مع سائق',
   description: 'إجابة سريعة: تستغرق الرحلة الفاخرة من مراكش إلى مرزوقة عادةً 3-5 أيام، عبر آيت بن حدو وممر تيزي نتيشكا ومحاجر دادس أو تودرا وصولاً لكثبان عرق الشبي. للمسافرين القادمين من مطارات الرياض (RUH) وجدة (JED) ودبي (DXB) والدوحة (DOH) والكويت (KWI) عبر مطار الدار البيضاء أو مراكش، هذا الدليل يقارن الخيارات الفاخرة الحقيقية بأسعارها ومحتواها الكامل.',
   keyword: 'رحلة فاخرة مراكش مرزوقة',

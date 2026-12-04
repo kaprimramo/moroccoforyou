@@ -162,6 +162,46 @@ export const GUIDES: Record<string, Guide> = {
     slugs: { en: 'surf-morocco-complete-guide', fr: 'guide-complet-surf-maroc', ar: 'dalil-shamil-rukub-al-amwaj-maghrib' },
     label: { en: 'Surfing in Morocco', fr: 'Surfer au Maroc', ar: 'ركوب الأمواج في المغرب' },
   },
+  'casablanca-chefchaouen': {
+    slugs: { en: 'how-to-get-from-casablanca-to-chefchaouen', fr: 'comment-aller-de-casablanca-a-chefchaouen', ar: 'kayfiyat-at-tanaqol-min-al-dar-al-baida-ila-chefchaouen' },
+    label: { en: 'Casablanca to Chefchaouen', fr: 'Casablanca – Chefchaouen', ar: 'من الدار البيضاء إلى شفشاون' },
+  },
+  'casablanca-airport-city': {
+    slugs: { en: 'how-to-get-from-casablanca-airport-to-city-centre', fr: 'comment-aller-aeroport-casablanca-centre-ville', ar: 'kayfa-tasil-min-matar-al-dar-al-bayda-ila-al-madina' },
+    label: { en: 'Casablanca airport to the city centre', fr: 'De l’aéroport de Casablanca au centre-ville', ar: 'من مطار الدار البيضاء إلى وسط المدينة' },
+  },
+  'merzouga-camps': {
+    slugs: { en: 'merzouga-desert-camps-compared', fr: 'camps-desert-merzouga-compares', ar: 'mukhayamat-sahra-mirzuqa-fakhira' },
+    label: { en: 'Merzouga desert camps compared', fr: 'Camps du désert de Merzouga comparés', ar: 'مقارنة مخيمات صحراء مرزوكة' },
+  },
+  'stay-chefchaouen': {
+    slugs: { en: 'where-to-stay-chefchaouen-best-riads', fr: 'ou-dormir-chefchaouen-meilleurs-riads', ar: 'ayna-tuqim-shafshawan' },
+    label: { en: 'Where to stay in Chefchaouen', fr: 'Où dormir à Chefchaouen', ar: 'أين تقيم في شفشاون' },
+  },
+  'stay-essaouira': {
+    slugs: { en: 'where-to-stay-essaouira-best-riads', fr: 'ou-dormir-essaouira-meilleurs-riads', ar: 'ayna-tuqim-essaouira' },
+    label: { en: 'Where to stay in Essaouira', fr: 'Où dormir à Essaouira', ar: 'أين تقيم في الصويرة' },
+  },
+  'stay-rabat': {
+    slugs: { en: 'where-to-stay-rabat-best-hotels', fr: 'ou-dormir-rabat-meilleurs-hotels', ar: 'ayna-tuqim-al-ribat' },
+    label: { en: 'Where to stay in Rabat', fr: 'Où dormir à Rabat', ar: 'أين تقيم في الرباط' },
+  },
+  'stay-tangier': {
+    slugs: { en: 'where-to-stay-tangier-best-hotels', fr: 'ou-dormir-tanger-meilleurs-hotels', ar: 'ayna-tuqim-tanja' },
+    label: { en: 'Where to stay in Tangier', fr: 'Où dormir à Tanger', ar: 'أين تقيم في طنجة' },
+  },
+  'stay-casablanca': {
+    slugs: { en: 'where-to-stay-casablanca-best-hotels', fr: 'ou-dormir-casablanca-meilleurs-hotels', ar: 'ayna-tuqim-dar-al-bayda' },
+    label: { en: 'Where to stay in Casablanca', fr: 'Où dormir à Casablanca', ar: 'أين تقيم في الدار البيضاء' },
+  },
+  'balloon': {
+    slugs: { en: 'marrakech-hot-air-balloon-what-to-expect', fr: 'montgolfiere-marrakech-a-quoi-sattendre', ar: 'muntad-marrakesh-madha-tatawaqqa' },
+    label: { en: 'Hot air balloon in Marrakech', fr: 'Montgolfière à Marrakech', ar: 'المنطاد في مراكش' },
+  },
+  'toubkal': {
+    slugs: { en: 'mount-toubkal-trek-what-to-expect', fr: 'trek-toubkal-a-quoi-sattendre', ar: 'rihlat-toubkal-madha-tatawaqqa' },
+    label: { en: 'The Mount Toubkal trek', fr: 'Le trek du Toubkal', ar: 'رحلة جبل توبقال' },
+  },
   hammam: {
     slugs: { en: 'morocco-hammam-guide-tourists', fr: 'guide-hammam-maroc-touristes', ar: 'dalil-al-hammam-al-maghribi-lissuwwah' },
     label: { en: 'Hammam guide', fr: 'Guide du hammam', ar: 'دليل الحمام المغربي' },

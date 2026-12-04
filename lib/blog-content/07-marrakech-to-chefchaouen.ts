@@ -11,7 +11,7 @@ const EN: BlogPost = {
   lang: 'en',
   metaTitle: 'Marrakech to Chefchaouen 2027: Distance and Driving Time',
   title: 'Marrakech to Chefchaouen 2027: Distance, Route & Real Driving Time',
-  metaDescription: 'Marrakech to Chefchaouen: 560-580 km via motorway, 7-7.5 hours driving. Complete route guide, toll costs, and why splitting the drive over 2 days beats one long day.',
+  metaDescription: 'Marrakech to Chefchaouen: 560–580 km by motorway, 7 to 7.5 hours. Route, tolls, and why two days beats one long drive.',
   description: 'The four ways to get from Marrakech to Chefchaouen in 2027 — direct overnight CTM bus, train + bus combo, private car, or fly-to-Fes-then-drive. Real prices, times, pros and cons.',
   keyword: 'how to get from marrakech to chefchaouen',
   coverImage: COVER,

@@ -9,8 +9,8 @@ const COVER = pex(33514523);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Fes Travel Guide 2027 — Morocco\'s Spiritual Capital: What Nobody Tells You',
-  metaDescription: 'Complete Fes travel guide 2027: medina navigation, Chouara Tannery, Al-Qarawiyyin (world\'s oldest university), best riads, food, day trips to Meknes and Volubilis. Written by Morocco locals.',
+  metaTitle: 'Fes Travel Guide 2027: Morocco’s Spiritual Capital',
+  metaDescription: 'Fes travel guide 2027: finding your way in the medina, Chouara Tannery, Al-Qarawiyyin, best riads, food and day trips to Meknes and Volubilis.',
   title: 'Fes Travel Guide 2027: Morocco\'s Spiritual Capital — 40 Things to Know Before You Arrive',
   description: 'The Fes guide written by people who send hundreds of travelers there from Casablanca every year. How to navigate the world\'s largest car-free urban area, the tannery secret nobody shares, why Al-Qarawiyyin matters, the honest comparison with Marrakech, and the day trips that make Fes the best base in northern Morocco.',
   keyword: 'fes travel guide',
@@ -337,8 +337,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Fès 2027 — La Capitale Spirituelle du Maroc : Ce Que Personne ne Vous Dit',
-  metaDescription: 'Guide complet Fès 2027 : navigation médina, Tannerie Chouara, Al-Qarawiyyin (plus ancienne université du monde), meilleurs riads, gastronomie, excursions Meknès et Volubilis.',
+  metaTitle: 'Guide Fès 2027 : la capitale spirituelle du Maroc',
+  metaDescription: 'Guide Fès 2027 : s’orienter dans la médina, tannerie Chouara, Al-Qarawiyyin, meilleurs riads, cuisine, excursions à Meknès et Volubilis.',
   title: 'Guide Voyage Fès 2027 : La Capitale Spirituelle du Maroc — 40 Choses à Savoir Avant d\'Arriver',
   description: 'Le guide Fès rédigé par des gens qui y envoient des centaines de voyageurs depuis Casablanca chaque année. Comment naviguer la plus grande zone urbaine piétonne au monde, le secret de la tannerie que personne ne partage, pourquoi Al-Qarawiyyin est importante, la comparaison honnête avec Marrakech, et les excursions qui font de Fès la meilleure base du nord Maroc.',
   keyword: 'guide voyage fès',

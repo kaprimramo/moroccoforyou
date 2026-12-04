@@ -9,8 +9,8 @@ const COVER = pex(22711558);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Marrakech Travel Guide 2027 — Is It Worth Visiting? Local Expert Answers',
-  metaDescription: 'Complete Marrakech travel guide 2027: Jemaa el-Fnaa, souks, Majorelle Garden, best riads, food guide, day trips, World Cup 2030 update, and honest comparison vs Fes, Chefchaouen & Agadir.',
+  metaTitle: 'Marrakech Travel Guide 2027: Is It Worth Visiting?',
+  metaDescription: 'Marrakech travel guide 2027: Jemaa el-Fnaa, souks, Majorelle Garden, best riads, food, day trips, and an honest comparison with Fes and Agadir.',
   title: 'Marrakech Travel Guide 2027: Everything You Need to Know (By Locals Who Live Here)',
   description: 'The complete Marrakech guide written by a Casablanca-based team that handles hundreds of Morocco road trips per year. Is Marrakech worth it in 2027? Honest answer. Best neighborhoods, souks strategy, where locals actually eat, how to survive Jemaa el-Fnaa, Marrakech vs every other Moroccan city, and the World Cup 2030 angle nobody else is covering.',
   keyword: 'marrakech travel guide',
@@ -312,8 +312,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Marrakech 2027 — Vaut-il le Détour ? Réponse d\'un Local',
-  metaDescription: 'Guide complet Marrakech 2027 : Jemaa el-Fnaa, souks, Jardin Majorelle, meilleurs riads, guide gastronomique, excursions, mise à jour Coupe du Monde 2030 et comparaison honnête vs Fès, Chefchaouen et Agadir.',
+  metaTitle: 'Guide Marrakech 2027 : vaut-il le détour ?',
+  metaDescription: 'Guide Marrakech 2027 : Jemaa el-Fna, souks, jardin Majorelle, riads, cuisine, excursions et comparaison honnête avec Fès et Agadir.',
   title: 'Guide Voyage Marrakech 2027 : Tout Ce Qu\'il Faut Savoir (Par des Locaux)',
   description: 'Le guide complet de Marrakech rédigé par une équipe basée à Casablanca qui gère des centaines de road trips au Maroc par an. Marrakech vaut-il le détour en 2027 ? Réponse honnête. Meilleurs quartiers, stratégie souks, où mangent les locaux, comment survivre à Jemaa el-Fnaa, Marrakech vs toutes les autres villes marocaines, et l\'angle Coupe du Monde 2030.',
   keyword: 'guide voyage marrakech',

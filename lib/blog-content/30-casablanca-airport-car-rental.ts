@@ -271,8 +271,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Casablanca CMN — Dès 23€/jour | Accueil Gratuit',
-  metaDescription: 'Louez une voiture à l\'aéroport de Casablanca Mohammed V (CMN) dès 23€/jour. Accueil gratuit aux arrivées 24h/24, kilométrage illimité, confirmation WhatsApp en 1h.',
+  metaTitle: 'Location voiture aéroport Casablanca dès 23 €/jour',
+  metaDescription: 'Location voiture aéroport de Casablanca (CMN) dès 23 €/jour. Accueil gratuit aux arrivées 24h/24, kilométrage illimité, confirmation WhatsApp.',
   title: 'Location Voiture Aéroport Casablanca (CMN) : Guide Complet 2027 — Dès 23€/jour',
   description: 'Réponse rapide : à l’aéroport Mohammed V de Casablanca (CMN), une citadine coûte dès 250 MAD par jour (23 €) en kilométrage illimité. Il faut un passeport, un permis de plus d’un an et une carte de crédit. Rabat est à environ 1h20 par l’autoroute.',
   keyword: 'location voiture aéroport casablanca',

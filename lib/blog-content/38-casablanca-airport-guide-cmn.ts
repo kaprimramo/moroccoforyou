@@ -266,8 +266,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Aéroport Casablanca CMN 2027 — Terminaux, Transport & Conseils',
-  metaDescription: 'Guide complet aéroport Mohammed V Casablanca (CMN) 2027 : terminaux, train vs taxi vs location voiture, hôtels près de CMN, salons, Wi-Fi et que faire à l\'arrivée.',
+  metaTitle: 'Aéroport de Casablanca CMN 2027 : guide pratique',
+  metaDescription: 'Aéroport Mohammed V de Casablanca (CMN) 2027 : terminaux, train, taxi ou voiture de location, hôtels proches, salons et Wi-Fi.',
   title: 'Guide Complet Aéroport de Casablanca (CMN) 2027 — Tout Savoir Avant d\'Atterrir',
   description: 'Le seul guide CMN écrit par des gens qui y travaillent. Prix 2027 réels pour trains, taxis et location voiture, quel terminal utilise votre vol, où trouver le train ONCF, comment éviter les arnaques taxi, hôtels près de l\'aéroport, et pourquoi louer une voiture à CMN est souvent la meilleure première décision de votre voyage.',
   keyword: 'guide aéroport casablanca cmn',
@@ -516,7 +516,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل مطار الدار البيضاء CMN 2027 — الصالات والنقل ونصائح من المحليين',
+  metaTitle: 'دليل مطار الدار البيضاء CMN 2027',
   metaDescription: 'دليل شامل لمطار محمد الخامس الدار البيضاء (CMN) 2027: الصالات، القطار مقابل التاكسي مقابل تأجير السيارة، فنادق قرب CMN، الصالات، Wi-Fi وماذا تفعل عند الوصول.',
   title: 'دليل مطار الدار البيضاء (CMN) الشامل 2027 — كل ما تحتاج معرفته قبل الهبوط',
   description: 'الدليل الوحيد لـCMN المكتوب من أشخاص يعملون هناك. أسعار 2027 الحقيقية للقطارات والتاكسيات وتأجير السيارة، أي صالة تستخدم رحلتك، أين تجد قطار ONCF، كيف تتجنب نصابي التاكسي، فنادق قرب المطار، ولماذا استئجار سيارة في CMN هو في الغالب أفضل قرار أول في رحلتك.',

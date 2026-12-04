@@ -9,8 +9,8 @@ const COVER = pex(5022341);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Marrakech to Chefchaouen by Car 2027 — Route, Distance & Real Driving Times',
-  metaDescription: 'Complete guide to driving from Marrakech to Chefchaouen: 560-680 km depending on route, 7-9 hours, best stops (Casablanca, Rabat, or the scenic Ifrane route), toll costs, and why splitting the drive over 2 days beats a single long day.',
+  metaTitle: 'Marrakech to Chefchaouen by Car 2027: Route, Time',
+  metaDescription: 'Marrakech to Chefchaouen by car: 560–680 km, 7 to 9 hours, the best stops, tolls, and why two days beats one long drive.',
   title: 'Marrakech to Chefchaouen by Car 2027: The Complete Route, Distance & Timing Guide',
   description: 'Quick answer: Marrakech to Chefchaouen is 560-680 km depending on the route chosen, taking 7-9 hours of pure driving — too far for a comfortable single day. This guide compares the fast coastal-motorway route via Casablanca and Rabat against the scenic inland route via Ifrane, with real 2027 tolls, fuel costs, and the best places to break the journey, written by a Casablanca-based team that drives this exact corridor regularly.',
   keyword: 'marrakech to chefchaouen by car',
@@ -174,8 +174,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Marrakech à Chefchaouen en Voiture 2027 — Itinéraire, Distance et Temps Réels',
-  metaDescription: 'Guide complet pour conduire de Marrakech à Chefchaouen : 560-680 km selon l\'itinéraire, 7-9 heures, meilleurs arrêts (Casablanca, Rabat, ou la route panoramique d\'Ifrane), coûts de péage.',
+  metaTitle: 'Marrakech–Chefchaouen en voiture 2027 : route',
+  metaDescription: 'Marrakech–Chefchaouen en voiture : 560 à 680 km selon la route, 7 à 9 heures, meilleures étapes et péages.',
   title: 'Marrakech à Chefchaouen en Voiture 2027 : Itinéraire Complet, Distance et Timing',
   description: 'Réponse rapide : Marrakech à Chefchaouen fait 560-680 km selon l\'itinéraire choisi, avec 7-9 heures de conduite pure — trop loin pour une journée confortable. Ce guide compare la route rapide autoroutière via Casablanca et Rabat contre la route panoramique intérieure via Ifrane.',
   keyword: 'marrakech à chefchaouen en voiture',
@@ -309,7 +309,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'من مراكش إلى شفشاون بالسيارة 2027 — المسار والمسافة والأوقات الحقيقية',
+  metaTitle: 'من مراكش إلى شفشاون بالسيارة 2027: المسار والمدة',
   metaDescription: 'دليل شامل للقيادة من مراكش لشفشاون: 560-680 كم حسب المسار، 7-9 ساعات، أفضل التوقفات (الدار البيضاء، الرباط، أو طريق إفران الخلاب)، تكاليف الرسوم.',
   title: 'من مراكش إلى شفشاون بالسيارة 2027: دليل المسار والمسافة والتوقيت الكامل',
   description: 'إجابة سريعة: القيادة من مراكش لشفشاون تغطي 560-680 كم حسب المسار المختار، بـ7-9 ساعات قيادة خالصة — بعيد فعلاً لمحاولته بارتياح في يوم واحد.',

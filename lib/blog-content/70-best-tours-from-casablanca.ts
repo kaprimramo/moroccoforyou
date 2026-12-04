@@ -9,8 +9,8 @@ const COVER = pex(6587481);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Best Tours from Casablanca 2027: City Tours, Layover Options & Multi-Day Circuits',
-  metaDescription: 'Compare the best tours from Casablanca 2027: half-day city tours, layover-friendly options, desert tours, and 5-15 day Morocco circuits starting from Casablanca. Real prices and how to choose.',
+  metaTitle: 'Best Tours from Casablanca 2027: City, Layover, Circuits',
+  metaDescription: 'The best tours from Casablanca 2027: half-day city tours, layover options, desert trips and 5 to 15-day circuits. Real prices and how to choose.',
   title: 'Best Tours from Casablanca 2027: City Tours, Layover Options & Multi-Day Circuits',
   description: 'Quick answer: Casablanca works as a starting point for three distinct types of tours — half-day city tours covering the Hassan II Mosque and Corniche, layover-friendly options for travelers with only a few hours between flights, and multi-day circuits (typically 7-15 days) covering Chefchaouen, Fes, the Sahara and Marrakech. This guide compares real options and prices for each.',
   keyword: 'casablanca tours',
@@ -128,8 +128,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Meilleures Excursions depuis Casablanca 2027 : Visites Ville, Escale et Circuits',
-  metaDescription: 'Comparez les meilleures excursions depuis Casablanca 2027 : visites ville demi-journée, options adaptées aux escales, excursions désert, et circuits Maroc 5-15 jours au départ de Casablanca.',
+  metaTitle: 'Meilleures excursions depuis Casablanca 2027',
+  metaDescription: 'Meilleures excursions depuis Casablanca 2027 : visites de la ville, options pour une escale, désert et circuits de 5 à 15 jours.',
   title: 'Meilleures Excursions depuis Casablanca 2027 : Visites Ville, Escale et Circuits Multi-Jours',
   description: 'Réponse rapide : Casablanca fonctionne comme point de départ pour trois types d\'excursions distincts — visites ville demi-journée couvrant la Mosquée Hassan II et la Corniche, options adaptées aux escales pour voyageurs avec seulement quelques heures entre vols, et circuits multi-jours (typiquement 7-15 jours) couvrant Chefchaouen, Fès, le Sahara et Marrakech.',
   keyword: 'excursions casablanca',
@@ -224,7 +224,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أفضل الجولات من الدار البيضاء 2027: جولات المدينة والترانزيت والمسارات متعددة الأيام',
+  metaTitle: 'أفضل الجولات من الدار البيضاء 2027',
   metaDescription: 'قارن أفضل الجولات من الدار البيضاء 2027: جولات مدينة نصف يوم، خيارات مناسبة للترانزيت، جولات صحراوية، ومسارات مغرب 5-15 يوماً انطلاقاً من الدار البيضاء.',
   title: 'أفضل الجولات من الدار البيضاء 2027: جولات المدينة والترانزيت والمسارات متعددة الأيام',
   description: 'إجابة سريعة: الدار البيضاء تخدم ثلاثة احتياجات جولات مختلفة. لبضع ساعات بين الرحلات، جولات المدينة المناسبة للترانزيت تغطي مسجد الحسن الثاني والكورنيش والمدينة العتيقة القديمة بـ3-4 ساعات. ليوم كامل، جولات المدينة تضيف حي الحبوس والأسواق المحلية. لمسافري الدار البيضاء كنقطة دخول للمغرب، المسارات متعددة الأيام تمتد من الدار البيضاء عبر شفشاون وفاس والصحراء ومراكش.',

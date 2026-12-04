@@ -9,8 +9,8 @@ const COVER = pex(7144207);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Rabat-Salé Airport Car Rental 2027: Every Model, Real Prices & How to Avoid Hidden Fees',
-  metaDescription: 'Complete guide to car rental at Rabat-Salé Airport (RBA): every model with real 2027 prices, required documents, deposit rules, and how to avoid the hidden fees and surprise charges other travelers have reported.',
+  metaTitle: 'Rabat Airport Car Rental 2027: Avoid Hidden Fees',
+  metaDescription: 'Car rental at Rabat-Salé Airport (RBA): every model with 2027 prices, documents, deposit rules, and how to avoid hidden fees.',
   title: 'Rabat-Salé Airport Car Rental 2027: Every Model, Real Prices & How to Avoid Hidden Fees',
   description: 'Quick answer: Rabat-Salé Airport (RBA) hosts international chains (Hertz, Sixt, Europcar, Avis, Budget) alongside local agencies, with cars typically averaging around 28-32€/day. The daily rate itself is rarely the issue — the real complaints from travelers center on hidden fees, surprise "upgrade" charges at the counter, and in some cases providers with no actual desk at the airport. This guide covers every model with real pricing, what documents you need, and exactly how to avoid the problems other travelers have reported.',
   keyword: 'rabat salé airport car rental',
@@ -141,8 +141,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Rabat-Salé 2027 : Tous les Modèles, Vrais Prix et Comment Éviter les Frais Cachés',
-  metaDescription: 'Guide complet location voiture aéroport Rabat-Salé (RBA) : chaque modèle avec vrais prix 2027, documents requis, règles de caution, et comment éviter les frais cachés signalés par d\'autres voyageurs.',
+  metaTitle: 'Location aéroport Rabat-Salé 2027 : frais cachés',
+  metaDescription: 'Location à l’aéroport de Rabat-Salé (RBA) : chaque modèle avec prix 2027, documents, caution, et comment éviter les frais cachés.',
   title: 'Location Voiture Aéroport Rabat-Salé 2027 : Tous les Modèles, Vrais Prix et Comment Éviter les Frais Cachés',
   description: 'Réponse rapide : l\'aéroport Rabat-Salé (RBA) héberge des chaînes internationales (Hertz, Sixt, Europcar, Avis, Budget) aux côtés d\'agences locales, avec des voitures autour de 28-32€/jour en moyenne. Le tarif journalier lui-même est rarement le problème — les vraies plaintes des voyageurs concernent les frais cachés, les "upgrades" surprises au comptoir, et parfois des prestataires sans vrai comptoir à l\'aéroport.',
   keyword: 'location voiture aéroport rabat salé',
@@ -245,8 +245,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'تأجير سيارات مطار الرباط-سلا 2027: كل الموديلات وأسعار حقيقية وتجنب الرسوم الخفية',
-  metaDescription: 'دليل شامل لتأجير السيارات بمطار الرباط-سلا (RBA): كل موديل بأسعار حقيقية 2027، الوثائق المطلوبة، قواعد الوديعة، وكيفية تجنب الرسوم الخفية التي أبلغ عنها مسافرون آخرون.',
+  metaTitle: 'تأجير سيارات مطار الرباط-سلا 2027: تجنب الرسوم الخفية',
+  metaDescription: 'تأجير السيارات في مطار الرباط-سلا (RBA): كل موديل بأسعار 2027، الوثائق، الوديعة، وكيف تتجنب الرسوم الخفية.',
   title: 'تأجير سيارات مطار الرباط-سلا 2027: كل الموديلات وأسعار حقيقية وتجنب الرسوم الخفية',
   description: 'إجابة سريعة: يستضيف مطار الرباط-سلا (RBA) سلاسل دولية (هيرتز، سيكست، يوروكار، أفيس، بدجت) إلى جانب وكالات محلية، بسيارات تبلغ حوالي 28-32€/يوم بالمتوسط. السعر اليومي نفسه نادراً ما يكون المشكلة — الشكاوى الحقيقية من المسافرين تتمحور حول الرسوم الخفية وعروض "الترقية" المفاجئة بالمكتب.',
   keyword: 'تأجير سيارات مطار الرباط سلا',

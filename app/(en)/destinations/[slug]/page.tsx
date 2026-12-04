@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { DestinationView } from '@/components/views/DestinationView';
 import { getAllDestinationSlugs, getDestination } from '@/lib/destinations';
-import { buildMetadata } from '@/lib/seo';
+import { buildMetadata, clipMeta } from '@/lib/seo';
 import { getHero } from '@/lib/destination-media';
 
 type Params = { slug: string };
@@ -16,8 +16,8 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
   const d = getDestination(params.slug);
   if (!d) return {};
   return buildMetadata({
-    title: `${d.name.en}, Morocco — Things to do, AI itinerary & private driver`,
-    description: `${d.tagline.en}. ${d.description.en.slice(0, 140)}… Plan your ${d.name.en} trip on WhatsApp with MoroccoForYou.`,
+    title: `${d.name.en} Travel Guide 2027: Things to Do`,
+    description: clipMeta(`${d.tagline.en}. ${d.description.en}`),
     path: `/destinations/${d.slug}/`,
     locale: 'en',
     image: getHero(d.slug),

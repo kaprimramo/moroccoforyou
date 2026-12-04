@@ -9,8 +9,8 @@ const COVER = pex(18487344);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Chefchaouen 2027: Best Riads & Hotels (Dar Jasmine, Casa Hassan & More)',
-  metaDescription: 'Complete guide to the best riads and hotels in Chefchaouen 2027: Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen and more. Real prices from $56-223/night, ratings, and which area of the Blue City to pick.',
+  metaTitle: 'Where to Stay in Chefchaouen 2027: Riads and Hotels',
+  metaDescription: 'The best riads and hotels in Chefchaouen 2027: Dar Jasmine, Casa Sabila, Casa Hassan and more. Prices from $56 to $223 a night.',
   title: 'Where to Stay in Chefchaouen 2027: Best Riads & Hotels Compared',
   description: 'Quick answer: Chefchaouen\'s best riads cluster around three spots — Ras El Ma (near the waterfall, hilltop views, a short walk from the centre), the Old Medina (steps from Plaza Uta el-Hammam), and the quieter Andalusian Quarter. This guide compares the top-rated options — Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen and more — with real 2027 prices, ratings, and honest notes on what each is actually like to stay at, written for travelers planning their Blue City trip.',
   keyword: 'where to stay chefchaouen',
@@ -150,8 +150,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Chefchaouen 2027 : Meilleurs Riads & Hôtels (Dar Jasmine, Casa Hassan)',
-  metaDescription: 'Guide complet des meilleurs riads et hôtels à Chefchaouen 2027 : Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen et plus. Vrais prix dès 46-223$/nuit, notes, et quel quartier de la Ville Bleue choisir.',
+  metaTitle: 'Où dormir à Chefchaouen 2027 : riads et hôtels',
+  metaDescription: 'Meilleurs riads et hôtels de Chefchaouen 2027 : Dar Jasmine, Casa Sabila, Casa Hassan et plus. De 46 à 223 $ la nuit.',
   title: 'Où Dormir à Chefchaouen 2027 : Meilleurs Riads & Hôtels Comparés',
   description: 'Réponse rapide : les meilleurs riads de Chefchaouen se regroupent autour de trois zones — Ras El Ma (près de la cascade, vues en hauteur), la Médina Ancienne (à quelques pas de la Place Uta el-Hammam), et le quartier andalou plus calme. Ce guide compare les options les mieux notées — Dar Jasmine, Casa Sabila, Casa Hassan, Dar Echchaouen et plus — avec vrais prix 2027, notes, et avis honnêtes sur chacune.',
   keyword: 'où dormir chefchaouen',

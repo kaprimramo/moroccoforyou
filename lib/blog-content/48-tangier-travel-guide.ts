@@ -9,8 +9,8 @@ const COVER = pex(6555970);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Tangier Travel Guide 2027 — Morocco\'s #1 Destination: Gateway Between Two Continents',
-  metaDescription: 'Complete Tangier travel guide 2027: Cape Spartel, Hercules Caves, Kasbah Museum, ferry from Spain, Al Boraq high-speed train, American Legation Museum, halal luxury hotels, and real prices for Morocco\'s fastest-growing city.',
+  metaTitle: 'Tangier Travel Guide 2027: Between Two Continents',
+  metaDescription: 'Tangier travel guide 2027: Cape Spartel, Hercules Caves, Kasbah Museum, ferry from Spain, Al Boraq train and real prices.',
   title: 'Tangier Travel Guide 2027: Morocco\'s #1 Destination — Where Two Continents Meet',
   description: 'The complete Tangier guide written by a Casablanca-based team that connects clients to Morocco\'s northern gateway daily via the Al Boraq high-speed train. In 2027 Tangier overtook Marrakech as Morocco\'s #1 tourism destination — here is why, with real prices, ferry and train logistics, and honest advice for every kind of traveler, from European day-trippers to Gulf luxury seekers.',
   keyword: 'tangier travel guide',
@@ -277,8 +277,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Tanger 2027 — Destination #1 du Maroc : Porte Entre Deux Continents',
-  metaDescription: 'Guide complet Tanger 2027 : Cap Spartel, Grottes d\'Hercule, Musée de la Kasbah, ferry depuis l\'Espagne, train Al Boraq, Musée de la Légation Américaine, hôtels de luxe halal, et vrais prix.',
+  metaTitle: 'Guide Tanger 2027 : entre deux continents',
+  metaDescription: 'Guide Tanger 2027 : cap Spartel, grottes d’Hercule, musée de la Kasbah, ferry depuis l’Espagne, train Al Boraq et vrais prix.',
   title: 'Guide Voyage Tanger 2027 : Destination #1 du Maroc — Où Deux Continents se Rencontrent',
   description: 'Le guide Tanger complet rédigé par une équipe casablancaise qui connecte des clients à la porte nord du Maroc quotidiennement via le train à grande vitesse Al Boraq. En 2027, Tanger a détrôné Marrakech comme destination touristique n°1 du Maroc.',
   keyword: 'guide voyage tanger',

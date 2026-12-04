@@ -5,7 +5,7 @@ import { buildMetadata } from '@/lib/seo';
 export const metadata: Metadata = buildMetadata({
   title: 'Blog voyage Maroc — Guides, itinéraires et conseils locaux',
   description:
-    'Le blog voyage Maroc de MoroccoForYou : guides 7 et 10 jours, riads de Marrakech, tour du désert de Merzouga, médinas de Fès et Chefchaouen, location de voiture.',
+    'Le blog voyage Maroc de MoroccoForYou : itinéraires, riads de Marrakech, désert de Merzouga, Fès, Chefchaouen et location de voiture.',
   path: '/blog/',
   locale: 'fr',
 });

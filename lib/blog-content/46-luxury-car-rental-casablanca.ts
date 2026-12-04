@@ -9,8 +9,8 @@ const COVER = pex(12997736);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Luxury Car Rental Casablanca 2027 — Mercedes, BMW & Range Rover from €89/day',
-  metaDescription: 'Rent a luxury car in Casablanca: Mercedes E-Class, BMW 5 Series, Range Rover and Audi from €89/day. Free airport delivery at CMN, transparent pricing, no hidden fees. Compare real 2027 prices before you book.',
+  metaTitle: 'Luxury Car Rental Casablanca 2027 from €89/day',
+  metaDescription: 'Luxury car rental in Casablanca: Mercedes E-Class, BMW 5 Series, Range Rover and Audi from €89/day, free delivery at CMN airport.',
   title: 'Luxury Car Rental Casablanca 2027: Mercedes, BMW & Range Rover — Real Prices & Honest Guide',
   description: 'Everything you need to know about renting a luxury or prestige car at Casablanca Airport or in the city: real 2027 prices for Mercedes, BMW, Audi and Range Rover, what "luxury" actually means at Moroccan rental agencies, requirements, insurance, and how to avoid the markup that catches most first-time renters.',
   keyword: 'luxury car rental casablanca',
@@ -182,8 +182,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture de Luxe Casablanca 2027 — Mercedes, BMW & Range Rover des 89€/jour',
-  metaDescription: 'Louez une voiture de luxe a Casablanca : Mercedes Classe E, BMW Serie 5, Range Rover et Audi des 89 EUR/jour. Livraison gratuite a l\'aeroport CMN, tarifs transparents, sans frais caches.',
+  metaTitle: 'Location voiture de luxe Casablanca 2027 dès 89 €',
+  metaDescription: 'Voiture de luxe à Casablanca : Mercedes Classe E, BMW Série 5, Range Rover et Audi dès 89 €/jour, livraison gratuite à l’aéroport CMN.',
   title: 'Location Voiture de Luxe Casablanca 2027 : Mercedes, BMW & Range Rover — Vrais Prix et Guide Honnete',
   description: 'Tout savoir sur la location de voiture de luxe ou prestige a l\'aeroport de Casablanca ou en ville : vrais prix 2027 pour Mercedes, BMW, Audi et Range Rover, ce que "luxe" signifie vraiment chez les agences marocaines, conditions requises, assurance, et comment eviter les majorations qui piegent la plupart des premiers locataires.',
   keyword: 'location voiture de luxe casablanca',
@@ -327,7 +327,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'استئجار سيارة فاخرة الدار البيضاء 2027 — مرسيدس، BMW ورنج روفر من 89€/يوم',
+  metaTitle: 'استئجار سيارة فاخرة في الدار البيضاء 2027 من 89€',
   metaDescription: 'استأجر سيارة فاخرة في الدار البيضاء: مرسيدس الفئة E، BMW الفئة 5، رنج روفر وأودي من 89€/يوم. توصيل مجاني لمطار CMN، أسعار شفافة، بلا رسوم خفية.',
   title: 'استئجار سيارة فاخرة الدار البيضاء 2027: مرسيدس، BMW ورنج روفر — أسعار حقيقية ودليل صادق',
   description: 'كل ما تحتاج معرفته عن استئجار سيارة فاخرة في مطار الدار البيضاء أو المدينة: أسعار 2027 الحقيقية لمرسيدس وBMW وأودي ورنج روفر، ماذا يعني "الفخامة" فعلاً عند الوكالات المغربية، المتطلبات، التأمين، وكيف تتجنب الرسوم الإضافية.',

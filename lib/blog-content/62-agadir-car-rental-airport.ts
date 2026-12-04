@@ -9,8 +9,8 @@ const COVER = pex(19937873);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Car Rental Agadir Airport 2027: Prices, Best Time to Book & Full Guide',
-  metaDescription: 'Rent a car at Agadir Al Massira Airport (AGA) from MAD 200/day. Real 2027 prices by category, cheapest and most expensive months, and how to skip the counter queue with free meet & greet.',
+  metaTitle: 'Car Rental Agadir Airport 2027: Prices and Tips',
+  metaDescription: 'Car rental at Agadir airport (AGA) from MAD 200/day: real 2027 prices, cheapest months, and how to skip the queue with meet & greet.',
   title: 'Car Rental Agadir Airport 2027: Prices, Booking Timing & Complete Guide',
   description: 'Quick answer: Agadir Al Massira Airport (AGA) sits 25 km southeast of the city, with over 20 car rental companies operating on-site, including local Moroccan agencies and international chains like Hertz, Sixt, and Avis. Small cars average $17-29/day, with January the cheapest month to rent ($19/day average) and August the most expensive ($39/day). This guide covers real 2027 prices by category, why a car matters more in Agadir than in compact medina cities, and how to skip the arrivals-hall queue.',
   keyword: 'car rental agadir airport',
@@ -167,8 +167,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Location Voiture Aéroport Agadir 2027 : Prix, Meilleur Moment et Guide Complet',
-  metaDescription: 'Louez une voiture à l\'aéroport Agadir Al Massira (AGA) dès MAD 200/jour. Vrais prix 2027 par catégorie, mois les moins chers et les plus chers, et comment éviter la file au comptoir.',
+  metaTitle: 'Location voiture aéroport Agadir 2027 : prix',
+  metaDescription: 'Location à l’aéroport d’Agadir (AGA) dès 200 MAD/jour : vrais prix 2027 par catégorie, mois les moins chers, et comment éviter la file.',
   title: 'Location Voiture Aéroport Agadir 2027 : Prix, Timing de Réservation et Guide Complet',
   description: 'Réponse rapide : l\'aéroport Agadir Al Massira (AGA) se situe à 25 km au sud-est de la ville, avec plus de 20 compagnies de location sur place. Les petites voitures coûtent en moyenne 17-29$/jour, janvier étant le mois le moins cher et août le plus cher.',
   keyword: 'location voiture agadir aéroport',
@@ -298,7 +298,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'تأجير سيارات مطار أكادير 2027: الأسعار وأفضل وقت للحجز والدليل الكامل',
+  metaTitle: 'تأجير سيارات مطار أكادير 2027: الأسعار والنصائح',
   metaDescription: 'استأجر سيارة بمطار أكادير المسيرة (AGA) من MAD 200/يوم. أسعار حقيقية 2027 حسب الفئة، أرخص وأغلى الأشهر، وكيف تتجنب طابور المكتب.',
   title: 'تأجير سيارات مطار أكادير 2027: الأسعار وتوقيت الحجز والدليل الكامل',
   description: 'إجابة سريعة: يقع مطار أكادير المسيرة (AGA) على بعد 25 كم جنوب شرق المدينة، تخدمه أكثر من 20 شركة تأجير سيارات موقعياً. السيارات الصغيرة تكلف بمتوسط 17-29$/يوم، يناير أرخص شهر وأغسطس الأغلى.',

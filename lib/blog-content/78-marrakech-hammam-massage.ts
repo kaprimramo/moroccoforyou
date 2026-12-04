@@ -10,8 +10,8 @@ const GYG_LINK = 'https://gyg.me/AnQuWwPi';
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Hammam & Massage Marrakech 2027: What to Really Expect (Traditional & Couples)',
-  metaDescription: 'What actually happens during a traditional Marrakech hammam and massage? Real ritual steps, what past visitors say, couples options, and honest prices — a practical guide, not a brochure.',
+  metaTitle: 'Hammam and Massage in Marrakech 2027: What to Expect',
+  metaDescription: 'What really happens in a Marrakech hammam and massage: the ritual step by step, what visitors say, couples options and honest prices.',
   title: 'Hammam & Massage Marrakech 2027: What to Really Expect',
   description: 'Quick answer: a traditional Marrakech hammam session typically runs 3 hours door-to-door and combines a black soap (savon beldi) application, a full-body exfoliation with a kessa glove, a rhassoul clay treatment, and a 45-minute relaxation massage, usually finished with mint tea. Hotel pickup is commonly included. Prices for a well-reviewed traditional package typically run from around 25-50€ per person, with private and couples options costing more. This guide walks through what actually happens step by step, what past visitors consistently mention, and how to choose between solo, couples, and private sessions.',
   keyword: 'hammam marrakech',
@@ -121,8 +121,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Hammam & Massage Marrakech 2027 : À Quoi S\'attendre Vraiment (Traditionnel & Couples)',
-  metaDescription: 'Que se passe-t-il vraiment lors d\'un hammam et massage traditionnel à Marrakech ? Vraies étapes du rituel, ce que disent les visiteurs précédents, options couples, et prix honnêtes.',
+  metaTitle: 'Hammam et massage à Marrakech 2027 : à quoi s’attendre',
+  metaDescription: 'Hammam et massage à Marrakech : les vraies étapes du rituel, l’avis des visiteurs, les options en couple et des prix honnêtes.',
   title: 'Hammam & Massage Marrakech 2027 : À Quoi S\'attendre Vraiment',
   description: 'Réponse rapide : une séance de hammam traditionnel à Marrakech dure généralement 3 heures porte-à-porte et combine une application de savon noir (savon beldi), une exfoliation complète au gant de kessa, un soin à l\'argile rhassoul, et un massage relaxant de 45 minutes, terminé par un thé à la menthe. La prise en charge à l\'hôtel est généralement incluse. Les prix pour un forfait traditionnel bien noté tournent généralement autour de 25-50€ par personne.',
   keyword: 'hammam marrakech',

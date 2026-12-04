@@ -9,8 +9,8 @@ const COVER = pex(33952952);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Business Travel Casablanca 2027: Corporate Car Rental, Hotels & Meeting Logistics',
-  metaDescription: 'Complete business travel guide to Casablanca 2027: executive car rental with driver option, corporate invoicing, business hotels near the financial district, and airport transfer logistics for professionals.',
+  metaTitle: 'Business Travel in Casablanca 2027: Cars and Hotels',
+  metaDescription: 'Business travel in Casablanca 2027: executive car rental with a driver option, company invoicing, business hotels and airport transfers.',
   title: 'Business Travel Casablanca 2027: Corporate Car Rental, Business Hotels & Meeting Logistics',
   description: 'Quick answer: Casablanca is Morocco\'s business capital and financial hub, and executives flying in for meetings, conferences, or client visits need reliable transport, a professional image, and zero logistics stress. This guide covers corporate car rental options (self-drive or with driver), business hotel districts, airport-to-meeting timing, and what our team can arrange for your Casablanca business trip — all in one place.',
   keyword: 'business travel casablanca',
@@ -139,8 +139,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Voyage d\'Affaires Casablanca 2027 : Location Voiture Executive, Hôtels et Logistique',
-  metaDescription: 'Guide complet voyage d\'affaires à Casablanca 2027 : location voiture executive avec option chauffeur, facturation entreprise, hôtels d\'affaires près du quartier financier, et logistique transfert aéroport.',
+  metaTitle: 'Voyage d’affaires à Casablanca 2027 : voiture, hôtels',
+  metaDescription: 'Voyage d’affaires à Casablanca 2027 : voiture executive avec chauffeur en option, facturation entreprise, hôtels d’affaires et transferts.',
   title: 'Voyage d\'Affaires Casablanca 2027 : Location Voiture Executive, Hôtels et Logistique',
   description: 'Réponse rapide : Casablanca est la capitale économique et financière du Maroc, et les cadres arrivant pour des réunions, conférences ou visites clients ont besoin d\'un transport fiable, d\'une image professionnelle et d\'une logistique sans stress. Ce guide couvre les options de location voiture entreprise (autoconduite ou avec chauffeur), les quartiers d\'hôtels d\'affaires, le timing aéroport-réunion, et ce que notre équipe peut organiser pour votre voyage d\'affaires à Casablanca.',
   keyword: 'voyage affaires casablanca',
@@ -244,7 +244,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'السفر التجاري بالدار البيضاء 2027: تأجير سيارات تنفيذية، فنادق ولوجستيات',
+  metaTitle: 'سفر الأعمال في الدار البيضاء 2027: سيارات وفنادق',
   metaDescription: 'دليل شامل للسفر التجاري بالدار البيضاء 2027: تأجير سيارات تنفيذية مع خيار سائق، فوترة الشركات، فنادق أعمال قرب الحي المالي، ولوجستيات نقل المطار للمهنيين.',
   title: 'السفر التجاري بالدار البيضاء 2027: تأجير سيارات تنفيذية، فنادق أعمال ولوجستيات الاجتماعات',
   description: 'إجابة سريعة: الدار البيضاء عاصمة المغرب الاقتصادية والمالية، والمدراء التنفيذيون القادمون للاجتماعات أو المؤتمرات أو زيارات العملاء يحتاجون نقلاً موثوقاً وصورة مهنية ولوجستيات بلا ضغط. يجمع هذا الدليل كل ما نقدمه حالياً للمسافرين التجاريين — تأجير سيارات، توقيت نقل المطار، وإرشادات فنادق الأعمال.',

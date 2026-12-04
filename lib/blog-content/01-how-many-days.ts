@@ -155,7 +155,7 @@ const FR: BlogPost = {
   lang: 'fr',
   metaTitle: 'Combien de jours prévoir au Maroc ? Guide 2027',
   metaDescription:
-    'Combien de jours prévoir au Maroc en 2027 ? Séjours de 5, 7, 10 et 14 jours comparés, budgets réels, itinéraires conseillés et meilleurs aéroports, dont Rabat-Salé.',
+    'Combien de jours prévoir au Maroc en 2027 ? Séjours de 5, 7, 10 et 14 jours comparés, budgets réels et itinéraires conseillés.',
   title: 'Combien de jours prévoir au Maroc ? La vraie réponse 2027 pour 5, 7, 10 et 14 jours',
   description:
     'Notre comparatif honnête des séjours de 5, 7, 10 et 14 jours au Maroc — itinéraires, budgets réels par personne et conseils pratiques pour un premier voyage depuis la France, la Belgique ou la Suisse.',

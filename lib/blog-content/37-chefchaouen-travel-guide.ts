@@ -9,8 +9,8 @@ const COVER = pex(9422948);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Chefchaouen Travel Guide 2027 — The Blue City: 50 Things You Need to Know',
-  metaDescription: 'Complete Chefchaouen travel guide 2027: why it\'s blue, best photo spots, Spanish Mosque, Akchour waterfalls, where to stay, what to eat, how to get there by car from Casablanca, Fes & Tangier.',
+  metaTitle: 'Chefchaouen Travel Guide 2027: The Blue City',
+  metaDescription: 'Chefchaouen travel guide 2027: why it’s blue, photo spots, the Spanish Mosque, Akchour waterfalls, where to stay and how to get there by car.',
   title: 'Chefchaouen Travel Guide 2027: 50 Things to Know About Morocco\'s Blue City (By Locals)',
   description: 'Everything about Chefchaouen written by people who\'ve driven there hundreds of times — why the city is really blue, the photo spots nobody shows you, where to stay inside the medina, Akchour waterfalls, the best food, and how to combine it with Fes or Tangier on a road trip.',
   keyword: 'chefchaouen travel guide',
@@ -269,8 +269,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Chefchaouen 2027 — La Ville Bleue : 50 Choses à Savoir',
-  metaDescription: 'Guide complet Chefchaouen 2027 : pourquoi c\'est bleu, meilleurs spots photos, Mosquée Espagnole, cascades d\'Akchour, où dormir, quoi manger, comment y aller depuis Casablanca, Fès et Tanger.',
+  metaTitle: 'Guide Chefchaouen 2027 : la ville bleue',
+  metaDescription: 'Guide Chefchaouen 2027 : pourquoi elle est bleue, spots photo, Mosquée espagnole, cascades d’Akchour, où dormir et comment y aller.',
   title: 'Guide Voyage Chefchaouen 2027 : 50 Choses à Savoir sur la Ville Bleue du Maroc (Par des Locaux)',
   description: 'Tout sur Chefchaouen écrit par des gens qui y ont conduit des centaines de fois — pourquoi la ville est vraiment bleue, les spots photos que personne ne montre, où dormir dans la médina, les cascades d\'Akchour, la meilleure nourriture, et comment la combiner avec Fès ou Tanger en road trip.',
   keyword: 'guide voyage chefchaouen',

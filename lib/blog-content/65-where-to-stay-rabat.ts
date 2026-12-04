@@ -9,8 +9,8 @@ const COVER = pex(30532058);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Where to Stay in Rabat 2027: Best Hotels (Sofitel, Fairmont, Onomo & More)',
-  metaDescription: 'Complete guide to the best hotels in Rabat 2027: Sofitel Jardin des Roses, Fairmont La Marina, ONOMO Terminus, Conrad Rabat Arzana and more. Real prices from $33-378/night, ratings, and which area to pick.',
+  metaTitle: 'Where to Stay in Rabat 2027: Best Hotels',
+  metaDescription: 'The best hotels in Rabat 2027: Sofitel Jardin des Roses, Fairmont La Marina, ONOMO and more. Prices from $33 to $378 a night and where to stay.',
   title: 'Where to Stay in Rabat 2027: Best Hotels Compared',
   description: 'Quick answer: Rabat has around 1,387 hotels ranging from budget business properties in the Ville Nouvelle to beachfront luxury resorts in Harhoura. This guide compares top-rated options — Sofitel Rabat Jardin des Roses, Fairmont La Marina Rabat Sale, ONOMO Hotel Rabat Terminus, Conrad Rabat Arzana and more — with real 2027 prices and honest notes on each.',
   keyword: 'where to stay rabat',
@@ -137,8 +137,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Où Dormir à Rabat 2027 : Meilleurs Hôtels (Sofitel, Fairmont, Onomo et Plus)',
-  metaDescription: 'Guide complet des meilleurs hôtels à Rabat 2027 : Sofitel Jardin des Roses, Fairmont La Marina, ONOMO Terminus, Conrad Rabat Arzana et plus. Vrais prix dès 33-378$/nuit, notes, et quel quartier choisir.',
+  metaTitle: 'Où dormir à Rabat 2027 : meilleurs hôtels',
+  metaDescription: 'Meilleurs hôtels de Rabat 2027 : Sofitel Jardin des Roses, Fairmont La Marina, ONOMO et plus. De 33 à 378 $ la nuit, et quel quartier choisir.',
   title: 'Où Dormir à Rabat 2027 : Meilleurs Hôtels Comparés',
   description: 'Réponse rapide : Rabat compte environ 1 387 hôtels allant de propriétés économiques dans la Ville Nouvelle à des resorts de luxe en bord de mer à Harhoura. Ce guide compare les options les mieux notées avec vrais prix 2027.',
   keyword: 'où dormir rabat',
@@ -247,7 +247,7 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أين تقيم بالرباط 2027: أفضل الفنادق (سوفيتيل، فيرمونت، أونومو والمزيد)',
+  metaTitle: 'أين تقيم في الرباط 2027: أفضل الفنادق',
   metaDescription: 'دليل شامل لأفضل الفنادق بالرباط 2027: سوفيتيل جاردان دي روز، فيرمونت لا مارينا، أونومو ترمينوس، كونراد الرباط أرزانة والمزيد. أسعار حقيقية، تقييمات.',
   title: 'أين تقيم بالرباط 2027: أفضل الفنادق مقارنة',
   description: 'إجابة سريعة: تضم الرباط حوالي 1,387 فندقاً من عقارات اقتصادية بالمدينة الجديدة لمنتجعات فاخرة بحرية بحرحورة. فيرمونت لا مارينا الرباط سلا يحقق باستمرار أقوى تقييمات الضيوف (8.9-9.4/10).',

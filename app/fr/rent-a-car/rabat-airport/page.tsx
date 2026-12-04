@@ -3,9 +3,9 @@ import { RabatAirportView, RABAT_AIRPORT_PATH, RBA_GEO } from '@/components/view
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildMetadata({
-  title: "Location Voiture Aéroport Rabat-Salé (RBA) dès 250 MAD — MoroccoForYou Cars",
+  title: "Location voiture aéroport Rabat-Salé dès 250 MAD",
   description:
-    "Location voiture aéroport Rabat-Salé (RBA) dès 250 MAD/jour (environ 23 €). Remise aux arrivées, kilométrage illimité, annulation gratuite 48 h. Réservation WhatsApp.",
+    "Location voiture aéroport Rabat-Salé (RBA) dès 250 MAD/jour. Remise aux arrivées, kilométrage illimité, annulation gratuite 48 h.",
   path: RABAT_AIRPORT_PATH,
   locale: 'fr',
   geo: { ...RBA_GEO, placename: 'Rabat-Salé' },

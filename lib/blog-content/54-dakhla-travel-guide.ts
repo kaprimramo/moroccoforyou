@@ -9,8 +9,8 @@ const COVER = pex(30143183);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Dakhla Travel Guide 2027 — Kitesurfing Paradise, White Dune & Real Prices',
-  metaDescription: 'Complete Dakhla travel guide 2027: kitesurf lagoon spots (PK25, White Dune, Dragon Island), IKO schools, flight times, real prices, and honest advice on whether Dakhla is worth it if you do not kitesurf.',
+  metaTitle: 'Dakhla Travel Guide 2027: Kitesurfing and Prices',
+  metaDescription: 'Dakhla travel guide 2027: kitesurf spots (PK25, White Dune, Dragon Island), schools, flights, real prices, and whether it’s worth it without kiting.',
   title: 'Dakhla Travel Guide 2027: Morocco\'s Kitesurfing Paradise on the Edge of the Sahara',
   description: 'Quick answer: Dakhla is a 40km desert peninsula 1,500 km south of Casablanca where a 25km flat-water lagoon meets the Atlantic, making it one of the world\'s top 3 kitesurf and wing-foil destinations with 300+ wind days a year. This guide covers real 2027 prices, the best lagoon spots (PK25 speed spot, White Dune, Dragon Island), flight options, and an honest answer on whether it\'s worth visiting if you don\'t kitesurf.',
   keyword: 'dakhla travel guide',
@@ -217,8 +217,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Dakhla 2027 — Paradis du Kitesurf, Dune Blanche et Vrais Prix',
-  metaDescription: 'Guide complet Dakhla 2027 : spots kitesurf du lagon (PK25, Dune Blanche, Île du Dragon), écoles IKO, vols, vrais prix, et réponse honnête si Dakhla vaut le détour sans kitesurf.',
+  metaTitle: 'Guide Dakhla 2027 : kitesurf, dune blanche, prix',
+  metaDescription: 'Guide Dakhla 2027 : spots de kitesurf (PK25, Dune blanche, île du Dragon), écoles, vols, vrais prix, et si ça vaut le détour sans kite.',
   title: 'Guide Voyage Dakhla 2027 : Le Paradis du Kitesurf Marocain aux Portes du Sahara',
   description: 'Réponse rapide : Dakhla est une péninsule désertique de 40km à 1 500 km au sud de Casablanca où un lagon d\'eau plate de 25km rencontre l\'Atlantique, en faisant l\'une des 3 meilleures destinations kitesurf/wing-foil au monde avec plus de 300 jours de vent par an.',
   keyword: 'guide voyage dakhla',
@@ -385,8 +385,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر للداخلة 2027 — جنة ركوب الأمواج الشراعية والكثيب الأبيض وأسعار حقيقية',
-  metaDescription: 'دليل شامل للداخلة 2027: مواقع ركوب الأمواج بالبحيرة (PK25، الكثيب الأبيض، جزيرة التنين)، مدارس IKO، الرحلات، أسعار حقيقية، وإجابة صادقة هل تستحق الداخلة الزيارة بلا ركوب أمواج.',
+  metaTitle: 'دليل السفر للداخلة 2027: الكايت سيرف والأسعار',
+  metaDescription: 'دليل الداخلة 2027: مواقع الكايت سيرف (PK25، الكثيب الأبيض، جزيرة التنين)، المدارس، الرحلات والأسعار الحقيقية.',
   title: 'دليل السفر للداخلة 2027: جنة ركوب الأمواج الشراعية المغربية على أبواب الصحراء',
   description: 'إجابة سريعة: الداخلة شبه جزيرة صحراوية بطول 40 كم على بعد 1,500 كم جنوب الدار البيضاء، حيث تلتقي بحيرة مسطحة بطول 25 كم بالأطلسي، مما يجعلها من أفضل 3 وجهات ركوب أمواج شراعية بالعالم بأكثر من 300 يوم ريح سنوياً.',
   keyword: 'دليل السفر للداخلة',

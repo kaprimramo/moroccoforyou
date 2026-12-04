@@ -47,7 +47,10 @@ export function buildMetadata({
 
   // Titles that already carry the brand would otherwise get the layout's
   // "%s · MoroccoForYou" template appended a second time.
-  const pageTitle: Metadata['title'] = title.includes(SITE_NAME) ? { absolute: title } : title;
+  // Long titles drop the brand so Google can show the whole title (about 60
+  // characters fit in a result).
+  const pageTitle: Metadata['title'] =
+    title.includes(SITE_NAME) || title.length > 48 ? { absolute: title } : title;
 
   return {
     title: pageTitle,
@@ -268,4 +271,20 @@ export function organizationJsonLd() {
     ],
     sameAs: [],
   };
+}
+
+/** Shortens text for a meta description: whole sentences when they fit,
+ * otherwise cut at a word with an ellipsis. */
+export function clipMeta(text: string, max = 155): string {
+  const t = text.replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const sentences = t.match(/[^.!?؟]+[.!?؟]+/g) ?? [];
+  let out = '';
+  for (const s of sentences) {
+    if ((out + s).trim().length > max) break;
+    out += s;
+  }
+  if (out.trim().length >= max * 0.6) return out.trim();
+  const cut = t.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:—–-]\s*$/, '') + '…';
 }

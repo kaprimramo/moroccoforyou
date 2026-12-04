@@ -10,7 +10,7 @@ const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
   metaTitle: 'How to Plan a Morocco Trip with AI — Complete 2027 Guide',
-  metaDescription: 'Plan your perfect Morocco trip with AI in 2027: best prompts for ChatGPT & Claude, itinerary templates, budget calculators, and what AI gets wrong about Morocco.',
+  metaDescription: 'Plan a Morocco trip with AI in 2027: best prompts for ChatGPT and Claude, itinerary templates, budgets, and what AI gets wrong.',
   title: 'How to Plan a Morocco Trip with AI: The Complete 2027 Guide',
   description: 'AI trip planning has changed Morocco travel forever — but only if you know how to use it correctly. This guide gives you the exact prompts, templates, and local knowledge to get a Morocco itinerary that actually works.',
   keyword: 'how to plan a morocco trip with ai',

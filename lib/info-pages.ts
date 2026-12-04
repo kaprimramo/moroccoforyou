@@ -32,7 +32,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Locale, InfoPage>> = {
     en: {
       metaTitle: 'About MoroccoForYou — Car Rental at Rabat & Casablanca Airports',
       metaDescription:
-        'Who runs MoroccoForYou: a Morocco-based car rental and travel service with its base in Casablanca, delivering cars to Rabat-Salé (RBA) and Casablanca (CMN) airports.',
+        'Who runs MoroccoForYou: car rental and travel in Morocco, with cars delivered at Rabat-Salé (RBA) and Casablanca (CMN) airports.',
       eyebrow: 'About us',
       title: 'About MoroccoForYou',
       intro:
@@ -68,9 +68,9 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Locale, InfoPage>> = {
       updatedLabel: 'Last updated',
     },
     fr: {
-      metaTitle: 'À propos de MoroccoForYou — Location aux aéroports de Rabat et Casablanca',
+      metaTitle: 'À propos de MoroccoForYou',
       metaDescription:
-        'Qui est derrière MoroccoForYou : un service de location de voiture et de voyage basé à Casablanca, avec livraison aux aéroports Rabat-Salé (RBA) et Casablanca (CMN).',
+        'Qui est derrière MoroccoForYou : location de voiture et voyages, avec livraison aux aéroports de Rabat-Salé (RBA) et Casablanca (CMN).',
       eyebrow: 'À propos',
       title: 'À propos de MoroccoForYou',
       intro:
@@ -106,7 +106,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Locale, InfoPage>> = {
       updatedLabel: 'Dernière mise à jour',
     },
     ar: {
-      metaTitle: 'من نحن — MoroccoForYou لتأجير السيارات في مطاري الرباط والدار البيضاء',
+      metaTitle: 'من نحن: MoroccoForYou',
       metaDescription:
         'من يقف وراء MoroccoForYou: خدمة مغربية لتأجير السيارات والسفر مقرها الدار البيضاء، مع توصيل السيارات إلى مطار الرباط-سلا (RBA) ومطار الدار البيضاء (CMN).',
       eyebrow: 'من نحن',
@@ -148,7 +148,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Locale, InfoPage>> = {
     en: {
       metaTitle: 'Contact MoroccoForYou — WhatsApp +212 634 276 534',
       metaDescription:
-        'Contact MoroccoForYou for car rental at Rabat-Salé (RBA) or Casablanca (CMN) airport: WhatsApp +212 634 276 534 or hello@moroccoforyou.com. English, French, Arabic.',
+        'Contact MoroccoForYou for car rental at Rabat-Salé or Casablanca airport: WhatsApp +212 634 276 534 or hello@moroccoforyou.com.',
       eyebrow: 'Contact',
       title: 'Contact us',
       intro:
@@ -243,7 +243,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Locale, InfoPage>> = {
     en: {
       metaTitle: 'Privacy Policy — MoroccoForYou',
       metaDescription:
-        'How MoroccoForYou handles your data: WhatsApp bookings, Google Analytics, the AI trip planner (OpenAI) and third-party widgets, and how to ask for access or deletion.',
+        'How MoroccoForYou handles your data: WhatsApp, Google Analytics, the AI trip planner and third-party widgets, and how to ask for deletion.',
       eyebrow: 'Privacy',
       title: 'Privacy policy',
       intro:
@@ -285,7 +285,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Locale, InfoPage>> = {
     fr: {
       metaTitle: 'Politique de confidentialité — MoroccoForYou',
       metaDescription:
-        'Comment MoroccoForYou traite vos données : réservations WhatsApp, Google Analytics, planificateur IA (OpenAI), widgets tiers, et comment demander l’accès ou la suppression.',
+        'Comment MoroccoForYou traite vos données : WhatsApp, Google Analytics, planificateur IA, widgets tiers, et comment demander leur suppression.',
       eyebrow: 'Confidentialité',
       title: 'Politique de confidentialité',
       intro:

@@ -739,7 +739,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Morocco Road Trip Guide 2027: 4 Classic Routes, Real Driving Times, Tolls and Driving Rules',
     metaTitle: 'Morocco Road Trip 2027: Routes, Driving Times, Costs',
     metaDescription:
-      'Plan a Morocco road trip in 2027: 4 classic routes, honest driving times, fuel at about 13–15 MAD a litre, real ADM tolls, speed limits and the right car to rent.',
+      'Plan a Morocco road trip in 2027: 4 classic routes, honest driving times, fuel at 13–15 MAD a litre, tolls, speed limits and the right car.',
     description:
       'Quick answer: Morocco is easy to road-trip on paved roads and modern motorways. Pick one of four classic routes, count on 80 km/h average on motorways and 40 km/h in the mountains, budget about 13–15 MAD per litre of fuel, and never drink before driving.',
     keyword: 'morocco road trip guide',
@@ -850,7 +850,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'The 12 Best Riads in Marrakech for 2027, From €40 Guesthouses to Palace Riads',
     metaTitle: '12 Best Riads in Marrakech 2027: Budget to Luxury',
     metaDescription:
-      'The 12 best riads in Marrakech for 2027, from €40 medina guesthouses to the Royal Mansour: prices, which gate to use, what breakfast includes and red flags to avoid.',
+      'The 12 best riads in Marrakech for 2027, from €40 guesthouses to the Royal Mansour: prices, which gate to use and red flags to avoid.',
     description:
       'Quick answer: the best riads in Marrakech for 2027 are Royal Mansour and El Fenn for luxury, Riad Be Marrakech and Dar Kawa in the mid-range, and Riad Anjar or Dar Anika on a budget. Mid-range riads cost about €80–€200 a night with breakfast.',
     keyword: 'best riads marrakech',
@@ -952,7 +952,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: '25 Morocco Travel Tips for 2027 That Locals Wish Every Visitor Knew',
     metaTitle: '25 Morocco Travel Tips 2027 From Locals: Money to Scams',
     metaDescription:
-      '25 Morocco travel tips for 2027 from local guides: cash and ATMs, what to wear, common scams, tipping amounts, mint tea etiquette and Ramadan 2027 (about 8 Feb–8 Mar).',
+      '25 Morocco travel tips for 2027 from locals: cash and ATMs, what to wear, scams, tipping, mint tea etiquette and Ramadan 2027 (about 8 Feb–8 Mar).',
     description:
       'Quick answer: carry small dirham notes from an airport ATM, cover shoulders and knees in medinas, ignore unofficial "guides", tip 5–10% in restaurants, accept mint tea, and remember Ramadan 2027 is expected from about 8 February to 8 March.',
     keyword: 'morocco travel tips',

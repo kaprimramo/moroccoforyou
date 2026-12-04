@@ -10,7 +10,7 @@ const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
   metaTitle: 'Car Rental Casablanca Airport for German Tourists — 2027 Guide',
-  metaDescription: 'Complete guide for German tourists renting a car at Casablanca Mohammed V Airport (CMN) in 2027. Prices in MAD and EUR, documents, routes and tips — also in Deutsch.',
+  metaDescription: 'Guide for German tourists renting a car at Casablanca airport (CMN) in 2027: prices in MAD and EUR, documents, routes and tips.',
   title: 'Car Rental at Casablanca Airport (CMN) for German Tourists: Complete 2027 Guide',
   description: 'Everything German tourists need to know about renting a car at Casablanca Mohammed V Airport (CMN) — documents accepted from Germany, prices in EUR, best routes for German travelers, and answers to the most common German tourist questions about driving in Morocco.',
   keyword: 'car rental casablanca airport german tourists',

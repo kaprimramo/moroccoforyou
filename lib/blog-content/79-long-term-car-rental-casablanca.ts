@@ -10,8 +10,8 @@ const GBP_LINK = 'https://maps.google.com/?cid=16031291127683061233';
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: `Long-Term Car Rental in Casablanca 2027: Monthly Prices, Contracts & What to Check`,
-  metaDescription: `A practical guide to renting a car in Casablanca for a month or longer: real 2027 price ranges, how monthly rental differs from LLD leasing, what to check in the contract, and what expats and business travelers should know.`,
+  metaTitle: `Long-Term Car Rental Casablanca 2027: Monthly Prices`,
+  metaDescription: `Renting a car in Casablanca for a month or more: real 2027 prices, monthly rental vs LLD leasing, and what to check in the contract.`,
   title: `Long-Term Car Rental in Casablanca 2027: Monthly Prices, Contracts & What to Check`,
   description: `Quick answer: renting a car in Casablanca for a month or more usually costs noticeably less per day than a short rental. Published monthly rates from Casablanca providers start around 6,500 MAD per month for economy cars, around 9,900 MAD for SUVs and around 15,000 MAD for luxury models, and many agencies negotiate further on longer terms. Monthly rental is not the same thing as LLD (long-term leasing), which is a multi-year financed contract. This guide explains both, shows real price benchmarks, and lists exactly what to check in a monthly contract: mileage, insurance, maintenance, replacement vehicle and deposit.`,
   keyword: `long term car rental casablanca`,
@@ -182,8 +182,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: `Location Voiture Longue Durée Casablanca 2027 : Prix Mensuels, Contrats et Points à Vérifier`,
-  metaDescription: `Guide pratique pour louer une voiture à Casablanca pour un mois ou plus : vrais prix 2027, différence entre location au mois et LLD, points à vérifier dans le contrat, et conseils pour expatriés et professionnels.`,
+  metaTitle: `Location longue durée Casablanca 2027 : prix au mois`,
+  metaDescription: `Louer une voiture à Casablanca pour un mois ou plus : vrais prix 2027, location au mois ou LLD, et points à vérifier dans le contrat.`,
   title: `Location Voiture Longue Durée Casablanca 2027 : Prix Mensuels, Contrats et Points à Vérifier`,
   description: `Réponse rapide : louer une voiture à Casablanca pour un mois ou plus coûte généralement nettement moins cher par jour qu'une location courte. Les tarifs mensuels publiés par les loueurs de la ville démarrent autour de 6 500 MAD par mois pour une voiture économique, environ 9 900 MAD pour un SUV et environ 15 000 MAD pour un modèle de luxe, avec souvent des remises supplémentaires sur les longues durées. La location au mois n'est pas une LLD (location longue durée avec financement sur plusieurs années). Ce guide explique la différence, donne de vrais repères de prix et liste ce qu'il faut vérifier dans un contrat mensuel : kilométrage, assurance, entretien, véhicule de remplacement et caution.`,
   keyword: `location voiture longue durée casablanca`,
@@ -322,8 +322,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: `تأجير سيارة طويل الأمد بالدار البيضاء 2027: أسعار شهرية وعقود وما يجب التحقق منه`,
-  metaDescription: `دليل عملي لاستئجار سيارة بالدار البيضاء لشهر أو أكثر: أسعار حقيقية 2027، الفرق بين الإيجار الشهري وعقد LLD، وما يجب التحقق منه في العقد للمقيمين الأجانب ورجال الأعمال.`,
+  metaTitle: `تأجير سيارة طويل الأمد في الدار البيضاء 2027`,
+  metaDescription: `استئجار سيارة في الدار البيضاء لشهر أو أكثر: أسعار 2027، الفرق بين الإيجار الشهري وLLD، وما يجب التحقق منه في العقد.`,
   title: `تأجير سيارة طويل الأمد بالدار البيضاء 2027: أسعار شهرية وعقود وما يجب التحقق منه`,
   description: `إجابة سريعة: استئجار سيارة بالدار البيضاء لشهر أو أكثر يكلف عادةً أقل بكثير في اليوم من الإيجار القصير. تبدأ الأسعار الشهرية المعلنة لدى مزودي المدينة من حوالي 6,500 درهم شهرياً للسيارات الاقتصادية، وحوالي 9,900 درهم للدفع الرباعي، وحوالي 15,000 درهم للموديلات الفاخرة، وغالباً ما تتوفر تخفيضات إضافية للمدد الأطول. الإيجار الشهري ليس هو LLD، وهو عقد تأجير تمويلي لعدة سنوات. يشرح هذا الدليل الفرق ويعطي مؤشرات أسعار حقيقية ويسرد ما يجب التحقق منه في العقد الشهري.`,
   keyword: `تأجير سيارة طويل الأمد الدار البيضاء`,

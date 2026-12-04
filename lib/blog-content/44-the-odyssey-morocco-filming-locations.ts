@@ -11,8 +11,8 @@ const GYG_LINK = 'https://www.getyourguide.com/marrakesh-l208/at-ben-haddou-ouar
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'The Odyssey (2026) Filming Locations in Morocco — Aït Benhaddou, Essaouira & More',
-  metaDescription: 'Where was The Odyssey filmed in Morocco? Complete guide to Christopher Nolan\'s locations — Aït Benhaddou as Troy, Essaouira\'s Trojan Horse beach, Ouarzazate\'s Atlas Studios, Marrakech and Dakhla, with maps and how to visit each one.',
+  metaTitle: 'The Odyssey (2026) Filming Locations in Morocco',
+  metaDescription: 'Where was The Odyssey filmed in Morocco? Aït Benhaddou, Essaouira, Ouarzazate’s studios, Marrakech and Dakhla, and how to visit each.',
   title: 'The Odyssey (2026) Filming Locations in Morocco: Where to Find Troy, the Trojan Horse Beach & More',
   description: 'Christopher Nolan\'s The Odyssey became his biggest global opening ever — and much of it was filmed in Morocco. This guide covers every confirmed Moroccan location: Aït Benhaddou as the burning city of Troy, Essaouira\'s Atlantic beaches for the Trojan Horse discovery, Ouarzazate\'s Atlas Studios as production base, Marrakech for palace interiors, and Dakhla\'s White Dune as Ogygia — with maps, real distances, and how our team can build a private road trip around them.',
   keyword: 'the odyssey filming locations morocco',
@@ -190,8 +190,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Lieux de Tournage de l\'Odyssée (2026) au Maroc — Aït Benhaddou, Essaouira et Plus',
-  metaDescription: 'Où a été tournée L\'Odyssée au Maroc ? Guide complet des lieux de Christopher Nolan — Aït Benhaddou en Troie, la plage du Cheval de Troie à Essaouira, les studios Atlas à Ouarzazate, Marrakech et Dakhla, avec cartes et comment visiter chaque site.',
+  metaTitle: 'L’Odyssée (2026) : lieux de tournage au Maroc',
+  metaDescription: 'Où a été tournée L’Odyssée au Maroc ? Aït Benhaddou, Essaouira, les studios de Ouarzazate, Marrakech et Dakhla, et comment les visiter.',
   title: 'Lieux de Tournage de L\'Odyssée (2026) au Maroc : Où Trouver Troie, la Plage du Cheval de Troie et Plus',
   description: 'L\'Odyssée de Christopher Nolan a connu le plus grand démarrage mondial de sa carrière — et une grande partie a été tournée au Maroc. Ce guide couvre chaque lieu marocain confirmé : Aït Benhaddou comme cité en flammes de Troie, les plages atlantiques d\'Essaouira pour la découverte du Cheval de Troie, les studios Atlas d\'Ouarzazate comme base de production, Marrakech pour les intérieurs de palais, et la Dune Blanche de Dakhla comme Ogygie.',
   keyword: 'lieux tournage odyssée maroc',
@@ -339,8 +339,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'أماكن تصوير فيلم الأوديسة (2026) في المغرب — آيت بن حدو، الصويرة والمزيد',
-  metaDescription: 'أين صُوِّر فيلم الأوديسة في المغرب؟ دليل شامل لمواقع كريستوفر نولان — آيت بن حدو كطروادة، شاطئ حصان طروادة في الصويرة، أستوديوهات أطلس في ورززات، مراكش والداخلة، مع خرائط وكيفية زيارة كل موقع.',
+  metaTitle: 'أماكن تصوير فيلم الأوديسة (2026) في المغرب',
+  metaDescription: 'أين صُوِّر فيلم الأوديسة في المغرب؟ آيت بن حدو والصويرة واستوديوهات ورزازات ومراكش والداخلة، وكيف تزور كل موقع.',
   title: 'أماكن تصوير الأوديسة (2026) في المغرب: أين تجد طروادة وشاطئ الحصان الخشبي والمزيد',
   description: 'حقق فيلم الأوديسة لكريستوفر نولان أكبر افتتاح عالمي في مسيرته — وصُوِّر جزء كبير منه في المغرب. يغطي هذا الدليل كل موقع مغربي مؤكد.',
   keyword: 'أماكن تصوير الأوديسة المغرب',

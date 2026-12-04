@@ -9,8 +9,8 @@ const COVER = pex(37818892);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Ouarzazate Travel Guide 2027 — Hollywood of Africa & Sahara Gateway, Real Prices',
-  metaDescription: 'Complete Ouarzazate travel guide 2027: Atlas Studios film tours, Ait Benhaddou UNESCO kasbah, Taourirt Kasbah, Draa Valley, camel treks to the Sahara, Tizi n\'Tichka pass driving, and real prices for tours, guides and 4x4 excursions.',
+  metaTitle: 'Ouarzazate Travel Guide 2027: Studios and Desert',
+  metaDescription: 'Ouarzazate travel guide 2027: Atlas Studios, Ait Benhaddou, Taourirt Kasbah, Draa Valley, the Tizi n’Tichka drive and real tour prices.',
   title: 'Ouarzazate Travel Guide 2027: Hollywood of Africa, Gateway to the Sahara',
   description: 'Quick answer: Ouarzazate is Morocco\'s film capital and the last major town before the Sahara — home to Atlas Studios (the world\'s largest outdoor film complex), the UNESCO-listed Ait Benhaddou kasbah 32km away, and the starting point for the classic Draa Valley route toward Merzouga. This guide covers real prices for studio tours, camel treks, private guides, and the exact driving logistics from Marrakech over the dramatic Tizi n\'Tichka pass — written by a Casablanca-based team that routes clients through here on every Sahara trip.',
   keyword: 'ouarzazate travel guide',
@@ -234,8 +234,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Ouarzazate 2027 — Hollywood d\'Afrique et Porte du Sahara, Vrais Prix',
-  metaDescription: 'Guide complet Ouarzazate 2027 : visites Atlas Studios, kasbah UNESCO Ait Benhaddou, Kasbah Taourirt, vallée du Draa, treks chameau vers le Sahara, col Tizi n\'Tichka, et vrais prix pour tours, guides et excursions 4x4.',
+  metaTitle: 'Guide Ouarzazate 2027 : studios et porte du Sahara',
+  metaDescription: 'Guide Ouarzazate 2027 : studios Atlas, Aït Benhaddou, kasbah Taourirt, vallée du Drâa, col du Tichka et vrais prix des excursions.',
   title: 'Guide Voyage Ouarzazate 2027 : Hollywood d\'Afrique, Porte du Sahara',
   description: 'Réponse rapide : Ouarzazate est la capitale du cinéma marocain et la dernière grande ville avant le Sahara — abritant les Studios Atlas (le plus grand complexe de studios de cinéma en extérieur au monde), la kasbah Ait Benhaddou classée UNESCO à 32km, et le point de départ de la route classique de la vallée du Draa vers Merzouga.',
   keyword: 'guide voyage ouarzazate',
@@ -423,8 +423,8 @@ const FR: BlogPost = {
 const AR: BlogPost = {
   slug: SLUG_AR,
   lang: 'ar',
-  metaTitle: 'دليل السفر لورززات 2027 — هوليوود أفريقيا وبوابة الصحراء، أسعار حقيقية',
-  metaDescription: 'دليل شامل لورززات 2027: جولات أستوديوهات أطلس، قصبة آيت بن حدو يونسكو، قصبة تاوريرت، وادي درعة، رحلات جمال للصحراء، ممر تيزي نتيشكا، وأسعار حقيقية للجولات والمرشدين ورحلات 4x4.',
+  metaTitle: 'دليل السفر لورزازات 2027: الاستوديوهات والصحراء',
+  metaDescription: 'دليل ورزازات 2027: استوديوهات أطلس، آيت بن حدو، قصبة تاوريرت، وادي درعة، ممر تيشكا وأسعار الجولات الحقيقية.',
   title: 'دليل السفر لورززات 2027: هوليوود أفريقيا، بوابة الصحراء',
   description: 'إجابة سريعة: ورززات هي عاصمة السينما المغربية وآخر مدينة كبرى قبل الصحراء — موطن أستوديوهات أطلس (أكبر مجمع أستوديوهات سينما خارجي في العالم)، وقصبة آيت بن حدو المدرجة يونسكو على بعد 32 كم، ونقطة انطلاق طريق وادي درعة الكلاسيكي نحو مرزوقة.',
   keyword: 'دليل السفر لورززات',

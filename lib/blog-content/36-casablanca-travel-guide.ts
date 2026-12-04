@@ -9,9 +9,9 @@ const COVER = pex(36467138);
 const EN: BlogPost = {
   slug: SLUG_EN,
   lang: 'en',
-  metaTitle: 'Casablanca Travel Guide 2027: Complete Guide to Morocco\'s Business Capital',
+  metaTitle: 'Casablanca Travel Guide 2027: What to See and Do',
   title: 'Casablanca Travel Guide 2027: Complete Guide to Morocco\'s Business Capital',
-  metaDescription: 'Everything to see in Casablanca 2027: Hassan II Mosque, the Corniche, best restaurants, and honest advice from locals. Real prices, distances, and how to get around.',
+  metaDescription: 'What to see in Casablanca in 2027: Hassan II Mosque, the Corniche, the best restaurants and honest local advice on prices and getting around.',
   description: 'The complete Casablanca travel guide written by our Casablanca-based team — not a travel blogger passing through for 48 hours. Hassan II Mosque insider tips, the neighborhoods most guides skip, honest answer to "is Casablanca worth visiting," and the car rental advice that makes every day trip actually work.',
   keyword: 'casablanca travel guide',
   coverImage: COVER,
@@ -266,8 +266,8 @@ const EN: BlogPost = {
 const FR: BlogPost = {
   slug: SLUG_FR,
   lang: 'fr',
-  metaTitle: 'Guide Voyage Casablanca 2027 — Vaut-il le Détour ? Réponse de Locaux',
-  metaDescription: 'Guide complet Casablanca 2027 : Mosquée Hassan II, Corniche, meilleurs restaurants, nightlife, excursions et location voiture. Rédigé par notre équipe casablancaise.',
+  metaTitle: 'Guide Casablanca 2027 : que voir et que faire',
+  metaDescription: 'Guide Casablanca 2027 : mosquée Hassan II, Corniche, meilleurs restaurants, sorties, excursions et location de voiture.',
   title: 'Guide Voyage Casablanca 2027 : Tout Ce Qu\'il Faut Savoir (Par des Locaux)',
   description: 'Le guide complet de Casablanca rédigé par notre équipe basée à Casablanca — pas un blogueur de passage pour 48 heures. Conseils insider sur la Mosquée Hassan II, les quartiers que la plupart des guides ignorent, réponse honnête à "Casablanca vaut-il le détour ?", et les conseils de location voiture qui rendent chaque excursion possible.',
   keyword: 'guide voyage casablanca',

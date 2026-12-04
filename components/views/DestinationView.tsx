@@ -10,7 +10,7 @@ import {
   getGallery,
   getRecommendedCarIds,
 } from '@/lib/destination-media';
-import { AIPlanner } from '@/components/AIPlanner';
+import { AIPlannerCTA } from '@/components/AIPlannerCTA';
 import { FAQ } from '@/components/FAQ';
 import { JsonLd } from '@/components/JsonLd';
 import { TrustSignals } from '@/components/TrustSignals';
@@ -242,7 +242,7 @@ export function DestinationView({ slug, locale }: { slug: string; locale: Locale
       )}
 
       <section className="mx-auto max-w-6xl px-4 py-10">
-        <AIPlanner destinationName={name} destinationSlug={d.slug} locale={locale} />
+        <AIPlannerCTA locale={locale} />
       </section>
 
       {hotels.length > 0 && (

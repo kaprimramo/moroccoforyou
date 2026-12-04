@@ -1,5 +1,4 @@
 import type { NextRequest } from 'next/server';
-import { loadPlannerConfig } from '@/lib/planner/config';
 import { getOpenAI } from '@/lib/planner/openai';
 import { cleanLine, MAX_DAYS, type TripAnswers, type TripPlan } from '@/lib/planner/trip';
 import { describeAnswers, tripSystemPrompt } from '@/lib/planner/trip-prompt';
@@ -10,6 +9,9 @@ import type { Locale } from '@/lib/i18n';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
+
+// Set OPENAI_MODEL in Vercel to try another model without a code change.
+const MODEL = process.env.OPENAI_MODEL || 'gpt-4o';
 
 const LOCALES = new Set<Locale>(['en', 'fr', 'ar']);
 const ARRIVALS = new Set(['rba', 'cmn', 'unsure']);
@@ -50,7 +52,6 @@ export async function POST(req: NextRequest) {
   }
 
   const locale: Locale = LOCALES.has(body.locale as Locale) ? (body.locale as Locale) : 'en';
-  const config = loadPlannerConfig();
 
   let userContent: string;
   if (body.plan) {
@@ -94,7 +95,7 @@ export async function POST(req: NextRequest) {
       try {
         const completion = await getOpenAI().chat.completions.create(
           {
-            model: config.model.name,
+            model: MODEL,
             temperature: 0.5,
             max_tokens: 7000,
             stream: true,

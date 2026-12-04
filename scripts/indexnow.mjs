@@ -13,17 +13,38 @@
  * ownership before accepting submitted URLs.
  */
 
+import dns from 'node:dns';
+// Some home routers (e.g. Livebox) break IPv6: try IPv4 first.
+dns.setDefaultResultOrder('ipv4first');
+
 const HOST = 'www.moroccoforyou.com';
 const KEY = '36811f9c07ed4ff1ad49d782e547ab27';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 const SITEMAP_URL = `https://${HOST}/sitemap.xml`;
 const ENDPOINT = 'https://api.indexnow.org/IndexNow';
 
-async function fetchSitemapUrls() {
-  const res = await fetch(SITEMAP_URL, { redirect: 'follow' });
-  if (!res.ok) throw new Error(`Sitemap fetch failed: HTTP ${res.status}`);
-  const xml = await res.text();
+const LOCAL_SITEMAP = '.next/server/app/sitemap.xml.body';
+
+function parseLocs(xml) {
   return Array.from(xml.matchAll(/<loc>([^<]+)<\/loc>/g)).map((m) => m[1].trim());
+}
+
+async function fetchSitemapUrls() {
+  try {
+    const res = await fetch(SITEMAP_URL, { redirect: 'follow' });
+    if (!res.ok) throw new Error(`Sitemap fetch failed: HTTP ${res.status}`);
+    return parseLocs(await res.text());
+  } catch (err) {
+    // Some networks (e.g. Livebox) cannot reach Vercel: fall back to the local build.
+    const { readFile } = await import('node:fs/promises');
+    try {
+      const xml = await readFile(LOCAL_SITEMAP, 'utf8');
+      console.log(`Live sitemap unreachable (${err.cause?.code || err.message}); using local ${LOCAL_SITEMAP}`);
+      return parseLocs(xml);
+    } catch {
+      throw err;
+    }
+  }
 }
 
 async function submitBatch(urls) {
@@ -58,6 +79,7 @@ async function submitBatch(urls) {
     }
   } catch (err) {
     console.error('IndexNow submission failed:', err.message);
+    if (err.cause) console.error('Cause:', err.cause.code || '', err.cause.message || err.cause);
     process.exit(1);
   }
 })();

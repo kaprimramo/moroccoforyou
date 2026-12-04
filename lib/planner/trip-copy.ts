@@ -23,6 +23,8 @@ export type TripCopy = {
   extraTitle: string;
   extraSub: string;
   extraPlaceholder: string;
+  otherSub: string;
+  otherPlaceholder: string;
   freeTitle: string;
   freeSub: string;
   freePlaceholder: string;
@@ -79,6 +81,7 @@ export const TRIP_COPY: Record<Locale, TripCopy> = {
         options: [
           { value: 'rba', label: 'Rabat-Salé airport (RBA)' },
           { value: 'cmn', label: 'Casablanca airport (CMN)' },
+          { value: 'other', label: 'Another city (Marrakech, Fes…)' },
           { value: 'unsure', label: 'Not sure yet' },
         ],
       },
@@ -118,6 +121,8 @@ export const TRIP_COPY: Record<Locale, TripCopy> = {
     extraTitle: 'Anything else?',
     extraSub: 'Optional: your dates, a place you must see, a special occasion…',
     extraPlaceholder: 'e.g. honeymoon in May, we must see Chefchaouen',
+    otherSub: 'Tell us where you land, and anything else that matters to you.',
+    otherPlaceholder: 'e.g. we land in Marrakech in May and want the desert',
     freeTitle: 'Tell us about your trip',
     freeSub: 'Write it like a message to a friend. We fill in the rest.',
     freePlaceholder: 'e.g. 8 days in May, a couple, we land in Rabat, we want Chefchaouen and the desert',
@@ -165,7 +170,7 @@ export const TRIP_COPY: Record<Locale, TripCopy> = {
     error: 'The planner could not answer right now. Please try again.',
     retry: 'Try again',
     disclaimer: 'Plan written by AI as a starting point. Check opening times locally. Car bookings are confirmed by our team on WhatsApp.',
-    airport: { rba: 'Rabat-Salé airport', cmn: 'Casablanca airport', unsure: 'Rabat-Salé airport' },
+    airport: { rba: 'Rabat-Salé airport', cmn: 'Casablanca airport', other: 'Rabat-Salé or Casablanca airport', unsure: 'Rabat-Salé airport' },
     waCar: (car, title, d, airport) =>
       `Hello, I'd like to book the ${car} for my trip "${title}" (${d} days, pick-up at ${airport}). My dates are: `,
     waExpert: 'Hello, here is my trip plan from MoroccoForYou. Can you help me book it?',
@@ -187,6 +192,7 @@ export const TRIP_COPY: Record<Locale, TripCopy> = {
         options: [
           { value: 'rba', label: 'Aéroport de Rabat-Salé (RBA)' },
           { value: 'cmn', label: 'Aéroport de Casablanca (CMN)' },
+          { value: 'other', label: 'Une autre ville (Marrakech, Fès…)' },
           { value: 'unsure', label: 'Je ne sais pas encore' },
         ],
       },
@@ -226,6 +232,8 @@ export const TRIP_COPY: Record<Locale, TripCopy> = {
     extraTitle: 'Autre chose ?',
     extraSub: 'Facultatif : vos dates, un lieu à ne pas manquer, une occasion spéciale…',
     extraPlaceholder: 'ex. voyage de noces en mai, on veut voir Chefchaouen',
+    otherSub: 'Dites-nous où vous atterrissez, et tout ce qui compte pour vous.',
+    otherPlaceholder: 'ex. on arrive à Marrakech en mai et on veut le désert',
     freeTitle: 'Parlez-nous de votre voyage',
     freeSub: 'Écrivez comme à un ami. Nous complétons le reste.',
     freePlaceholder: 'ex. 8 jours en mai, en couple, arrivée à Rabat, on veut Chefchaouen et le désert',
@@ -273,7 +281,7 @@ export const TRIP_COPY: Record<Locale, TripCopy> = {
     error: 'Le planificateur ne peut pas répondre pour le moment. Réessayez.',
     retry: 'Réessayer',
     disclaimer: 'Programme rédigé par une IA comme point de départ. Vérifiez les horaires sur place. Les réservations de voiture sont confirmées par notre équipe sur WhatsApp.',
-    airport: { rba: 'l’aéroport de Rabat-Salé', cmn: 'l’aéroport de Casablanca', unsure: 'l’aéroport de Rabat-Salé' },
+    airport: { rba: 'l’aéroport de Rabat-Salé', cmn: 'l’aéroport de Casablanca', other: 'l’aéroport de Rabat-Salé ou de Casablanca', unsure: 'l’aéroport de Rabat-Salé' },
     waCar: (car, title, d, airport) =>
       `Bonjour, je souhaite réserver la ${car} pour mon voyage « ${title} » (${d} jours, prise en charge à ${airport}). Mes dates sont : `,
     waExpert: 'Bonjour, voici mon programme MoroccoForYou. Pouvez-vous m’aider à le réserver ?',
@@ -295,6 +303,7 @@ export const TRIP_COPY: Record<Locale, TripCopy> = {
         options: [
           { value: 'rba', label: 'مطار الرباط سلا (RBA)' },
           { value: 'cmn', label: 'مطار الدار البيضاء (CMN)' },
+          { value: 'other', label: 'مدينة أخرى (مراكش، فاس…)' },
           { value: 'unsure', label: 'لم أقرر بعد' },
         ],
       },
@@ -334,6 +343,8 @@ export const TRIP_COPY: Record<Locale, TripCopy> = {
     extraTitle: 'شيء آخر؟',
     extraSub: 'اختياري: تواريخك، مكان لا تريد تفويته، مناسبة خاصة…',
     extraPlaceholder: 'مثلاً: شهر عسل في ماي، نريد زيارة شفشاون',
+    otherSub: 'أخبرنا أين تهبط، وأي شيء آخر يهمك.',
+    otherPlaceholder: 'مثلاً: نصل إلى مراكش في ماي ونريد الصحراء',
     freeTitle: 'حدثنا عن رحلتك',
     freeSub: 'اكتب كما تكتب لصديق، ونحن نكمل الباقي.',
     freePlaceholder: 'مثلاً: 8 أيام في ماي، زوجان، نصل إلى الرباط، نريد شفشاون والصحراء',
@@ -381,7 +392,7 @@ export const TRIP_COPY: Record<Locale, TripCopy> = {
     error: 'تعذر على المخطط الرد الآن. حاول مرة أخرى.',
     retry: 'حاول مجدداً',
     disclaimer: 'برنامج كتبه الذكاء الاصطناعي كنقطة انطلاق. تحقق من أوقات الفتح محلياً. يؤكد فريقنا حجز السيارة على واتساب.',
-    airport: { rba: 'مطار الرباط سلا', cmn: 'مطار الدار البيضاء', unsure: 'مطار الرباط سلا' },
+    airport: { rba: 'مطار الرباط سلا', cmn: 'مطار الدار البيضاء', other: 'مطار الرباط سلا أو الدار البيضاء', unsure: 'مطار الرباط سلا' },
     waCar: (car, title, d, airport) =>
       `مرحباً، أريد حجز ${car} لرحلتي "${title}" (${d} أيام، الاستلام في ${airport}). تواريخي هي: `,
     waExpert: 'مرحباً، هذا برنامج رحلتي من MoroccoForYou. هل يمكنكم مساعدتي في حجزه؟',

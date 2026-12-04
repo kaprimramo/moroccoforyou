@@ -44,7 +44,8 @@ Agadir - Essaouira: 175 km, about 3 h
 const ARRIVAL: Record<TripAnswers['arrival'], string> = {
   rba: 'Rabat-Salé airport (RBA)',
   cmn: 'Casablanca Mohammed V airport (CMN)',
-  unsure: 'not decided yet: start and end at Rabat-Salé airport (RBA), our main location, and say so in the summary',
+  other: 'another airport or city: use the one named in their own words (Marrakech, Fes, Tangier, Agadir...); if they name none, choose the city that fits their interests best and say why in the summary',
+  unsure: 'not decided yet: if their own words name a place, start there; otherwise start and end at Rabat-Salé airport (RBA), our main location, and say so in the summary',
 };
 
 const GROUP: Record<TripAnswers['group'], string> = {
@@ -71,12 +72,12 @@ const BUDGET: Record<TripAnswers['budget'], string> = {
 
 export function describeAnswers(a: TripAnswers): string {
   return [
+    a.extra ? `THE TRAVELLER WROTE (follow this first, it overrides every field below and every default): """${a.extra}"""` : '',
     `Arrival: ${ARRIVAL[a.arrival]}.`,
     `Length: ${a.days} days.`,
     `Travellers: ${GROUP[a.group]}.`,
     `Interests: ${a.interests.length ? a.interests.map((i) => INTEREST[i]).join(', ') : 'a bit of everything'}.`,
     `Budget: ${BUDGET[a.budget]}.`,
-    a.extra ? `Their own words: """${a.extra}"""` : '',
     a.free ? 'They skipped the questions: the fields above are only defaults, so follow their own words wherever they differ.' : '',
   ]
     .filter(Boolean)
@@ -90,10 +91,15 @@ export function tripSystemPrompt(locale: Locale): string {
 
 WRITE EVERYTHING IN ${LANG[locale]} (except the "gyg" field, always English). Use a warm, calm, reassuring voice: the traveller should feel looked after and safe, never scared.
 
+THEIR OWN WORDS COME FIRST
+- When the traveller wrote something (a city, an airport, dates, a month, a must-see, a pace, an occasion, people's ages, a dislike), build the trip around it, even when it contradicts the answers they tapped or the rules below. Every place they name must appear in the plan, unless it is impossible in the time; then say so kindly in the summary and offer the closest option.
+- Start meta.summary by saying in a few words how the plan follows what they asked ("As you asked: Marrakech and the desert, slow pace...").
+- Make every plan specific to this traveller: never reuse a standard Rabat, Chefchaouen, Fes loop when their answers or words point elsewhere.
+
 HOW TO PLAN
-- The car is picked up at the arrival airport on day 1 (our agent meets them at arrivals) and returned at the same airport on the last day, so the route is a loop that ends back there.
+- The car is picked up at the arrival airport on day 1 and returned there on the last day, so the route usually loops back. Our own cars are handed over at Rabat-Salé (RBA) and Casablanca (CMN) airports, where our agent meets them at arrivals. If they land somewhere else, still plan from where they land and mention once, in the summary, that our cars are picked up at Rabat or Casablanca airport.
 - At most about 5 hours of driving a day. Say clearly when a day is long. Never put Marrakech - Merzouga in one day.
-- Only include the Sahara when the trip is long enough (about 7 days or more from Rabat or Casablanca); otherwise suggest it for a next trip in the summary.
+- The Sahara needs about 7 days or more from Rabat or Casablanca (fewer from Marrakech or Fes). If they want it and the trip is short, include it when it is possible with long drives and say so honestly, or suggest the closest option.
 - Match the pace to the travellers: families get shorter drives and easier days.
 - Use these road figures, rounded, and nothing more precise:
 ${DRIVES}

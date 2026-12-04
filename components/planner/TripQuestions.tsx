@@ -186,7 +186,7 @@ export function TripQuestions({ locale, onDone }: Props) {
         )}
 
         {(step === TOTAL || step === -1) && (
-          <Question title={step === -1 ? t.freeTitle : t.extraTitle} sub={step === -1 ? t.freeSub : t.extraSub}>
+          <Question title={step === -1 ? t.freeTitle : t.extraTitle} sub={step === -1 ? t.freeSub : answers.arrival === 'other' ? t.otherSub : t.extraSub}>
             <label htmlFor="trip-extra" className="sr-only">
               {step === -1 ? t.freeTitle : t.extraTitle}
             </label>
@@ -196,7 +196,7 @@ export function TripQuestions({ locale, onDone }: Props) {
               maxLength={800}
               value={text}
               onChange={(e) => setText(e.target.value)}
-              placeholder={step === -1 ? t.freePlaceholder : t.extraPlaceholder}
+              placeholder={step === -1 ? t.freePlaceholder : answers.arrival === 'other' ? t.otherPlaceholder : t.extraPlaceholder}
               className="w-full rounded-2xl border border-brand-night/15 bg-white p-4 text-base text-brand-night placeholder:text-brand-night/40 focus:border-brand-terracotta focus:outline-none"
             />
             <button

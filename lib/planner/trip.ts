@@ -7,7 +7,7 @@ import type { Locale } from '@/lib/i18n';
 import { CARS } from '@/lib/cars';
 
 export type TripAnswers = {
-  arrival: 'rba' | 'cmn' | 'unsure';
+  arrival: 'rba' | 'cmn' | 'other' | 'unsure';
   days: number;
   group: 'solo' | 'couple' | 'family' | 'friends';
   interests: Array<'medina' | 'desert' | 'beach' | 'mountains' | 'food' | 'shopping'>;

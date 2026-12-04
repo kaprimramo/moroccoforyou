@@ -14,7 +14,7 @@ export const maxDuration = 60;
 const MODEL = process.env.OPENAI_MODEL || 'gpt-4o';
 
 const LOCALES = new Set<Locale>(['en', 'fr', 'ar']);
-const ARRIVALS = new Set(['rba', 'cmn', 'unsure']);
+const ARRIVALS = new Set(['rba', 'cmn', 'other', 'unsure']);
 const GROUPS = new Set(['solo', 'couple', 'family', 'friends']);
 const INTERESTS = new Set(['medina', 'desert', 'beach', 'mountains', 'food', 'shopping']);
 const BUDGETS = new Set(['budget', 'mid', 'luxury']);

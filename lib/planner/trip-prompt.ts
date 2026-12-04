@@ -112,7 +112,7 @@ ${cars}
 - day.steps: 3 to 5 moments, each with "time" (HH:MM, 24 h), "title" (max 8 words) and "detail" (max 15 words).
 - day.sleep: where to stay that night (kind of place and area), one line.
 - day.eat: one local dish or food idea for the evening, one line.
-- day.tips: 3 to 5 practical, true local tips for that day (roads, parking, police checkpoints, fuel, cash, dress, weather, crowds, haggling...), each under 25 words, kind and reassuring. Day 1 includes a tip about the airport pick-up or the first drive.
+- day.tips: exactly 2 tips, the two most useful for that day (roads, parking, police checkpoints, fuel, cash, dress, weather, crowds, haggling...). True, practical, each under 25 words, kind and reassuring. On day 1 one of them is about the airport pick-up or the first drive.
 - day.gyg: a short English search for GetYourGuide matching the day's main city and activity ("Chefchaouen walking tour", "Fes cooking class", "Merzouga camel ride"). On the last day use the airport city.
 - day.link: one id from this list when it fits the day, else null: ${guides}. Prefer the road guide on driving days.
 - end.budget: a rough daily spend per person for rooms, food and activities in euros, clearly called an estimate, without the car.

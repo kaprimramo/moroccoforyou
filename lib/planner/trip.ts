@@ -232,7 +232,7 @@ export function cleanLine(raw: unknown): TripLine | null {
         steps,
         sleep: str(o.sleep, 140),
         eat: str(o.eat, 140),
-        tips: strList(o.tips, 6, 220),
+        tips: strList(o.tips, 2, 220),
         gyg: str(o.gyg, 60),
         link,
       };

@@ -380,12 +380,12 @@ function DayCard({ day, color, locale, done }: { day: TripDay; color: string; lo
           {done ? (
             <div
               key={`${day.day}-${day.gyg}`}
-              className="mt-2 min-h-[220px]"
+              className="mt-2 min-h-[180px]"
               data-gyg-widget="activities"
               data-gyg-href="https://widget.getyourguide.com/default/activities.frame"
               data-gyg-partner-id={GYG_PARTNER_ID}
               data-gyg-locale-code={gygLocale(locale)}
-              data-gyg-number-of-items="2"
+              data-gyg-number-of-items="1"
               data-gyg-cmp={`planner-day-${locale}`}
               data-gyg-q={day.gyg}
             />
